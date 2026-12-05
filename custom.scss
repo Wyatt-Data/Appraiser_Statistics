@@ -1,0 +1,48 @@
+/*-- scss:defaults --*/
+$primary: #1b3a5c;
+$secondary: #2e8b7a;
+$body-bg: #ffffff;
+$body-color: #1f2933;
+$link-color: #1f6f8b;
+$link-hover-color: #2e8b7a;
+$navbar-bg: #1b3a5c;
+$navbar-fg: #ffffff;
+$navbar-hl: #9fe0d2;
+$font-family-sans-serif: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif;
+$headings-color: #1b3a5c;
+
+/*-- scss:rules --*/
+#quarto-sidebar {
+  background-color: #f1f5f9;
+  border-right: 1px solid #d9e2ec;
+}
+#quarto-sidebar .sidebar-title {
+  color: #1b3a5c;
+  font-weight: 700;
+}
+#quarto-sidebar .sidebar-item {
+  font-size: 0.88rem;
+  line-height: 1.35;
+  margin-top: 0.15rem;
+}
+#quarto-sidebar .sidebar-item-section > .sidebar-item-container > a,
+#quarto-sidebar .sidebar-item-section > .sidebar-item-container .sidebar-item-text {
+  font-weight: 600;
+  color: #1b3a5c;
+}
+#quarto-sidebar .sidebar-link.active,
+#quarto-sidebar .sidebar-item-text.sidebar-link.active {
+  color: #2e8b7a !important;
+  font-weight: 600;
+}
+#quarto-sidebar .sidebar-link {
+  color: #3e4c59;
+}
+.content p > strong:first-child {
+  color: #2e8b7a;
+}
+h1.title {
+  font-size: 1.7rem;
+  border-bottom: 3px solid #2e8b7a;
+  padding-bottom: 0.4rem;
+}
