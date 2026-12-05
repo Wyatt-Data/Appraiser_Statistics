@@ -23,191 +23,191 @@ website:
       style: docked
       collapse-level: 1
       contents:
-        - text: "S1 Two Appraisers, One Dataset"
+        - text: "0.1 Two Appraisers, One Dataset"
           href: start/s1-two-appraisers-one-dataset.qmd
-        - text: "S2 How This Course Works and What It Is Not"
+        - text: "0.2 How This Course Works and What It Is Not"
           href: start/s2-how-this-course-works-and-what-it-is-not.qmd
-        - text: "S3 From Appraisal Words to Statistics Words"
+        - text: "0.3 From Appraisal Words to Statistics Words"
           href: start/s3-from-appraisal-words-to-statistics-words.qmd
-        - text: "S4 Meet the Dataset"
+        - text: "0.4 Meet the Dataset"
           href: start/s4-meet-the-dataset.qmd
-        - text: "S5 Tool Setup: Excel and R in Your Browser"
+        - text: "0.5 Tool Setup: Excel and R in Your Browser"
           href: start/s5-tool-setup-excel-and-r-in-your-browser.qmd
-        - text: "S6 Math Refresher and Self-Check"
+        - text: "0.6 Math Refresher and Self-Check"
           href: start/s6-math-refresher-and-self-check.qmd
     - id: unit1
       title: "Unit 1: Paired Sales"
       style: docked
       collapse-level: 1
       contents:
-        - section: "M1 Dispersion and Shape"
+        - section: "1 Dispersion and Shape"
           contents:
-            - text: "S1 Mean, Median, Mode"
+            - text: "1.1 Mean, Median, Mode"
               href: unit1/m01/s1-mean-median-mode.qmd
-            - text: "S2 Spread: Range, IQR, Standard Deviation"
+            - text: "1.2 Spread: Range, IQR, Standard Deviation"
               href: unit1/m01/s2-spread-range-iqr-standard-deviation.qmd
-            - text: "S3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped"
+            - text: "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped"
               href: unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.qmd
-        - section: "M2 Exploratory Data Analysis"
+        - section: "2 Exploratory Data Analysis"
           contents:
-            - text: "S1 Look Before You Model: Six Charts"
+            - text: "2.1 Look Before You Model: Six Charts"
               href: unit1/m02/s1-look-before-you-model-six-charts.qmd
-            - text: "S2 Data Quality in the File"
+            - text: "2.2 Data Quality in the File"
               href: unit1/m02/s2-data-quality-in-the-file.qmd
-            - text: "S3 Outliers: Find, Classify, Decide, Document"
+            - text: "2.3 Outliers: Find, Classify, Decide, Document"
               href: unit1/m02/s3-outliers-find-classify-decide-document.qmd
-            - text: "S4 Binning and Subsetting Around the Subject"
+            - text: "2.4 Binning and Subsetting Around the Subject"
               href: unit1/m02/s4-binning-and-subsetting-around-the-subject.qmd
-        - section: "M3 Uncertainty and Hypothesis Testing"
+        - section: "3 Uncertainty and Hypothesis Testing"
           contents:
-            - text: "S1 Standard Error and Confidence Intervals"
+            - text: "3.1 Standard Error and Confidence Intervals"
               href: unit1/m03/s1-standard-error-and-confidence-intervals.qmd
-            - text: "S2 Sample Size: Why 12 Sales Are Not 120"
+            - text: "3.2 Sample Size: Why 12 Sales Are Not 120"
               href: unit1/m03/s2-sample-size-why-12-sales-are-not-120.qmd
-            - text: "S3 Hypothesis Testing in Plain Language"
+            - text: "3.3 Hypothesis Testing in Plain Language"
               href: unit1/m03/s3-hypothesis-testing-in-plain-language.qmd
-            - text: "S4 The P-Value Is Not a Price Tag"
+            - text: "3.4 The P-Value Is Not a Price Tag"
               href: unit1/m03/s4-the-p-value-is-not-a-price-tag.qmd
-            - text: "S5 Parametric vs Non-Parametric"
+            - text: "3.5 Parametric vs Non-Parametric"
               href: unit1/m03/s5-parametric-vs-non-parametric.qmd
-            - text: "S6 Q-Q Plots and Shapiro-Wilk"
+            - text: "3.6 Q-Q Plots and Shapiro-Wilk"
               href: unit1/m03/s6-q-q-plots-and-shapiro-wilk.qmd
-        - section: "M4 Paired Sales: Works and Breaks"
+        - section: "4 Paired Sales: Works and Breaks"
           contents:
-            - text: "S1 The Logic of a Paired Sale"
+            - text: "4.1 The Logic of a Paired Sale"
               href: unit1/m04/s1-the-logic-of-a-paired-sale.qmd
-            - text: "S2 One Pair Is a Sample of One"
+            - text: "4.2 One Pair Is a Sample of One"
               href: unit1/m04/s2-one-pair-is-a-sample-of-one.qmd
-            - text: "S3 Doing a Paired Sales Analysis Properly"
+            - text: "4.3 Doing a Paired Sales Analysis Properly"
               href: unit1/m04/s3-doing-a-paired-sales-analysis-properly.qmd
-            - text: "S4 Worked Example: One Pair, Ten Pairs, Regression"
+            - text: "4.4 Worked Example: One Pair, Ten Pairs, Regression"
               href: unit1/m04/s4-worked-example-one-pair-ten-pairs-regression.qmd
-            - text: "S5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer"
+            - text: "4.5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer"
               href: unit1/m04/s5-reverse-engineering-how-reasonable-adjustments-b.qmd
-        - section: "M5 Simple Regression"
+        - section: "5 Simple Regression"
           contents:
-            - text: "S1 The Line of Best Fit"
+            - text: "5.1 The Line of Best Fit"
               href: unit1/m05/s1-the-line-of-best-fit.qmd
-            - text: "S2 Reading Regression Output"
+            - text: "5.2 Reading Regression Output"
               href: unit1/m05/s2-reading-regression-output.qmd
-            - text: "S3 Residuals, Fitted vs Actual, RMSE"
+            - text: "5.3 Residuals, Fitted vs Actual, RMSE"
               href: unit1/m05/s3-residuals-fitted-vs-actual-rmse.qmd
-            - text: "S4 The Intercept and Extrapolation"
+            - text: "5.4 The Intercept and Extrapolation"
               href: unit1/m05/s4-the-intercept-and-extrapolation.qmd
-        - section: "M6 Multiple Regression"
+        - section: "6 Multiple Regression"
           contents:
-            - text: "S1 Holding Everything Else Constant"
+            - text: "6.1 Holding Everything Else Constant"
               href: unit1/m06/s1-holding-everything-else-constant.qmd
-            - text: "S2 Dummy Variables for Categories"
+            - text: "6.2 Dummy Variables for Categories"
               href: unit1/m06/s2-dummy-variables-for-categories.qmd
-            - text: "S3 Reading the Full Output"
+            - text: "6.3 Reading the Full Output"
               href: unit1/m06/s3-reading-the-full-output.qmd
-            - text: "S4 How Many Variables Can Your Data Afford"
+            - text: "6.4 How Many Variables Can Your Data Afford"
               href: unit1/m06/s4-how-many-variables-can-your-data-afford.qmd
-            - text: "S5 Omitted Variables: What a Coefficient Secretly Absorbs"
+            - text: "6.5 Omitted Variables: What a Coefficient Secretly Absorbs"
               href: unit1/m06/s5-omitted-variables-what-a-coefficient-secretly-ab.qmd
-            - text: "S6 From Coefficients to an Adjustment Grid"
+            - text: "6.6 From Coefficients to an Adjustment Grid"
               href: unit1/m06/s6-from-coefficients-to-an-adjustment-grid.qmd
-        - section: "M7 Diagnostics and Model Building"
+        - section: "7 Diagnostics and Model Building"
           contents:
-            - text: "S1 Assumptions Ranked by What Actually Hurts"
+            - text: "7.1 Assumptions Ranked by What Actually Hurts"
               href: unit1/m07/s1-assumptions-ranked-by-what-actually-hurts.qmd
-            - text: "S2 Residual Plots, Curvature, and Diminishing Returns"
+            - text: "7.2 Residual Plots, Curvature, and Diminishing Returns"
               href: unit1/m07/s2-residual-plots-curvature-and-diminishing-returns.qmd
-            - text: "S3 Multicollinearity and VIF"
+            - text: "7.3 Multicollinearity and VIF"
               href: unit1/m07/s3-multicollinearity-and-vif.qmd
-            - text: "S4 Influential Sales: Leverage, DFFITS, DFBETAS"
+            - text: "7.4 Influential Sales: Leverage, DFFITS, DFBETAS"
               href: unit1/m07/s4-influential-sales-leverage-dffits-dfbetas.qmd
-            - text: "S5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand"
+            - text: "7.5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand"
               href: unit1/m07/s5-simplifying-the-model-backward-selection-aic-bic.qmd
-            - text: "S6 Transformations and an Optional Interactions Note"
+            - text: "7.6 Transformations and an Optional Interactions Note"
               href: unit1/m07/s6-transformations-and-an-optional-interactions-not.qmd
-            - text: "S7 Validation: Predicting Sales the Model Has Not Seen"
+            - text: "7.7 Validation: Predicting Sales the Model Has Not Seen"
               href: unit1/m07/s7-validation-predicting-sales-the-model-has-not-se.qmd
-        - section: "M8 Time (Market) Adjustments"
+        - section: "8 Time (Market) Adjustments"
           contents:
-            - text: "S1 What a Time Adjustment Does"
+            - text: "8.1 What a Time Adjustment Does"
               href: unit1/m08/s1-what-a-time-adjustment-does.qmd
-            - text: "S2 Why Straight Lines and High-Order Polynomials Fail"
+            - text: "8.2 Why Straight Lines and High-Order Polynomials Fail"
               href: unit1/m08/s2-why-straight-lines-and-high-order-polynomials-fa.qmd
-            - text: "S3 Moving Averages"
+            - text: "8.3 Moving Averages"
               href: unit1/m08/s3-moving-averages.qmd
-            - text: "S4 Alternatives and Tradeoffs"
+            - text: "8.4 Alternatives and Tradeoffs"
               href: unit1/m08/s4-alternatives-and-tradeoffs.qmd
-            - text: "S5 Worked Example Through a Market Turn"
+            - text: "8.5 Worked Example Through a Market Turn"
               href: unit1/m08/s5-worked-example-through-a-market-turn.qmd
-        - section: "M9 The Cost Approach Side"
+        - section: "9 The Cost Approach Side"
           contents:
-            - text: "S1 Cost Approach and Land Value"
+            - text: "9.1 Cost Approach and Land Value"
               href: unit1/m09/s1-cost-approach-and-land-value.qmd
-            - text: "S2 Depreciation and Effective Age"
+            - text: "9.2 Depreciation and Effective Age"
               href: unit1/m09/s2-depreciation-and-effective-age.qmd
-            - text: "S3 Calibrating Cost Rates Without Tweaking"
+            - text: "9.3 Calibrating Cost Rates Without Tweaking"
               href: unit1/m09/s3-calibrating-cost-rates-without-tweaking.qmd
-            - text: "S4 Location, Neighborhoods, and Residual Maps"
+            - text: "9.4 Location, Neighborhoods, and Residual Maps"
               href: unit1/m09/s4-location-neighborhoods-and-residual-maps.qmd
-        - section: "M10 Defend It"
+        - section: "10 Defend It"
           contents:
-            - text: "S1 The One-Page Analysis Record"
+            - text: "10.1 The One-Page Analysis Record"
               href: unit1/m10/s1-the-one-page-analysis-record.qmd
-            - text: "S2 Standards Map: Where Each Failure Bites"
+            - text: "10.2 Standards Map: Where Each Failure Bites"
               href: unit1/m10/s2-standards-map-where-each-failure-bites.qmd
-            - text: "S3 From a Market Model to One Appeal"
+            - text: "10.3 From a Market Model to One Appeal"
               href: unit1/m10/s3-from-a-market-model-to-one-appeal.qmd
-            - text: "S4 Defending to a Board of Equalization"
+            - text: "10.4 Defending to a Board of Equalization"
               href: unit1/m10/s4-defending-to-a-board-of-equalization.qmd
-            - text: "S5 Capstone: Review a Flawed Analysis"
+            - text: "10.5 Capstone: Review a Flawed Analysis"
               href: unit1/m10/s5-capstone-review-a-flawed-analysis.qmd
     - id: unit2
       title: "Unit 2: Sales Ratio Report"
       style: docked
       collapse-level: 1
       contents:
-        - section: "M1 What the Ratio Study Is"
+        - section: "11 What the Ratio Study Is"
           contents:
-            - text: "S1 Ratio, Level, and Uniformity"
+            - text: "11.1 Ratio, Level, and Uniformity"
               href: unit2/m01/s1-ratio-level-and-uniformity.qmd
-            - text: "S2 The Sample: Valid Sales, Time Adjustment, Sales Chasing"
+            - text: "11.2 The Sample: Valid Sales, Time Adjustment, Sales Chasing"
               href: unit2/m01/s2-the-sample-valid-sales-time-adjustment-sales-cha.qmd
-            - text: "S3 Reading the State's Report"
+            - text: "11.3 Reading the State's Report"
               href: unit2/m01/s3-reading-the-state-s-report.qmd
-        - section: "M2 EDA for Ratios"
+        - section: "12 EDA for Ratios"
           contents:
-            - text: "S1 Six Charts for Ratios"
+            - text: "12.1 Six Charts for Ratios"
               href: unit2/m02/s1-six-charts-for-ratios.qmd
-            - text: "S2 Outliers in Ratio Data"
+            - text: "12.2 Outliers in Ratio Data"
               href: unit2/m02/s2-outliers-in-ratio-data.qmd
-            - text: "S3 Binning and Stratification"
+            - text: "12.3 Binning and Stratification"
               href: unit2/m02/s3-binning-and-stratification.qmd
-        - section: "M3 Level and Testing"
+        - section: "13 Level and Testing"
           contents:
-            - text: "S1 Median, Mean, Weighted Mean"
+            - text: "13.1 Median, Mean, Weighted Mean"
               href: unit2/m03/s1-median-mean-weighted-mean.qmd
-            - text: "S2 Confidence Interval for the Median Ratio"
+            - text: "13.2 Confidence Interval for the Median Ratio"
               href: unit2/m03/s2-confidence-interval-for-the-median-ratio.qmd
-            - text: "S3 Are Ratios Normal?"
+            - text: "13.3 Are Ratios Normal?"
               href: unit2/m03/s3-are-ratios-normal.qmd
-            - text: "S4 Testing Groups to Decide on Multipliers"
+            - text: "13.4 Testing Groups to Decide on Multipliers"
               href: unit2/m03/s4-testing-groups-to-decide-on-multipliers.qmd
-        - section: "M4 Uniformity"
+        - section: "14 Uniformity"
           contents:
-            - text: "S1 COD"
+            - text: "14.1 COD"
               href: unit2/m04/s1-cod.qmd
-            - text: "S2 PRD"
+            - text: "14.2 PRD"
               href: unit2/m04/s2-prd.qmd
-            - text: "S3 PRB"
+            - text: "14.3 PRB"
               href: unit2/m04/s3-prb.qmd
-            - text: "S4 When Measures Disagree"
+            - text: "14.4 When Measures Disagree"
               href: unit2/m04/s4-when-measures-disagree.qmd
-        - section: "M5 From Study to Action"
+        - section: "15 From Study to Action"
           contents:
-            - text: "S1 Using the Ratio to Set Multipliers"
+            - text: "15.1 Using the Ratio to Set Multipliers"
               href: unit2/m05/s1-using-the-ratio-to-set-multipliers.qmd
-            - text: "S2 Preparing the Report"
+            - text: "15.2 Preparing the Report"
               href: unit2/m05/s2-preparing-the-report.qmd
-            - text: "S3 Defending a Ratio Study"
+            - text: "15.3 Defending a Ratio Study"
               href: unit2/m05/s3-defending-a-ratio-study.qmd
-            - text: "S4 Capstone: A Full Ratio Study"
+            - text: "15.4 Capstone: A Full Ratio Study"
               href: unit2/m05/s4-capstone-a-full-ratio-study.qmd
     - id: resources
       title: "Resources"
