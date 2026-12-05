@@ -1,4 +1,4 @@
-# Statistics for Utah Mass Appraisers (Quarto book skeleton)
+# Statistics for Mass Appraisers (Quarto book skeleton)
 
 Each section page holds only its Objective, Key idea, and Prevents text.
 Fill in videos, readings, templates, quizzes, and worked examples in each .qmd file.
