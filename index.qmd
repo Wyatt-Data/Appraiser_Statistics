@@ -1,5 +1,5 @@
 ---
-title: "Statistics for Utah Mass Appraisers"
+title: "Statistics for Mass Appraisers"
 ---
 
 Welcome. Use the sidebar to move through the course.
