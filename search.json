@@ -2,7 +2,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Statistics for Mass Appraisers",
+    "title": "Statistics for Utah Mass Appraisers",
     "section": "",
     "text": "Welcome. Use the sidebar to move through the course.",
     "crumbs": [
@@ -38,7 +38,7 @@
     "section": "",
     "text": "Objective: Translate between appraisal terms (comparable, adjustment, market area, effective date) and statistics terms (observation, coefficient, subset, prediction).\nKey idea: Appraisers already do statistics under different names.\nPrevents: Feeling the subject is foreign and mixing the two vocabularies.",
     "crumbs": [
-      "Introduction",
+      "Start Here",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>S3 From Appraisal Words to Statistics Words (R)</span>"
     ]
   },
