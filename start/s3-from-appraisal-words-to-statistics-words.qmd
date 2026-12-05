@@ -1,0 +1,9 @@
+---
+title: "S3 From Appraisal Words to Statistics Words (R)"
+---
+
+**Objective:** Translate between appraisal terms (comparable, adjustment, market area, effective date) and statistics terms (observation, coefficient, subset, prediction).
+
+**Key idea:** Appraisers already do statistics under different names.
+
+**Prevents:** Feeling the subject is foreign and mixing the two vocabularies.
