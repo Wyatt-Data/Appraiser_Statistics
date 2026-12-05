@@ -5,7 +5,7 @@ format:
     toc: true
     code-fold: false
 execute:
-  eval: false
+  eval: true
 ---
 
 **Objective:** Convert between percent and percentage point, read an exponent, explain what a log does, and complete the baseline quiz.
