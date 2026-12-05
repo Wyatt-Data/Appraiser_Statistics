@@ -18,8 +18,8 @@
     "text": "Objective: State the one-difference, all-else-equal logic and list the assumptions hiding inside it.\nKey idea: A pair works only if everything else really is equal.\nPrevents: Not knowing what a single pair assumes.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M4 Paired Sales: Works and Breaks",
-      "S1 The Logic of a Paired Sale"
+      "4 Paired Sales: Works and Breaks",
+      "4.1 The Logic of a Paired Sale"
     ]
   },
   {
@@ -30,8 +30,8 @@
     "text": "Objective: Select pairs using written rules, document them, combine several pairs, and report a range, in a form suited to a licensing report.\nKey idea: Selection rules written before looking at results are the defense against cherry-picking.\nPrevents: Choosing only the pairs that agree.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M4 Paired Sales: Works and Breaks",
-      "S3 Doing a Paired Sales Analysis Properly"
+      "4 Paired Sales: Works and Breaks",
+      "4.3 Doing a Paired Sales Analysis Properly"
     ]
   },
   {
@@ -42,8 +42,8 @@
     "text": "Objective: Name the fair criticisms (no error bar, hidden differences, selection after the fact) and the real fix.\nKey idea: The concept is sound; the implementation is where it fails.\nPrevents: Citing one pair as proof.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M4 Paired Sales: Works and Breaks",
-      "S2 One Pair Is a Sample of One"
+      "4 Paired Sales: Works and Breaks",
+      "4.2 One Pair Is a Sample of One"
     ]
   },
   {
@@ -54,8 +54,8 @@
     "text": "Objective: Choose the right center for a given dataset and explain the choice.\nKey idea: A few big sales drag the mean; the median resists.\nPrevents: Calling a skewed average “typical.”\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M1 Dispersion and Shape",
-      "S1 Mean, Median, Mode"
+      "1 Dispersion and Shape",
+      "1.1 Mean, Median, Mode"
     ]
   },
   {
@@ -66,8 +66,8 @@
     "text": "Objective: Spot impossible values, duplicates, unit mix-ups, inconsistent condition ratings, and non-market sales by their statistical symptoms.\nKey idea: Bad data looks like a pattern if you only look at the model.\nPrevents: A typo or a non-market sale steering a coefficient.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M2 Exploratory Data Analysis",
-      "S2 Data Quality in the File"
+      "2 Exploratory Data Analysis",
+      "2.2 Data Quality in the File"
     ]
   },
   {
@@ -78,8 +78,8 @@
     "text": "Objective: Flag points with Tukey fences, sort each into error, atypical property, or true extreme, and write the reason.\nKey idea: Removing a point requires a reason that does not mention the result.\nPrevents: Deleting points to raise R-squared.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M2 Exploratory Data Analysis",
-      "S3 Outliers: Find, Classify, Decide, Document"
+      "2 Exploratory Data Analysis",
+      "2.3 Outliers: Find, Classify, Decide, Document"
     ]
   },
   {
@@ -90,8 +90,8 @@
     "text": "Objective: Answer the likely questions, including why this number, with a chart and a stated range.\nKey idea: A plain-language answer plus a chart beats a table of coefficients.\nPrevents: Freezing, or retreating into jargon.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M10 Defend It",
-      "S4 Defending to a Board of Equalization"
+      "10 Defend It",
+      "10.4 Defending to a Board of Equalization"
     ]
   },
   {
@@ -102,8 +102,8 @@
     "text": "Objective: Fill in a record of data, exclusions, method, results, and range that a stranger could reproduce.\nKey idea: If you cannot write it down, you cannot defend it.\nPrevents: Undefendable, unrepeatable work.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M10 Defend It",
-      "S1 The One-Page Analysis Record"
+      "10 Defend It",
+      "10.1 The One-Page Analysis Record"
     ]
   },
   {
@@ -114,8 +114,8 @@
     "text": "Objective: Link each statistical failure to the credibility and reporting requirements.\nKey idea: Each check exists because a standard asks for credible, supportable results.\nPrevents: Not knowing why a check matters.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M10 Defend It",
-      "S2 Standards Map: Where Each Failure Bites"
+      "10 Defend It",
+      "10.2 Standards Map: Where Each Failure Bites"
     ]
   },
   {
@@ -126,8 +126,8 @@
     "text": "Objective: Show how interval width changes with n and judge whether a sample is large enough.\nKey idea: Precision grows with the square root of n, so doubling the data does not double the precision.\nPrevents: Drawing firm conclusions from a handful of sales.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M3 Uncertainty and Hypothesis Testing",
-      "S2 Sample Size: Why 12 Sales Are Not 120"
+      "3 Uncertainty and Hypothesis Testing",
+      "3.2 Sample Size: Why 12 Sales Are Not 120"
     ]
   },
   {
@@ -138,8 +138,8 @@
     "text": "Objective: Define a null, read a p-value as how surprising the data is under the null, and explain alpha as a threshold.\nKey idea: A p-value is not the probability the hypothesis is true.\nPrevents: Reading p as proof.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M3 Uncertainty and Hypothesis Testing",
-      "S3 Hypothesis Testing in Plain Language"
+      "3 Uncertainty and Hypothesis Testing",
+      "3.3 Hypothesis Testing in Plain Language"
     ]
   },
   {
@@ -150,8 +150,8 @@
     "text": "Objective: Build an interval around an estimate and explain SD versus standard error.\nKey idea: SD describes the sales; standard error describes the estimate and shrinks as n grows.\nPrevents: Presenting a point estimate as exact, and mixing up SD and SE.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M3 Uncertainty and Hypothesis Testing",
-      "S1 Standard Error and Confidence Intervals"
+      "3 Uncertainty and Hypothesis Testing",
+      "3.1 Standard Error and Confidence Intervals"
     ]
   },
   {
@@ -162,8 +162,8 @@
     "text": "Objective: Match model size to sample size using a stated rule of thumb.\nKey idea: More variables than the data supports memorizes noise.\nPrevents: A 14-variable model on 40 sales.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M6 Multiple Regression",
-      "S4 How Many Variables Can Your Data Afford"
+      "6 Multiple Regression",
+      "6.4 How Many Variables Can Your Data Afford"
     ]
   },
   {
@@ -174,8 +174,8 @@
     "text": "Objective: Interpret a coefficient as an effect with the other variables fixed.\nKey idea: A coefficient is a feature’s value only if the model has the rest right.\nPrevents: Reading a coefficient as a standalone price.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M6 Multiple Regression",
-      "S1 Holding Everything Else Constant"
+      "6 Multiple Regression",
+      "6.1 Holding Everything Else Constant"
     ]
   },
   {
@@ -186,8 +186,8 @@
     "text": "Objective: Show how a missing variable (quality, location) loads onto a present one (garage, square feet) and test for it.\nKey idea: A garage coefficient may be measuring a better neighborhood.\nPrevents: Defending a coefficient that is really something else.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M6 Multiple Regression",
-      "S5 Omitted Variables: What a Coefficient Secretly Absorbs"
+      "6 Multiple Regression",
+      "6.5 Omitted Variables: What a Coefficient Secretly Absorbs"
     ]
   },
   {
@@ -198,8 +198,8 @@
     "text": "Objective: Run all methods on the same sales and measure how much adjusted prices move.\nKey idea: Method choice can move the answer, so report the range.\nPrevents: Ignoring how much method choice moves the answer.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M8 Time (Market) Adjustments",
-      "S5 Worked Example Through a Market Turn"
+      "8 Time (Market) Adjustments",
+      "8.5 Worked Example Through a Market Turn"
     ]
   },
   {
@@ -210,8 +210,8 @@
     "text": "Objective: Choose a window, explain lag, the endpoint problem, and the mix problem, and build the series on mix-controlled values.\nKey idea: A moving average of raw prices tracks what sold, not only the market.\nPrevents: Reading a lagging average as the current market, and picking the window to get an answer.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M8 Time (Market) Adjustments",
-      "S3 Moving Averages"
+      "8 Time (Market) Adjustments",
+      "8.3 Moving Averages"
     ]
   },
   {
@@ -222,8 +222,8 @@
     "text": "Objective: Rank linearity, influence, constant variance, independence, and residual normality by the damage each does.\nKey idea: Normality matters least; a curve or one sale matters most.\nPrevents: Policing normality while a curve wrecks the model.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M7 Diagnostics and Model Building",
-      "S1 Assumptions Ranked by What Actually Hurts"
+      "7 Diagnostics and Model Building",
+      "7.1 Assumptions Ranked by What Actually Hurts"
     ]
   },
   {
@@ -234,8 +234,8 @@
     "text": "Objective: Read a residual plot and recognize a curve, a funnel, and a cluster.\nKey idea: Residuals show what the model missed.\nPrevents: A straight line through a curve.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M7 Diagnostics and Model Building",
-      "S2 Residual Plots, Curvature, and Diminishing Returns"
+      "7 Diagnostics and Model Building",
+      "7.2 Residual Plots, Curvature, and Diminishing Returns"
     ]
   },
   {
@@ -246,8 +246,8 @@
     "text": "Objective: Detect overlapping variables with VIF and choose which to drop or combine.\nKey idea: Overlap inflates uncertainty and can flip signs.\nPrevents: ‘Square footage is negative.’\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M7 Diagnostics and Model Building",
-      "S3 Multicollinearity and VIF"
+      "7 Diagnostics and Model Building",
+      "7.3 Multicollinearity and VIF"
     ]
   },
   {
@@ -258,8 +258,8 @@
     "text": "Objective: Use a log price when adjustments should be percentages, and decide whether an interaction is warranted.\nKey idea: Percent markets need log models; interactions are optional and easy to overfit.\nPrevents: Dollar adjustments forced on a percent market.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M7 Diagnostics and Model Building",
-      "S6 Transformations and an Optional Interactions Note"
+      "7 Diagnostics and Model Building",
+      "7.6 Transformations and an Optional Interactions Note"
     ]
   },
   {
@@ -270,8 +270,8 @@
     "text": "Objective: Compute and explain RMSE as the typical dollar miss and compare it with R-squared.\nKey idea: A high R-squared can hide a $40,000 average miss.\nPrevents: Trusting R-squared alone.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M5 Simple Regression",
-      "S3 Residuals, Fitted vs Actual, RMSE"
+      "5 Simple Regression",
+      "5.3 Residuals, Fitted vs Actual, RMSE"
     ]
   },
   {
@@ -282,8 +282,8 @@
     "text": "Objective: Locate coefficient, SE, t, p, interval, and R-squared in the output and say which question each answers.\nKey idea: Each column answers a different question.\nPrevents: Reading the wrong column.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M5 Simple Regression",
-      "S2 Reading Regression Output"
+      "5 Simple Regression",
+      "5.2 Reading Regression Output"
     ]
   },
   {
@@ -294,8 +294,8 @@
     "text": "Objective: Fit a depreciation curve from sales and read effective age.\nKey idea: Depreciation is not a straight line.\nPrevents: Assuming straight-line depreciation.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M9 The Cost Approach Side",
-      "S2 Depreciation and Effective Age"
+      "9 The Cost Approach Side",
+      "9.2 Depreciation and Effective Age"
     ]
   },
   {
@@ -306,8 +306,8 @@
     "text": "Objective: Plot residuals by area and spot clustering, conceptually.\nKey idea: Location effects hide in the residuals.\nPrevents: Ignoring spatial patterns.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M9 The Cost Approach Side",
-      "S4 Location, Neighborhoods, and Residual Maps"
+      "9 The Cost Approach Side",
+      "9.4 Location, Neighborhoods, and Residual Maps"
     ]
   },
   {
@@ -318,7 +318,7 @@
     "text": "Objective: State the course’s scope and why it is one person’s interpretation, not accepted practice.\nKey idea: Templates are the learning tool; the course is not a rulebook.\nPrevents: Citing the course as an authority.\n\n\n\n Back to top",
     "crumbs": [
       "Introduction",
-      "S2 How This Course Works and What It Is Not"
+      "0.2 How This Course Works and What It Is Not"
     ]
   },
   {
@@ -329,7 +329,7 @@
     "text": "Objective: Translate between appraisal terms (comparable, adjustment, market area, effective date) and statistics terms (observation, coefficient, subset, prediction).\nKey idea: Appraisers already do statistics under different names.\nPrevents: Feeling the subject is foreign and mixing the two vocabularies.\n\n\n\n Back to top",
     "crumbs": [
       "Introduction",
-      "S3 From Appraisal Words to Statistics Words"
+      "0.3 From Appraisal Words to Statistics Words"
     ]
   },
   {
@@ -340,7 +340,7 @@
     "text": "Objective: Describe every column and what a row represents in the course data.\nKey idea: Know what a column means before it goes in a model.\nPrevents: Modeling variables you do not understand.\n\n\n\n Back to top",
     "crumbs": [
       "Introduction",
-      "S4 Meet the Dataset"
+      "0.4 Meet the Dataset"
     ]
   },
   {
@@ -351,8 +351,8 @@
     "text": "Objective: Regress the ratio on a value proxy and read the coefficient.\nKey idea: PRB reads how the ratio changes as value doubles.\nPrevents: Misreading sign and size.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M4 Uniformity",
-      "S3 PRB"
+      "14 Uniformity",
+      "14.3 PRB"
     ]
   },
   {
@@ -363,8 +363,8 @@
     "text": "Objective: Compute and interpret COD with its sample size.\nKey idea: Small samples make COD swing.\nPrevents: Reading COD without n.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M4 Uniformity",
-      "S1 COD"
+      "14 Uniformity",
+      "14.1 COD"
     ]
   },
   {
@@ -375,8 +375,8 @@
     "text": "Objective: Locate each statistic and acceptable range in the report.\nKey idea: Every number has a source and a reason.\nPrevents: Taking the report as a verdict rather than a measurement.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M1 What the Ratio Study Is",
-      "S3 Reading the State's Report"
+      "11 What the Ratio Study Is",
+      "11.3 Reading the State's Report"
     ]
   },
   {
@@ -387,8 +387,8 @@
     "text": "Objective: Build histogram, box plot, ratio versus price, by area, by type, and over time.\nKey idea: Patterns in the charts predict failures in the statistics.\nPrevents: Running statistics on ratios never examined.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M2 EDA for Ratios",
-      "S1 Six Charts for Ratios"
+      "12 EDA for Ratios",
+      "12.1 Six Charts for Ratios"
     ]
   },
   {
@@ -399,8 +399,8 @@
     "text": "Objective: Build strata and decide when one is too small to report.\nKey idea: Small strata are noisy.\nPrevents: Reporting a stratum of 8 sales as reliable.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M2 EDA for Ratios",
-      "S3 Binning and Stratification"
+      "12 EDA for Ratios",
+      "12.3 Binning and Stratification"
     ]
   },
   {
@@ -411,8 +411,8 @@
     "text": "Objective: Run and read normality checks on ratios.\nKey idea: Ratios are usually skewed.\nPrevents: Choosing a test by habit.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M3 Level and Testing",
-      "S3 Are Ratios Normal?"
+      "13 Level and Testing",
+      "13.3 Are Ratios Normal?"
     ]
   },
   {
@@ -423,8 +423,8 @@
     "text": "Objective: Say what each measures and why the median leads.\nKey idea: The weighted mean favors expensive properties.\nPrevents: Reporting the wrong center.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M3 Level and Testing",
-      "S1 Median, Mean, Weighted Mean"
+      "13 Level and Testing",
+      "13.1 Median, Mean, Weighted Mean"
     ]
   },
   {
@@ -435,8 +435,8 @@
     "text": "Objective: Assemble report contents and documentation tied to Standard 6.\nKey idea: An auditor should be able to retrace every step.\nPrevents: A report no one can audit.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M5 From Study to Action",
-      "S2 Preparing the Report"
+      "15 From Study to Action",
+      "15.2 Preparing the Report"
     ]
   },
   {
@@ -447,8 +447,8 @@
     "text": "Objective: Run an end-to-end study on sample data.\nKey idea: The sequence matters as much as the pieces.\nPrevents: Knowing the pieces but not the order.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M5 From Study to Action",
-      "S4 Capstone: A Full Ratio Study"
+      "15 From Study to Action",
+      "15.4 Capstone: A Full Ratio Study"
     ]
   },
   {
@@ -470,8 +470,8 @@
     "text": "Objective: Derive and test a factor by stratum.\nKey idea: Test a correction on data it was not fit to.\nPrevents: Over-applying a correction.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M5 From Study to Action",
-      "S1 Using the Ratio to Set Multipliers"
+      "15 From Study to Action",
+      "15.1 Using the Ratio to Set Multipliers"
     ]
   },
   {
@@ -482,8 +482,8 @@
     "text": "Objective: Answer common challenges with before and after examples.\nKey idea: Decisions made before seeing results are your defense.\nPrevents: Stratification fishing and after-the-fact sampling.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M5 From Study to Action",
-      "S3 Defending a Ratio Study"
+      "15 From Study to Action",
+      "15.3 Defending a Ratio Study"
     ]
   },
   {
@@ -494,8 +494,8 @@
     "text": "Objective: Read the interval against the acceptable range.\nKey idea: Compare an interval to a range, not a point.\nPrevents: Comparing a bare estimate to a range.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M3 Level and Testing",
-      "S2 Confidence Interval for the Median Ratio"
+      "13 Level and Testing",
+      "13.2 Confidence Interval for the Median Ratio"
     ]
   },
   {
@@ -506,8 +506,8 @@
     "text": "Objective: Choose among t-test, Mann-Whitney, and Kruskal-Wallis and conclude whether groups need separate multipliers.\nKey idea: Statistical difference is not the same as practical difference.\nPrevents: One multiplier forced on groups that differ.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M3 Level and Testing",
-      "S4 Testing Groups to Decide on Multipliers"
+      "13 Level and Testing",
+      "13.4 Testing Groups to Decide on Multipliers"
     ]
   },
   {
@@ -518,8 +518,8 @@
     "text": "Objective: Apply the Standard’s trimming approach and see its effect on COD.\nKey idea: Trimming changes the answer, so document it.\nPrevents: Trimming to improve COD.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M2 EDA for Ratios",
-      "S2 Outliers in Ratio Data"
+      "12 EDA for Ratios",
+      "12.2 Outliers in Ratio Data"
     ]
   },
   {
@@ -530,8 +530,8 @@
     "text": "Objective: Show how sample choices move the statistics.\nKey idea: The sample can be shaped, and the shape shows up in the result.\nPrevents: Shaping the sample or the values to shape the statistic.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M1 What the Ratio Study Is",
-      "S2 The Sample: Valid Sales, Time Adjustment, Sales Chasing"
+      "11 What the Ratio Study Is",
+      "11.2 The Sample: Valid Sales, Time Adjustment, Sales Chasing"
     ]
   },
   {
@@ -542,8 +542,8 @@
     "text": "Objective: Define the ratio and distinguish level from uniformity.\nKey idea: Level asks how close on average; uniformity asks how consistent.\nPrevents: Reading the report without knowing what it measures.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M1 What the Ratio Study Is",
-      "S1 Ratio, Level, and Uniformity"
+      "11 What the Ratio Study Is",
+      "11.1 Ratio, Level, and Uniformity"
     ]
   },
   {
@@ -554,8 +554,8 @@
     "text": "Objective: Reconcile COD, PRD, and PRB.\nKey idea: Disagreement is information.\nPrevents: Reporting only the flattering measure.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M4 Uniformity",
-      "S4 When Measures Disagree"
+      "14 Uniformity",
+      "14.4 When Measures Disagree"
     ]
   },
   {
@@ -566,8 +566,8 @@
     "text": "Objective: Explain what PRD signals and what distorts it.\nKey idea: A few large sales can swing it.\nPrevents: Overreacting to PRD alone.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "M4 Uniformity",
-      "S2 PRD"
+      "14 Uniformity",
+      "14.2 PRD"
     ]
   },
   {
@@ -578,7 +578,7 @@
     "text": "Objective: Run a regression in Excel and press Run on an R cell in the browser.\nKey idea: No install and no code writing; learners run pre-written scripts.\nPrevents: Setup friction ending the course in week one.\n\n\n\n Back to top",
     "crumbs": [
       "Introduction",
-      "S5 Tool Setup: Excel and R in Your Browser"
+      "0.5 Tool Setup: Excel and R in Your Browser"
     ]
   },
   {
@@ -589,7 +589,7 @@
     "text": "Objective: Convert between percent and percentage point, read an exponent, explain what a log does, and complete the baseline quiz.\nKey idea: A log turns multiplication into addition, which is why percent adjustments live there.\nPrevents: Reading a log-model coefficient of 0.04 as four cents.\n\n\n\n Back to top",
     "crumbs": [
       "Introduction",
-      "S6 Math Refresher and Self-Check"
+      "0.6 Math Refresher and Self-Check"
     ]
   },
   {
@@ -600,7 +600,7 @@
     "text": "Objective: Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.\nKey idea: Reasonable-looking adjustments can add up to any answer you want.\nPrevents: Mistaking a pile of plausible adjustments for an analysis.\n\n\n\n Back to top",
     "crumbs": [
       "Introduction",
-      "S1 Two Appraisers, One Dataset"
+      "0.1 Two Appraisers, One Dataset"
     ]
   },
   {
@@ -611,8 +611,8 @@
     "text": "Objective: Describe land plus improvements minus depreciation, and fit land value showing diminishing returns.\nKey idea: Bigger lots add less per acre, so a flat rate is wrong.\nPrevents: One dollar per square foot for every lot size.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M9 The Cost Approach Side",
-      "S1 Cost Approach and Land Value"
+      "9 The Cost Approach Side",
+      "9.1 Cost Approach and Land Value"
     ]
   },
   {
@@ -623,8 +623,8 @@
     "text": "Objective: Derive a local multiplier from sales with an interval and document it.\nKey idea: Calibration has a stopping rule; tweaking does not.\nPrevents: Nudging a rate until the value lands.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M9 The Cost Approach Side",
-      "S3 Calibrating Cost Rates Without Tweaking"
+      "9 The Cost Approach Side",
+      "9.3 Calibrating Cost Rates Without Tweaking"
     ]
   },
   {
@@ -635,8 +635,8 @@
     "text": "Objective: Explain slope and intercept in a sentence and how the line is chosen.\nKey idea: The line minimizes the total squared miss; it is a summary, not a law.\nPrevents: Eyeballed trend lines.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M5 Simple Regression",
-      "S1 The Line of Best Fit"
+      "5 Simple Regression",
+      "5.1 The Line of Best Fit"
     ]
   },
   {
@@ -647,8 +647,8 @@
     "text": "Objective: Center the model on the subject so the intercept means something, and stay inside the data range.\nKey idea: Zero square feet is not a house; never force the intercept to zero.\nPrevents: Zero-intercept models and out-of-range predictions.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M5 Simple Regression",
-      "S4 The Intercept and Extrapolation"
+      "5 Simple Regression",
+      "5.4 The Intercept and Extrapolation"
     ]
   },
   {
@@ -659,8 +659,8 @@
     "text": "Objective: Identify sales that move the model and classify them the same way as outliers.\nKey idea: Influence is not the same as distance from the line.\nPrevents: One odd sale driving a coefficient, or deleting by feel.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M7 Diagnostics and Model Building",
-      "S4 Influential Sales: Leverage, DFFITS, DFBETAS"
+      "7 Diagnostics and Model Building",
+      "7.4 Influential Sales: Leverage, DFFITS, DFBETAS"
     ]
   },
   {
@@ -671,8 +671,8 @@
     "text": "Objective: Hold back some sales, predict them, and compare errors with the training fit.\nKey idea: A model that only describes its own sales is not a model.\nPrevents: Overfit models that fail on the next sale.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M7 Diagnostics and Model Building",
-      "S7 Validation: Predicting Sales the Model Has Not Seen"
+      "7 Diagnostics and Model Building",
+      "7.7 Validation: Predicting Sales the Model Has Not Seen"
     ]
   },
   {
@@ -683,8 +683,8 @@
     "text": "Objective: Use all three and state the weakness of each.\nKey idea: Stepwise p-values are biased; theory plus AIC/BIC is steadier.\nPrevents: Models built only by dropping high p-values.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M7 Diagnostics and Model Building",
-      "S5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand"
+      "7 Diagnostics and Model Building",
+      "7.5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand"
     ]
   },
   {
@@ -695,8 +695,8 @@
     "text": "Objective: Show a line missing a turning market and a polynomial swinging at the ends.\nKey idea: Flexible is not the same as accurate.\nPrevents: Both.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M8 Time (Market) Adjustments",
-      "S2 Why Straight Lines and High-Order Polynomials Fail"
+      "8 Time (Market) Adjustments",
+      "8.2 Why Straight Lines and High-Order Polynomials Fail"
     ]
   },
   {
@@ -707,8 +707,8 @@
     "text": "Objective: State its purpose and the two families of method.\nKey idea: It is a correction for market movement, not a patch.\nPrevents: An unexplained adjustment.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M8 Time (Market) Adjustments",
-      "S1 What a Time Adjustment Does"
+      "8 Time (Market) Adjustments",
+      "8.1 What a Time Adjustment Does"
     ]
   },
   {
@@ -719,8 +719,8 @@
     "text": "Objective: Compare month dummies, segmented trends, and smoothing in a table.\nKey idea: There is no single method; the tradeoffs are the lesson.\nPrevents: Believing there is one answer.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M8 Time (Market) Adjustments",
-      "S4 Alternatives and Tradeoffs"
+      "8 Time (Market) Adjustments",
+      "8.4 Alternatives and Tradeoffs"
     ]
   },
   {
@@ -731,8 +731,8 @@
     "text": "Objective: Use adjusted R-squared, RMSE, F, and intervals for their separate jobs.\nKey idea: R-squared always rises when variables are added; that does not mean the model improved.\nPrevents: Chasing R-squared.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M6 Multiple Regression",
-      "S3 Reading the Full Output"
+      "6 Multiple Regression",
+      "6.3 Reading the Full Output"
     ]
   },
   {
@@ -743,8 +743,8 @@
     "text": "Objective: Convert coefficients to adjustments with a range and sense-check each against the market.\nKey idea: Every adjustment comes with an interval.\nPrevents: False precision and adjustments with no stated uncertainty.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M6 Multiple Regression",
-      "S6 From Coefficients to an Adjustment Grid"
+      "6 Multiple Regression",
+      "6.6 From Coefficients to an Adjustment Grid"
     ]
   },
   {
@@ -755,8 +755,8 @@
     "text": "Objective: Encode quality, condition, garage type, and neighborhood, name the reference category, and avoid the dummy trap.\nKey idea: Each dummy is measured against the category you left out.\nPrevents: Coding quality as 1 to 5 on a line, or dropping the wrong category.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M6 Multiple Regression",
-      "S2 Dummy Variables for Categories"
+      "6 Multiple Regression",
+      "6.2 Dummy Variables for Categories"
     ]
   },
   {
@@ -767,8 +767,8 @@
     "text": "Objective: Say which of coefficient, interval, and p answers how much, and which answers whether it is distinguishable from zero.\nKey idea: A tiny p can sit on a tiny effect, and a huge effect can have a wide interval.\nPrevents: ‘p of 0.001 means the garage adds a lot.’\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M3 Uncertainty and Hypothesis Testing",
-      "S4 The P-Value Is Not a Price Tag"
+      "3 Uncertainty and Hypothesis Testing",
+      "3.4 The P-Value Is Not a Price Tag"
     ]
   },
   {
@@ -779,8 +779,8 @@
     "text": "Objective: Choose between a mean-based test and a rank-based test given the data’s shape and size.\nKey idea: Rank tests give up a little power to gain safety on skewed or small data.\nPrevents: A t-test on skewed small samples.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M3 Uncertainty and Hypothesis Testing",
-      "S5 Parametric vs Non-Parametric"
+      "3 Uncertainty and Hypothesis Testing",
+      "3.5 Parametric vs Non-Parametric"
     ]
   },
   {
@@ -791,8 +791,8 @@
     "text": "Objective: Read a Q-Q plot, run Shapiro-Wilk, and state what it can and cannot prove.\nKey idea: Passing a normality test is not proof, and the plot carries more weight than the p-value.\nPrevents: Treating p above 0.05 as evidence of normality.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M3 Uncertainty and Hypothesis Testing",
-      "S6 Q-Q Plots and Shapiro-Wilk"
+      "3 Uncertainty and Hypothesis Testing",
+      "3.6 Q-Q Plots and Shapiro-Wilk"
     ]
   },
   {
@@ -803,8 +803,8 @@
     "text": "Objective: Turn a model into a value and range for one subject property and into comparable adjustments an owner can follow.\nKey idea: The model describes the market; the appeal asks about one house, so the uncertainty is wider.\nPrevents: Presenting a market average as this property’s exact value.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M10 Defend It",
-      "S3 From a Market Model to One Appeal"
+      "10 Defend It",
+      "10.3 From a Market Model to One Appeal"
     ]
   },
   {
@@ -815,8 +815,8 @@
     "text": "Objective: Find planted errors in a full analysis using the red-flag guide.\nKey idea: Errors in someone else’s work teach you about yours.\nPrevents: Missing in your own work what you catch in others’.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M10 Defend It",
-      "S5 Capstone: Review a Flawed Analysis"
+      "10 Defend It",
+      "10.5 Capstone: Review a Flawed Analysis"
     ]
   },
   {
@@ -827,8 +827,8 @@
     "text": "Objective: Bracket the data on size, age, date, and area, and state what the smaller sample costs in precision.\nKey idea: Staying near the subject avoids extrapolation, but too small a bin makes noise look like signal.\nPrevents: Over-pooled data and thin samples.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M2 Exploratory Data Analysis",
-      "S4 Binning and Subsetting Around the Subject"
+      "2 Exploratory Data Analysis",
+      "2.4 Binning and Subsetting Around the Subject"
     ]
   },
   {
@@ -839,8 +839,8 @@
     "text": "Objective: Build and read a histogram, box plot, scatter plot, grouped scatter, time plot, and missing-data check.\nKey idea: Pictures find problems that summary numbers hide.\nPrevents: Fitting a model to data you never looked at.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M2 Exploratory Data Analysis",
-      "S1 Look Before You Model: Six Charts"
+      "2 Exploratory Data Analysis",
+      "2.1 Look Before You Model: Six Charts"
     ]
   },
   {
@@ -851,8 +851,8 @@
     "text": "Objective: Report a center together with its spread and say what the spread means for confidence in a price.\nKey idea: Scatter is uncertainty; a number without spread is half a number.\nPrevents: Reporting a center with no spread.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M1 Dispersion and Shape",
-      "S2 Spread: Range, IQR, Standard Deviation"
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
     ]
   },
   {
@@ -863,8 +863,8 @@
     "text": "Objective: Use the 68/95 picture to say how unusual a value is, and recognize when it does not apply.\nKey idea: Two standard deviations is about 95% for bell-shaped data; prices are skewed, and a log often fixes that.\nPrevents: Applying the 95% rule to raw prices, and cleaning skew away as outliers.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M1 Dispersion and Shape",
-      "S3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped"
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped"
     ]
   },
   {
@@ -875,8 +875,8 @@
     "text": "Objective: Recognize researcher degrees of freedom and apply the reproducibility test.\nKey idea: $80 to $82, a dollar on the garage, and $5,000 for landscaping is not analysis. It is a destination with a route drawn afterward.\nPrevents: Tweaking inputs until the value lands.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M4 Paired Sales: Works and Breaks",
-      "S5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer"
+      "4 Paired Sales: Works and Breaks",
+      "4.5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer"
     ]
   },
   {
@@ -887,8 +887,8 @@
     "text": "Objective: Compare the three on the same data and say when they agree and when they do not.\nKey idea: When pairs disagree, the spread is the finding.\nPrevents: Averaging disagreeing pairs without looking at the scatter.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "M4 Paired Sales: Works and Breaks",
-      "S4 Worked Example: One Pair, Ten Pairs, Regression"
+      "4 Paired Sales: Works and Breaks",
+      "4.4 Worked Example: One Pair, Ten Pairs, Regression"
     ]
   },
   {
