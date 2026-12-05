@@ -1,6 +1,7 @@
 ---
 title: "S6 Math Refresher and Self-Check (R, Excel; quiz)"
 format:
+execute: eval: false
   html:
     toc: true
     code-fold: false
