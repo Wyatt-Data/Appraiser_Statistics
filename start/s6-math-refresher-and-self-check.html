@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>S6 Math Refresher and Self-Check (R, Excel; quiz) – Statistics for Utah Mass Appraisers</title>
+<title>S6 Math Refresher and Self-Check (R, Excel; quiz) – Statistics for Mass Appraisers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -25,6 +25,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -81,6 +116,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -263,7 +327,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../start/s1-two-appraisers-one-dataset.html">Start Here</a></li><li class="breadcrumb-item"><a href="../start/s6-math-refresher-and-self-check.html"><span class="chapter-title">S6 Math Refresher and Self-Check (R, Excel; quiz)</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../start/s1-two-appraisers-one-dataset.html">Introduction</a></li><li class="breadcrumb-item"><a href="../start/s6-math-refresher-and-self-check.html"><span class="chapter-title">S6 Math Refresher and Self-Check (R, Excel; quiz)</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -278,7 +342,7 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="../">Statistics for Utah Mass Appraisers</a> 
+      <a href="../">Statistics for Mass Appraisers</a> 
         <div class="sidebar-tools-main">
   <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
@@ -299,7 +363,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-1-label">Start Here</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Introduction</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -812,14 +876,23 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#percent-vs.-percentage-points" id="toc-percent-vs.-percentage-points" class="nav-link active" data-scroll-target="#percent-vs.-percentage-points">1. Percent vs.&nbsp;Percentage Points</a></li>
+  <li><a href="#reading-an-exponent" id="toc-reading-an-exponent" class="nav-link" data-scroll-target="#reading-an-exponent">2. Reading an Exponent</a></li>
+  <li><a href="#what-a-log-does" id="toc-what-a-log-does" class="nav-link" data-scroll-target="#what-a-log-does">3. What a Log Does</a></li>
+  <li><a href="#baseline-self-check-quiz" id="toc-baseline-self-check-quiz" class="nav-link" data-scroll-target="#baseline-self-check-quiz">4. Baseline Self-Check Quiz</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../start/s1-two-appraisers-one-dataset.html">Start Here</a></li><li class="breadcrumb-item"><a href="../start/s6-math-refresher-and-self-check.html"><span class="chapter-title">S6 Math Refresher and Self-Check (R, Excel; quiz)</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../start/s1-two-appraisers-one-dataset.html">Introduction</a></li><li class="breadcrumb-item"><a href="../start/s6-math-refresher-and-self-check.html"><span class="chapter-title">S6 Math Refresher and Self-Check (R, Excel; quiz)</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-title">S6 Math Refresher and Self-Check (R, Excel; quiz)</span></h1>
 </div>
@@ -840,9 +913,103 @@ ul.task-list li input[type="checkbox"] {
 
 <p><strong>Objective:</strong> Convert between percent and percentage point, read an exponent, explain what a log does, and complete the baseline quiz.</p>
 <p><strong>Key idea:</strong> A log turns multiplication into addition, which is why percent adjustments live there.</p>
-<p><strong>Prevents:</strong> Reading a log-model coefficient of 0.04 as four cents.</p>
+<p><strong>Prevents:</strong> Confusing Additive and Multiplicative Coefficients</p>
+<hr>
+<section id="percent-vs.-percentage-points" class="level2">
+<h2 class="anchored" data-anchor-id="percent-vs.-percentage-points">1. Percent vs.&nbsp;Percentage Points</h2>
+<ul>
+<li><strong>Percentage point (pp):</strong> The simple arithmetic difference between two percentages. Moving from <strong>10% to 12%</strong> is an increase of <strong>2 percentage points</strong>.</li>
+<li><strong>Percent change (%):</strong> The relative change divided by the starting value. Moving from <strong>10% to 12%</strong> is a <strong>20% increase</strong> (<span class="math inline">\(\frac{12 - 10}{10} = 0.20\)</span>).</li>
+</ul>
+<p><strong>Excel equivalents:</strong> * Percentage point change: <code>=B2 - A2</code> * Relative percent change: <code>=(B2 - A2) / A2</code></p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>rate_old <span class="ot">&lt;-</span> <span class="fl">0.10</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>rate_new <span class="ot">&lt;-</span> <span class="fl">0.12</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>pp_change <span class="ot">&lt;-</span> (rate_new <span class="sc">-</span> rate_old) <span class="sc">*</span> <span class="dv">100</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>pct_change <span class="ot">&lt;-</span> ((rate_new <span class="sc">-</span> rate_old) <span class="sc">/</span> rate_old) <span class="sc">*</span> <span class="dv">100</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">percentage_points =</span> pp_change, <span class="at">percent_change =</span> pct_change)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<hr>
+</section>
+<section id="reading-an-exponent" class="level2">
+<h2 class="anchored" data-anchor-id="reading-an-exponent">2. Reading an Exponent</h2>
+<p>An exponent tells you how many times to multiply a base by itself—or, in regression and growth models, how scaling scales outcomes:</p>
+<ul>
+<li><strong><span class="math inline">\(b^n\)</span>:</strong> Multiply <span class="math inline">\(b\)</span> by itself <span class="math inline">\(n\)</span> times (e.g., <span class="math inline">\(1.05^3 \approx 1.1576\)</span>, or 5% compounded three times).</li>
+<li><strong>Negative exponent (<span class="math inline">\(b^{-n}\)</span>):</strong> Take the reciprocal (<span class="math inline">\(\frac{1}{b^n}\)</span>).</li>
+<li><strong>Fractional exponent (<span class="math inline">\(b^{1/n}\)</span>):</strong> Take the <span class="math inline">\(n\)</span>-th root (e.g., <span class="math inline">\(1.21^{0.5} = \sqrt{1.21} = 1.10\)</span>).</li>
+</ul>
+<p><strong>Excel equivalents:</strong> <code>=1.05^3</code> or <code>=POWER(1.05, 3)</code></p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Compounding vs. finding a single-period growth rate</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>three_year_factor <span class="ot">&lt;-</span> <span class="fl">1.05</span><span class="sc">^</span><span class="dv">3</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>annual_factor <span class="ot">&lt;-</span> three_year_factor<span class="sc">^</span>(<span class="dv">1</span> <span class="sc">/</span> <span class="dv">3</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">three_year =</span> three_year_factor, <span class="at">annual =</span> annual_factor)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<hr>
+</section>
+<section id="what-a-log-does" class="level2">
+<h2 class="anchored" data-anchor-id="what-a-log-does">3. What a Log Does</h2>
+<p>The natural logarithm (<span class="math inline">\(\ln\)</span>) is the inverse of <span class="math inline">\(e^x\)</span>. Its core property is turning <strong>multiplication into addition</strong>:</p>
+<p><span class="math display">\[\ln(A \times B) = \ln(A) + \ln(B)\]</span></p>
+<ul>
+<li>Why this matters in models: Adding <span class="math inline">\(+0.05\)</span> on a log scale corresponds to multiplying the original value by <span class="math inline">\(e^{0.05} \approx 1.0513\)</span> (a <strong>5.13% increase</strong>).</li>
+<li>For small changes (roughly under 10%), a log difference <span class="math inline">\(\Delta \ln(x)\)</span> is very close to the percent change.</li>
+</ul>
+<p><strong>Excel equivalents:</strong> * Natural log: <code>=LN(x)</code> * Undo a natural log: <code>=EXP(x)</code></p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Multiplication becomes addition in log space</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>a <span class="ot">&lt;-</span> <span class="dv">20</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>b <span class="ot">&lt;-</span> <span class="fl">1.08</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="fu">log</span>(a <span class="sc">*</span> b)</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="fu">log</span>(a) <span class="sc">+</span> <span class="fu">log</span>(b)</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Converting a log coefficient back to a multiplicative factor</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>log_coef <span class="ot">&lt;-</span> <span class="fl">0.08</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="fu">exp</span>(log_coef) <span class="sc">-</span> <span class="dv">1</span>  <span class="co"># Exact percent change (8.33%)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<hr>
+</section>
+<section id="baseline-self-check-quiz" class="level2">
+<h2 class="anchored" data-anchor-id="baseline-self-check-quiz">4. Baseline Self-Check Quiz</h2>
+<p>Work through these four questions before checking the answers below:</p>
+<ol type="1">
+<li><strong>Percent vs.&nbsp;pp:</strong> An error rate drops from <strong>8% to 6%</strong>. What is the change in (a) percentage points and (b) percent?</li>
+<li><strong>Exponents:</strong> If revenue grows by <strong>10% per year</strong> for 2 years, what single multiplier converts Year 0 revenue to Year 2 revenue?</li>
+<li><strong>Logs:</strong> You know <span class="math inline">\(\ln(X) = 3.0\)</span> and <span class="math inline">\(\ln(Y) = 1.5\)</span>. Without finding <span class="math inline">\(X\)</span> or <span class="math inline">\(Y\)</span>, what is <span class="math inline">\(\ln(X \times Y)\)</span>?</li>
+<li><strong>Model interpretation:</strong> A log-linear regression gives a slope of <strong><span class="math inline">\(+0.12\)</span></strong>. What is the exact multiplicative factor (<span class="math inline">\(e^{0.12}\)</span>) and approximate percent change?</li>
+</ol>
+<div class="cell">
+<details class="code-fold">
+<summary>Click to reveal R solutions</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Error rate 8% -&gt; 6%</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>q1_pp <span class="ot">&lt;-</span> <span class="dv">6</span> <span class="sc">-</span> <span class="dv">8</span>                    <span class="co"># -2 percentage points</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>q1_pct <span class="ot">&lt;-</span> (<span class="dv">6</span> <span class="sc">-</span> <span class="dv">8</span>) <span class="sc">/</span> <span class="dv">8</span> <span class="sc">*</span> <span class="dv">100</span>       <span class="co"># -25%</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. 10% annual growth for 2 years</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>q2_mult <span class="ot">&lt;-</span> <span class="fl">1.10</span><span class="sc">^</span><span class="dv">2</span>                 <span class="co"># 1.21</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. ln(X * Y) = ln(X) + ln(Y)</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>q3_log_prod <span class="ot">&lt;-</span> <span class="fl">3.0</span> <span class="sc">+</span> <span class="fl">1.5</span>          <span class="co"># 4.5</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Exact factor vs. rough log rule</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>q4_exact <span class="ot">&lt;-</span> <span class="fu">exp</span>(<span class="fl">0.12</span>)             <span class="co"># ~1.1275 (+12.75%)</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="fu">list</span>(</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>  <span class="at">q1 =</span> <span class="fu">c</span>(<span class="at">pp =</span> q1_pp, <span class="at">pct =</span> q1_pct),</span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>  <span class="at">q2_multiplier =</span> q2_mult,</span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>  <span class="at">q3_ln_XY =</span> q3_log_prod,</span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>  <span class="at">q4_exact_factor =</span> q4_exact</span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

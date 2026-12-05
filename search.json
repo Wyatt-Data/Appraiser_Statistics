@@ -2,7 +2,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Statistics for Utah Mass Appraisers",
+    "title": "Statistics for Mass Appraisers",
     "section": "",
     "text": "Welcome. Use the sidebar to move through the course.",
     "crumbs": [
@@ -16,7 +16,7 @@
     "section": "",
     "text": "Objective: Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.\nKey idea: Reasonable-looking adjustments can add up to any answer you want.\nPrevents: Mistaking a pile of plausible adjustments for an analysis.",
     "crumbs": [
-      "Start Here",
+      "Introduction",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>S1 Two Appraisers, One Dataset (V, Excel)</span>"
     ]
   },
@@ -27,7 +27,7 @@
     "section": "",
     "text": "Objective: State the course’s scope and why it is one person’s interpretation, not accepted practice.\nKey idea: Templates are the learning tool; the course is not a rulebook.\nPrevents: Citing the course as an authority.",
     "crumbs": [
-      "Start Here",
+      "Introduction",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>S2 How This Course Works and What It Is Not (R)</span>"
     ]
   },
@@ -49,7 +49,7 @@
     "section": "",
     "text": "Objective: Describe every column and what a row represents in the course data.\nKey idea: Know what a column means before it goes in a model.\nPrevents: Modeling variables you do not understand.",
     "crumbs": [
-      "Start Here",
+      "Introduction",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>S4 Meet the Dataset (R, Excel)</span>"
     ]
   },
@@ -60,7 +60,7 @@
     "section": "",
     "text": "Objective: Run a regression in Excel and press Run on an R cell in the browser.\nKey idea: No install and no code writing; learners run pre-written scripts.\nPrevents: Setup friction ending the course in week one.",
     "crumbs": [
-      "Start Here",
+      "Introduction",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>S5 Tool Setup: Excel and R in Your Browser (B)</span>"
     ]
   },
@@ -69,9 +69,53 @@
     "href": "start/s6-math-refresher-and-self-check.html",
     "title": "S6 Math Refresher and Self-Check (R, Excel; quiz)",
     "section": "",
-    "text": "Objective: Convert between percent and percentage point, read an exponent, explain what a log does, and complete the baseline quiz.\nKey idea: A log turns multiplication into addition, which is why percent adjustments live there.\nPrevents: Reading a log-model coefficient of 0.04 as four cents.",
+    "text": "1. Percent vs. Percentage Points\nObjective: Convert between percent and percentage point, read an exponent, explain what a log does, and complete the baseline quiz.\nKey idea: A log turns multiplication into addition, which is why percent adjustments live there.\nPrevents: Confusing Additive and Multiplicative Coefficients\nExcel equivalents: * Percentage point change: =B2 - A2 * Relative percent change: =(B2 - A2) / A2\nrate_old &lt;- 0.10\nrate_new &lt;- 0.12\n\npp_change &lt;- (rate_new - rate_old) * 100\npct_change &lt;- ((rate_new - rate_old) / rate_old) * 100\n\nc(percentage_points = pp_change, percent_change = pct_change)",
     "crumbs": [
-      "Start Here",
+      "Introduction",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>S6 Math Refresher and Self-Check (R, Excel; quiz)</span>"
+    ]
+  },
+  {
+    "objectID": "start/s6-math-refresher-and-self-check.html#percent-vs.-percentage-points",
+    "href": "start/s6-math-refresher-and-self-check.html#percent-vs.-percentage-points",
+    "title": "S6 Math Refresher and Self-Check (R, Excel; quiz)",
+    "section": "",
+    "text": "Percentage point (pp): The simple arithmetic difference between two percentages. Moving from 10% to 12% is an increase of 2 percentage points.\nPercent change (%): The relative change divided by the starting value. Moving from 10% to 12% is a 20% increase (\\(\\frac{12 - 10}{10} = 0.20\\)).",
+    "crumbs": [
+      "Introduction",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>S6 Math Refresher and Self-Check (R, Excel; quiz)</span>"
+    ]
+  },
+  {
+    "objectID": "start/s6-math-refresher-and-self-check.html#reading-an-exponent",
+    "href": "start/s6-math-refresher-and-self-check.html#reading-an-exponent",
+    "title": "S6 Math Refresher and Self-Check (R, Excel; quiz)",
+    "section": "2. Reading an Exponent",
+    "text": "2. Reading an Exponent\nAn exponent tells you how many times to multiply a base by itself—or, in regression and growth models, how scaling scales outcomes:\n\n\\(b^n\\): Multiply \\(b\\) by itself \\(n\\) times (e.g., \\(1.05^3 \\approx 1.1576\\), or 5% compounded three times).\nNegative exponent (\\(b^{-n}\\)): Take the reciprocal (\\(\\frac{1}{b^n}\\)).\nFractional exponent (\\(b^{1/n}\\)): Take the \\(n\\)-th root (e.g., \\(1.21^{0.5} = \\sqrt{1.21} = 1.10\\)).\n\nExcel equivalents: =1.05^3 or =POWER(1.05, 3)\n\n# Compounding vs. finding a single-period growth rate\nthree_year_factor &lt;- 1.05^3\nannual_factor &lt;- three_year_factor^(1 / 3)\n\nc(three_year = three_year_factor, annual = annual_factor)",
+    "crumbs": [
+      "Introduction",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>S6 Math Refresher and Self-Check (R, Excel; quiz)</span>"
+    ]
+  },
+  {
+    "objectID": "start/s6-math-refresher-and-self-check.html#what-a-log-does",
+    "href": "start/s6-math-refresher-and-self-check.html#what-a-log-does",
+    "title": "S6 Math Refresher and Self-Check (R, Excel; quiz)",
+    "section": "3. What a Log Does",
+    "text": "3. What a Log Does\nThe natural logarithm (\\(\\ln\\)) is the inverse of \\(e^x\\). Its core property is turning multiplication into addition:\n\\[\\ln(A \\times B) = \\ln(A) + \\ln(B)\\]\n\nWhy this matters in models: Adding \\(+0.05\\) on a log scale corresponds to multiplying the original value by \\(e^{0.05} \\approx 1.0513\\) (a 5.13% increase).\nFor small changes (roughly under 10%), a log difference \\(\\Delta \\ln(x)\\) is very close to the percent change.\n\nExcel equivalents: * Natural log: =LN(x) * Undo a natural log: =EXP(x)\n\n# Multiplication becomes addition in log space\na &lt;- 20\nb &lt;- 1.08\n\nlog(a * b)\nlog(a) + log(b)\n\n# Converting a log coefficient back to a multiplicative factor\nlog_coef &lt;- 0.08\nexp(log_coef) - 1  # Exact percent change (8.33%)",
+    "crumbs": [
+      "Introduction",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>S6 Math Refresher and Self-Check (R, Excel; quiz)</span>"
+    ]
+  },
+  {
+    "objectID": "start/s6-math-refresher-and-self-check.html#baseline-self-check-quiz",
+    "href": "start/s6-math-refresher-and-self-check.html#baseline-self-check-quiz",
+    "title": "S6 Math Refresher and Self-Check (R, Excel; quiz)",
+    "section": "4. Baseline Self-Check Quiz",
+    "text": "4. Baseline Self-Check Quiz\nWork through these four questions before checking the answers below:\n\nPercent vs. pp: An error rate drops from 8% to 6%. What is the change in (a) percentage points and (b) percent?\nExponents: If revenue grows by 10% per year for 2 years, what single multiplier converts Year 0 revenue to Year 2 revenue?\nLogs: You know \\(\\ln(X) = 3.0\\) and \\(\\ln(Y) = 1.5\\). Without finding \\(X\\) or \\(Y\\), what is \\(\\ln(X \\times Y)\\)?\nModel interpretation: A log-linear regression gives a slope of \\(+0.12\\). What is the exact multiplicative factor (\\(e^{0.12}\\)) and approximate percent change?\n\n\n\nClick to reveal R solutions\n# 1. Error rate 8% -&gt; 6%\nq1_pp &lt;- 6 - 8                    # -2 percentage points\nq1_pct &lt;- (6 - 8) / 8 * 100       # -25%\n\n# 2. 10% annual growth for 2 years\nq2_mult &lt;- 1.10^2                 # 1.21\n\n# 3. ln(X * Y) = ln(X) + ln(Y)\nq3_log_prod &lt;- 3.0 + 1.5          # 4.5\n\n# 4. Exact factor vs. rough log rule\nq4_exact &lt;- exp(0.12)             # ~1.1275 (+12.75%)\n\nlist(\n  q1 = c(pp = q1_pp, pct = q1_pct),\n  q2_multiplier = q2_mult,\n  q3_ln_XY = q3_log_prod,\n  q4_exact_factor = q4_exact\n)",
+    "crumbs": [
+      "Introduction",
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>S6 Math Refresher and Self-Check (R, Excel; quiz)</span>"
     ]
   },
