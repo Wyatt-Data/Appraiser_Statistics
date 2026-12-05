@@ -1,10 +1,11 @@
 ---
 title: "S6 Math Refresher and Self-Check (R, Excel; quiz)"
 format:
-execute: eval: false
   html:
     toc: true
     code-fold: false
+execute:
+  eval: false
 ---
 
 **Objective:** Convert between percent and percentage point, read an exponent, explain what a log does, and complete the baseline quiz.
