@@ -3,14 +3,14 @@ project:
   output-dir: docs
 
 book:
-  title: "Statistics for Utah Mass Appraisers"
+  title: "Statistics for Mass Appraisers"
   author: ""
   search: true
   sidebar:
     style: docked
   chapters:
     - index.qmd
-    - part: "Start Here"
+    - part: "Introduction"
       chapters:
         - start/s1-two-appraisers-one-dataset.qmd
         - start/s2-how-this-course-works-and-what-it-is-not.qmd
