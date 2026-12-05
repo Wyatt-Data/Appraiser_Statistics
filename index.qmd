@@ -2,4 +2,46 @@
 title: "Statistics for Mass Appraisers"
 ---
 
-Welcome. Use the sidebar to move through the course.
+A plain-language guide to the statistics behind paired sales analysis and the sales ratio study, written for mass appraisers who want their numbers to hold up when someone asks, "How did you get that?"
+
+**New here?** Start with [0.1 Two Appraisers, One Dataset](start/s1-two-appraisers-one-dataset.qmd), then work through the units in order.
+
+## Disclaimer
+
+::: {.callout-note appearance="simple"}
+**This is an independent educational guide.** It is not affiliated with, endorsed by, sponsored by, or reviewed by any government agency, regulator, licensing body, or professional organization, including the International Association of Assessing Officers (IAAO).
+
+**Everything here is one person's interpretation.** All text, examples, and opinions are my own. Nothing on this site declares accepted appraisal practice, and nothing on it is legal, tax, appraisal, or other professional advice. It does not replace the standards, statutes, administrative rules, or office procedures that apply to your work. Please follow all state and governing rules before adhearing to my advice.
+
+**IAAO material is referenced as a study aid only.** IAAO owns its publications. For official requirements, read the official documents, not this summary.
+
+**The data is public or fabricated.** No data from any employer or government office appears on this site.
+
+**Errors are possible.** I have worked to make this accurate, but you use it at your own risk. If you find a mistake, please tell me through the [feedback form](https://forms.gle/PUz34xzQecN6UPFAA).
+:::
+
+## About the author
+
+I'm Wyatt Williams, a data scientist by training with a master's degree in data analytics and a background in business analytics and economics. I came into property appraisal recently, and one thing stood out right away: statistics are everywhere in the work, and the checks that make them trustworthy are often skipped.
+
+I built this course to close part of that gap and, honestly, to sharpen my own understanding along the way. I am not an authority on appraisal practice. I know some statistics, I am still learning the appraisal side, and I want this to be useful to the people who do the work every day. If something here is wrong, I want to hear about it.
+
+## Quick references
+
+**Official source**
+
+- [IAAO Standard on Ratio Studies](https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf) (PDF). The authority behind Unit 2.
+- [IAAO website](https://www.iaao.org)
+
+**Course map**
+
+- [Introduction](start/s1-two-appraisers-one-dataset.qmd): orientation, tools, and a math refresher
+- [Unit 1: Paired Sales](unit1/m01/s1-mean-median-mode.qmd): regression-based adjustments, time adjustments, the cost approach side, and defending an analysis
+- [Unit 2: Sales Ratio](unit2/m01/s1-ratio-level-and-uniformity.qmd): reading, testing, and acting on the ratio study
+- [Glossary](glossary.qmd)
+- [Red-Flag Guide](red-flags.qmd): what to check when reviewing someone else's regression
+
+**Feedback**
+
+- [Feedback form](https://forms.gle/PUz34xzQecN6UPFAA)
+
