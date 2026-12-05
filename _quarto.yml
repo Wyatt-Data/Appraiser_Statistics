@@ -121,6 +121,8 @@ book:
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: flatly
+      dark: darkly
     number-sections: false
     toc: true
