@@ -1,9 +1,0 @@
----
-title: "S2 The Sample: Valid Sales, Time Adjustment, Sales Chasing (R, Excel)"
----
-
-**Objective:** Show how sample choices move the statistics.
-
-**Key idea:** The sample can be shaped, and the shape shows up in the result.
-
-**Prevents:** Shaping the sample or the values to shape the statistic.

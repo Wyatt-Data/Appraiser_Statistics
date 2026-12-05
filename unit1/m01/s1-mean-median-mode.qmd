@@ -1,9 +1,0 @@
----
-title: "S1 Mean, Median, Mode (R, Excel)"
----
-
-**Objective:** Choose the right center for a given dataset and explain the choice.
-
-**Key idea:** A few big sales drag the mean; the median resists.
-
-**Prevents:** Calling a skewed average "typical."

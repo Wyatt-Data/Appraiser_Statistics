@@ -1,9 +1,0 @@
----
-title: "S4 Location, Neighborhoods, and Residual Maps (R)"
----
-
-**Objective:** Plot residuals by area and spot clustering, conceptually.
-
-**Key idea:** Location effects hide in the residuals.
-
-**Prevents:** Ignoring spatial patterns.

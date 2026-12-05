@@ -1,9 +1,0 @@
----
-title: "S1 Two Appraisers, One Dataset (V, Excel)"
----
-
-**Objective:** Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.
-
-**Key idea:** Reasonable-looking adjustments can add up to any answer you want.
-
-**Prevents:** Mistaking a pile of plausible adjustments for an analysis.

@@ -1,9 +1,0 @@
----
-title: "S2 Confidence Interval for the Median Ratio (B, Excel T7)"
----
-
-**Objective:** Read the interval against the acceptable range.
-
-**Key idea:** Compare an interval to a range, not a point.
-
-**Prevents:** Comparing a bare estimate to a range.

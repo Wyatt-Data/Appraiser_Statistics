@@ -1,9 +1,0 @@
----
-title: "S3 Binning and Stratification (R, Excel T7)"
----
-
-**Objective:** Build strata and decide when one is too small to report.
-
-**Key idea:** Small strata are noisy.
-
-**Prevents:** Reporting a stratum of 8 sales as reliable.

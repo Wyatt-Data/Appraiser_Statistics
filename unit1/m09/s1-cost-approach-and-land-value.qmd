@@ -1,9 +1,0 @@
----
-title: "S1 Cost Approach and Land Value (B, Excel T5)"
----
-
-**Objective:** Describe land plus improvements minus depreciation, and fit land value showing diminishing returns.
-
-**Key idea:** Bigger lots add less per acre, so a flat rate is wrong.
-
-**Prevents:** One dollar per square foot for every lot size.

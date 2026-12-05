@@ -1,9 +1,0 @@
----
-title: "S2 Sample Size: Why 12 Sales Are Not 120 (R, Excel)"
----
-
-**Objective:** Show how interval width changes with n and judge whether a sample is large enough.
-
-**Key idea:** Precision grows with the square root of n, so doubling the data does not double the precision.
-
-**Prevents:** Drawing firm conclusions from a handful of sales.

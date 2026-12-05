@@ -1,9 +1,0 @@
----
-title: "S3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)"
----
-
-**Objective:** Use the 68/95 picture to say how unusual a value is, and recognize when it does not apply.
-
-**Key idea:** Two standard deviations is about 95% for bell-shaped data; prices are skewed, and a log often fixes that.
-
-**Prevents:** Applying the 95% rule to raw prices, and cleaning skew away as outliers.

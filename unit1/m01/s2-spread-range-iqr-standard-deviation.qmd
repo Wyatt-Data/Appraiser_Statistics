@@ -1,9 +1,0 @@
----
-title: "S2 Spread: Range, IQR, Standard Deviation (B, Excel)"
----
-
-**Objective:** Report a center together with its spread and say what the spread means for confidence in a price.
-
-**Key idea:** Scatter is uncertainty; a number without spread is half a number.
-
-**Prevents:** Reporting a center with no spread.

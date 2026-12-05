@@ -1,9 +1,0 @@
----
-title: "S6 Transformations and an Optional Interactions Note (R, browser R)"
----
-
-**Objective:** Use a log price when adjustments should be percentages, and decide whether an interaction is warranted.
-
-**Key idea:** Percent markets need log models; interactions are optional and easy to overfit.
-
-**Prevents:** Dollar adjustments forced on a percent market.

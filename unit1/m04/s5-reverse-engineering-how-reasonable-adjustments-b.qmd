@@ -1,9 +1,0 @@
----
-title: "S5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer (V, Excel)"
----
-
-**Objective:** Recognize researcher degrees of freedom and apply the reproducibility test.
-
-**Key idea:** $80 to $82, a dollar on the garage, and $5,000 for landscaping is not analysis. It is a destination with a route drawn afterward.
-
-**Prevents:** Tweaking inputs until the value lands.

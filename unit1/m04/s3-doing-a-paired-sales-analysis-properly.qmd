@@ -1,9 +1,0 @@
----
-title: "S3 Doing a Paired Sales Analysis Properly (R, T10)"
----
-
-**Objective:** Select pairs using written rules, document them, combine several pairs, and report a range, in a form suited to a licensing report.
-
-**Key idea:** Selection rules written before looking at results are the defense against cherry-picking.
-
-**Prevents:** Choosing only the pairs that agree.

@@ -1,9 +1,0 @@
----
-title: "S4 The Intercept and Extrapolation (R, Excel)"
----
-
-**Objective:** Center the model on the subject so the intercept means something, and stay inside the data range.
-
-**Key idea:** Zero square feet is not a house; never force the intercept to zero.
-
-**Prevents:** Zero-intercept models and out-of-range predictions.

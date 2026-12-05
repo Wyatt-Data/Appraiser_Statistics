@@ -1,9 +1,0 @@
----
-title: "S6 Q-Q Plots and Shapiro-Wilk (B, Excel plot template, browser R)"
----
-
-**Objective:** Read a Q-Q plot, run Shapiro-Wilk, and state what it can and cannot prove.
-
-**Key idea:** Passing a normality test is not proof, and the plot carries more weight than the p-value.
-
-**Prevents:** Treating p above 0.05 as evidence of normality.

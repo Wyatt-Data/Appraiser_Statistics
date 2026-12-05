@@ -1,9 +1,0 @@
----
-title: "S2 Depreciation and Effective Age (R, Excel T5)"
----
-
-**Objective:** Fit a depreciation curve from sales and read effective age.
-
-**Key idea:** Depreciation is not a straight line.
-
-**Prevents:** Assuming straight-line depreciation.

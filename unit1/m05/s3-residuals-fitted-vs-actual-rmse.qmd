@@ -1,9 +1,0 @@
----
-title: "S3 Residuals, Fitted vs Actual, RMSE (R, Excel T2)"
----
-
-**Objective:** Compute and explain RMSE as the typical dollar miss and compare it with R-squared.
-
-**Key idea:** A high R-squared can hide a $40,000 average miss.
-
-**Prevents:** Trusting R-squared alone.

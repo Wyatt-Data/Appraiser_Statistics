@@ -1,9 +1,0 @@
----
-title: "S2 Why Straight Lines and High-Order Polynomials Fail (R, Excel)"
----
-
-**Objective:** Show a line missing a turning market and a polynomial swinging at the ends.
-
-**Key idea:** Flexible is not the same as accurate.
-
-**Prevents:** Both.

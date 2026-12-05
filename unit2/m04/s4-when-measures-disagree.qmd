@@ -1,9 +1,0 @@
----
-title: "S4 When Measures Disagree (R)"
----
-
-**Objective:** Reconcile COD, PRD, and PRB.
-
-**Key idea:** Disagreement is information.
-
-**Prevents:** Reporting only the flattering measure.

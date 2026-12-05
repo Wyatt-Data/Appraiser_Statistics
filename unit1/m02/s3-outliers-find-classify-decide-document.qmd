@@ -1,9 +1,0 @@
----
-title: "S3 Outliers: Find, Classify, Decide, Document (B, Excel T1)"
----
-
-**Objective:** Flag points with Tukey fences, sort each into error, atypical property, or true extreme, and write the reason.
-
-**Key idea:** Removing a point requires a reason that does not mention the result.
-
-**Prevents:** Deleting points to raise R-squared.

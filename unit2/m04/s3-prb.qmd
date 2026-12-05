@@ -1,9 +1,0 @@
----
-title: "S3 PRB (B, Excel using Unit 1 regression)"
----
-
-**Objective:** Regress the ratio on a value proxy and read the coefficient.
-
-**Key idea:** PRB reads how the ratio changes as value doubles.
-
-**Prevents:** Misreading sign and size.
