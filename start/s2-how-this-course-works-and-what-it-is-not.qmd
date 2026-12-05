@@ -1,9 +1,0 @@
----
-title: "S2 How This Course Works and What It Is Not (R)"
----
-
-**Objective:** State the course's scope and why it is one person's interpretation, not accepted practice.
-
-**Key idea:** Templates are the learning tool; the course is not a rulebook.
-
-**Prevents:** Citing the course as an authority.
