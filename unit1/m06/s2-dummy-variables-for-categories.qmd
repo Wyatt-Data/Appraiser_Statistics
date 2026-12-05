@@ -1,0 +1,9 @@
+---
+title: "S2 Dummy Variables for Categories (B, Excel T2)"
+---
+
+**Objective:** Encode quality, condition, garage type, and neighborhood, name the reference category, and avoid the dummy trap.
+
+**Key idea:** Each dummy is measured against the category you left out.
+
+**Prevents:** Coding quality as 1 to 5 on a line, or dropping the wrong category.

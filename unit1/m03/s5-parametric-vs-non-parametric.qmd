@@ -1,0 +1,9 @@
+---
+title: "S5 Parametric vs Non-Parametric (R, browser R)"
+---
+
+**Objective:** Choose between a mean-based test and a rank-based test given the data's shape and size.
+
+**Key idea:** Rank tests give up a little power to gain safety on skewed or small data.
+
+**Prevents:** A t-test on skewed small samples.

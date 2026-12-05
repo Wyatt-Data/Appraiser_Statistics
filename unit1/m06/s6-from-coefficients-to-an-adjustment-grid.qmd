@@ -1,0 +1,9 @@
+---
+title: "S6 From Coefficients to an Adjustment Grid (B, Excel T2)"
+---
+
+**Objective:** Convert coefficients to adjustments with a range and sense-check each against the market.
+
+**Key idea:** Every adjustment comes with an interval.
+
+**Prevents:** False precision and adjustments with no stated uncertainty.

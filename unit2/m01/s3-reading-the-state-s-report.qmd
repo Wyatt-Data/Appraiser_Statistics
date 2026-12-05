@@ -1,0 +1,9 @@
+---
+title: "S3 Reading the State's Report (R)"
+---
+
+**Objective:** Locate each statistic and acceptable range in the report.
+
+**Key idea:** Every number has a source and a reason.
+
+**Prevents:** Taking the report as a verdict rather than a measurement.

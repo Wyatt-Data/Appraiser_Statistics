@@ -1,0 +1,9 @@
+---
+title: "S3 Moving Averages (V, Excel T4)"
+---
+
+**Objective:** Choose a window, explain lag, the endpoint problem, and the mix problem, and build the series on mix-controlled values.
+
+**Key idea:** A moving average of raw prices tracks what sold, not only the market.
+
+**Prevents:** Reading a lagging average as the current market, and picking the window to get an answer.

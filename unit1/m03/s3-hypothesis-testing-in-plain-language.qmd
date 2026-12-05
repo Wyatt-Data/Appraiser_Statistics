@@ -1,0 +1,9 @@
+---
+title: "S3 Hypothesis Testing in Plain Language (V, Excel)"
+---
+
+**Objective:** Define a null, read a p-value as how surprising the data is under the null, and explain alpha as a threshold.
+
+**Key idea:** A p-value is not the probability the hypothesis is true.
+
+**Prevents:** Reading p as proof.

@@ -1,0 +1,9 @@
+---
+title: "S5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand (R, browser R)"
+---
+
+**Objective:** Use all three and state the weakness of each.
+
+**Key idea:** Stepwise p-values are biased; theory plus AIC/BIC is steadier.
+
+**Prevents:** Models built only by dropping high p-values.

@@ -1,0 +1,9 @@
+---
+title: "S3 Reading the Full Output (R, Excel)"
+---
+
+**Objective:** Use adjusted R-squared, RMSE, F, and intervals for their separate jobs.
+
+**Key idea:** R-squared always rises when variables are added; that does not mean the model improved.
+
+**Prevents:** Chasing R-squared.

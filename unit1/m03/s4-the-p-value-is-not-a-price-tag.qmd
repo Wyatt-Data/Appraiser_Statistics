@@ -1,0 +1,9 @@
+---
+title: "S4 The P-Value Is Not a Price Tag (R, Excel)"
+---
+
+**Objective:** Say which of coefficient, interval, and p answers how much, and which answers whether it is distinguishable from zero.
+
+**Key idea:** A tiny p can sit on a tiny effect, and a huge effect can have a wide interval.
+
+**Prevents:** 'p of 0.001 means the garage adds a lot.'

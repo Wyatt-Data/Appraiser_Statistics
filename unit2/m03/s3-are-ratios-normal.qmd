@@ -1,0 +1,9 @@
+---
+title: "S3 Are Ratios Normal? (R, browser R T8)"
+---
+
+**Objective:** Run and read normality checks on ratios.
+
+**Key idea:** Ratios are usually skewed.
+
+**Prevents:** Choosing a test by habit.

@@ -1,0 +1,9 @@
+---
+title: "S4 How Many Variables Can Your Data Afford (R, Excel)"
+---
+
+**Objective:** Match model size to sample size using a stated rule of thumb.
+
+**Key idea:** More variables than the data supports memorizes noise.
+
+**Prevents:** A 14-variable model on 40 sales.

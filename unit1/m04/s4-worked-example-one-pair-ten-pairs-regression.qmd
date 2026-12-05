@@ -1,0 +1,9 @@
+---
+title: "S4 Worked Example: One Pair, Ten Pairs, Regression (B, Excel)"
+---
+
+**Objective:** Compare the three on the same data and say when they agree and when they do not.
+
+**Key idea:** When pairs disagree, the spread is the finding.
+
+**Prevents:** Averaging disagreeing pairs without looking at the scatter.

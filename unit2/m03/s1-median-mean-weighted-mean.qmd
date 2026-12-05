@@ -1,0 +1,9 @@
+---
+title: "S1 Median, Mean, Weighted Mean (R, Excel)"
+---
+
+**Objective:** Say what each measures and why the median leads.
+
+**Key idea:** The weighted mean favors expensive properties.
+
+**Prevents:** Reporting the wrong center.

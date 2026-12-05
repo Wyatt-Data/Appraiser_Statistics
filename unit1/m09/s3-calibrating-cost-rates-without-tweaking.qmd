@@ -1,0 +1,9 @@
+---
+title: "S3 Calibrating Cost Rates Without Tweaking (R, Excel T5)"
+---
+
+**Objective:** Derive a local multiplier from sales with an interval and document it.
+
+**Key idea:** Calibration has a stopping rule; tweaking does not.
+
+**Prevents:** Nudging a rate until the value lands.

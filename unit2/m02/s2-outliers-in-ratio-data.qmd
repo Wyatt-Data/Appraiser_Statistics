@@ -1,0 +1,9 @@
+---
+title: "S2 Outliers in Ratio Data (R, Excel T7)"
+---
+
+**Objective:** Apply the Standard's trimming approach and see its effect on COD.
+
+**Key idea:** Trimming changes the answer, so document it.
+
+**Prevents:** Trimming to improve COD.

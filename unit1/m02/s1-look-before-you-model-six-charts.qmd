@@ -1,0 +1,9 @@
+---
+title: "S1 Look Before You Model: Six Charts (B, Excel T1)"
+---
+
+**Objective:** Build and read a histogram, box plot, scatter plot, grouped scatter, time plot, and missing-data check.
+
+**Key idea:** Pictures find problems that summary numbers hide.
+
+**Prevents:** Fitting a model to data you never looked at.

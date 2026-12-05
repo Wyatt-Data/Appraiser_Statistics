@@ -1,0 +1,9 @@
+---
+title: "S2 One Pair Is a Sample of One (R)"
+---
+
+**Objective:** Name the fair criticisms (no error bar, hidden differences, selection after the fact) and the real fix.
+
+**Key idea:** The concept is sound; the implementation is where it fails.
+
+**Prevents:** Citing one pair as proof.

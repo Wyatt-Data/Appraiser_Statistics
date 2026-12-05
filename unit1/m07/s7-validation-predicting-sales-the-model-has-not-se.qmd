@@ -1,0 +1,9 @@
+---
+title: "S7 Validation: Predicting Sales the Model Has Not Seen (R, Excel T2)"
+---
+
+**Objective:** Hold back some sales, predict them, and compare errors with the training fit.
+
+**Key idea:** A model that only describes its own sales is not a model.
+
+**Prevents:** Overfit models that fail on the next sale.

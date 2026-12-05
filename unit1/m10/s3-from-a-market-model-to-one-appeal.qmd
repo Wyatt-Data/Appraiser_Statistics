@@ -1,0 +1,9 @@
+---
+title: "S3 From a Market Model to One Appeal (B, Excel T2, T6)"
+---
+
+**Objective:** Turn a model into a value and range for one subject property and into comparable adjustments an owner can follow.
+
+**Key idea:** The model describes the market; the appeal asks about one house, so the uncertainty is wider.
+
+**Prevents:** Presenting a market average as this property's exact value.

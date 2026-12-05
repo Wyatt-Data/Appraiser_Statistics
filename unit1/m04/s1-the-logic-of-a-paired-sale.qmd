@@ -1,0 +1,9 @@
+---
+title: "S1 The Logic of a Paired Sale (R, Excel)"
+---
+
+**Objective:** State the one-difference, all-else-equal logic and list the assumptions hiding inside it.
+
+**Key idea:** A pair works only if everything else really is equal.
+
+**Prevents:** Not knowing what a single pair assumes.

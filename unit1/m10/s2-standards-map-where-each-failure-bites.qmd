@@ -1,0 +1,9 @@
+---
+title: "S2 Standards Map: Where Each Failure Bites (R)"
+---
+
+**Objective:** Link each statistical failure to the credibility and reporting requirements.
+
+**Key idea:** Each check exists because a standard asks for credible, supportable results.
+
+**Prevents:** Not knowing why a check matters.

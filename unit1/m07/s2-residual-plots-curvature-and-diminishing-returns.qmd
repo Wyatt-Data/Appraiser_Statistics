@@ -1,0 +1,9 @@
+---
+title: "S2 Residual Plots, Curvature, and Diminishing Returns (R, Excel and browser R)"
+---
+
+**Objective:** Read a residual plot and recognize a curve, a funnel, and a cluster.
+
+**Key idea:** Residuals show what the model missed.
+
+**Prevents:** A straight line through a curve.

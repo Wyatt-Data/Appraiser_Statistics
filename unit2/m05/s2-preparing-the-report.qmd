@@ -1,0 +1,9 @@
+---
+title: "S2 Preparing the Report (R, T9)"
+---
+
+**Objective:** Assemble report contents and documentation tied to Standard 6.
+
+**Key idea:** An auditor should be able to retrace every step.
+
+**Prevents:** A report no one can audit.

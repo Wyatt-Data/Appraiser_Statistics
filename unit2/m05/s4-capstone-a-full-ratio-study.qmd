@@ -1,0 +1,9 @@
+---
+title: "S4 Capstone: A Full Ratio Study (R, Excel and browser R, quiz)"
+---
+
+**Objective:** Run an end-to-end study on sample data.
+
+**Key idea:** The sequence matters as much as the pieces.
+
+**Prevents:** Knowing the pieces but not the order.

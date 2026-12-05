@@ -1,0 +1,9 @@
+---
+title: "S2 PRD (R, Excel)"
+---
+
+**Objective:** Explain what PRD signals and what distorts it.
+
+**Key idea:** A few large sales can swing it.
+
+**Prevents:** Overreacting to PRD alone.

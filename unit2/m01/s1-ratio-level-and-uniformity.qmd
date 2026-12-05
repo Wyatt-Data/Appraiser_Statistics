@@ -1,0 +1,9 @@
+---
+title: "S1 Ratio, Level, and Uniformity (B, Excel)"
+---
+
+**Objective:** Define the ratio and distinguish level from uniformity.
+
+**Key idea:** Level asks how close on average; uniformity asks how consistent.
+
+**Prevents:** Reading the report without knowing what it measures.

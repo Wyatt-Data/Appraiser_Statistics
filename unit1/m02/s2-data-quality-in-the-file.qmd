@@ -1,0 +1,9 @@
+---
+title: "S2 Data Quality in the File (R, Excel T1)"
+---
+
+**Objective:** Spot impossible values, duplicates, unit mix-ups, inconsistent condition ratings, and non-market sales by their statistical symptoms.
+
+**Key idea:** Bad data looks like a pattern if you only look at the model.
+
+**Prevents:** A typo or a non-market sale steering a coefficient.

@@ -1,0 +1,9 @@
+---
+title: "S1 Standard Error and Confidence Intervals (R, Excel)"
+---
+
+**Objective:** Build an interval around an estimate and explain SD versus standard error.
+
+**Key idea:** SD describes the sales; standard error describes the estimate and shrinks as n grows.
+
+**Prevents:** Presenting a point estimate as exact, and mixing up SD and SE.

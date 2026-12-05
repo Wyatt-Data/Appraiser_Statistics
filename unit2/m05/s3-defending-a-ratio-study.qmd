@@ -1,0 +1,9 @@
+---
+title: "S3 Defending a Ratio Study (V, Excel)"
+---
+
+**Objective:** Answer common challenges with before and after examples.
+
+**Key idea:** Decisions made before seeing results are your defense.
+
+**Prevents:** Stratification fishing and after-the-fact sampling.

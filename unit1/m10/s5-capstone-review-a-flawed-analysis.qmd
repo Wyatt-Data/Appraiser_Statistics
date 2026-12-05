@@ -1,0 +1,9 @@
+---
+title: "S5 Capstone: Review a Flawed Analysis (R, quiz)"
+---
+
+**Objective:** Find planted errors in a full analysis using the red-flag guide.
+
+**Key idea:** Errors in someone else's work teach you about yours.
+
+**Prevents:** Missing in your own work what you catch in others'.

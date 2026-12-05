@@ -1,0 +1,9 @@
+---
+title: "S1 Holding Everything Else Constant (V, Excel)"
+---
+
+**Objective:** Interpret a coefficient as an effect with the other variables fixed.
+
+**Key idea:** A coefficient is a feature's value only if the model has the rest right.
+
+**Prevents:** Reading a coefficient as a standalone price.

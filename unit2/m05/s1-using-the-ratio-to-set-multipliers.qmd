@@ -1,0 +1,9 @@
+---
+title: "S1 Using the Ratio to Set Multipliers (B, Excel)"
+---
+
+**Objective:** Derive and test a factor by stratum.
+
+**Key idea:** Test a correction on data it was not fit to.
+
+**Prevents:** Over-applying a correction.

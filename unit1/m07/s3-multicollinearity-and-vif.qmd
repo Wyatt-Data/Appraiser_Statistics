@@ -1,0 +1,9 @@
+---
+title: "S3 Multicollinearity and VIF (B, Excel T3 and browser R)"
+---
+
+**Objective:** Detect overlapping variables with VIF and choose which to drop or combine.
+
+**Key idea:** Overlap inflates uncertainty and can flip signs.
+
+**Prevents:** 'Square footage is negative.'

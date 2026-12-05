@@ -1,0 +1,9 @@
+---
+title: "S1 The One-Page Analysis Record (R, T6)"
+---
+
+**Objective:** Fill in a record of data, exclusions, method, results, and range that a stranger could reproduce.
+
+**Key idea:** If you cannot write it down, you cannot defend it.
+
+**Prevents:** Undefendable, unrepeatable work.

@@ -1,0 +1,9 @@
+---
+title: "S1 Six Charts for Ratios (B, Excel T7)"
+---
+
+**Objective:** Build histogram, box plot, ratio versus price, by area, by type, and over time.
+
+**Key idea:** Patterns in the charts predict failures in the statistics.
+
+**Prevents:** Running statistics on ratios never examined.
