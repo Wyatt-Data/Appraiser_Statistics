@@ -3,9 +3,7 @@ title: "1.1 Mean, Median, Mode"
 ---
 The mean, median, and mode are often referred to as **measures of central tendancy**. In order to understand their importance we must first review distributions, which help explain the shape of the underlying data. There are 3 main types (we will dive into others later), namely, normal distribution (often described as a Gaususin distribtion, or a bell-shaped curve), left-skewed distribution, and a right-skewed distrition. 
 
-![A descriptive caption](images/my-chart.png)
-
-<!-- VIDEO: paste the YouTube embed here. Use the Quarto video shortcode with your YouTube link. Target length: 6 to 8 minutes. -->
+![Distributions](images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg)
 
 ## Three ways to say "typical"
 
@@ -79,7 +77,9 @@ The mode is Average, and a bit over half the sales sit there. That is informatio
 An average sale price reported alone, or called "typical" when a few expensive sales drive it. Ask for the median next to it. When the two disagree, the gap is the story.
 :::
 
+## Additional Resources 
 
+<!-- https://www.youtube.com/watch?v=kn83BA7cRNM -->
 
 ## Terms in this section
 
