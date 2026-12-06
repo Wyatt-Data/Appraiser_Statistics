@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>S2 How This Course Works and What It Is Not (R) – Statistics for Mass Appraisers</title>
+<title>0.2 How This Course Works and What It Is Not (R) – Statistics for Mass Appraisers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -187,7 +187,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">S2 How This Course Works and What It Is Not (R)</h1>
+<h1 class="title">0.2 How This Course Works and What It Is Not (R)</h1>
 </div>
 
 
@@ -207,8 +207,162 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Objective:</strong> State the course’s scope and why it is one person’s interpretation, not accepted practice.</p>
 <p><strong>Key idea:</strong> Templates are the learning tool; the course is not a rulebook.</p>
 <p><strong>Prevents:</strong> Citing the course as an authority.</p>
+<section id="the-one-minute-version" class="level2">
+<h2 class="anchored" data-anchor-id="the-one-minute-version">The one-minute version</h2>
+<p>This course teaches statistics for two jobs: building and defending adjustments from sales (Unit 1), and reading the sales ratio report that goes to the State (Unit 2). You will do the work in templates on practice data. You will not memorize formulas.</p>
+<p>It is also one person’s interpretation. It does not tell you what accepted appraisal practice is. Your standards, your statutes, and your office’s procedures do that. Use the course to understand why a check matters, then cite the source that requires it.</p>
+</section>
+<section id="what-the-course-covers" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-course-covers">What the course covers</h2>
+<p><strong>In scope</strong></p>
+<ul>
+<li>Describing prices: mean, median, spread, skew, and what a standard deviation means</li>
+<li>Looking at data before modeling it, including outliers and subsets around a subject</li>
+<li>Confidence intervals, hypothesis testing, p-values, and normality checks</li>
+<li>Paired sales and regression: reading output, dummy variables, diagnostics, simplifying a model</li>
+<li>Time (market) adjustments with moving averages, and the tradeoffs against other methods</li>
+<li>Cost approach pieces: land, depreciation, effective age, and calibrating a cost rate</li>
+<li>The sales ratio study: level, uniformity, COD, PRD, PRB, and testing groups</li>
+<li>Presenting and defending an analysis before a Board of Equalization</li>
+</ul>
+<p><strong>Out of scope</strong></p>
+<ul>
+<li>Commercial and income property</li>
+<li>Lasso regression, ridge regression, Bayesian methods, and machine learning</li>
+<li>Advanced econometrics and time-series modeling</li>
+<li>Continuing-education credit</li>
+</ul>
+</section>
+<section id="how-each-section-is-built" class="level2">
+<h2 class="anchored" data-anchor-id="how-each-section-is-built">How each section is built</h2>
+<p>Every section is a short read, usually 3 to 5 minutes. Some pair that with a video of 5 to 15 minutes. Each one follows the same pattern.</p>
+<ol type="1">
+<li>A one-line hook</li>
+<li>The theory, kept short</li>
+<li>A worked example with a before and after, showing what a mistake does to the result and what the fix looks like</li>
+<li>A <strong>Red Flag</strong> box that names the mistake, so you can spot it in your own work and in someone else’s</li>
+<li>A few check questions</li>
+<li>A pointer to the template or tool used</li>
+</ol>
+<p>Templates do the heavy lifting. Open the template, follow the steps on the practice data, and check your result against the finished example. Quizzes at the end of each module confirm you understood what you just did.</p>
+<p>Use the <a href="glossary.qmd">Glossary</a> whenever a term is unfamiliar. Use the Feedback tab when something is wrong or unclear. Plan on roughly 15 hours for the full course, spread out however you like. That is my estimate, not a measurement.</p>
+</section>
+<section id="the-tools-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-tools-in-plain-words">The tools, in plain words</h2>
+<ul>
+<li><strong>Excel</strong> is the baseline. Almost everything is done there, step by step, in templates you can see into.</li>
+<li><strong>R in your browser</strong> covers the few things Excel does badly, such as Shapiro-Wilk, influence checks, and rank-based tests. You do not install anything and you do not write code. You press Run on a ready-made cell. Where your computer blocks it, the section shows the finished output, so you lose nothing.</li>
+<li><strong>Your own data stays on your side.</strong> All practice data in this course is public or fabricated. Do not paste real county data into a browser R cell, an AI chat tool, or any online tool your office has not approved. Stripping out names does not make data safe to share.</li>
+</ul>
+<p>Section 0.5 walks through the setup.</p>
+</section>
+<section id="before-and-after" class="level2">
+<h2 class="anchored" data-anchor-id="before-and-after">Before and after</h2>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Before: citing the course
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>“I used the method from an online statistics course, so it’s accepted practice.”</p>
+<p>The Board asks which standard requires it. There is no answer, because a course is not a standard.</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>After: citing the source
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>“I checked for curvature and influential sales. Here is the data, the written method, and the requirement it supports.”</p>
+<p>The course taught the check. The standard and your record carry the weight.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Red Flag
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Citing this course, or any course, as the reason a method is acceptable. A course explains a method. A standard, a statute, or a rule requires it.</p>
+</div>
+</div>
+</section>
+<section id="check-yourself" class="level2">
+<h2 class="anchored" data-anchor-id="check-yourself">Check yourself</h2>
+<p><strong>1.</strong> At a hearing, which is the strongest thing to say about your method?</p>
+<ol type="a">
+<li>“I learned it in a statistics course.”</li>
+<li>“It is standard practice.”</li>
+<li>“Here is the data, the written method, and the standard that supports it.”</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol start="3" type="a">
+<li>It can be checked and repeated, and the support comes from a source with authority.</li>
+</ol>
+</details>
+<p><strong>2.</strong> Which topic is in scope for this course?</p>
+<ol type="a">
+<li>Valuing an office building with an income approach</li>
+<li>A moving-average time adjustment</li>
+<li>Lasso regression</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol start="2" type="a">
+<li>The other two are out of scope.</li>
+</ol>
+</details>
+<p><strong>3.</strong> Which data may you paste into a browser R cell?</p>
+<ol type="a">
+<li>Last quarter’s real sales from your county</li>
+<li>The course practice dataset</li>
+<li>Real sales with owner names removed</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol start="2" type="a">
+<li>Real county data stays out of online tools unless your office has approved the tool, and removing names does not change that.</li>
+</ol>
+</details>
+</section>
+<section id="terms-in-this-section" class="level2">
+<h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in this section</h2>
+<p>IAAO, USPAP, and reproducibility test. See the <a href="glossary.qmd">Glossary</a>.</p>
+</section>
+<section id="next" class="level2">
+<h2 class="anchored" data-anchor-id="next">Next</h2>
+<p><a href="../start/s3-from-appraisal-words-to-statistics-words.html">0.3 From Appraisal Words to Statistics Words</a></p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

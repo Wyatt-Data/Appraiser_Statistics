@@ -313,9 +313,97 @@
   {
     "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html",
     "href": "start/s2-how-this-course-works-and-what-it-is-not.html",
-    "title": "S2 How This Course Works and What It Is Not (R)",
+    "title": "0.2 How This Course Works and What It Is Not (R)",
     "section": "",
-    "text": "Objective: State the course’s scope and why it is one person’s interpretation, not accepted practice.\nKey idea: Templates are the learning tool; the course is not a rulebook.\nPrevents: Citing the course as an authority.\n\n\n\n Back to top",
+    "text": "Objective: State the course’s scope and why it is one person’s interpretation, not accepted practice.\nKey idea: Templates are the learning tool; the course is not a rulebook.\nPrevents: Citing the course as an authority.",
+    "crumbs": [
+      "Introduction",
+      "0.2 How This Course Works and What It Is Not"
+    ]
+  },
+  {
+    "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html#the-one-minute-version",
+    "href": "start/s2-how-this-course-works-and-what-it-is-not.html#the-one-minute-version",
+    "title": "0.2 How This Course Works and What It Is Not (R)",
+    "section": "The one-minute version",
+    "text": "The one-minute version\nThis course teaches statistics for two jobs: building and defending adjustments from sales (Unit 1), and reading the sales ratio report that goes to the State (Unit 2). You will do the work in templates on practice data. You will not memorize formulas.\nIt is also one person’s interpretation. It does not tell you what accepted appraisal practice is. Your standards, your statutes, and your office’s procedures do that. Use the course to understand why a check matters, then cite the source that requires it.",
+    "crumbs": [
+      "Introduction",
+      "0.2 How This Course Works and What It Is Not"
+    ]
+  },
+  {
+    "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html#what-the-course-covers",
+    "href": "start/s2-how-this-course-works-and-what-it-is-not.html#what-the-course-covers",
+    "title": "0.2 How This Course Works and What It Is Not (R)",
+    "section": "What the course covers",
+    "text": "What the course covers\nIn scope\n\nDescribing prices: mean, median, spread, skew, and what a standard deviation means\nLooking at data before modeling it, including outliers and subsets around a subject\nConfidence intervals, hypothesis testing, p-values, and normality checks\nPaired sales and regression: reading output, dummy variables, diagnostics, simplifying a model\nTime (market) adjustments with moving averages, and the tradeoffs against other methods\nCost approach pieces: land, depreciation, effective age, and calibrating a cost rate\nThe sales ratio study: level, uniformity, COD, PRD, PRB, and testing groups\nPresenting and defending an analysis before a Board of Equalization\n\nOut of scope\n\nCommercial and income property\nLasso regression, ridge regression, Bayesian methods, and machine learning\nAdvanced econometrics and time-series modeling\nContinuing-education credit",
+    "crumbs": [
+      "Introduction",
+      "0.2 How This Course Works and What It Is Not"
+    ]
+  },
+  {
+    "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html#how-each-section-is-built",
+    "href": "start/s2-how-this-course-works-and-what-it-is-not.html#how-each-section-is-built",
+    "title": "0.2 How This Course Works and What It Is Not (R)",
+    "section": "How each section is built",
+    "text": "How each section is built\nEvery section is a short read, usually 3 to 5 minutes. Some pair that with a video of 5 to 15 minutes. Each one follows the same pattern.\n\nA one-line hook\nThe theory, kept short\nA worked example with a before and after, showing what a mistake does to the result and what the fix looks like\nA Red Flag box that names the mistake, so you can spot it in your own work and in someone else’s\nA few check questions\nA pointer to the template or tool used\n\nTemplates do the heavy lifting. Open the template, follow the steps on the practice data, and check your result against the finished example. Quizzes at the end of each module confirm you understood what you just did.\nUse the Glossary whenever a term is unfamiliar. Use the Feedback tab when something is wrong or unclear. Plan on roughly 15 hours for the full course, spread out however you like. That is my estimate, not a measurement.",
+    "crumbs": [
+      "Introduction",
+      "0.2 How This Course Works and What It Is Not"
+    ]
+  },
+  {
+    "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html#the-tools-in-plain-words",
+    "href": "start/s2-how-this-course-works-and-what-it-is-not.html#the-tools-in-plain-words",
+    "title": "0.2 How This Course Works and What It Is Not (R)",
+    "section": "The tools, in plain words",
+    "text": "The tools, in plain words\n\nExcel is the baseline. Almost everything is done there, step by step, in templates you can see into.\nR in your browser covers the few things Excel does badly, such as Shapiro-Wilk, influence checks, and rank-based tests. You do not install anything and you do not write code. You press Run on a ready-made cell. Where your computer blocks it, the section shows the finished output, so you lose nothing.\nYour own data stays on your side. All practice data in this course is public or fabricated. Do not paste real county data into a browser R cell, an AI chat tool, or any online tool your office has not approved. Stripping out names does not make data safe to share.\n\nSection 0.5 walks through the setup.",
+    "crumbs": [
+      "Introduction",
+      "0.2 How This Course Works and What It Is Not"
+    ]
+  },
+  {
+    "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html#before-and-after",
+    "href": "start/s2-how-this-course-works-and-what-it-is-not.html#before-and-after",
+    "title": "0.2 How This Course Works and What It Is Not (R)",
+    "section": "Before and after",
+    "text": "Before and after\n\n\n\n\n\n\n\n\n\nWarningBefore: citing the course\n\n\n\n“I used the method from an online statistics course, so it’s accepted practice.”\nThe Board asks which standard requires it. There is no answer, because a course is not a standard.\n\n\n\n\n\n\n\n\n\n\nTipAfter: citing the source\n\n\n\n“I checked for curvature and influential sales. Here is the data, the written method, and the requirement it supports.”\nThe course taught the check. The standard and your record carry the weight.\n\n\n\n\n\n\n\n\n\n\n\nImportantRed Flag\n\n\n\nCiting this course, or any course, as the reason a method is acceptable. A course explains a method. A standard, a statute, or a rule requires it.",
+    "crumbs": [
+      "Introduction",
+      "0.2 How This Course Works and What It Is Not"
+    ]
+  },
+  {
+    "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html#check-yourself",
+    "href": "start/s2-how-this-course-works-and-what-it-is-not.html#check-yourself",
+    "title": "0.2 How This Course Works and What It Is Not (R)",
+    "section": "Check yourself",
+    "text": "Check yourself\n1. At a hearing, which is the strongest thing to say about your method?\n\n“I learned it in a statistics course.”\n“It is standard practice.”\n“Here is the data, the written method, and the standard that supports it.”\n\n\n\nAnswer\n\n\nIt can be checked and repeated, and the support comes from a source with authority.\n\n\n2. Which topic is in scope for this course?\n\nValuing an office building with an income approach\nA moving-average time adjustment\nLasso regression\n\n\n\nAnswer\n\n\nThe other two are out of scope.\n\n\n3. Which data may you paste into a browser R cell?\n\nLast quarter’s real sales from your county\nThe course practice dataset\nReal sales with owner names removed\n\n\n\nAnswer\n\n\nReal county data stays out of online tools unless your office has approved the tool, and removing names does not change that.",
+    "crumbs": [
+      "Introduction",
+      "0.2 How This Course Works and What It Is Not"
+    ]
+  },
+  {
+    "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html#terms-in-this-section",
+    "href": "start/s2-how-this-course-works-and-what-it-is-not.html#terms-in-this-section",
+    "title": "0.2 How This Course Works and What It Is Not (R)",
+    "section": "Terms in this section",
+    "text": "Terms in this section\nIAAO, USPAP, and reproducibility test. See the Glossary.",
+    "crumbs": [
+      "Introduction",
+      "0.2 How This Course Works and What It Is Not"
+    ]
+  },
+  {
+    "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html#next",
+    "href": "start/s2-how-this-course-works-and-what-it-is-not.html#next",
+    "title": "0.2 How This Course Works and What It Is Not (R)",
+    "section": "Next",
+    "text": "Next\n0.3 From Appraisal Words to Statistics Words",
     "crumbs": [
       "Introduction",
       "0.2 How This Course Works and What It Is Not"
