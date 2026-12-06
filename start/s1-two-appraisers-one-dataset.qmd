@@ -2,11 +2,11 @@
 title: "0.1 Two Appraisers, One Dataset"
 ---
 
-**Objective:** Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.
+**Objective:** Ask enough questions about your data that you can explain every step and get the same result twice instead of nudging adjustments until the numbers look neat.
 
-**Key idea:** Reasonable-looking adjustments can add up to any answer you want.
+**Key idea:** Small, defensible adjustments can still be cherry-picked to manufacture any conclusion.
 
-**Prevents:** Mistaking a pile of plausible adjustments for an analysis.
+**Prevents:** Mistaking subjective line-item tweaking for market proof.
 
 ## Watch first
 
@@ -18,22 +18,33 @@ The video walks through the example below. The reading adds the numbers.
 
 An owner appeals. The subject is a 1,850 square foot house, 14 years old, with a two-car garage. Two appraisers get the same file, the same 80 recent sales, and the same hearing date.
 
-One of them starts with the answer. The other starts with the data.
+## Appraiser A: Adjusting 3 Comps to Fit a Target
 
-## Appraiser A: start with the answer
+Appraiser A selects **3 comparables** to value the **1,850 sq ft, 14-year-old, 2-car garage subject**. Every line-item adjustment below is small and sounds reasonable on its own, yet shifts the conclusion by **$22,000**.
 
-Appraiser A builds a cost approach and lands at $349,000. The office would be more comfortable at a different number, so A reviews the inputs one at a time. Every change below is small, round, and defensible on its own.
+### Route A1: Nudging High Toward ~$360,000
 
-| Step | Route to $360,000 | Route to $338,000 |
-|---|---|---|
-| Starting value | $349,000 | $349,000 |
-| Cost rate | $80 to $82 per sq ft: +$3,700 | $80 to $78 per sq ft: -$3,700 |
-| Garage rate | $25 to $26 per sq ft: +$440 | $25 to $24 per sq ft: -$440 |
-| Landscaping | Add $5,000 for mature plantings | Deduct $5,000 for an overgrown lot |
-| Effective age | 14 to 13 years: +$1,800 | 14 to 15 years: -$1,800 |
-| **Result** | **$359,940, call it $360,000** | **$338,060, call it $338,000** |
+| Property | Sale / Base | Size Adj. | Age Adj. | Garage / Lot Adj. | Adjusted Value |
+|---|---|---|---|---|---|
+| **Subject** | — | **1,850 sq ft** | **14 yrs** | **2-car** | — |
+| **Comp 1** (1,750 sq ft, 16 yrs, 2-car) | $342,000 | +$11,000 (+$110/sq ft) | +$2,400 (+$1,200/yr) | +$4,000 (lot) | **$359,400** |
+| **Comp 2** (1,950 sq ft, 12 yrs, 2-car) | $366,000 | -$9,000 (-$90/sq ft) | -$2,000 (-$1,000/yr) | +$5,000 (lot) | **$360,000** |
+| **Comp 3** (1,850 sq ft, 14 yrs, 1-car) | $348,000 | $0 | $0 | +$12,000 (+1 stall) | **$360,000** |
 
-Same appraiser. Same data. Different boss. The two routes end $21,880 apart, and every step in both routes would survive a casual glance.
+Reconciled around **~$360,000**.
+
+### Route A2: Nudging Low Toward ~$338,000
+
+Same appraiser. Same 80 sales. Same 3 comps—just a different preferred landing spot.
+
+| Property | Sale / Base | Size Adj. | Age Adj. | Garage / Lot Adj. | Adjusted Value |
+|---|---|---|---|---|---|
+| **Subject** | — | **1,850 sq ft** | **14 yrs** | **2-car** | — |
+| **Comp 1** (1,750 sq ft, 16 yrs, 2-car) | $342,000 | +$8,000 (+$80/sq ft) | +$1,600 (+$800/yr) | -$5,600 (lot/condition) | **$346,000** |
+| **Comp 2** (1,950 sq ft, 12 yrs, 2-car) | $366,000 | -$14,000 (-$140/sq ft) | -$2,800 (-$1,400/yr) | -$11,200 (lot/condition) | **$338,000** |
+| **Comp 3** (1,850 sq ft, 14 yrs, 1-car) | $348,000 | $0 | $0 | -$10,000 (+1 stall) | **$338,000** |
+
+Reconciled around **~$338,000**.
 
 ## Appraiser B: start with the data
 
@@ -87,54 +98,9 @@ Appraiser A fails both. The statistical name for A's problem is researcher degre
 
 Notice something else. Both of A's answers sit inside B's range. The tweaks were smaller than the noise in the data. A did not land somewhere impossible. A landed somewhere arbitrary, and never computed the range that would have said so. The range was the honest answer all along.
 
-## Try it in Excel
-
-<!-- LINK: add the exercise workbook for this section here. -->
-
-Use the exercise workbook for this section.
-
-1. Rebuild both of Appraiser A's routes with formulas and confirm the totals.
-2. Run Data > Data Analysis > Regression on the 80 sales.
-3. Find the three coefficients and the range around the subject's value.
-4. Write one sentence you could say to an owner who asks why your number is $352,000.
-
-*The 80 sales on this page are simulated for this lesson. Section 0.4 introduces the course dataset.*
-
 ::: {.callout-important title="Red Flag"}
 Every adjustment is small, round, and reasonable. The total lands exactly where someone wanted it. No one can say what would have stopped the changes. An adjustment with no source and no range is a guess wearing a suit.
 :::
-
-## Check yourself
-
-**1.** Appraiser A moved the value $10,940 using four reasonable steps. What is the real problem?
-
-a. The steps were too large.
-b. Each step was reasonable, but nothing stopped the process except reaching the target.
-c. A used the wrong cost manual.
-d. Cost rates should never be changed.
-
-<details>
-<summary>Answer</summary>
-b. The problem is the missing stopping rule. A decided on the result first and let reasonable-looking steps fill in the route.
-</details>
-
-**2.** Two analysts start from the same data and reach $360,000 and $338,000. Both can justify every step. What does that tell you?
-
-<details>
-<summary>Answer</summary>
-The method has no stopping rule, so the answer follows the target. Both results fall inside the model's range, which means the range is the real finding and the point value is a choice.
-</details>
-
-**3.** Which statement passes the reproducibility test?
-
-a. "I adjusted the inputs until the value looked right."
-b. "I fit a regression to the 80 listed sales using the written exclusions and report the 95% range."
-c. "The value is $360,000 because the manual says so."
-
-<details>
-<summary>Answer</summary>
-b. A stranger can follow it, repeat it, and get the same answer.
-</details>
 
 ## Terms in this section
 
