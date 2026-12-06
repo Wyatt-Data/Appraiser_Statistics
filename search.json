@@ -1083,7 +1083,7 @@
     "href": "index.html",
     "title": "Statistics for Mass Appraisers",
     "section": "",
-    "text": "A plain-language guide to the statistics behind paired sales analysis and the sales ratio study, written for mass appraisers who want their numbers to hold up when someone asks, “How did you get that?”\nNew here? Start with 1 Dispersion and Shape, then work through the units in order.",
+    "text": "Mass appraisal depends on thousands of data points and countless professional judgments. Yet the statistical tools that could help us test those judgments, explain our conclusions, and improve our work are often overlooked.\nToo often, we calculate figures without understanding what they mean, apply adjustments without adequately supporting them, and produce reports that are difficult to explain, let alone defend. We have no shortage of numbers. What we sometimes lack is an understanding of what those numbers are trying to tell us.\nThis website is an attempt to remedy that.\nHere you’ll find practical lessons on statistical concepts, the assumptions behind them, how to interpret common metrics, and how to put them to work in appraisal reporting, including the sales ratio studies.\nYou needn’t be a mathematician, and there’s no prize for making things more complicated than they need to be. Statistics are not magic, nor are they something to be feared. They are tools, and like any tool, they’re considerably more useful when you know how to use them.\nOur work deserves to be understood, our conclusions deserve to be supported, and the public deserves more than a number with a question mark hanging over it.\nIt’s time we got better acquainted with statistics.\nNew here? Start with 1 Dispersion and Shape, then work through the units in order.",
     "crumbs": [
       "Resources",
       "Home"
@@ -1105,18 +1105,18 @@
     "href": "index.html#about-the-author",
     "title": "Statistics for Mass Appraisers",
     "section": "About the author",
-    "text": "About the author\nI’m Wyatt Williams, a data scientist by training with a master’s degree in data analytics and a background in business analytics and economics. I came into property appraisal recently, and one thing stood out right away: statistics are everywhere in the work, and the checks that make them trustworthy are often skipped.\nI built this course to close part of that gap and, honestly, to sharpen my own understanding along the way. I am not an authority on appraisal practice. I know some statistics, I am still learning the appraisal side, and I want this to be useful to the people who do the work every day. If something here is wrong, I want to hear about it.",
+    "text": "About the author\nI’m Wyatt. I work in mass appraisal and come from a background in data science and economics.\nWhen I entered the appraisal profession, I found a field full of talented people doing important work, but one that could stand to make better use of statistics. It seemed a shame to have so much data at our disposal and so little guidance on what to do with it.\nAfter several people approached me about teaching and providing workshops, I decided to put together something more permanent: a practical resource that people could keep coming back to when the numbers stopped making sense.\nI don’t claim to have all the answers, and I’m certainly not here to tell experienced appraisers how to do their jobs. I simply know a thing or two about statistics, and I’d like to help make those concepts a little less mysterious.\nConsider this a place to learn, ask questions, challenge assumptions, and perhaps discover that statistics aren’t nearly as troublesome as we’ve made them out to be.",
     "crumbs": [
       "Resources",
       "Home"
     ]
   },
   {
-    "objectID": "index.html#quick-references",
-    "href": "index.html#quick-references",
+    "objectID": "index.html#additional-references",
+    "href": "index.html#additional-references",
     "title": "Statistics for Mass Appraisers",
-    "section": "Quick references",
-    "text": "Quick references\nOfficial source\n\nIAAO Standard on Ratio Studies (PDF). The authority behind Unit 2.\nIAAO website",
+    "section": "Additional references",
+    "text": "Additional references\nHere is the offical IAAO sources for Sales Ratio\n\nIAAO Standard on Ratio Studies (PDF). The authority behind Unit 2.\nIAAO website\n\nStatQuest is my favorite source for learning statistics. Josh Starmer, the creator of this channel has done a phenomenal job creating videos that I have used throughout this course to help explain confusing topics clearly.\n\nStatQuest Website\nYoutube - Statistics Fundamentals\nYoutube - Linear Regression and Linear Models\n\nOther great resources include:\n\nStorytelling with Data This website offers tutorials on creating all kinds of charts in Excel, but the book is equally valuable for teaching you how to communicate more effectively through data visualization.\nNaked Statistics: Stripping the Dread from the Data This book introduces statistical concepts with almost no math, yet fundamentally changed how I think about and use data in my work.",
     "crumbs": [
       "Resources",
       "Home"
