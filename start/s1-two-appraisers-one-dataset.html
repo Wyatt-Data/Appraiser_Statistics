@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>S1 Two Appraisers, One Dataset (V, Excel) – Statistics for Mass Appraisers</title>
+<title>0.1 Two Appraisers, One Dataset – Statistics for Mass Appraisers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -186,7 +186,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">S1 Two Appraisers, One Dataset (V, Excel)</h1>
+<h1 class="title">0.1 Two Appraisers, One Dataset</h1>
 </div>
 
 
@@ -206,8 +206,237 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Objective:</strong> Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.</p>
 <p><strong>Key idea:</strong> Reasonable-looking adjustments can add up to any answer you want.</p>
 <p><strong>Prevents:</strong> Mistaking a pile of plausible adjustments for an analysis.</p>
+<section id="watch-first" class="level2">
+<h2 class="anchored" data-anchor-id="watch-first">Watch first</h2>
+<!-- VIDEO: paste the YouTube embed here. Use the Quarto video shortcode with your YouTube link. Target length: 8 to 10 minutes. -->
+<p>The video walks through the example below. The reading adds the numbers.</p>
+</section>
+<section id="the-setup" class="level2">
+<h2 class="anchored" data-anchor-id="the-setup">The setup</h2>
+<p>An owner appeals. The subject is a 1,850 square foot house, 14 years old, with a two-car garage. Two appraisers get the same file, the same 80 recent sales, and the same hearing date.</p>
+<p>One of them starts with the answer. The other starts with the data.</p>
+</section>
+<section id="appraiser-a-start-with-the-answer" class="level2">
+<h2 class="anchored" data-anchor-id="appraiser-a-start-with-the-answer">Appraiser A: start with the answer</h2>
+<p>Appraiser A builds a cost approach and lands at $349,000. The office would be more comfortable at a different number, so A reviews the inputs one at a time. Every change below is small, round, and defensible on its own.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Route to $360,000</th>
+<th>Route to $338,000</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Starting value</td>
+<td>$349,000</td>
+<td>$349,000</td>
+</tr>
+<tr class="even">
+<td>Cost rate</td>
+<td>$80 to $82 per sq ft: +$3,700</td>
+<td>$80 to $78 per sq ft: -$3,700</td>
+</tr>
+<tr class="odd">
+<td>Garage rate</td>
+<td>$25 to $26 per sq ft: +$440</td>
+<td>$25 to $24 per sq ft: -$440</td>
+</tr>
+<tr class="even">
+<td>Landscaping</td>
+<td>Add $5,000 for mature plantings</td>
+<td>Deduct $5,000 for an overgrown lot</td>
+</tr>
+<tr class="odd">
+<td>Effective age</td>
+<td>14 to 13 years: +$1,800</td>
+<td>14 to 15 years: -$1,800</td>
+</tr>
+<tr class="even">
+<td><strong>Result</strong></td>
+<td><strong>$359,940, call it $360,000</strong></td>
+<td><strong>$338,060, call it $338,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Same appraiser. Same data. Different boss. The two routes end $21,880 apart, and every step in both routes would survive a casual glance.</p>
+</section>
+<section id="appraiser-b-start-with-the-data" class="level2">
+<h2 class="anchored" data-anchor-id="appraiser-b-start-with-the-data">Appraiser B: start with the data</h2>
+<p>Appraiser B runs a regression on the 80 sales in Excel. Price is the outcome. Size, age, and garage are the inputs. Here is what comes out.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Result</th>
+<th>Plausible range (95%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Value of the subject</td>
+<td><strong>$352,000</strong></td>
+<td>$321,000 to $384,000 for one property like this</td>
+</tr>
+<tr class="even">
+<td>Each added square foot</td>
+<td>about $118</td>
+<td>$105 to $132</td>
+</tr>
+<tr class="odd">
+<td>Each added year of age</td>
+<td>about -$1,100</td>
+<td>-$1,460 to -$740</td>
+</tr>
+<tr class="even">
+<td>Each garage stall</td>
+<td>about $8,100</td>
+<td>$2,700 to $13,500</td>
+</tr>
+</tbody>
+</table>
+<p>Every number comes with a range, and anyone with the same 80 sales and the same steps gets the same result.</p>
+</section>
+<section id="before-and-after" class="level2">
+<h2 class="anchored" data-anchor-id="before-and-after">Before and after</h2>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Before: Appraiser A
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Answer:</strong> $360,000 or $338,000, depending on who asked.</p>
+<p><strong>Why that number?</strong> “It seemed reasonable.”</p>
+<p><strong>Range:</strong> none.</p>
+<p><strong>Could a stranger reproduce it?</strong> Only by knowing the target.</p>
+<p><strong>At the hearing:</strong> every question about why this adjustment and not another has no answer.</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>After: Appraiser B
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Answer:</strong> $352,000.</p>
+<p><strong>Why that number?</strong> The 80 sales say so.</p>
+<p><strong>Range:</strong> $321,000 to $384,000.</p>
+<p><strong>Could a stranger reproduce it?</strong> Yes, from the data and the written steps.</p>
+<p><strong>At the hearing:</strong> one chart, one range, and a method anyone can check.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="the-reproducibility-test" class="level2">
+<h2 class="anchored" data-anchor-id="the-reproducibility-test">The reproducibility test</h2>
+<p>Ask two questions of any analysis, yours included.</p>
+<ol type="1">
+<li>Could a stranger reach my number from my data and my written method?</li>
+<li>Did I settle the method before I knew the answer I wanted?</li>
+</ol>
+<p>Appraiser A fails both. The statistical name for A’s problem is researcher degrees of freedom: many small, reasonable-looking choices that together can steer a result anywhere inside a range. Section 4.5 covers it in full.</p>
+<p>Notice something else. Both of A’s answers sit inside B’s range. The tweaks were smaller than the noise in the data. A did not land somewhere impossible. A landed somewhere arbitrary, and never computed the range that would have said so. The range was the honest answer all along.</p>
+</section>
+<section id="try-it-in-excel" class="level2">
+<h2 class="anchored" data-anchor-id="try-it-in-excel">Try it in Excel</h2>
+<!-- LINK: add the exercise workbook for this section here. -->
+<p>Use the exercise workbook for this section.</p>
+<ol type="1">
+<li>Rebuild both of Appraiser A’s routes with formulas and confirm the totals.</li>
+<li>Run Data &gt; Data Analysis &gt; Regression on the 80 sales.</li>
+<li>Find the three coefficients and the range around the subject’s value.</li>
+<li>Write one sentence you could say to an owner who asks why your number is $352,000.</li>
+</ol>
+<p><em>The 80 sales on this page are simulated for this lesson. Section 0.4 introduces the course dataset.</em></p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Red Flag
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Every adjustment is small, round, and reasonable. The total lands exactly where someone wanted it. No one can say what would have stopped the changes. An adjustment with no source and no range is a guess wearing a suit.</p>
+</div>
+</div>
+</section>
+<section id="check-yourself" class="level2">
+<h2 class="anchored" data-anchor-id="check-yourself">Check yourself</h2>
+<p><strong>1.</strong> Appraiser A moved the value $10,940 using four reasonable steps. What is the real problem?</p>
+<ol type="a">
+<li>The steps were too large.</li>
+<li>Each step was reasonable, but nothing stopped the process except reaching the target.</li>
+<li>A used the wrong cost manual.</li>
+<li>Cost rates should never be changed.</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol start="2" type="a">
+<li>The problem is the missing stopping rule. A decided on the result first and let reasonable-looking steps fill in the route.</li>
+</ol>
+</details>
+<p><strong>2.</strong> Two analysts start from the same data and reach $360,000 and $338,000. Both can justify every step. What does that tell you?</p>
+<details>
+<summary>
+Answer
+</summary>
+The method has no stopping rule, so the answer follows the target. Both results fall inside the model’s range, which means the range is the real finding and the point value is a choice.
+</details>
+<p><strong>3.</strong> Which statement passes the reproducibility test?</p>
+<ol type="a">
+<li>“I adjusted the inputs until the value looked right.”</li>
+<li>“I fit a regression to the 80 listed sales using the written exclusions and report the 95% range.”</li>
+<li>“The value is $360,000 because the manual says so.”</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol start="2" type="a">
+<li>A stranger can follow it, repeat it, and get the same answer.</li>
+</ol>
+</details>
+</section>
+<section id="terms-in-this-section" class="level2">
+<h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in this section</h2>
+<p>Reproducibility test, researcher degrees of freedom, regression, prediction, and confidence interval. See the <a href="glossary.qmd">Glossary</a>.</p>
+</section>
+<section id="next" class="level2">
+<h2 class="anchored" data-anchor-id="next">Next</h2>
+<p><a href="../start/s2-how-this-course-works-and-what-it-is-not.html">0.2 How This Course Works and What It Is Not</a></p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

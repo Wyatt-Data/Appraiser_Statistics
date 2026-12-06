@@ -848,9 +848,119 @@
   {
     "objectID": "start/s1-two-appraisers-one-dataset.html",
     "href": "start/s1-two-appraisers-one-dataset.html",
-    "title": "S1 Two Appraisers, One Dataset (V, Excel)",
+    "title": "0.1 Two Appraisers, One Dataset",
     "section": "",
-    "text": "Objective: Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.\nKey idea: Reasonable-looking adjustments can add up to any answer you want.\nPrevents: Mistaking a pile of plausible adjustments for an analysis.\n\n\n\n Back to top",
+    "text": "Objective: Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.\nKey idea: Reasonable-looking adjustments can add up to any answer you want.\nPrevents: Mistaking a pile of plausible adjustments for an analysis.",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html#watch-first",
+    "href": "start/s1-two-appraisers-one-dataset.html#watch-first",
+    "title": "0.1 Two Appraisers, One Dataset",
+    "section": "Watch first",
+    "text": "Watch first\n\nThe video walks through the example below. The reading adds the numbers.",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html#the-setup",
+    "href": "start/s1-two-appraisers-one-dataset.html#the-setup",
+    "title": "0.1 Two Appraisers, One Dataset",
+    "section": "The setup",
+    "text": "The setup\nAn owner appeals. The subject is a 1,850 square foot house, 14 years old, with a two-car garage. Two appraisers get the same file, the same 80 recent sales, and the same hearing date.\nOne of them starts with the answer. The other starts with the data.",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html#appraiser-a-start-with-the-answer",
+    "href": "start/s1-two-appraisers-one-dataset.html#appraiser-a-start-with-the-answer",
+    "title": "0.1 Two Appraisers, One Dataset",
+    "section": "Appraiser A: start with the answer",
+    "text": "Appraiser A: start with the answer\nAppraiser A builds a cost approach and lands at $349,000. The office would be more comfortable at a different number, so A reviews the inputs one at a time. Every change below is small, round, and defensible on its own.\n\n\n\n\n\n\n\n\nStep\nRoute to $360,000\nRoute to $338,000\n\n\n\n\nStarting value\n$349,000\n$349,000\n\n\nCost rate\n$80 to $82 per sq ft: +$3,700\n$80 to $78 per sq ft: -$3,700\n\n\nGarage rate\n$25 to $26 per sq ft: +$440\n$25 to $24 per sq ft: -$440\n\n\nLandscaping\nAdd $5,000 for mature plantings\nDeduct $5,000 for an overgrown lot\n\n\nEffective age\n14 to 13 years: +$1,800\n14 to 15 years: -$1,800\n\n\nResult\n$359,940, call it $360,000\n$338,060, call it $338,000\n\n\n\nSame appraiser. Same data. Different boss. The two routes end $21,880 apart, and every step in both routes would survive a casual glance.",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html#appraiser-b-start-with-the-data",
+    "href": "start/s1-two-appraisers-one-dataset.html#appraiser-b-start-with-the-data",
+    "title": "0.1 Two Appraisers, One Dataset",
+    "section": "Appraiser B: start with the data",
+    "text": "Appraiser B: start with the data\nAppraiser B runs a regression on the 80 sales in Excel. Price is the outcome. Size, age, and garage are the inputs. Here is what comes out.\n\n\n\n\n\n\n\n\nItem\nResult\nPlausible range (95%)\n\n\n\n\nValue of the subject\n$352,000\n$321,000 to $384,000 for one property like this\n\n\nEach added square foot\nabout $118\n$105 to $132\n\n\nEach added year of age\nabout -$1,100\n-$1,460 to -$740\n\n\nEach garage stall\nabout $8,100\n$2,700 to $13,500\n\n\n\nEvery number comes with a range, and anyone with the same 80 sales and the same steps gets the same result.",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html#before-and-after",
+    "href": "start/s1-two-appraisers-one-dataset.html#before-and-after",
+    "title": "0.1 Two Appraisers, One Dataset",
+    "section": "Before and after",
+    "text": "Before and after\n\n\n\n\n\n\n\n\n\nWarningBefore: Appraiser A\n\n\n\nAnswer: $360,000 or $338,000, depending on who asked.\nWhy that number? “It seemed reasonable.”\nRange: none.\nCould a stranger reproduce it? Only by knowing the target.\nAt the hearing: every question about why this adjustment and not another has no answer.\n\n\n\n\n\n\n\n\n\n\nTipAfter: Appraiser B\n\n\n\nAnswer: $352,000.\nWhy that number? The 80 sales say so.\nRange: $321,000 to $384,000.\nCould a stranger reproduce it? Yes, from the data and the written steps.\nAt the hearing: one chart, one range, and a method anyone can check.",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html#the-reproducibility-test",
+    "href": "start/s1-two-appraisers-one-dataset.html#the-reproducibility-test",
+    "title": "0.1 Two Appraisers, One Dataset",
+    "section": "The reproducibility test",
+    "text": "The reproducibility test\nAsk two questions of any analysis, yours included.\n\nCould a stranger reach my number from my data and my written method?\nDid I settle the method before I knew the answer I wanted?\n\nAppraiser A fails both. The statistical name for A’s problem is researcher degrees of freedom: many small, reasonable-looking choices that together can steer a result anywhere inside a range. Section 4.5 covers it in full.\nNotice something else. Both of A’s answers sit inside B’s range. The tweaks were smaller than the noise in the data. A did not land somewhere impossible. A landed somewhere arbitrary, and never computed the range that would have said so. The range was the honest answer all along.",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html#try-it-in-excel",
+    "href": "start/s1-two-appraisers-one-dataset.html#try-it-in-excel",
+    "title": "0.1 Two Appraisers, One Dataset",
+    "section": "Try it in Excel",
+    "text": "Try it in Excel\n\nUse the exercise workbook for this section.\n\nRebuild both of Appraiser A’s routes with formulas and confirm the totals.\nRun Data &gt; Data Analysis &gt; Regression on the 80 sales.\nFind the three coefficients and the range around the subject’s value.\nWrite one sentence you could say to an owner who asks why your number is $352,000.\n\nThe 80 sales on this page are simulated for this lesson. Section 0.4 introduces the course dataset.\n\n\n\n\n\n\nImportantRed Flag\n\n\n\nEvery adjustment is small, round, and reasonable. The total lands exactly where someone wanted it. No one can say what would have stopped the changes. An adjustment with no source and no range is a guess wearing a suit.",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html#check-yourself",
+    "href": "start/s1-two-appraisers-one-dataset.html#check-yourself",
+    "title": "0.1 Two Appraisers, One Dataset",
+    "section": "Check yourself",
+    "text": "Check yourself\n1. Appraiser A moved the value $10,940 using four reasonable steps. What is the real problem?\n\nThe steps were too large.\nEach step was reasonable, but nothing stopped the process except reaching the target.\nA used the wrong cost manual.\nCost rates should never be changed.\n\n\n\nAnswer\n\n\nThe problem is the missing stopping rule. A decided on the result first and let reasonable-looking steps fill in the route.\n\n\n2. Two analysts start from the same data and reach $360,000 and $338,000. Both can justify every step. What does that tell you?\n\n\nAnswer\n\nThe method has no stopping rule, so the answer follows the target. Both results fall inside the model’s range, which means the range is the real finding and the point value is a choice.\n\n3. Which statement passes the reproducibility test?\n\n“I adjusted the inputs until the value looked right.”\n“I fit a regression to the 80 listed sales using the written exclusions and report the 95% range.”\n“The value is $360,000 because the manual says so.”\n\n\n\nAnswer\n\n\nA stranger can follow it, repeat it, and get the same answer.",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html#terms-in-this-section",
+    "href": "start/s1-two-appraisers-one-dataset.html#terms-in-this-section",
+    "title": "0.1 Two Appraisers, One Dataset",
+    "section": "Terms in this section",
+    "text": "Terms in this section\nReproducibility test, researcher degrees of freedom, regression, prediction, and confidence interval. See the Glossary.",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html#next",
+    "href": "start/s1-two-appraisers-one-dataset.html#next",
+    "title": "0.1 Two Appraisers, One Dataset",
+    "section": "Next",
+    "text": "Next\n0.2 How This Course Works and What It Is Not",
     "crumbs": [
       "Introduction",
       "0.1 Two Appraisers, One Dataset"
