@@ -1,14 +1,382 @@
 [
   {
-    "objectID": "unit2/m02/s3-binning-and-stratification.html",
-    "href": "unit2/m02/s3-binning-and-stratification.html",
-    "title": "S3 Binning and Stratification (R, Excel T7)",
+    "objectID": "red-flags.html",
+    "href": "red-flags.html",
+    "title": "Red-Flag Guide",
     "section": "",
-    "text": "Objective: Build strata and decide when one is too small to report.\nKey idea: Small strata are noisy.\nPrevents: Reporting a stratum of 8 sales as reliable.\n\n\n\n Back to top",
+    "text": "Back to top",
+    "crumbs": [
+      "Resources",
+      "Red-Flag Guide"
+    ]
+  },
+  {
+    "objectID": "unit1/m04/s1-the-logic-of-a-paired-sale.html",
+    "href": "unit1/m04/s1-the-logic-of-a-paired-sale.html",
+    "title": "S1 The Logic of a Paired Sale (R, Excel)",
+    "section": "",
+    "text": "Objective: State the one-difference, all-else-equal logic and list the assumptions hiding inside it.\nKey idea: A pair works only if everything else really is equal.\nPrevents: Not knowing what a single pair assumes.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "4 Paired Sales: Works and Breaks",
+      "4.1 The Logic of a Paired Sale"
+    ]
+  },
+  {
+    "objectID": "unit1/m04/s3-doing-a-paired-sales-analysis-properly.html",
+    "href": "unit1/m04/s3-doing-a-paired-sales-analysis-properly.html",
+    "title": "S3 Doing a Paired Sales Analysis Properly (R, T10)",
+    "section": "",
+    "text": "Objective: Select pairs using written rules, document them, combine several pairs, and report a range, in a form suited to a licensing report.\nKey idea: Selection rules written before looking at results are the defense against cherry-picking.\nPrevents: Choosing only the pairs that agree.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "4 Paired Sales: Works and Breaks",
+      "4.3 Doing a Paired Sales Analysis Properly"
+    ]
+  },
+  {
+    "objectID": "unit1/m04/s2-one-pair-is-a-sample-of-one.html",
+    "href": "unit1/m04/s2-one-pair-is-a-sample-of-one.html",
+    "title": "S2 One Pair Is a Sample of One (R)",
+    "section": "",
+    "text": "Objective: Name the fair criticisms (no error bar, hidden differences, selection after the fact) and the real fix.\nKey idea: The concept is sound; the implementation is where it fails.\nPrevents: Citing one pair as proof.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "4 Paired Sales: Works and Breaks",
+      "4.2 One Pair Is a Sample of One"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s1-mean-median-mode.html",
+    "href": "unit1/m01/s1-mean-median-mode.html",
+    "title": "S1 Mean, Median, Mode (R, Excel)",
+    "section": "",
+    "text": "Objective: Choose the right center for a given dataset and explain the choice.\nKey idea: A few big sales drag the mean; the median resists.\nPrevents: Calling a skewed average “typical.”\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.1 Mean, Median, Mode"
+    ]
+  },
+  {
+    "objectID": "unit1/m02/s2-data-quality-in-the-file.html",
+    "href": "unit1/m02/s2-data-quality-in-the-file.html",
+    "title": "S2 Data Quality in the File (R, Excel T1)",
+    "section": "",
+    "text": "Objective: Spot impossible values, duplicates, unit mix-ups, inconsistent condition ratings, and non-market sales by their statistical symptoms.\nKey idea: Bad data looks like a pattern if you only look at the model.\nPrevents: A typo or a non-market sale steering a coefficient.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "2 Exploratory Data Analysis",
+      "2.2 Data Quality in the File"
+    ]
+  },
+  {
+    "objectID": "unit1/m02/s3-outliers-find-classify-decide-document.html",
+    "href": "unit1/m02/s3-outliers-find-classify-decide-document.html",
+    "title": "S3 Outliers: Find, Classify, Decide, Document (B, Excel T1)",
+    "section": "",
+    "text": "Objective: Flag points with Tukey fences, sort each into error, atypical property, or true extreme, and write the reason.\nKey idea: Removing a point requires a reason that does not mention the result.\nPrevents: Deleting points to raise R-squared.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "2 Exploratory Data Analysis",
+      "2.3 Outliers: Find, Classify, Decide, Document"
+    ]
+  },
+  {
+    "objectID": "unit1/m10/s4-defending-to-a-board-of-equalization.html",
+    "href": "unit1/m10/s4-defending-to-a-board-of-equalization.html",
+    "title": "S4 Defending to a Board of Equalization (V, Excel)",
+    "section": "",
+    "text": "Objective: Answer the likely questions, including why this number, with a chart and a stated range.\nKey idea: A plain-language answer plus a chart beats a table of coefficients.\nPrevents: Freezing, or retreating into jargon.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "10 Defend It",
+      "10.4 Defending to a Board of Equalization"
+    ]
+  },
+  {
+    "objectID": "unit1/m10/s1-the-one-page-analysis-record.html",
+    "href": "unit1/m10/s1-the-one-page-analysis-record.html",
+    "title": "S1 The One-Page Analysis Record (R, T6)",
+    "section": "",
+    "text": "Objective: Fill in a record of data, exclusions, method, results, and range that a stranger could reproduce.\nKey idea: If you cannot write it down, you cannot defend it.\nPrevents: Undefendable, unrepeatable work.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "10 Defend It",
+      "10.1 The One-Page Analysis Record"
+    ]
+  },
+  {
+    "objectID": "unit1/m10/s2-standards-map-where-each-failure-bites.html",
+    "href": "unit1/m10/s2-standards-map-where-each-failure-bites.html",
+    "title": "S2 Standards Map: Where Each Failure Bites (R)",
+    "section": "",
+    "text": "Objective: Link each statistical failure to the credibility and reporting requirements.\nKey idea: Each check exists because a standard asks for credible, supportable results.\nPrevents: Not knowing why a check matters.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "10 Defend It",
+      "10.2 Standards Map: Where Each Failure Bites"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s2-sample-size-why-12-sales-are-not-120.html",
+    "href": "unit1/m03/s2-sample-size-why-12-sales-are-not-120.html",
+    "title": "S2 Sample Size: Why 12 Sales Are Not 120 (R, Excel)",
+    "section": "",
+    "text": "Objective: Show how interval width changes with n and judge whether a sample is large enough.\nKey idea: Precision grows with the square root of n, so doubling the data does not double the precision.\nPrevents: Drawing firm conclusions from a handful of sales.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "3 Uncertainty and Hypothesis Testing",
+      "3.2 Sample Size: Why 12 Sales Are Not 120"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s3-hypothesis-testing-in-plain-language.html",
+    "href": "unit1/m03/s3-hypothesis-testing-in-plain-language.html",
+    "title": "S3 Hypothesis Testing in Plain Language (V, Excel)",
+    "section": "",
+    "text": "Objective: Define a null, read a p-value as how surprising the data is under the null, and explain alpha as a threshold.\nKey idea: A p-value is not the probability the hypothesis is true.\nPrevents: Reading p as proof.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "3 Uncertainty and Hypothesis Testing",
+      "3.3 Hypothesis Testing in Plain Language"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s1-standard-error-and-confidence-intervals.html",
+    "href": "unit1/m03/s1-standard-error-and-confidence-intervals.html",
+    "title": "S1 Standard Error and Confidence Intervals (R, Excel)",
+    "section": "",
+    "text": "Objective: Build an interval around an estimate and explain SD versus standard error.\nKey idea: SD describes the sales; standard error describes the estimate and shrinks as n grows.\nPrevents: Presenting a point estimate as exact, and mixing up SD and SE.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "3 Uncertainty and Hypothesis Testing",
+      "3.1 Standard Error and Confidence Intervals"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s4-how-many-variables-can-your-data-afford.html",
+    "href": "unit1/m06/s4-how-many-variables-can-your-data-afford.html",
+    "title": "S4 How Many Variables Can Your Data Afford (R, Excel)",
+    "section": "",
+    "text": "Objective: Match model size to sample size using a stated rule of thumb.\nKey idea: More variables than the data supports memorizes noise.\nPrevents: A 14-variable model on 40 sales.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "6 Multiple Regression",
+      "6.4 How Many Variables Can Your Data Afford"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s1-holding-everything-else-constant.html",
+    "href": "unit1/m06/s1-holding-everything-else-constant.html",
+    "title": "S1 Holding Everything Else Constant (V, Excel)",
+    "section": "",
+    "text": "Objective: Interpret a coefficient as an effect with the other variables fixed.\nKey idea: A coefficient is a feature’s value only if the model has the rest right.\nPrevents: Reading a coefficient as a standalone price.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "6 Multiple Regression",
+      "6.1 Holding Everything Else Constant"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s5-omitted-variables-what-a-coefficient-secretly-ab.html",
+    "href": "unit1/m06/s5-omitted-variables-what-a-coefficient-secretly-ab.html",
+    "title": "S5 Omitted Variables: What a Coefficient Secretly Absorbs (R, Excel)",
+    "section": "",
+    "text": "Objective: Show how a missing variable (quality, location) loads onto a present one (garage, square feet) and test for it.\nKey idea: A garage coefficient may be measuring a better neighborhood.\nPrevents: Defending a coefficient that is really something else.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "6 Multiple Regression",
+      "6.5 Omitted Variables: What a Coefficient Secretly Absorbs"
+    ]
+  },
+  {
+    "objectID": "unit1/m08/s5-worked-example-through-a-market-turn.html",
+    "href": "unit1/m08/s5-worked-example-through-a-market-turn.html",
+    "title": "S5 Worked Example Through a Market Turn (B, Excel T4)",
+    "section": "",
+    "text": "Objective: Run all methods on the same sales and measure how much adjusted prices move.\nKey idea: Method choice can move the answer, so report the range.\nPrevents: Ignoring how much method choice moves the answer.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "8 Time (Market) Adjustments",
+      "8.5 Worked Example Through a Market Turn"
+    ]
+  },
+  {
+    "objectID": "unit1/m08/s3-moving-averages.html",
+    "href": "unit1/m08/s3-moving-averages.html",
+    "title": "S3 Moving Averages (V, Excel T4)",
+    "section": "",
+    "text": "Objective: Choose a window, explain lag, the endpoint problem, and the mix problem, and build the series on mix-controlled values.\nKey idea: A moving average of raw prices tracks what sold, not only the market.\nPrevents: Reading a lagging average as the current market, and picking the window to get an answer.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "8 Time (Market) Adjustments",
+      "8.3 Moving Averages"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s1-assumptions-ranked-by-what-actually-hurts.html",
+    "href": "unit1/m07/s1-assumptions-ranked-by-what-actually-hurts.html",
+    "title": "S1 Assumptions Ranked by What Actually Hurts (V, Excel and browser R)",
+    "section": "",
+    "text": "Objective: Rank linearity, influence, constant variance, independence, and residual normality by the damage each does.\nKey idea: Normality matters least; a curve or one sale matters most.\nPrevents: Policing normality while a curve wrecks the model.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "7 Diagnostics and Model Building",
+      "7.1 Assumptions Ranked by What Actually Hurts"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s2-residual-plots-curvature-and-diminishing-returns.html",
+    "href": "unit1/m07/s2-residual-plots-curvature-and-diminishing-returns.html",
+    "title": "S2 Residual Plots, Curvature, and Diminishing Returns (R, Excel and browser R)",
+    "section": "",
+    "text": "Objective: Read a residual plot and recognize a curve, a funnel, and a cluster.\nKey idea: Residuals show what the model missed.\nPrevents: A straight line through a curve.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "7 Diagnostics and Model Building",
+      "7.2 Residual Plots, Curvature, and Diminishing Returns"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s3-multicollinearity-and-vif.html",
+    "href": "unit1/m07/s3-multicollinearity-and-vif.html",
+    "title": "S3 Multicollinearity and VIF (B, Excel T3 and browser R)",
+    "section": "",
+    "text": "Objective: Detect overlapping variables with VIF and choose which to drop or combine.\nKey idea: Overlap inflates uncertainty and can flip signs.\nPrevents: ‘Square footage is negative.’\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "7 Diagnostics and Model Building",
+      "7.3 Multicollinearity and VIF"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s6-transformations-and-an-optional-interactions-not.html",
+    "href": "unit1/m07/s6-transformations-and-an-optional-interactions-not.html",
+    "title": "S6 Transformations and an Optional Interactions Note (R, browser R)",
+    "section": "",
+    "text": "Objective: Use a log price when adjustments should be percentages, and decide whether an interaction is warranted.\nKey idea: Percent markets need log models; interactions are optional and easy to overfit.\nPrevents: Dollar adjustments forced on a percent market.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "7 Diagnostics and Model Building",
+      "7.6 Transformations and an Optional Interactions Note"
+    ]
+  },
+  {
+    "objectID": "unit1/m05/s3-residuals-fitted-vs-actual-rmse.html",
+    "href": "unit1/m05/s3-residuals-fitted-vs-actual-rmse.html",
+    "title": "S3 Residuals, Fitted vs Actual, RMSE (R, Excel T2)",
+    "section": "",
+    "text": "Objective: Compute and explain RMSE as the typical dollar miss and compare it with R-squared.\nKey idea: A high R-squared can hide a $40,000 average miss.\nPrevents: Trusting R-squared alone.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "5 Simple Regression",
+      "5.3 Residuals, Fitted vs Actual, RMSE"
+    ]
+  },
+  {
+    "objectID": "unit1/m05/s2-reading-regression-output.html",
+    "href": "unit1/m05/s2-reading-regression-output.html",
+    "title": "S2 Reading Regression Output (R, Excel T2)",
+    "section": "",
+    "text": "Objective: Locate coefficient, SE, t, p, interval, and R-squared in the output and say which question each answers.\nKey idea: Each column answers a different question.\nPrevents: Reading the wrong column.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "5 Simple Regression",
+      "5.2 Reading Regression Output"
+    ]
+  },
+  {
+    "objectID": "unit1/m09/s2-depreciation-and-effective-age.html",
+    "href": "unit1/m09/s2-depreciation-and-effective-age.html",
+    "title": "S2 Depreciation and Effective Age (R, Excel T5)",
+    "section": "",
+    "text": "Objective: Fit a depreciation curve from sales and read effective age.\nKey idea: Depreciation is not a straight line.\nPrevents: Assuming straight-line depreciation.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "9 The Cost Approach Side",
+      "9.2 Depreciation and Effective Age"
+    ]
+  },
+  {
+    "objectID": "unit1/m09/s4-location-neighborhoods-and-residual-maps.html",
+    "href": "unit1/m09/s4-location-neighborhoods-and-residual-maps.html",
+    "title": "S4 Location, Neighborhoods, and Residual Maps (R)",
+    "section": "",
+    "text": "Objective: Plot residuals by area and spot clustering, conceptually.\nKey idea: Location effects hide in the residuals.\nPrevents: Ignoring spatial patterns.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "9 The Cost Approach Side",
+      "9.4 Location, Neighborhoods, and Residual Maps"
+    ]
+  },
+  {
+    "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html",
+    "href": "start/s2-how-this-course-works-and-what-it-is-not.html",
+    "title": "S2 How This Course Works and What It Is Not (R)",
+    "section": "",
+    "text": "Objective: State the course’s scope and why it is one person’s interpretation, not accepted practice.\nKey idea: Templates are the learning tool; the course is not a rulebook.\nPrevents: Citing the course as an authority.\n\n\n\n Back to top",
+    "crumbs": [
+      "Introduction",
+      "0.2 How This Course Works and What It Is Not"
+    ]
+  },
+  {
+    "objectID": "start/s3-from-appraisal-words-to-statistics-words.html",
+    "href": "start/s3-from-appraisal-words-to-statistics-words.html",
+    "title": "S3 From Appraisal Words to Statistics Words (R)",
+    "section": "",
+    "text": "Objective: Translate between appraisal terms (comparable, adjustment, market area, effective date) and statistics terms (observation, coefficient, subset, prediction).\nKey idea: Appraisers already do statistics under different names.\nPrevents: Feeling the subject is foreign and mixing the two vocabularies.\n\n\n\n Back to top",
+    "crumbs": [
+      "Introduction",
+      "0.3 From Appraisal Words to Statistics Words"
+    ]
+  },
+  {
+    "objectID": "start/s4-meet-the-dataset.html",
+    "href": "start/s4-meet-the-dataset.html",
+    "title": "S4 Meet the Dataset (R, Excel)",
+    "section": "",
+    "text": "Objective: Describe every column and what a row represents in the course data.\nKey idea: Know what a column means before it goes in a model.\nPrevents: Modeling variables you do not understand.\n\n\n\n Back to top",
+    "crumbs": [
+      "Introduction",
+      "0.4 Meet the Dataset"
+    ]
+  },
+  {
+    "objectID": "unit2/m04/s3-prb.html",
+    "href": "unit2/m04/s3-prb.html",
+    "title": "S3 PRB (B, Excel using Unit 1 regression)",
+    "section": "",
+    "text": "Objective: Regress the ratio on a value proxy and read the coefficient.\nKey idea: PRB reads how the ratio changes as value doubles.\nPrevents: Misreading sign and size.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "12 EDA for Ratios",
-      "12.3 Binning and Stratification"
+      "14 Uniformity",
+      "14.3 PRB"
+    ]
+  },
+  {
+    "objectID": "unit2/m04/s1-cod.html",
+    "href": "unit2/m04/s1-cod.html",
+    "title": "S1 COD (B, Excel)",
+    "section": "",
+    "text": "Objective: Compute and interpret COD with its sample size.\nKey idea: Small samples make COD swing.\nPrevents: Reading COD without n.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "14 Uniformity",
+      "14.1 COD"
+    ]
+  },
+  {
+    "objectID": "unit2/m01/s3-reading-the-state-s-report.html",
+    "href": "unit2/m01/s3-reading-the-state-s-report.html",
+    "title": "S3 Reading the State’s Report (R)",
+    "section": "",
+    "text": "Objective: Locate each statistic and acceptable range in the report.\nKey idea: Every number has a source and a reason.\nPrevents: Taking the report as a verdict rather than a measurement.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "11 What the Ratio Study Is",
+      "11.3 Reading the State's Report"
     ]
   },
   {
@@ -24,15 +392,15 @@
     ]
   },
   {
-    "objectID": "unit2/m01/s1-ratio-level-and-uniformity.html",
-    "href": "unit2/m01/s1-ratio-level-and-uniformity.html",
-    "title": "S1 Ratio, Level, and Uniformity (B, Excel)",
+    "objectID": "unit2/m02/s3-binning-and-stratification.html",
+    "href": "unit2/m02/s3-binning-and-stratification.html",
+    "title": "S3 Binning and Stratification (R, Excel T7)",
     "section": "",
-    "text": "Objective: Define the ratio and distinguish level from uniformity.\nKey idea: Level asks how close on average; uniformity asks how consistent.\nPrevents: Reading the report without knowing what it measures.\n\n\n\n Back to top",
+    "text": "Objective: Build strata and decide when one is too small to report.\nKey idea: Small strata are noisy.\nPrevents: Reporting a stratum of 8 sales as reliable.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 2: Sales Ratio",
-      "11 What the Ratio Study Is",
-      "11.1 Ratio, Level, and Uniformity"
+      "12 EDA for Ratios",
+      "12.3 Binning and Stratification"
     ]
   },
   {
@@ -48,6 +416,89 @@
     ]
   },
   {
+    "objectID": "unit2/m03/s1-median-mean-weighted-mean.html",
+    "href": "unit2/m03/s1-median-mean-weighted-mean.html",
+    "title": "S1 Median, Mean, Weighted Mean (R, Excel)",
+    "section": "",
+    "text": "Objective: Say what each measures and why the median leads.\nKey idea: The weighted mean favors expensive properties.\nPrevents: Reporting the wrong center.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "13 Level and Testing",
+      "13.1 Median, Mean, Weighted Mean"
+    ]
+  },
+  {
+    "objectID": "unit2/m05/s2-preparing-the-report.html",
+    "href": "unit2/m05/s2-preparing-the-report.html",
+    "title": "S2 Preparing the Report (R, T9)",
+    "section": "",
+    "text": "Objective: Assemble report contents and documentation tied to Standard 6.\nKey idea: An auditor should be able to retrace every step.\nPrevents: A report no one can audit.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "15 From Study to Action",
+      "15.2 Preparing the Report"
+    ]
+  },
+  {
+    "objectID": "unit2/m05/s4-capstone-a-full-ratio-study.html",
+    "href": "unit2/m05/s4-capstone-a-full-ratio-study.html",
+    "title": "S4 Capstone: A Full Ratio Study (R, Excel and browser R, quiz)",
+    "section": "",
+    "text": "Objective: Run an end-to-end study on sample data.\nKey idea: The sequence matters as much as the pieces.\nPrevents: Knowing the pieces but not the order.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "15 From Study to Action",
+      "15.4 Capstone: A Full Ratio Study"
+    ]
+  },
+  {
+    "objectID": "glossary.html",
+    "href": "glossary.html",
+    "title": "Glossary",
+    "section": "",
+    "text": "Back to top",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "unit2/m05/s1-using-the-ratio-to-set-multipliers.html",
+    "href": "unit2/m05/s1-using-the-ratio-to-set-multipliers.html",
+    "title": "S1 Using the Ratio to Set Multipliers (B, Excel)",
+    "section": "",
+    "text": "Objective: Derive and test a factor by stratum.\nKey idea: Test a correction on data it was not fit to.\nPrevents: Over-applying a correction.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "15 From Study to Action",
+      "15.1 Using the Ratio to Set Multipliers"
+    ]
+  },
+  {
+    "objectID": "unit2/m05/s3-defending-a-ratio-study.html",
+    "href": "unit2/m05/s3-defending-a-ratio-study.html",
+    "title": "S3 Defending a Ratio Study (V, Excel)",
+    "section": "",
+    "text": "Objective: Answer common challenges with before and after examples.\nKey idea: Decisions made before seeing results are your defense.\nPrevents: Stratification fishing and after-the-fact sampling.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "15 From Study to Action",
+      "15.3 Defending a Ratio Study"
+    ]
+  },
+  {
+    "objectID": "unit2/m03/s2-confidence-interval-for-the-median-ratio.html",
+    "href": "unit2/m03/s2-confidence-interval-for-the-median-ratio.html",
+    "title": "S2 Confidence Interval for the Median Ratio (B, Excel T7)",
+    "section": "",
+    "text": "Objective: Read the interval against the acceptable range.\nKey idea: Compare an interval to a range, not a point.\nPrevents: Comparing a bare estimate to a range.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "13 Level and Testing",
+      "13.2 Confidence Interval for the Median Ratio"
+    ]
+  },
+  {
     "objectID": "unit2/m03/s4-testing-groups-to-decide-on-multipliers.html",
     "href": "unit2/m03/s4-testing-groups-to-decide-on-multipliers.html",
     "title": "S4 Testing Groups to Decide on Multipliers (B, browser R T8)",
@@ -57,6 +508,42 @@
       "Unit 2: Sales Ratio",
       "13 Level and Testing",
       "13.4 Testing Groups to Decide on Multipliers"
+    ]
+  },
+  {
+    "objectID": "unit2/m02/s2-outliers-in-ratio-data.html",
+    "href": "unit2/m02/s2-outliers-in-ratio-data.html",
+    "title": "S2 Outliers in Ratio Data (R, Excel T7)",
+    "section": "",
+    "text": "Objective: Apply the Standard’s trimming approach and see its effect on COD.\nKey idea: Trimming changes the answer, so document it.\nPrevents: Trimming to improve COD.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "12 EDA for Ratios",
+      "12.2 Outliers in Ratio Data"
+    ]
+  },
+  {
+    "objectID": "unit2/m01/s2-the-sample-valid-sales-time-adjustment-sales-cha.html",
+    "href": "unit2/m01/s2-the-sample-valid-sales-time-adjustment-sales-cha.html",
+    "title": "S2 The Sample: Valid Sales, Time Adjustment, Sales Chasing (R, Excel)",
+    "section": "",
+    "text": "Objective: Show how sample choices move the statistics.\nKey idea: The sample can be shaped, and the shape shows up in the result.\nPrevents: Shaping the sample or the values to shape the statistic.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "11 What the Ratio Study Is",
+      "11.2 The Sample: Valid Sales, Time Adjustment, Sales Chasing"
+    ]
+  },
+  {
+    "objectID": "unit2/m01/s1-ratio-level-and-uniformity.html",
+    "href": "unit2/m01/s1-ratio-level-and-uniformity.html",
+    "title": "S1 Ratio, Level, and Uniformity (B, Excel)",
+    "section": "",
+    "text": "Objective: Define the ratio and distinguish level from uniformity.\nKey idea: Level asks how close on average; uniformity asks how consistent.\nPrevents: Reading the report without knowing what it measures.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 2: Sales Ratio",
+      "11 What the Ratio Study Is",
+      "11.1 Ratio, Level, and Uniformity"
     ]
   },
   {
@@ -84,30 +571,6 @@
     ]
   },
   {
-    "objectID": "unit2/m05/s1-using-the-ratio-to-set-multipliers.html",
-    "href": "unit2/m05/s1-using-the-ratio-to-set-multipliers.html",
-    "title": "S1 Using the Ratio to Set Multipliers (B, Excel)",
-    "section": "",
-    "text": "Objective: Derive and test a factor by stratum.\nKey idea: Test a correction on data it was not fit to.\nPrevents: Over-applying a correction.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "15 From Study to Action",
-      "15.1 Using the Ratio to Set Multipliers"
-    ]
-  },
-  {
-    "objectID": "unit2/m05/s2-preparing-the-report.html",
-    "href": "unit2/m05/s2-preparing-the-report.html",
-    "title": "S2 Preparing the Report (R, T9)",
-    "section": "",
-    "text": "Objective: Assemble report contents and documentation tied to Standard 6.\nKey idea: An auditor should be able to retrace every step.\nPrevents: A report no one can audit.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "15 From Study to Action",
-      "15.2 Preparing the Report"
-    ]
-  },
-  {
     "objectID": "start/s5-tool-setup-excel-and-r-in-your-browser.html",
     "href": "start/s5-tool-setup-excel-and-r-in-your-browser.html",
     "title": "S5 Tool Setup: Excel and R in Your Browser (B)",
@@ -119,17 +582,6 @@
     ]
   },
   {
-    "objectID": "start/s4-meet-the-dataset.html",
-    "href": "start/s4-meet-the-dataset.html",
-    "title": "S4 Meet the Dataset (R, Excel)",
-    "section": "",
-    "text": "Objective: Describe every column and what a row represents in the course data.\nKey idea: Know what a column means before it goes in a model.\nPrevents: Modeling variables you do not understand.\n\n\n\n Back to top",
-    "crumbs": [
-      "Introduction",
-      "0.4 Meet the Dataset"
-    ]
-  },
-  {
     "objectID": "start/s6-math-refresher-and-self-check.html",
     "href": "start/s6-math-refresher-and-self-check.html",
     "title": "S6 Math Refresher and Self-Check (R, Excel; quiz)",
@@ -138,6 +590,305 @@
     "crumbs": [
       "Introduction",
       "0.6 Math Refresher and Self-Check"
+    ]
+  },
+  {
+    "objectID": "start/s1-two-appraisers-one-dataset.html",
+    "href": "start/s1-two-appraisers-one-dataset.html",
+    "title": "S1 Two Appraisers, One Dataset (V, Excel)",
+    "section": "",
+    "text": "Objective: Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.\nKey idea: Reasonable-looking adjustments can add up to any answer you want.\nPrevents: Mistaking a pile of plausible adjustments for an analysis.\n\n\n\n Back to top",
+    "crumbs": [
+      "Introduction",
+      "0.1 Two Appraisers, One Dataset"
+    ]
+  },
+  {
+    "objectID": "unit1/m09/s1-cost-approach-and-land-value.html",
+    "href": "unit1/m09/s1-cost-approach-and-land-value.html",
+    "title": "S1 Cost Approach and Land Value (B, Excel T5)",
+    "section": "",
+    "text": "Objective: Describe land plus improvements minus depreciation, and fit land value showing diminishing returns.\nKey idea: Bigger lots add less per acre, so a flat rate is wrong.\nPrevents: One dollar per square foot for every lot size.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "9 The Cost Approach Side",
+      "9.1 Cost Approach and Land Value"
+    ]
+  },
+  {
+    "objectID": "unit1/m09/s3-calibrating-cost-rates-without-tweaking.html",
+    "href": "unit1/m09/s3-calibrating-cost-rates-without-tweaking.html",
+    "title": "S3 Calibrating Cost Rates Without Tweaking (R, Excel T5)",
+    "section": "",
+    "text": "Objective: Derive a local multiplier from sales with an interval and document it.\nKey idea: Calibration has a stopping rule; tweaking does not.\nPrevents: Nudging a rate until the value lands.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "9 The Cost Approach Side",
+      "9.3 Calibrating Cost Rates Without Tweaking"
+    ]
+  },
+  {
+    "objectID": "unit1/m05/s1-the-line-of-best-fit.html",
+    "href": "unit1/m05/s1-the-line-of-best-fit.html",
+    "title": "S1 The Line of Best Fit (B, Excel T2)",
+    "section": "",
+    "text": "Objective: Explain slope and intercept in a sentence and how the line is chosen.\nKey idea: The line minimizes the total squared miss; it is a summary, not a law.\nPrevents: Eyeballed trend lines.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "5 Simple Regression",
+      "5.1 The Line of Best Fit"
+    ]
+  },
+  {
+    "objectID": "unit1/m05/s4-the-intercept-and-extrapolation.html",
+    "href": "unit1/m05/s4-the-intercept-and-extrapolation.html",
+    "title": "S4 The Intercept and Extrapolation (R, Excel)",
+    "section": "",
+    "text": "Objective: Center the model on the subject so the intercept means something, and stay inside the data range.\nKey idea: Zero square feet is not a house; never force the intercept to zero.\nPrevents: Zero-intercept models and out-of-range predictions.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "5 Simple Regression",
+      "5.4 The Intercept and Extrapolation"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s4-influential-sales-leverage-dffits-dfbetas.html",
+    "href": "unit1/m07/s4-influential-sales-leverage-dffits-dfbetas.html",
+    "title": "S4 Influential Sales: Leverage, DFFITS, DFBETAS (R, browser R)",
+    "section": "",
+    "text": "Objective: Identify sales that move the model and classify them the same way as outliers.\nKey idea: Influence is not the same as distance from the line.\nPrevents: One odd sale driving a coefficient, or deleting by feel.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "7 Diagnostics and Model Building",
+      "7.4 Influential Sales: Leverage, DFFITS, DFBETAS"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s7-validation-predicting-sales-the-model-has-not-se.html",
+    "href": "unit1/m07/s7-validation-predicting-sales-the-model-has-not-se.html",
+    "title": "S7 Validation: Predicting Sales the Model Has Not Seen (R, Excel T2)",
+    "section": "",
+    "text": "Objective: Hold back some sales, predict them, and compare errors with the training fit.\nKey idea: A model that only describes its own sales is not a model.\nPrevents: Overfit models that fail on the next sale.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "7 Diagnostics and Model Building",
+      "7.7 Validation: Predicting Sales the Model Has Not Seen"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s5-simplifying-the-model-backward-selection-aic-bic.html",
+    "href": "unit1/m07/s5-simplifying-the-model-backward-selection-aic-bic.html",
+    "title": "S5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand (R, browser R)",
+    "section": "",
+    "text": "Objective: Use all three and state the weakness of each.\nKey idea: Stepwise p-values are biased; theory plus AIC/BIC is steadier.\nPrevents: Models built only by dropping high p-values.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "7 Diagnostics and Model Building",
+      "7.5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand"
+    ]
+  },
+  {
+    "objectID": "unit1/m08/s2-why-straight-lines-and-high-order-polynomials-fa.html",
+    "href": "unit1/m08/s2-why-straight-lines-and-high-order-polynomials-fa.html",
+    "title": "S2 Why Straight Lines and High-Order Polynomials Fail (R, Excel)",
+    "section": "",
+    "text": "Objective: Show a line missing a turning market and a polynomial swinging at the ends.\nKey idea: Flexible is not the same as accurate.\nPrevents: Both.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "8 Time (Market) Adjustments",
+      "8.2 Why Straight Lines and High-Order Polynomials Fail"
+    ]
+  },
+  {
+    "objectID": "unit1/m08/s1-what-a-time-adjustment-does.html",
+    "href": "unit1/m08/s1-what-a-time-adjustment-does.html",
+    "title": "S1 What a Time Adjustment Does (R, Excel)",
+    "section": "",
+    "text": "Objective: State its purpose and the two families of method.\nKey idea: It is a correction for market movement, not a patch.\nPrevents: An unexplained adjustment.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "8 Time (Market) Adjustments",
+      "8.1 What a Time Adjustment Does"
+    ]
+  },
+  {
+    "objectID": "unit1/m08/s4-alternatives-and-tradeoffs.html",
+    "href": "unit1/m08/s4-alternatives-and-tradeoffs.html",
+    "title": "S4 Alternatives and Tradeoffs (R)",
+    "section": "",
+    "text": "Objective: Compare month dummies, segmented trends, and smoothing in a table.\nKey idea: There is no single method; the tradeoffs are the lesson.\nPrevents: Believing there is one answer.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "8 Time (Market) Adjustments",
+      "8.4 Alternatives and Tradeoffs"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s3-reading-the-full-output.html",
+    "href": "unit1/m06/s3-reading-the-full-output.html",
+    "title": "S3 Reading the Full Output (R, Excel)",
+    "section": "",
+    "text": "Objective: Use adjusted R-squared, RMSE, F, and intervals for their separate jobs.\nKey idea: R-squared always rises when variables are added; that does not mean the model improved.\nPrevents: Chasing R-squared.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "6 Multiple Regression",
+      "6.3 Reading the Full Output"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s6-from-coefficients-to-an-adjustment-grid.html",
+    "href": "unit1/m06/s6-from-coefficients-to-an-adjustment-grid.html",
+    "title": "S6 From Coefficients to an Adjustment Grid (B, Excel T2)",
+    "section": "",
+    "text": "Objective: Convert coefficients to adjustments with a range and sense-check each against the market.\nKey idea: Every adjustment comes with an interval.\nPrevents: False precision and adjustments with no stated uncertainty.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "6 Multiple Regression",
+      "6.6 From Coefficients to an Adjustment Grid"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s2-dummy-variables-for-categories.html",
+    "href": "unit1/m06/s2-dummy-variables-for-categories.html",
+    "title": "S2 Dummy Variables for Categories (B, Excel T2)",
+    "section": "",
+    "text": "Objective: Encode quality, condition, garage type, and neighborhood, name the reference category, and avoid the dummy trap.\nKey idea: Each dummy is measured against the category you left out.\nPrevents: Coding quality as 1 to 5 on a line, or dropping the wrong category.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "6 Multiple Regression",
+      "6.2 Dummy Variables for Categories"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s4-the-p-value-is-not-a-price-tag.html",
+    "href": "unit1/m03/s4-the-p-value-is-not-a-price-tag.html",
+    "title": "S4 The P-Value Is Not a Price Tag (R, Excel)",
+    "section": "",
+    "text": "Objective: Say which of coefficient, interval, and p answers how much, and which answers whether it is distinguishable from zero.\nKey idea: A tiny p can sit on a tiny effect, and a huge effect can have a wide interval.\nPrevents: ‘p of 0.001 means the garage adds a lot.’\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "3 Uncertainty and Hypothesis Testing",
+      "3.4 The P-Value Is Not a Price Tag"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s5-parametric-vs-non-parametric.html",
+    "href": "unit1/m03/s5-parametric-vs-non-parametric.html",
+    "title": "S5 Parametric vs Non-Parametric (R, browser R)",
+    "section": "",
+    "text": "Objective: Choose between a mean-based test and a rank-based test given the data’s shape and size.\nKey idea: Rank tests give up a little power to gain safety on skewed or small data.\nPrevents: A t-test on skewed small samples.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "3 Uncertainty and Hypothesis Testing",
+      "3.5 Parametric vs Non-Parametric"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s6-q-q-plots-and-shapiro-wilk.html",
+    "href": "unit1/m03/s6-q-q-plots-and-shapiro-wilk.html",
+    "title": "S6 Q-Q Plots and Shapiro-Wilk (B, Excel plot template, browser R)",
+    "section": "",
+    "text": "Objective: Read a Q-Q plot, run Shapiro-Wilk, and state what it can and cannot prove.\nKey idea: Passing a normality test is not proof, and the plot carries more weight than the p-value.\nPrevents: Treating p above 0.05 as evidence of normality.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "3 Uncertainty and Hypothesis Testing",
+      "3.6 Q-Q Plots and Shapiro-Wilk"
+    ]
+  },
+  {
+    "objectID": "unit1/m10/s3-from-a-market-model-to-one-appeal.html",
+    "href": "unit1/m10/s3-from-a-market-model-to-one-appeal.html",
+    "title": "S3 From a Market Model to One Appeal (B, Excel T2, T6)",
+    "section": "",
+    "text": "Objective: Turn a model into a value and range for one subject property and into comparable adjustments an owner can follow.\nKey idea: The model describes the market; the appeal asks about one house, so the uncertainty is wider.\nPrevents: Presenting a market average as this property’s exact value.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "10 Defend It",
+      "10.3 From a Market Model to One Appeal"
+    ]
+  },
+  {
+    "objectID": "unit1/m10/s5-capstone-review-a-flawed-analysis.html",
+    "href": "unit1/m10/s5-capstone-review-a-flawed-analysis.html",
+    "title": "S5 Capstone: Review a Flawed Analysis (R, quiz)",
+    "section": "",
+    "text": "Objective: Find planted errors in a full analysis using the red-flag guide.\nKey idea: Errors in someone else’s work teach you about yours.\nPrevents: Missing in your own work what you catch in others’.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "10 Defend It",
+      "10.5 Capstone: Review a Flawed Analysis"
+    ]
+  },
+  {
+    "objectID": "unit1/m02/s4-binning-and-subsetting-around-the-subject.html",
+    "href": "unit1/m02/s4-binning-and-subsetting-around-the-subject.html",
+    "title": "S4 Binning and Subsetting Around the Subject (R, Excel)",
+    "section": "",
+    "text": "Objective: Bracket the data on size, age, date, and area, and state what the smaller sample costs in precision.\nKey idea: Staying near the subject avoids extrapolation, but too small a bin makes noise look like signal.\nPrevents: Over-pooled data and thin samples.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "2 Exploratory Data Analysis",
+      "2.4 Binning and Subsetting Around the Subject"
+    ]
+  },
+  {
+    "objectID": "unit1/m02/s1-look-before-you-model-six-charts.html",
+    "href": "unit1/m02/s1-look-before-you-model-six-charts.html",
+    "title": "S1 Look Before You Model: Six Charts (B, Excel T1)",
+    "section": "",
+    "text": "Objective: Build and read a histogram, box plot, scatter plot, grouped scatter, time plot, and missing-data check.\nKey idea: Pictures find problems that summary numbers hide.\nPrevents: Fitting a model to data you never looked at.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "2 Exploratory Data Analysis",
+      "2.1 Look Before You Model: Six Charts"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
+    "title": "S2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "section": "",
+    "text": "Objective: Report a center together with its spread and say what the spread means for confidence in a price.\nKey idea: Scatter is uncertainty; a number without spread is half a number.\nPrevents: Reporting a center with no spread.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html",
+    "title": "S3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "",
+    "text": "Objective: Use the 68/95 picture to say how unusual a value is, and recognize when it does not apply.\nKey idea: Two standard deviations is about 95% for bell-shaped data; prices are skewed, and a log often fixes that.\nPrevents: Applying the 95% rule to raw prices, and cleaning skew away as outliers.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped"
+    ]
+  },
+  {
+    "objectID": "unit1/m04/s5-reverse-engineering-how-reasonable-adjustments-b.html",
+    "href": "unit1/m04/s5-reverse-engineering-how-reasonable-adjustments-b.html",
+    "title": "S5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer (V, Excel)",
+    "section": "",
+    "text": "Objective: Recognize researcher degrees of freedom and apply the reproducibility test.\nKey idea: $80 to $82, a dollar on the garage, and $5,000 for landscaping is not analysis. It is a destination with a route drawn afterward.\nPrevents: Tweaking inputs until the value lands.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "4 Paired Sales: Works and Breaks",
+      "4.5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer"
+    ]
+  },
+  {
+    "objectID": "unit1/m04/s4-worked-example-one-pair-ten-pairs-regression.html",
+    "href": "unit1/m04/s4-worked-example-one-pair-ten-pairs-regression.html",
+    "title": "S4 Worked Example: One Pair, Ten Pairs, Regression (B, Excel)",
+    "section": "",
+    "text": "Objective: Compare the three on the same data and say when they agree and when they do not.\nKey idea: When pairs disagree, the spread is the finding.\nPrevents: Averaging disagreeing pairs without looking at the scatter.\n\n\n\n Back to top",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "4 Paired Sales: Works and Breaks",
+      "4.4 Worked Example: One Pair, Ten Pairs, Regression"
     ]
   },
   {
@@ -182,757 +933,6 @@
     "crumbs": [
       "Resources",
       "Home"
-    ]
-  },
-  {
-    "objectID": "red-flags.html",
-    "href": "red-flags.html",
-    "title": "Red-Flag Guide",
-    "section": "",
-    "text": "Back to top",
-    "crumbs": [
-      "Resources",
-      "Red-Flag Guide"
-    ]
-  },
-  {
-    "objectID": "unit1/m09/s4-location-neighborhoods-and-residual-maps.html",
-    "href": "unit1/m09/s4-location-neighborhoods-and-residual-maps.html",
-    "title": "S4 Location, Neighborhoods, and Residual Maps (R)",
-    "section": "",
-    "text": "Objective: Plot residuals by area and spot clustering, conceptually.\nKey idea: Location effects hide in the residuals.\nPrevents: Ignoring spatial patterns.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "9 The Cost Approach Side",
-      "9.4 Location, Neighborhoods, and Residual Maps"
-    ]
-  },
-  {
-    "objectID": "unit1/m09/s3-calibrating-cost-rates-without-tweaking.html",
-    "href": "unit1/m09/s3-calibrating-cost-rates-without-tweaking.html",
-    "title": "S3 Calibrating Cost Rates Without Tweaking (R, Excel T5)",
-    "section": "",
-    "text": "Objective: Derive a local multiplier from sales with an interval and document it.\nKey idea: Calibration has a stopping rule; tweaking does not.\nPrevents: Nudging a rate until the value lands.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "9 The Cost Approach Side",
-      "9.3 Calibrating Cost Rates Without Tweaking"
-    ]
-  },
-  {
-    "objectID": "unit1/m08/s4-alternatives-and-tradeoffs.html",
-    "href": "unit1/m08/s4-alternatives-and-tradeoffs.html",
-    "title": "S4 Alternatives and Tradeoffs (R)",
-    "section": "",
-    "text": "Objective: Compare month dummies, segmented trends, and smoothing in a table.\nKey idea: There is no single method; the tradeoffs are the lesson.\nPrevents: Believing there is one answer.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "8 Time (Market) Adjustments",
-      "8.4 Alternatives and Tradeoffs"
-    ]
-  },
-  {
-    "objectID": "unit1/m08/s3-moving-averages.html",
-    "href": "unit1/m08/s3-moving-averages.html",
-    "title": "S3 Moving Averages (V, Excel T4)",
-    "section": "",
-    "text": "Objective: Choose a window, explain lag, the endpoint problem, and the mix problem, and build the series on mix-controlled values.\nKey idea: A moving average of raw prices tracks what sold, not only the market.\nPrevents: Reading a lagging average as the current market, and picking the window to get an answer.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "8 Time (Market) Adjustments",
-      "8.3 Moving Averages"
-    ]
-  },
-  {
-    "objectID": "unit1/m02/s3-outliers-find-classify-decide-document.html",
-    "href": "unit1/m02/s3-outliers-find-classify-decide-document.html",
-    "title": "S3 Outliers: Find, Classify, Decide, Document (B, Excel T1)",
-    "section": "",
-    "text": "Objective: Flag points with Tukey fences, sort each into error, atypical property, or true extreme, and write the reason.\nKey idea: Removing a point requires a reason that does not mention the result.\nPrevents: Deleting points to raise R-squared.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "2 Exploratory Data Analysis",
-      "2.3 Outliers: Find, Classify, Decide, Document"
-    ]
-  },
-  {
-    "objectID": "unit1/m02/s4-binning-and-subsetting-around-the-subject.html",
-    "href": "unit1/m02/s4-binning-and-subsetting-around-the-subject.html",
-    "title": "S4 Binning and Subsetting Around the Subject (R, Excel)",
-    "section": "",
-    "text": "Objective: Bracket the data on size, age, date, and area, and state what the smaller sample costs in precision.\nKey idea: Staying near the subject avoids extrapolation, but too small a bin makes noise look like signal.\nPrevents: Over-pooled data and thin samples.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "2 Exploratory Data Analysis",
-      "2.4 Binning and Subsetting Around the Subject"
-    ]
-  },
-  {
-    "objectID": "unit1/m10/s5-capstone-review-a-flawed-analysis.html",
-    "href": "unit1/m10/s5-capstone-review-a-flawed-analysis.html",
-    "title": "S5 Capstone: Review a Flawed Analysis (R, quiz)",
-    "section": "",
-    "text": "Objective: Find planted errors in a full analysis using the red-flag guide.\nKey idea: Errors in someone else’s work teach you about yours.\nPrevents: Missing in your own work what you catch in others’.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "10 Defend It",
-      "10.5 Capstone: Review a Flawed Analysis"
-    ]
-  },
-  {
-    "objectID": "unit1/m10/s3-from-a-market-model-to-one-appeal.html",
-    "href": "unit1/m10/s3-from-a-market-model-to-one-appeal.html",
-    "title": "S3 From a Market Model to One Appeal (B, Excel T2, T6)",
-    "section": "",
-    "text": "Objective: Turn a model into a value and range for one subject property and into comparable adjustments an owner can follow.\nKey idea: The model describes the market; the appeal asks about one house, so the uncertainty is wider.\nPrevents: Presenting a market average as this property’s exact value.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "10 Defend It",
-      "10.3 From a Market Model to One Appeal"
-    ]
-  },
-  {
-    "objectID": "unit1/m10/s4-defending-to-a-board-of-equalization.html",
-    "href": "unit1/m10/s4-defending-to-a-board-of-equalization.html",
-    "title": "S4 Defending to a Board of Equalization (V, Excel)",
-    "section": "",
-    "text": "Objective: Answer the likely questions, including why this number, with a chart and a stated range.\nKey idea: A plain-language answer plus a chart beats a table of coefficients.\nPrevents: Freezing, or retreating into jargon.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "10 Defend It",
-      "10.4 Defending to a Board of Equalization"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s1-mean-median-mode.html",
-    "href": "unit1/m01/s1-mean-median-mode.html",
-    "title": "S1 Mean, Median, Mode (R, Excel)",
-    "section": "",
-    "text": "Objective: Choose the right center for a given dataset and explain the choice.\nKey idea: A few big sales drag the mean; the median resists.\nPrevents: Calling a skewed average “typical.”\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.1 Mean, Median, Mode"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s3-multicollinearity-and-vif.html",
-    "href": "unit1/m07/s3-multicollinearity-and-vif.html",
-    "title": "S3 Multicollinearity and VIF (B, Excel T3 and browser R)",
-    "section": "",
-    "text": "Objective: Detect overlapping variables with VIF and choose which to drop or combine.\nKey idea: Overlap inflates uncertainty and can flip signs.\nPrevents: ‘Square footage is negative.’\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
-      "7.3 Multicollinearity and VIF"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s2-residual-plots-curvature-and-diminishing-returns.html",
-    "href": "unit1/m07/s2-residual-plots-curvature-and-diminishing-returns.html",
-    "title": "S2 Residual Plots, Curvature, and Diminishing Returns (R, Excel and browser R)",
-    "section": "",
-    "text": "Objective: Read a residual plot and recognize a curve, a funnel, and a cluster.\nKey idea: Residuals show what the model missed.\nPrevents: A straight line through a curve.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
-      "7.2 Residual Plots, Curvature, and Diminishing Returns"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s4-influential-sales-leverage-dffits-dfbetas.html",
-    "href": "unit1/m07/s4-influential-sales-leverage-dffits-dfbetas.html",
-    "title": "S4 Influential Sales: Leverage, DFFITS, DFBETAS (R, browser R)",
-    "section": "",
-    "text": "Objective: Identify sales that move the model and classify them the same way as outliers.\nKey idea: Influence is not the same as distance from the line.\nPrevents: One odd sale driving a coefficient, or deleting by feel.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
-      "7.4 Influential Sales: Leverage, DFFITS, DFBETAS"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s6-transformations-and-an-optional-interactions-not.html",
-    "href": "unit1/m07/s6-transformations-and-an-optional-interactions-not.html",
-    "title": "S6 Transformations and an Optional Interactions Note (R, browser R)",
-    "section": "",
-    "text": "Objective: Use a log price when adjustments should be percentages, and decide whether an interaction is warranted.\nKey idea: Percent markets need log models; interactions are optional and easy to overfit.\nPrevents: Dollar adjustments forced on a percent market.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
-      "7.6 Transformations and an Optional Interactions Note"
-    ]
-  },
-  {
-    "objectID": "unit1/m06/s4-how-many-variables-can-your-data-afford.html",
-    "href": "unit1/m06/s4-how-many-variables-can-your-data-afford.html",
-    "title": "S4 How Many Variables Can Your Data Afford (R, Excel)",
-    "section": "",
-    "text": "Objective: Match model size to sample size using a stated rule of thumb.\nKey idea: More variables than the data supports memorizes noise.\nPrevents: A 14-variable model on 40 sales.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "6 Multiple Regression",
-      "6.4 How Many Variables Can Your Data Afford"
-    ]
-  },
-  {
-    "objectID": "unit1/m06/s1-holding-everything-else-constant.html",
-    "href": "unit1/m06/s1-holding-everything-else-constant.html",
-    "title": "S1 Holding Everything Else Constant (V, Excel)",
-    "section": "",
-    "text": "Objective: Interpret a coefficient as an effect with the other variables fixed.\nKey idea: A coefficient is a feature’s value only if the model has the rest right.\nPrevents: Reading a coefficient as a standalone price.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "6 Multiple Regression",
-      "6.1 Holding Everything Else Constant"
-    ]
-  },
-  {
-    "objectID": "unit1/m06/s6-from-coefficients-to-an-adjustment-grid.html",
-    "href": "unit1/m06/s6-from-coefficients-to-an-adjustment-grid.html",
-    "title": "S6 From Coefficients to an Adjustment Grid (B, Excel T2)",
-    "section": "",
-    "text": "Objective: Convert coefficients to adjustments with a range and sense-check each against the market.\nKey idea: Every adjustment comes with an interval.\nPrevents: False precision and adjustments with no stated uncertainty.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "6 Multiple Regression",
-      "6.6 From Coefficients to an Adjustment Grid"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s5-parametric-vs-non-parametric.html",
-    "href": "unit1/m03/s5-parametric-vs-non-parametric.html",
-    "title": "S5 Parametric vs Non-Parametric (R, browser R)",
-    "section": "",
-    "text": "Objective: Choose between a mean-based test and a rank-based test given the data’s shape and size.\nKey idea: Rank tests give up a little power to gain safety on skewed or small data.\nPrevents: A t-test on skewed small samples.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
-      "3.5 Parametric vs Non-Parametric"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s2-sample-size-why-12-sales-are-not-120.html",
-    "href": "unit1/m03/s2-sample-size-why-12-sales-are-not-120.html",
-    "title": "S2 Sample Size: Why 12 Sales Are Not 120 (R, Excel)",
-    "section": "",
-    "text": "Objective: Show how interval width changes with n and judge whether a sample is large enough.\nKey idea: Precision grows with the square root of n, so doubling the data does not double the precision.\nPrevents: Drawing firm conclusions from a handful of sales.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
-      "3.2 Sample Size: Why 12 Sales Are Not 120"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s1-standard-error-and-confidence-intervals.html",
-    "href": "unit1/m03/s1-standard-error-and-confidence-intervals.html",
-    "title": "S1 Standard Error and Confidence Intervals (R, Excel)",
-    "section": "",
-    "text": "Objective: Build an interval around an estimate and explain SD versus standard error.\nKey idea: SD describes the sales; standard error describes the estimate and shrinks as n grows.\nPrevents: Presenting a point estimate as exact, and mixing up SD and SE.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
-      "3.1 Standard Error and Confidence Intervals"
-    ]
-  },
-  {
-    "objectID": "unit1/m04/s5-reverse-engineering-how-reasonable-adjustments-b.html",
-    "href": "unit1/m04/s5-reverse-engineering-how-reasonable-adjustments-b.html",
-    "title": "S5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer (V, Excel)",
-    "section": "",
-    "text": "Objective: Recognize researcher degrees of freedom and apply the reproducibility test.\nKey idea: $80 to $82, a dollar on the garage, and $5,000 for landscaping is not analysis. It is a destination with a route drawn afterward.\nPrevents: Tweaking inputs until the value lands.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "4 Paired Sales: Works and Breaks",
-      "4.5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer"
-    ]
-  },
-  {
-    "objectID": "unit1/m04/s3-doing-a-paired-sales-analysis-properly.html",
-    "href": "unit1/m04/s3-doing-a-paired-sales-analysis-properly.html",
-    "title": "S3 Doing a Paired Sales Analysis Properly (R, T10)",
-    "section": "",
-    "text": "Objective: Select pairs using written rules, document them, combine several pairs, and report a range, in a form suited to a licensing report.\nKey idea: Selection rules written before looking at results are the defense against cherry-picking.\nPrevents: Choosing only the pairs that agree.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "4 Paired Sales: Works and Breaks",
-      "4.3 Doing a Paired Sales Analysis Properly"
-    ]
-  },
-  {
-    "objectID": "unit1/m05/s3-residuals-fitted-vs-actual-rmse.html",
-    "href": "unit1/m05/s3-residuals-fitted-vs-actual-rmse.html",
-    "title": "S3 Residuals, Fitted vs Actual, RMSE (R, Excel T2)",
-    "section": "",
-    "text": "Objective: Compute and explain RMSE as the typical dollar miss and compare it with R-squared.\nKey idea: A high R-squared can hide a $40,000 average miss.\nPrevents: Trusting R-squared alone.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "5 Simple Regression",
-      "5.3 Residuals, Fitted vs Actual, RMSE"
-    ]
-  },
-  {
-    "objectID": "unit1/m05/s2-reading-regression-output.html",
-    "href": "unit1/m05/s2-reading-regression-output.html",
-    "title": "S2 Reading Regression Output (R, Excel T2)",
-    "section": "",
-    "text": "Objective: Locate coefficient, SE, t, p, interval, and R-squared in the output and say which question each answers.\nKey idea: Each column answers a different question.\nPrevents: Reading the wrong column.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "5 Simple Regression",
-      "5.2 Reading Regression Output"
-    ]
-  },
-  {
-    "objectID": "unit1/m05/s1-the-line-of-best-fit.html",
-    "href": "unit1/m05/s1-the-line-of-best-fit.html",
-    "title": "S1 The Line of Best Fit (B, Excel T2)",
-    "section": "",
-    "text": "Objective: Explain slope and intercept in a sentence and how the line is chosen.\nKey idea: The line minimizes the total squared miss; it is a summary, not a law.\nPrevents: Eyeballed trend lines.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "5 Simple Regression",
-      "5.1 The Line of Best Fit"
-    ]
-  },
-  {
-    "objectID": "unit1/m05/s4-the-intercept-and-extrapolation.html",
-    "href": "unit1/m05/s4-the-intercept-and-extrapolation.html",
-    "title": "S4 The Intercept and Extrapolation (R, Excel)",
-    "section": "",
-    "text": "Objective: Center the model on the subject so the intercept means something, and stay inside the data range.\nKey idea: Zero square feet is not a house; never force the intercept to zero.\nPrevents: Zero-intercept models and out-of-range predictions.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "5 Simple Regression",
-      "5.4 The Intercept and Extrapolation"
-    ]
-  },
-  {
-    "objectID": "unit1/m04/s2-one-pair-is-a-sample-of-one.html",
-    "href": "unit1/m04/s2-one-pair-is-a-sample-of-one.html",
-    "title": "S2 One Pair Is a Sample of One (R)",
-    "section": "",
-    "text": "Objective: Name the fair criticisms (no error bar, hidden differences, selection after the fact) and the real fix.\nKey idea: The concept is sound; the implementation is where it fails.\nPrevents: Citing one pair as proof.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "4 Paired Sales: Works and Breaks",
-      "4.2 One Pair Is a Sample of One"
-    ]
-  },
-  {
-    "objectID": "unit1/m04/s1-the-logic-of-a-paired-sale.html",
-    "href": "unit1/m04/s1-the-logic-of-a-paired-sale.html",
-    "title": "S1 The Logic of a Paired Sale (R, Excel)",
-    "section": "",
-    "text": "Objective: State the one-difference, all-else-equal logic and list the assumptions hiding inside it.\nKey idea: A pair works only if everything else really is equal.\nPrevents: Not knowing what a single pair assumes.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "4 Paired Sales: Works and Breaks",
-      "4.1 The Logic of a Paired Sale"
-    ]
-  },
-  {
-    "objectID": "unit1/m04/s4-worked-example-one-pair-ten-pairs-regression.html",
-    "href": "unit1/m04/s4-worked-example-one-pair-ten-pairs-regression.html",
-    "title": "S4 Worked Example: One Pair, Ten Pairs, Regression (B, Excel)",
-    "section": "",
-    "text": "Objective: Compare the three on the same data and say when they agree and when they do not.\nKey idea: When pairs disagree, the spread is the finding.\nPrevents: Averaging disagreeing pairs without looking at the scatter.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "4 Paired Sales: Works and Breaks",
-      "4.4 Worked Example: One Pair, Ten Pairs, Regression"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s6-q-q-plots-and-shapiro-wilk.html",
-    "href": "unit1/m03/s6-q-q-plots-and-shapiro-wilk.html",
-    "title": "S6 Q-Q Plots and Shapiro-Wilk (B, Excel plot template, browser R)",
-    "section": "",
-    "text": "Objective: Read a Q-Q plot, run Shapiro-Wilk, and state what it can and cannot prove.\nKey idea: Passing a normality test is not proof, and the plot carries more weight than the p-value.\nPrevents: Treating p above 0.05 as evidence of normality.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
-      "3.6 Q-Q Plots and Shapiro-Wilk"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s4-the-p-value-is-not-a-price-tag.html",
-    "href": "unit1/m03/s4-the-p-value-is-not-a-price-tag.html",
-    "title": "S4 The P-Value Is Not a Price Tag (R, Excel)",
-    "section": "",
-    "text": "Objective: Say which of coefficient, interval, and p answers how much, and which answers whether it is distinguishable from zero.\nKey idea: A tiny p can sit on a tiny effect, and a huge effect can have a wide interval.\nPrevents: ‘p of 0.001 means the garage adds a lot.’\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
-      "3.4 The P-Value Is Not a Price Tag"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s3-hypothesis-testing-in-plain-language.html",
-    "href": "unit1/m03/s3-hypothesis-testing-in-plain-language.html",
-    "title": "S3 Hypothesis Testing in Plain Language (V, Excel)",
-    "section": "",
-    "text": "Objective: Define a null, read a p-value as how surprising the data is under the null, and explain alpha as a threshold.\nKey idea: A p-value is not the probability the hypothesis is true.\nPrevents: Reading p as proof.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
-      "3.3 Hypothesis Testing in Plain Language"
-    ]
-  },
-  {
-    "objectID": "unit1/m06/s5-omitted-variables-what-a-coefficient-secretly-ab.html",
-    "href": "unit1/m06/s5-omitted-variables-what-a-coefficient-secretly-ab.html",
-    "title": "S5 Omitted Variables: What a Coefficient Secretly Absorbs (R, Excel)",
-    "section": "",
-    "text": "Objective: Show how a missing variable (quality, location) loads onto a present one (garage, square feet) and test for it.\nKey idea: A garage coefficient may be measuring a better neighborhood.\nPrevents: Defending a coefficient that is really something else.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "6 Multiple Regression",
-      "6.5 Omitted Variables: What a Coefficient Secretly Absorbs"
-    ]
-  },
-  {
-    "objectID": "unit1/m06/s3-reading-the-full-output.html",
-    "href": "unit1/m06/s3-reading-the-full-output.html",
-    "title": "S3 Reading the Full Output (R, Excel)",
-    "section": "",
-    "text": "Objective: Use adjusted R-squared, RMSE, F, and intervals for their separate jobs.\nKey idea: R-squared always rises when variables are added; that does not mean the model improved.\nPrevents: Chasing R-squared.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "6 Multiple Regression",
-      "6.3 Reading the Full Output"
-    ]
-  },
-  {
-    "objectID": "unit1/m06/s2-dummy-variables-for-categories.html",
-    "href": "unit1/m06/s2-dummy-variables-for-categories.html",
-    "title": "S2 Dummy Variables for Categories (B, Excel T2)",
-    "section": "",
-    "text": "Objective: Encode quality, condition, garage type, and neighborhood, name the reference category, and avoid the dummy trap.\nKey idea: Each dummy is measured against the category you left out.\nPrevents: Coding quality as 1 to 5 on a line, or dropping the wrong category.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "6 Multiple Regression",
-      "6.2 Dummy Variables for Categories"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s7-validation-predicting-sales-the-model-has-not-se.html",
-    "href": "unit1/m07/s7-validation-predicting-sales-the-model-has-not-se.html",
-    "title": "S7 Validation: Predicting Sales the Model Has Not Seen (R, Excel T2)",
-    "section": "",
-    "text": "Objective: Hold back some sales, predict them, and compare errors with the training fit.\nKey idea: A model that only describes its own sales is not a model.\nPrevents: Overfit models that fail on the next sale.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
-      "7.7 Validation: Predicting Sales the Model Has Not Seen"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s5-simplifying-the-model-backward-selection-aic-bic.html",
-    "href": "unit1/m07/s5-simplifying-the-model-backward-selection-aic-bic.html",
-    "title": "S5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand (R, browser R)",
-    "section": "",
-    "text": "Objective: Use all three and state the weakness of each.\nKey idea: Stepwise p-values are biased; theory plus AIC/BIC is steadier.\nPrevents: Models built only by dropping high p-values.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
-      "7.5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s1-assumptions-ranked-by-what-actually-hurts.html",
-    "href": "unit1/m07/s1-assumptions-ranked-by-what-actually-hurts.html",
-    "title": "S1 Assumptions Ranked by What Actually Hurts (V, Excel and browser R)",
-    "section": "",
-    "text": "Objective: Rank linearity, influence, constant variance, independence, and residual normality by the damage each does.\nKey idea: Normality matters least; a curve or one sale matters most.\nPrevents: Policing normality while a curve wrecks the model.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
-      "7.1 Assumptions Ranked by What Actually Hurts"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html",
-    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html",
-    "title": "S3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
-    "section": "",
-    "text": "Objective: Use the 68/95 picture to say how unusual a value is, and recognize when it does not apply.\nKey idea: Two standard deviations is about 95% for bell-shaped data; prices are skewed, and a log often fixes that.\nPrevents: Applying the 95% rule to raw prices, and cleaning skew away as outliers.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
-    "title": "S2 Spread: Range, IQR, Standard Deviation (B, Excel)",
-    "section": "",
-    "text": "Objective: Report a center together with its spread and say what the spread means for confidence in a price.\nKey idea: Scatter is uncertainty; a number without spread is half a number.\nPrevents: Reporting a center with no spread.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m10/s1-the-one-page-analysis-record.html",
-    "href": "unit1/m10/s1-the-one-page-analysis-record.html",
-    "title": "S1 The One-Page Analysis Record (R, T6)",
-    "section": "",
-    "text": "Objective: Fill in a record of data, exclusions, method, results, and range that a stranger could reproduce.\nKey idea: If you cannot write it down, you cannot defend it.\nPrevents: Undefendable, unrepeatable work.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "10 Defend It",
-      "10.1 The One-Page Analysis Record"
-    ]
-  },
-  {
-    "objectID": "unit1/m10/s2-standards-map-where-each-failure-bites.html",
-    "href": "unit1/m10/s2-standards-map-where-each-failure-bites.html",
-    "title": "S2 Standards Map: Where Each Failure Bites (R)",
-    "section": "",
-    "text": "Objective: Link each statistical failure to the credibility and reporting requirements.\nKey idea: Each check exists because a standard asks for credible, supportable results.\nPrevents: Not knowing why a check matters.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "10 Defend It",
-      "10.2 Standards Map: Where Each Failure Bites"
-    ]
-  },
-  {
-    "objectID": "unit1/m02/s2-data-quality-in-the-file.html",
-    "href": "unit1/m02/s2-data-quality-in-the-file.html",
-    "title": "S2 Data Quality in the File (R, Excel T1)",
-    "section": "",
-    "text": "Objective: Spot impossible values, duplicates, unit mix-ups, inconsistent condition ratings, and non-market sales by their statistical symptoms.\nKey idea: Bad data looks like a pattern if you only look at the model.\nPrevents: A typo or a non-market sale steering a coefficient.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "2 Exploratory Data Analysis",
-      "2.2 Data Quality in the File"
-    ]
-  },
-  {
-    "objectID": "unit1/m02/s1-look-before-you-model-six-charts.html",
-    "href": "unit1/m02/s1-look-before-you-model-six-charts.html",
-    "title": "S1 Look Before You Model: Six Charts (B, Excel T1)",
-    "section": "",
-    "text": "Objective: Build and read a histogram, box plot, scatter plot, grouped scatter, time plot, and missing-data check.\nKey idea: Pictures find problems that summary numbers hide.\nPrevents: Fitting a model to data you never looked at.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "2 Exploratory Data Analysis",
-      "2.1 Look Before You Model: Six Charts"
-    ]
-  },
-  {
-    "objectID": "unit1/m08/s2-why-straight-lines-and-high-order-polynomials-fa.html",
-    "href": "unit1/m08/s2-why-straight-lines-and-high-order-polynomials-fa.html",
-    "title": "S2 Why Straight Lines and High-Order Polynomials Fail (R, Excel)",
-    "section": "",
-    "text": "Objective: Show a line missing a turning market and a polynomial swinging at the ends.\nKey idea: Flexible is not the same as accurate.\nPrevents: Both.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "8 Time (Market) Adjustments",
-      "8.2 Why Straight Lines and High-Order Polynomials Fail"
-    ]
-  },
-  {
-    "objectID": "unit1/m08/s1-what-a-time-adjustment-does.html",
-    "href": "unit1/m08/s1-what-a-time-adjustment-does.html",
-    "title": "S1 What a Time Adjustment Does (R, Excel)",
-    "section": "",
-    "text": "Objective: State its purpose and the two families of method.\nKey idea: It is a correction for market movement, not a patch.\nPrevents: An unexplained adjustment.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "8 Time (Market) Adjustments",
-      "8.1 What a Time Adjustment Does"
-    ]
-  },
-  {
-    "objectID": "unit1/m08/s5-worked-example-through-a-market-turn.html",
-    "href": "unit1/m08/s5-worked-example-through-a-market-turn.html",
-    "title": "S5 Worked Example Through a Market Turn (B, Excel T4)",
-    "section": "",
-    "text": "Objective: Run all methods on the same sales and measure how much adjusted prices move.\nKey idea: Method choice can move the answer, so report the range.\nPrevents: Ignoring how much method choice moves the answer.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "8 Time (Market) Adjustments",
-      "8.5 Worked Example Through a Market Turn"
-    ]
-  },
-  {
-    "objectID": "unit1/m09/s2-depreciation-and-effective-age.html",
-    "href": "unit1/m09/s2-depreciation-and-effective-age.html",
-    "title": "S2 Depreciation and Effective Age (R, Excel T5)",
-    "section": "",
-    "text": "Objective: Fit a depreciation curve from sales and read effective age.\nKey idea: Depreciation is not a straight line.\nPrevents: Assuming straight-line depreciation.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "9 The Cost Approach Side",
-      "9.2 Depreciation and Effective Age"
-    ]
-  },
-  {
-    "objectID": "unit1/m09/s1-cost-approach-and-land-value.html",
-    "href": "unit1/m09/s1-cost-approach-and-land-value.html",
-    "title": "S1 Cost Approach and Land Value (B, Excel T5)",
-    "section": "",
-    "text": "Objective: Describe land plus improvements minus depreciation, and fit land value showing diminishing returns.\nKey idea: Bigger lots add less per acre, so a flat rate is wrong.\nPrevents: One dollar per square foot for every lot size.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "9 The Cost Approach Side",
-      "9.1 Cost Approach and Land Value"
-    ]
-  },
-  {
-    "objectID": "glossary.html",
-    "href": "glossary.html",
-    "title": "Glossary",
-    "section": "",
-    "text": "Back to top",
-    "crumbs": [
-      "Resources",
-      "Glossary"
-    ]
-  },
-  {
-    "objectID": "start/s1-two-appraisers-one-dataset.html",
-    "href": "start/s1-two-appraisers-one-dataset.html",
-    "title": "S1 Two Appraisers, One Dataset (V, Excel)",
-    "section": "",
-    "text": "Objective: Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.\nKey idea: Reasonable-looking adjustments can add up to any answer you want.\nPrevents: Mistaking a pile of plausible adjustments for an analysis.\n\n\n\n Back to top",
-    "crumbs": [
-      "Introduction",
-      "0.1 Two Appraisers, One Dataset"
-    ]
-  },
-  {
-    "objectID": "start/s2-how-this-course-works-and-what-it-is-not.html",
-    "href": "start/s2-how-this-course-works-and-what-it-is-not.html",
-    "title": "S2 How This Course Works and What It Is Not (R)",
-    "section": "",
-    "text": "Objective: State the course’s scope and why it is one person’s interpretation, not accepted practice.\nKey idea: Templates are the learning tool; the course is not a rulebook.\nPrevents: Citing the course as an authority.\n\n\n\n Back to top",
-    "crumbs": [
-      "Introduction",
-      "0.2 How This Course Works and What It Is Not"
-    ]
-  },
-  {
-    "objectID": "start/s3-from-appraisal-words-to-statistics-words.html",
-    "href": "start/s3-from-appraisal-words-to-statistics-words.html",
-    "title": "S3 From Appraisal Words to Statistics Words (R)",
-    "section": "",
-    "text": "Objective: Translate between appraisal terms (comparable, adjustment, market area, effective date) and statistics terms (observation, coefficient, subset, prediction).\nKey idea: Appraisers already do statistics under different names.\nPrevents: Feeling the subject is foreign and mixing the two vocabularies.\n\n\n\n Back to top",
-    "crumbs": [
-      "Introduction",
-      "0.3 From Appraisal Words to Statistics Words"
-    ]
-  },
-  {
-    "objectID": "unit2/m05/s3-defending-a-ratio-study.html",
-    "href": "unit2/m05/s3-defending-a-ratio-study.html",
-    "title": "S3 Defending a Ratio Study (V, Excel)",
-    "section": "",
-    "text": "Objective: Answer common challenges with before and after examples.\nKey idea: Decisions made before seeing results are your defense.\nPrevents: Stratification fishing and after-the-fact sampling.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "15 From Study to Action",
-      "15.3 Defending a Ratio Study"
-    ]
-  },
-  {
-    "objectID": "unit2/m05/s4-capstone-a-full-ratio-study.html",
-    "href": "unit2/m05/s4-capstone-a-full-ratio-study.html",
-    "title": "S4 Capstone: A Full Ratio Study (R, Excel and browser R, quiz)",
-    "section": "",
-    "text": "Objective: Run an end-to-end study on sample data.\nKey idea: The sequence matters as much as the pieces.\nPrevents: Knowing the pieces but not the order.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "15 From Study to Action",
-      "15.4 Capstone: A Full Ratio Study"
-    ]
-  },
-  {
-    "objectID": "unit2/m04/s3-prb.html",
-    "href": "unit2/m04/s3-prb.html",
-    "title": "S3 PRB (B, Excel using Unit 1 regression)",
-    "section": "",
-    "text": "Objective: Regress the ratio on a value proxy and read the coefficient.\nKey idea: PRB reads how the ratio changes as value doubles.\nPrevents: Misreading sign and size.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "14 Uniformity",
-      "14.3 PRB"
-    ]
-  },
-  {
-    "objectID": "unit2/m04/s1-cod.html",
-    "href": "unit2/m04/s1-cod.html",
-    "title": "S1 COD (B, Excel)",
-    "section": "",
-    "text": "Objective: Compute and interpret COD with its sample size.\nKey idea: Small samples make COD swing.\nPrevents: Reading COD without n.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "14 Uniformity",
-      "14.1 COD"
-    ]
-  },
-  {
-    "objectID": "unit2/m03/s1-median-mean-weighted-mean.html",
-    "href": "unit2/m03/s1-median-mean-weighted-mean.html",
-    "title": "S1 Median, Mean, Weighted Mean (R, Excel)",
-    "section": "",
-    "text": "Objective: Say what each measures and why the median leads.\nKey idea: The weighted mean favors expensive properties.\nPrevents: Reporting the wrong center.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "13 Level and Testing",
-      "13.1 Median, Mean, Weighted Mean"
-    ]
-  },
-  {
-    "objectID": "unit2/m03/s2-confidence-interval-for-the-median-ratio.html",
-    "href": "unit2/m03/s2-confidence-interval-for-the-median-ratio.html",
-    "title": "S2 Confidence Interval for the Median Ratio (B, Excel T7)",
-    "section": "",
-    "text": "Objective: Read the interval against the acceptable range.\nKey idea: Compare an interval to a range, not a point.\nPrevents: Comparing a bare estimate to a range.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "13 Level and Testing",
-      "13.2 Confidence Interval for the Median Ratio"
-    ]
-  },
-  {
-    "objectID": "unit2/m01/s3-reading-the-state-s-report.html",
-    "href": "unit2/m01/s3-reading-the-state-s-report.html",
-    "title": "S3 Reading the State’s Report (R)",
-    "section": "",
-    "text": "Objective: Locate each statistic and acceptable range in the report.\nKey idea: Every number has a source and a reason.\nPrevents: Taking the report as a verdict rather than a measurement.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "11 What the Ratio Study Is",
-      "11.3 Reading the State's Report"
-    ]
-  },
-  {
-    "objectID": "unit2/m01/s2-the-sample-valid-sales-time-adjustment-sales-cha.html",
-    "href": "unit2/m01/s2-the-sample-valid-sales-time-adjustment-sales-cha.html",
-    "title": "S2 The Sample: Valid Sales, Time Adjustment, Sales Chasing (R, Excel)",
-    "section": "",
-    "text": "Objective: Show how sample choices move the statistics.\nKey idea: The sample can be shaped, and the shape shows up in the result.\nPrevents: Shaping the sample or the values to shape the statistic.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "11 What the Ratio Study Is",
-      "11.2 The Sample: Valid Sales, Time Adjustment, Sales Chasing"
-    ]
-  },
-  {
-    "objectID": "unit2/m02/s2-outliers-in-ratio-data.html",
-    "href": "unit2/m02/s2-outliers-in-ratio-data.html",
-    "title": "S2 Outliers in Ratio Data (R, Excel T7)",
-    "section": "",
-    "text": "Objective: Apply the Standard’s trimming approach and see its effect on COD.\nKey idea: Trimming changes the answer, so document it.\nPrevents: Trimming to improve COD.\n\n\n\n Back to top",
-    "crumbs": [
-      "Unit 2: Sales Ratio",
-      "12 EDA for Ratios",
-      "12.2 Outliers in Ratio Data"
     ]
   }
 ]
