@@ -17,7 +17,7 @@ A plain-language guide to the statistics behind paired sales analysis and the sa
 
 **The data is public or fabricated.** No data from any employer or government office appears on this site.
 
-**Errors are possible.** I have worked to make this accurate, but you use it at your own risk. If you find a mistake, please tell me through the [feedback form](https://forms.gle/PUz34xzQecN6UPFAA).
+**Errors are possible.** I have worked to make this accurate, but you use it at your own risk. If you find a mistake, please tell me through the [feedback form](https://forms.gle/PUz34xzQecN6UPFAA){target="_blank"}.
 :::
 
 ## About the author
@@ -43,5 +43,5 @@ I built this course to close part of that gap and, honestly, to sharpen my own u
 
 **Feedback**
 
-- [Feedback form](https://forms.gle/PUz34xzQecN6UPFAA)
+- [Feedback form](https://forms.gle/PUz34xzQecN6UPFAA){target="_blank"}
 
