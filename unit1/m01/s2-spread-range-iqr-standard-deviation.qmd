@@ -1,5 +1,5 @@
 ---
-title: "S2 Spread: Range, IQR, Standard Deviation (B, Excel)"
+title: "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)"
 ---
 
 **Objective:** Report a center together with its spread and say what the spread means for confidence in a price.
@@ -7,3 +7,117 @@ title: "S2 Spread: Range, IQR, Standard Deviation (B, Excel)"
 **Key idea:** Scatter is uncertainty; a number without spread is half a number.
 
 **Prevents:** Reporting a center with no spread.
+
+## Watch first
+
+<!-- VIDEO: paste the YouTube embed here. Use the Quarto video shortcode with your YouTube link. Target length: 6 to 8 minutes. -->
+
+The video covers the same example as the reading below.
+
+## Same center, different story
+
+Two neighborhoods both have a median sale price of $340,000. You value the subject at $340,000 in either one. Are you equally sure of that number?
+
+Not even close. The answer depends on how far the sales scatter around the center. That scatter is called spread, and it is the part of the story the median leaves out.
+
+## Three ways to measure spread
+
+- **Range.** The highest sale minus the lowest. In Excel: `=MAX(range)-MIN(range)`. It is easy to read and it rests on only two sales.
+- **Interquartile range (IQR).** The width of the middle half of the sales: the 75th percentile minus the 25th. In Excel: `=QUARTILE(range,3)-QUARTILE(range,1)`. Like the median, it ignores how extreme the extremes are.
+- **Standard deviation (SD).** Roughly how far a typical sale sits from the mean. In Excel: `=STDEV(range)`. It uses every value, so like the mean, extreme values pull on it. You will not calculate it by hand. You will read it.
+
+Excel has more than one quartile method. Use `QUARTILE` (also written `QUARTILE.INC`) and stay with it.
+
+## Worked example 1: two neighborhoods
+
+Nine recent sales in each neighborhood, in thousands of dollars.
+
+| | Sales ($000) | Median | Mean | Range | IQR | SD |
+|---|---|---|---|---|---|---|
+| Neighborhood X | 320, 328, 334, 338, 340, 342, 346, 352, 360 | $340,000 | $340,000 | $40,000 | $12,000 | $12,083 |
+| Neighborhood Y | 250, 280, 310, 330, 340, 360, 380, 400, 410 | $340,000 | $340,000 | $160,000 | $70,000 | $53,852 |
+
+The center is identical. The spread is not.
+
+In X, the middle half of the sales falls between $334,000 and $346,000. A $340,000 value sits comfortably among its neighbors. In Y, the middle half runs from $310,000 to $380,000, and sales $50,000 away from your value are ordinary. In Y, $340,000 is a reasonable guess with a wide margin of error, and you should say so.
+
+## Worked example 2: the same 30 sales from section 1.1
+
+Spread measures react to one extreme sale the same way center measures do.
+
+| Measure | 30 sales | After adding one $2,000,000 sale |
+|---|---|---|
+| Range | $201,000 | $1,751,000 |
+| IQR | $68,500 | $72,000 |
+| Standard deviation | $52,156 | $302,511 |
+
+The range grew almost nine times. The standard deviation grew almost six times. The IQR moved about 5%.
+
+The pattern is the one from 1.1: the mean and the standard deviation get dragged by extremes, and the median and the IQR resist. When a dataset has a few extreme sales, report the median and the IQR, and look at the extremes separately.
+
+## Before and after
+
+:::: {layout-ncol=2}
+::: {.callout-warning title="Before: a center alone"}
+"The median sale price is $340,000."
+
+A reader has no way to tell whether that number comes from tight, consistent sales or from sales scattered over a $160,000 range.
+:::
+
+::: {.callout-tip title="After: a center with its spread"}
+"The median is $340,000. The middle half of sales falls between $310,000 and $380,000."
+
+Now the reader knows how much weight $340,000 can carry.
+:::
+::::
+
+## Try it in Excel
+
+Use the Prices sheet from the [1.1 workbook](../../downloads/1-1-mean-median-mode-exercise.xlsx). Column B holds the 30 sales. Column D holds the same sales plus the added $2,000,000 sale.
+
+1. In an empty cell, enter `=MAX(B2:B31)-MIN(B2:B31)` for the range.
+2. Enter `=QUARTILE(B2:B31,3)-QUARTILE(B2:B31,1)` for the IQR.
+3. Enter `=STDEV(B2:B31)` for the standard deviation.
+4. Repeat all three on column D, using `D2:D32`.
+5. Write one sentence saying which of the three measures changed the most, and why.
+
+*The 30 sales are simulated for this lesson. Section 0.4 introduces the course dataset.*
+
+::: {.callout-important title="Red Flag"}
+A median or a mean reported with no measure of spread. A center alone hides how much the sales scatter, and scatter is how uncertain the number really is.
+:::
+
+## Check yourself
+
+**1.** Two neighborhoods both have a median of $340,000. Neighborhood X has an IQR of $12,000. Neighborhood Y has an IQR of $70,000. Which value do you trust more?
+
+a. A $340,000 value in X
+b. A $340,000 value in Y
+c. Both equally, since the medians match
+
+<details>
+<summary>Answer</summary>
+a. The sales in X cluster tightly around the center, so a value there has less room to be wrong.
+</details>
+
+**2.** Which spread measure resists a single extreme sale the best?
+
+a. Range
+b. Interquartile range
+c. Standard deviation
+
+<details>
+<summary>Answer</summary>
+b. The IQR looks only at the middle half of the sales. The range and the standard deviation both respond strongly to an extreme value.
+</details>
+
+**3.** After one $2,000,000 sale is added, the standard deviation goes from $52,156 to $302,511. What does that tell you?
+
+<details>
+<summary>Answer</summary>
+The standard deviation uses every value, so one extreme sale inflates it. It behaves like the mean. A large jump is a signal to look at the extreme sale before trusting the number.
+</details>
+
+## Terms in this section
+
+Range, quartile, interquartile range (IQR), standard deviation (SD), and outlier. See the [Glossary](../../glossary.qmd).
