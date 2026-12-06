@@ -83,7 +83,7 @@ An average sale price reported alone, or called "typical" when a few expensive s
   <iframe 
     width="700" 
     height="394" 
-    src="https://www.youtube.com/watch?v=kn83BA7cRNM"
+    src="https://www.youtube.com/embed/kn83BA7cRNM?si=ncQ4pYLI5_KtwRsj"
     title="Mean, Median, and Mode: Measures of Central Tendency: Crash Course Statistics #3"
     allowfullscreen>
   </iframe>
