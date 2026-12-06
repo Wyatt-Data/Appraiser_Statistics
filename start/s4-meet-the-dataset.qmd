@@ -1,9 +1,0 @@
----
-title: "S4 Meet the Dataset (R, Excel)"
----
-
-**Objective:** Describe every column and what a row represents in the course data.
-
-**Key idea:** Know what a column means before it goes in a model.
-
-**Prevents:** Modeling variables you do not understand.

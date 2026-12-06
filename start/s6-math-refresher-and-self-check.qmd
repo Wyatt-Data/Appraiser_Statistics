@@ -1,9 +1,0 @@
----
-title: "S6 Math Refresher and Self-Check (R, Excel; quiz)"
----
-
-**Objective:** Convert between percent and percentage point, read an exponent, explain what a log does, and complete the baseline quiz.
-
-**Key idea:** A log turns multiplication into addition, which is why percent adjustments live there.
-
-**Prevents:** Reading a log-model coefficient of 0.04 as four cents.

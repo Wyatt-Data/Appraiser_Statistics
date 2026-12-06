@@ -1,9 +1,0 @@
----
-title: "S5 Tool Setup: Excel and R in Your Browser (B)"
----
-
-**Objective:** Run a regression in Excel and press Run on an R cell in the browser.
-
-**Key idea:** No install and no code writing; learners run pre-written scripts.
-
-**Prevents:** Setup friction ending the course in week one.
