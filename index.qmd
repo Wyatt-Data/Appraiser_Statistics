@@ -30,8 +30,8 @@ I built this course to close part of that gap and, honestly, to sharpen my own u
 
 **Official source**
 
-- [IAAO Standard on Ratio Studies](https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf) (PDF). The authority behind Unit 2.
-- [IAAO website](https://www.iaao.org)
+- [IAAO Standard on Ratio Studies](https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf){target="_blank"} (PDF). The authority behind Unit 2.
+- [IAAO website](https://www.iaao.org){target="_blank"}
 
 **Course map**
 
