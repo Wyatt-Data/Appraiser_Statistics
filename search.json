@@ -456,7 +456,260 @@
     "href": "glossary.html",
     "title": "Glossary",
     "section": "",
-    "text": "Back to top",
+    "text": "Terms are in alphabetical order. The numbers in parentheses show the section where each term is taught.",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#a",
+    "href": "glossary.html#a",
+    "title": "Glossary",
+    "section": "A",
+    "text": "A\n\nAdjusted R-squared\n\nA version of R-squared that penalizes extra variables. It rises only when a new variable earns its place, so it is a fairer yardstick than plain R-squared. (6.3)\n\nAdjustment grid\n\nA table of adjustments (size, age, garage, and so on) applied to a comparable sale to estimate a subject’s value. Built from model coefficients, each adjustment carries a range. (6.6, 10.3)\n\nAIC and BIC\n\nScores that compare models by balancing fit against complexity. Lower is better, and BIC punishes extra variables harder than AIC. They only compare models fit to the same data and mean nothing alone. (7.5)\n\nAlpha\n\nThe cutoff, commonly 0.05, that you choose before testing to decide whether a p-value is small enough to call a result distinguishable from zero. Choosing it after seeing the result defeats the purpose. (3.3)\n\nArm’s-length sale\n\nA sale between unrelated, informed parties at market terms with no pressure on either side. Family transfers and forced sales are not arm’s-length, and they distort models and ratio studies. (2.2, 11.2)\n\nAssumption\n\nA condition a method needs in order to work properly, such as a straight-line relationship. Check it. Do not just assume it. (7.1)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#b",
+    "href": "glossary.html#b",
+    "title": "Glossary",
+    "section": "B",
+    "text": "B\n\nBackward selection\n\nA method that starts with every variable and drops the weakest one at a time. It is common and fast but statistically weak, so pair it with judgment and AIC or BIC. (7.5)\n\nBinning\n\nSplitting data into groups by range, such as homes from 1,400 to 1,800 square feet. (2.4, 12.3)\n\nBoard of Equalization (BOE)\n\nThe body that hears property owners’ appeals of assessed values. It is the setting this course trains you for. (10.4)\n\nBox plot\n\nA chart that shows the median, the middle half of the values, and flagged extremes in one picture. (2.1)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#c",
+    "href": "glossary.html#c",
+    "title": "Glossary",
+    "section": "C",
+    "text": "C\n\nCentering\n\nShifting a variable so that zero means the subject property’s value, for example measuring size as the difference from the subject. It makes the intercept meaningful. (5.4)\n\nCoefficient\n\nThe number a regression attaches to a variable. It is the expected change in price for a one-unit increase in that variable, holding the others fixed. (5.1, 6.1)\n\nCoefficient of dispersion (COD)\n\nA ratio study measure of uniformity. It is the typical gap between each ratio and the median ratio, expressed as a percent of the median. Lower means more consistent. Always read it with its sample size. (14.1)\n\nComparable sale (comp)\n\nA sale of a similar property used to estimate the value of the subject. In statistics terms, an observation near the subject. (0.3)\n\nConfidence interval\n\nA range around an estimate that expresses its uncertainty. A 95% interval comes from a method that captures the true value about 95% of the time. More data makes it narrower. (3.1)\n\nCost approach\n\nA way to estimate value as land value plus the cost to build the improvements, minus depreciation. (9.1)\n\nCost-rate calibration\n\nAdjusting a cost-manual rate to local sales using a documented method, an interval, and a stopping rule. It is the legitimate version of nudging a rate until the value lands. (9.3)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#d",
+    "href": "glossary.html#d",
+    "title": "Glossary",
+    "section": "D",
+    "text": "D\n\nDependent variable\n\nThe thing being predicted, usually sale price or the log of sale price. (6.1)\n\nDepreciation\n\nLoss in value from age, wear, or obsolescence. It is seldom a straight line. (9.2)\n\nDFBETAS\n\nA measure of how much each coefficient changes when one sale is removed. It flags sales that drive a specific adjustment. (7.4)\n\nDFFITS\n\nA measure of how much a sale’s own predicted value changes when that sale is left out of the model. It flags sales the model bends toward. (7.4)\n\nDiminishing returns\n\nEach added unit adds less value than the one before it, as with extra acreage. A flat rate per unit overpays at the top. (7.2, 9.1)\n\nDummy variable\n\nA variable coded 0 or 1 to mark a category, such as 1 for has a garage and 0 for does not. (6.2)\n\nDummy trap\n\nIncluding a dummy for every category along with the intercept, which makes the variables overlap perfectly. Leave one category out. (6.2)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#e",
+    "href": "glossary.html#e",
+    "title": "Glossary",
+    "section": "E",
+    "text": "E\n\nEffective age\n\nThe age a property acts like, based on its condition and utility, rather than the year it was built. (9.2)\n\nEffective date\n\nThe date as of which value is estimated. Time adjustments move sale prices to this date. (8.1)\n\nExploratory data analysis (EDA)\n\nLooking at the data with charts, summaries, and checks before modeling anything. (2.1, 12.1)\n\nExtrapolation\n\nPredicting outside the range of the data used to fit the model. Models are least reliable there. (5.4)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#f",
+    "href": "glossary.html#f",
+    "title": "Glossary",
+    "section": "F",
+    "text": "F\n\nF-test\n\nA test of whether the model as a whole explains more than nothing. Passing it does not make the model good. (6.3)\n\nFitted value\n\nThe price the model predicts for a sale. Compare it with the actual price to get the residual. (5.3)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#g",
+    "href": "glossary.html#g",
+    "title": "Glossary",
+    "section": "G",
+    "text": "G\n\nGPAR\n\nThe report completed as part of licensing that includes a paired sales analysis. Check your licensing requirements for its exact definition and contents. (4.3)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#h",
+    "href": "glossary.html#h",
+    "title": "Glossary",
+    "section": "H",
+    "text": "H\n\nHeteroscedasticity (non-constant variance)\n\nErrors that fan out as values change, such as bigger misses on expensive homes. It shows up as a funnel shape in a residual plot and is often reduced by modeling the log of price. (7.1, 7.2)\n\nHistogram\n\nA bar chart showing how many values fall in each range. (2.1)\n\nHoldout sample\n\nSales set aside and not used to fit the model, then predicted to test whether the model works on sales it has not seen. (7.7)\n\nHypothesis test\n\nA procedure that asks whether the data is surprising enough, under a nothing-is-going-on assumption, to doubt that assumption. (3.3)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#i",
+    "href": "glossary.html#i",
+    "title": "Glossary",
+    "section": "I",
+    "text": "I\n\nIAAO\n\nThe International Association of Assessing Officers, publisher of the Standard on Ratio Studies, the authority for Unit 2.\n\nIndependent variable (predictor, feature)\n\nA variable used to explain price, such as size, age, or quality. (6.1)\n\nInfluential sale\n\nA sale whose removal noticeably changes the model’s results. It is not the same thing as an outlier. (7.4)\n\nInteraction\n\nA case where the effect of one variable depends on another, such as size mattering more in one neighborhood. It is optional and easy to overfit. (7.6)\n\nIntercept\n\nThe predicted value when every variable equals zero. It is rarely meaningful until you center the model, and it should never be forced to zero. (5.4)\n\nInterquartile range (IQR)\n\nThe spread of the middle half of the values, from the 25th to the 75th percentile. (1.2, 2.3)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#k",
+    "href": "glossary.html#k",
+    "title": "Glossary",
+    "section": "K",
+    "text": "K\n\nKruskal-Wallis test\n\nA rank-based test that compares three or more groups. It is the safer choice when the data is skewed or the groups are small. (13.4)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#l",
+    "href": "glossary.html#l",
+    "title": "Glossary",
+    "section": "L",
+    "text": "L\n\nLeverage\n\nHow unusual a sale’s characteristics are compared with the rest of the data. High-leverage sales can pull the model toward themselves. (7.4)\n\nLevel (of assessment)\n\nWhether assessed values sit at the right height compared with the market, measured by the typical ratio. (11.1, 13.1)\n\nLinearity\n\nThe assumption that the relationship is a straight line. When it is really a curve, the residuals show it. (7.1, 7.2)\n\nLog (logarithm)\n\nA transformation that turns multiplication into addition. Modeling the log of price makes coefficients read as percent adjustments and often tames skew. (0.6, 7.6)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#m",
+    "href": "glossary.html#m",
+    "title": "Glossary",
+    "section": "M",
+    "text": "M\n\nMann-Whitney test\n\nA rank-based comparison of two groups. It is safer than a t-test on skewed or small samples. (3.5, 13.4)\n\nMean\n\nThe average. Extreme values drag it. (1.1)\n\nMedian\n\nThe middle value. Extreme values barely move it. (1.1)\n\nMix problem\n\nA moving average of raw prices tracks changes in what sold, such as bigger homes selling in spring, as well as changes in the market. The fix is to build the series on mix-controlled values. (8.3)\n\nMode\n\nThe most common value. It is most useful for categories such as quality. (1.1)\n\nMoving average\n\nThe average of a rolling window of recent values, used to smooth a series. It lags the market and has an endpoint problem. (8.3)\n\nMulticollinearity\n\nVariables that overlap so much that the model cannot separate their effects. It inflates uncertainty and can flip signs. (7.3)\n\nMultiple regression\n\nA regression with more than one variable. (6.1)\n\nMultiplier\n\nA factor applied to values, often by stratum, to bring assessments to the target level. (13.4, 15.1)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#n",
+    "href": "glossary.html#n",
+    "title": "Glossary",
+    "section": "N",
+    "text": "N\n\nNon-parametric\n\nMethods that do not assume a bell-shaped distribution, often by working with ranks. (3.5)\n\nNormal distribution (bell curve)\n\nA symmetric, bell-shaped pattern of values. Sale prices usually are not shaped like this. (1.3)\n\nNull hypothesis\n\nThe nothing-is-going-on claim a test tries to disprove, such as the garage adds zero. (3.3)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#o",
+    "href": "glossary.html#o",
+    "title": "Glossary",
+    "section": "O",
+    "text": "O\n\nObservation\n\nOne row of data, such as one sale. (0.3)\n\nOmitted variable\n\nSomething that matters but is missing from the model, so another variable absorbs its effect. (6.5)\n\nOutlier\n\nA value far from the rest. Sort each into error, atypical property, or true extreme, and document the decision. (2.3, 12.2)\n\nOverfitting\n\nA model that memorizes the noise in your sales. It looks excellent on them and fails on the next sale. (6.4, 7.7)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#p",
+    "href": "glossary.html#p",
+    "title": "Glossary",
+    "section": "P",
+    "text": "P\n\nPaired sales analysis\n\nA method that estimates one feature’s value by comparing sales that differ mainly in that feature. (4.1)\n\nParametric\n\nMethods that assume the data has a specific shape, usually bell-shaped. (3.5)\n\nPercent versus percentage point\n\nMoving from 5% to 6% is a one percentage point change and a 20% increase. (0.6)\n\np-value\n\nHow surprising the data would be if the null hypothesis were true. It is not the probability that the hypothesis is true, and it is not how much a feature adds to value. (3.3, 3.4)\n\nPolynomial\n\nA curve built with squared, cubed, or higher terms. High-order polynomials swing wildly at the ends of the data. (8.2)\n\nPrediction\n\nA model’s estimated value for one specific property. Its range is wider than the interval around an average effect. (10.3)\n\nPrice-related bias (PRB)\n\nA measure of whether ratios rise or fall as value rises. It is the percent change in the ratio when value doubles, estimated with a regression. See the IAAO Standard for the exact formula. (14.3)\n\nPrice-related differential (PRD)\n\nThe mean ratio divided by the weighted mean ratio. A value above 1 hints that higher-priced properties are assessed lower relative to their sales. A few large sales can swing it. (14.2)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#q",
+    "href": "glossary.html#q",
+    "title": "Glossary",
+    "section": "Q",
+    "text": "Q\n\nQ-Q plot\n\nA plot that compares your data with what a bell curve would produce. Points that follow the line suggest a bell shape. (3.6)\n\nQuartile\n\nOne of the cut points that split sorted data into four equal groups. (1.2)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#r",
+    "href": "glossary.html#r",
+    "title": "Glossary",
+    "section": "R",
+    "text": "R\n\nRange\n\nThe highest value minus the lowest. (1.2)\n\nRatio (sales ratio)\n\nAssessed value divided by sale price. (11.1)\n\nReference category\n\nThe category left out of a set of dummy variables, against which every other category is measured. (6.2)\n\nRegression\n\nA method that fits a line, or a plane, through data to describe how an outcome changes with other variables. (5.1)\n\nReproducibility test\n\nCould a stranger reach your number from your data and your written method? If not, it is not defensible. (4.5, 10.1)\n\nResearcher degrees of freedom\n\nMany small, reasonable-looking choices that together can steer an analysis to a desired result. It is the statistical name for number-tweaking. (4.5)\n\nResidual\n\nActual price minus predicted price. It is what the model missed. (5.3)\n\nRMSE (root mean squared error)\n\nThe typical size, in dollars, of the model’s miss. (5.3)\n\nR-squared\n\nThe share of the variation in price that the model explains. It rises when you add variables, even useless ones. (5.3, 6.3)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#s",
+    "href": "glossary.html#s",
+    "title": "Glossary",
+    "section": "S",
+    "text": "S\n\nSales chasing\n\nChanging the assessments of properties that sold to match their sale prices. It makes a ratio study look better without improving values anywhere else. (11.2)\n\nSample\n\nThe sales you actually have, standing in for the whole market. (3.1)\n\nSample size (n)\n\nThe number of observations. Precision improves with the square root of n, so doubling the data does not double the precision. (3.2)\n\nShapiro-Wilk test\n\nA test of whether data looks bell-shaped. Passing is not proof, so look at the Q-Q plot first. (3.6)\n\nSkew\n\nA lopsided distribution. Sale prices are usually skewed to the right, with a long tail of expensive sales. (1.3)\n\nSlope\n\nHow much the outcome changes for each one-unit increase in a variable. (5.1)\n\nStandard deviation (SD)\n\nThe typical distance of individual values from the mean. (1.2)\n\nStandard error (SE)\n\nHow uncertain an estimate is. For a mean, it is the standard deviation divided by the square root of n. (3.1)\n\nStatistical significance\n\nA result whose p-value falls below the chosen alpha. It says nothing about how large or important the effect is. (3.4)\n\nStratification\n\nSplitting a ratio study into groups such as area, value, age, or class and checking each one. Small strata are noisy. (12.3)\n\nSubject property\n\nThe property being valued or appealed. (0.3)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#t",
+    "href": "glossary.html#t",
+    "title": "Glossary",
+    "section": "T",
+    "text": "T\n\nTime adjustment (market adjustment)\n\nA correction that moves a sale’s price to the effective date to account for market change. (8.1)\n\nt-test\n\nA test that compares the averages of two groups. It assumes roughly bell-shaped data and is shaky for skewed small samples. (3.5)\n\nTukey fences\n\nA rule that flags values more than 1.5 interquartile ranges beyond the middle half of the data. (2.3)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#u",
+    "href": "glossary.html#u",
+    "title": "Glossary",
+    "section": "U",
+    "text": "U\n\nUniformity\n\nWhether similar properties are assessed at similar ratios. (11.1)\n\nUSPAP\n\nThe Uniform Standards of Professional Appraisal Practice, the profession’s standards for ethics and performance. (10.2)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#v",
+    "href": "glossary.html#v",
+    "title": "Glossary",
+    "section": "V",
+    "text": "V\n\nVariable\n\nAny characteristic recorded for each sale, such as size, age, or sale date. (0.4)\n\nVariance inflation factor (VIF)\n\nA score of how much overlap with other variables inflates a coefficient’s uncertainty. High values signal multicollinearity. (7.3)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#w",
+    "href": "glossary.html#w",
+    "title": "Glossary",
+    "section": "W",
+    "text": "W\n\nWeighted mean ratio\n\nTotal assessed value divided by total sale price, so larger sales count for more. (13.1)",
+    "crumbs": [
+      "Resources",
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "glossary.html#z",
+    "href": "glossary.html#z",
+    "title": "Glossary",
+    "section": "Z",
+    "text": "Z\n\nZ-score\n\nHow many standard deviations a value sits from the mean. About 95% of bell-shaped data lies within two. (1.3)",
     "crumbs": [
       "Resources",
       "Glossary"
