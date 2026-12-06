@@ -42,11 +42,15 @@ Consider this a place to learn, ask questions, challenge assumptions, and perhap
 - [IAAO Standard on Ratio Studies](https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf){target="_blank"} (PDF). The authority behind Unit 2.
 - [IAAO website](https://www.iaao.org){target="_blank"}
 
-**StatQuest** is my favorite source for learning statistics. Josh Starmer, the creator of this channel has done a phenomenal job creating videos that I have used throughout this course to help explain confusing topics clearly. 
+**StatQuest** is a great silly way to learn statistics. Josh Starmer, the creator of this channel has done a phenomenal job creating videos that I have used throughout this course to help explain confusing topics clearly. 
 
 - [StatQuest Website](https://statquest.org/video_index.html){target="_blank"} 
 - [Youtube - Statistics Fundamentals](https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9){target="_blank"} 
 - [Youtube - Linear Regression and Linear Models](https://www.youtube.com/playlist?list=PLblh5JKOoLUIzaEkCLIUxQFjPIlapw8nU){target="_blank"} 
+
+**Crash Course** is also featured heavily throughout this course. 
+
+- [Youtube - Crash Course: Statistics](https://www.youtube.com/playlist?list=PL8dPuuaLjXtNM_Y-bUAhblSAdWRnmBUcr){target="_blank"} 
 
 **Other Great Resources Include:** 
 
