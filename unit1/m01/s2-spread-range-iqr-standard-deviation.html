@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>S2 Spread: Range, IQR, Standard Deviation (B, Excel) – Statistics for Mass Appraisers</title>
+<title>1.2 Spread: Range, IQR, Standard Deviation (B, Excel) – Statistics for Mass Appraisers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -521,7 +521,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../unit1/m01/s1-mean-median-mode.html">1 Dispersion and Shape</a></li><li class="breadcrumb-item"><a href="../../unit1/m01/s2-spread-range-iqr-standard-deviation.html">1.2 Spread: Range, IQR, Standard Deviation</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">S2 Spread: Range, IQR, Standard Deviation (B, Excel)</h1>
+<h1 class="title">1.2 Spread: Range, IQR, Standard Deviation (B, Excel)</h1>
 </div>
 
 
@@ -541,8 +541,213 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Objective:</strong> Report a center together with its spread and say what the spread means for confidence in a price.</p>
 <p><strong>Key idea:</strong> Scatter is uncertainty; a number without spread is half a number.</p>
 <p><strong>Prevents:</strong> Reporting a center with no spread.</p>
+<section id="watch-first" class="level2">
+<h2 class="anchored" data-anchor-id="watch-first">Watch first</h2>
+<!-- VIDEO: paste the YouTube embed here. Use the Quarto video shortcode with your YouTube link. Target length: 6 to 8 minutes. -->
+<p>The video covers the same example as the reading below.</p>
+</section>
+<section id="same-center-different-story" class="level2">
+<h2 class="anchored" data-anchor-id="same-center-different-story">Same center, different story</h2>
+<p>Two neighborhoods both have a median sale price of $340,000. You value the subject at $340,000 in either one. Are you equally sure of that number?</p>
+<p>Not even close. The answer depends on how far the sales scatter around the center. That scatter is called spread, and it is the part of the story the median leaves out.</p>
+</section>
+<section id="three-ways-to-measure-spread" class="level2">
+<h2 class="anchored" data-anchor-id="three-ways-to-measure-spread">Three ways to measure spread</h2>
+<ul>
+<li><strong>Range.</strong> The highest sale minus the lowest. In Excel: <code>=MAX(range)-MIN(range)</code>. It is easy to read and it rests on only two sales.</li>
+<li><strong>Interquartile range (IQR).</strong> The width of the middle half of the sales: the 75th percentile minus the 25th. In Excel: <code>=QUARTILE(range,3)-QUARTILE(range,1)</code>. Like the median, it ignores how extreme the extremes are.</li>
+<li><strong>Standard deviation (SD).</strong> Roughly how far a typical sale sits from the mean. In Excel: <code>=STDEV(range)</code>. It uses every value, so like the mean, extreme values pull on it. You will not calculate it by hand. You will read it.</li>
+</ul>
+<p>Excel has more than one quartile method. Use <code>QUARTILE</code> (also written <code>QUARTILE.INC</code>) and stay with it.</p>
+</section>
+<section id="worked-example-1-two-neighborhoods" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example-1-two-neighborhoods">Worked example 1: two neighborhoods</h2>
+<p>Nine recent sales in each neighborhood, in thousands of dollars.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Sales ($000)</th>
+<th>Median</th>
+<th>Mean</th>
+<th>Range</th>
+<th>IQR</th>
+<th>SD</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Neighborhood X</td>
+<td>320, 328, 334, 338, 340, 342, 346, 352, 360</td>
+<td>$340,000</td>
+<td>$340,000</td>
+<td>$40,000</td>
+<td>$12,000</td>
+<td>$12,083</td>
+</tr>
+<tr class="even">
+<td>Neighborhood Y</td>
+<td>250, 280, 310, 330, 340, 360, 380, 400, 410</td>
+<td>$340,000</td>
+<td>$340,000</td>
+<td>$160,000</td>
+<td>$70,000</td>
+<td>$53,852</td>
+</tr>
+</tbody>
+</table>
+<p>The center is identical. The spread is not.</p>
+<p>In X, the middle half of the sales falls between $334,000 and $346,000. A $340,000 value sits comfortably among its neighbors. In Y, the middle half runs from $310,000 to $380,000, and sales $50,000 away from your value are ordinary. In Y, $340,000 is a reasonable guess with a wide margin of error, and you should say so.</p>
+</section>
+<section id="worked-example-2-the-same-30-sales-from-section-1.1" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example-2-the-same-30-sales-from-section-1.1">Worked example 2: the same 30 sales from section 1.1</h2>
+<p>Spread measures react to one extreme sale the same way center measures do.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>30 sales</th>
+<th>After adding one $2,000,000 sale</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Range</td>
+<td>$201,000</td>
+<td>$1,751,000</td>
+</tr>
+<tr class="even">
+<td>IQR</td>
+<td>$68,500</td>
+<td>$72,000</td>
+</tr>
+<tr class="odd">
+<td>Standard deviation</td>
+<td>$52,156</td>
+<td>$302,511</td>
+</tr>
+</tbody>
+</table>
+<p>The range grew almost nine times. The standard deviation grew almost six times. The IQR moved about 5%.</p>
+<p>The pattern is the one from 1.1: the mean and the standard deviation get dragged by extremes, and the median and the IQR resist. When a dataset has a few extreme sales, report the median and the IQR, and look at the extremes separately.</p>
+</section>
+<section id="before-and-after" class="level2">
+<h2 class="anchored" data-anchor-id="before-and-after">Before and after</h2>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Before: a center alone
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>“The median sale price is $340,000.”</p>
+<p>A reader has no way to tell whether that number comes from tight, consistent sales or from sales scattered over a $160,000 range.</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>After: a center with its spread
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>“The median is $340,000. The middle half of sales falls between $310,000 and $380,000.”</p>
+<p>Now the reader knows how much weight $340,000 can carry.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="try-it-in-excel" class="level2">
+<h2 class="anchored" data-anchor-id="try-it-in-excel">Try it in Excel</h2>
+<p>Use the Prices sheet from the <a href="../../downloads/1-1-mean-median-mode-exercise.xlsx">1.1 workbook</a>. Column B holds the 30 sales. Column D holds the same sales plus the added $2,000,000 sale.</p>
+<ol type="1">
+<li>In an empty cell, enter <code>=MAX(B2:B31)-MIN(B2:B31)</code> for the range.</li>
+<li>Enter <code>=QUARTILE(B2:B31,3)-QUARTILE(B2:B31,1)</code> for the IQR.</li>
+<li>Enter <code>=STDEV(B2:B31)</code> for the standard deviation.</li>
+<li>Repeat all three on column D, using <code>D2:D32</code>.</li>
+<li>Write one sentence saying which of the three measures changed the most, and why.</li>
+</ol>
+<p><em>The 30 sales are simulated for this lesson. Section 0.4 introduces the course dataset.</em></p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Red Flag
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A median or a mean reported with no measure of spread. A center alone hides how much the sales scatter, and scatter is how uncertain the number really is.</p>
+</div>
+</div>
+</section>
+<section id="check-yourself" class="level2">
+<h2 class="anchored" data-anchor-id="check-yourself">Check yourself</h2>
+<p><strong>1.</strong> Two neighborhoods both have a median of $340,000. Neighborhood X has an IQR of $12,000. Neighborhood Y has an IQR of $70,000. Which value do you trust more?</p>
+<ol type="a">
+<li>A $340,000 value in X</li>
+<li>A $340,000 value in Y</li>
+<li>Both equally, since the medians match</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol type="a">
+<li>The sales in X cluster tightly around the center, so a value there has less room to be wrong.</li>
+</ol>
+</details>
+<p><strong>2.</strong> Which spread measure resists a single extreme sale the best?</p>
+<ol type="a">
+<li>Range</li>
+<li>Interquartile range</li>
+<li>Standard deviation</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol start="2" type="a">
+<li>The IQR looks only at the middle half of the sales. The range and the standard deviation both respond strongly to an extreme value.</li>
+</ol>
+</details>
+<p><strong>3.</strong> After one $2,000,000 sale is added, the standard deviation goes from $52,156 to $302,511. What does that tell you?</p>
+<details>
+<summary>
+Answer
+</summary>
+The standard deviation uses every value, so one extreme sale inflates it. It behaves like the mean. A large jump is a signal to look at the extreme sale before trusting the number.
+</details>
+</section>
+<section id="terms-in-this-section" class="level2">
+<h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in this section</h2>
+<p>Range, quartile, interquartile range (IQR), standard deviation (SD), and outlier. See the <a href="../../glossary.html">Glossary</a>.</p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

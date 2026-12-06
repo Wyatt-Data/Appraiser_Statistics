@@ -1117,9 +1117,117 @@
   {
     "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
     "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
-    "title": "S2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
     "section": "",
-    "text": "Objective: Report a center together with its spread and say what the spread means for confidence in a price.\nKey idea: Scatter is uncertainty; a number without spread is half a number.\nPrevents: Reporting a center with no spread.\n\n\n\n Back to top",
+    "text": "Objective: Report a center together with its spread and say what the spread means for confidence in a price.\nKey idea: Scatter is uncertainty; a number without spread is half a number.\nPrevents: Reporting a center with no spread.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#watch-first",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#watch-first",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "section": "Watch first",
+    "text": "Watch first\n\nThe video covers the same example as the reading below.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#same-center-different-story",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#same-center-different-story",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "section": "Same center, different story",
+    "text": "Same center, different story\nTwo neighborhoods both have a median sale price of $340,000. You value the subject at $340,000 in either one. Are you equally sure of that number?\nNot even close. The answer depends on how far the sales scatter around the center. That scatter is called spread, and it is the part of the story the median leaves out.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#three-ways-to-measure-spread",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#three-ways-to-measure-spread",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "section": "Three ways to measure spread",
+    "text": "Three ways to measure spread\n\nRange. The highest sale minus the lowest. In Excel: =MAX(range)-MIN(range). It is easy to read and it rests on only two sales.\nInterquartile range (IQR). The width of the middle half of the sales: the 75th percentile minus the 25th. In Excel: =QUARTILE(range,3)-QUARTILE(range,1). Like the median, it ignores how extreme the extremes are.\nStandard deviation (SD). Roughly how far a typical sale sits from the mean. In Excel: =STDEV(range). It uses every value, so like the mean, extreme values pull on it. You will not calculate it by hand. You will read it.\n\nExcel has more than one quartile method. Use QUARTILE (also written QUARTILE.INC) and stay with it.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#worked-example-1-two-neighborhoods",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#worked-example-1-two-neighborhoods",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "section": "Worked example 1: two neighborhoods",
+    "text": "Worked example 1: two neighborhoods\nNine recent sales in each neighborhood, in thousands of dollars.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSales ($000)\nMedian\nMean\nRange\nIQR\nSD\n\n\n\n\nNeighborhood X\n320, 328, 334, 338, 340, 342, 346, 352, 360\n$340,000\n$340,000\n$40,000\n$12,000\n$12,083\n\n\nNeighborhood Y\n250, 280, 310, 330, 340, 360, 380, 400, 410\n$340,000\n$340,000\n$160,000\n$70,000\n$53,852\n\n\n\nThe center is identical. The spread is not.\nIn X, the middle half of the sales falls between $334,000 and $346,000. A $340,000 value sits comfortably among its neighbors. In Y, the middle half runs from $310,000 to $380,000, and sales $50,000 away from your value are ordinary. In Y, $340,000 is a reasonable guess with a wide margin of error, and you should say so.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#worked-example-2-the-same-30-sales-from-section-1.1",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#worked-example-2-the-same-30-sales-from-section-1.1",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "section": "Worked example 2: the same 30 sales from section 1.1",
+    "text": "Worked example 2: the same 30 sales from section 1.1\nSpread measures react to one extreme sale the same way center measures do.\n\n\n\nMeasure\n30 sales\nAfter adding one $2,000,000 sale\n\n\n\n\nRange\n$201,000\n$1,751,000\n\n\nIQR\n$68,500\n$72,000\n\n\nStandard deviation\n$52,156\n$302,511\n\n\n\nThe range grew almost nine times. The standard deviation grew almost six times. The IQR moved about 5%.\nThe pattern is the one from 1.1: the mean and the standard deviation get dragged by extremes, and the median and the IQR resist. When a dataset has a few extreme sales, report the median and the IQR, and look at the extremes separately.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#before-and-after",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#before-and-after",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "section": "Before and after",
+    "text": "Before and after\n\n\n\n\n\n\n\n\n\nWarningBefore: a center alone\n\n\n\n“The median sale price is $340,000.”\nA reader has no way to tell whether that number comes from tight, consistent sales or from sales scattered over a $160,000 range.\n\n\n\n\n\n\n\n\n\n\nTipAfter: a center with its spread\n\n\n\n“The median is $340,000. The middle half of sales falls between $310,000 and $380,000.”\nNow the reader knows how much weight $340,000 can carry.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#try-it-in-excel",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#try-it-in-excel",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "section": "Try it in Excel",
+    "text": "Try it in Excel\nUse the Prices sheet from the 1.1 workbook. Column B holds the 30 sales. Column D holds the same sales plus the added $2,000,000 sale.\n\nIn an empty cell, enter =MAX(B2:B31)-MIN(B2:B31) for the range.\nEnter =QUARTILE(B2:B31,3)-QUARTILE(B2:B31,1) for the IQR.\nEnter =STDEV(B2:B31) for the standard deviation.\nRepeat all three on column D, using D2:D32.\nWrite one sentence saying which of the three measures changed the most, and why.\n\nThe 30 sales are simulated for this lesson. Section 0.4 introduces the course dataset.\n\n\n\n\n\n\nImportantRed Flag\n\n\n\nA median or a mean reported with no measure of spread. A center alone hides how much the sales scatter, and scatter is how uncertain the number really is.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#check-yourself",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#check-yourself",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "section": "Check yourself",
+    "text": "Check yourself\n1. Two neighborhoods both have a median of $340,000. Neighborhood X has an IQR of $12,000. Neighborhood Y has an IQR of $70,000. Which value do you trust more?\n\nA $340,000 value in X\nA $340,000 value in Y\nBoth equally, since the medians match\n\n\n\nAnswer\n\n\nThe sales in X cluster tightly around the center, so a value there has less room to be wrong.\n\n\n2. Which spread measure resists a single extreme sale the best?\n\nRange\nInterquartile range\nStandard deviation\n\n\n\nAnswer\n\n\nThe IQR looks only at the middle half of the sales. The range and the standard deviation both respond strongly to an extreme value.\n\n\n3. After one $2,000,000 sale is added, the standard deviation goes from $52,156 to $302,511. What does that tell you?\n\n\nAnswer\n\nThe standard deviation uses every value, so one extreme sale inflates it. It behaves like the mean. A large jump is a signal to look at the extreme sale before trusting the number.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#terms-in-this-section",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#terms-in-this-section",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "section": "Terms in this section",
+    "text": "Terms in this section\nRange, quartile, interquartile range (IQR), standard deviation (SD), and outlier. See the Glossary.",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
