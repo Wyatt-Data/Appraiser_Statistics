@@ -1,5 +1,5 @@
 ---
-title: "S1 Two Appraisers, One Dataset (V, Excel)"
+title: "0.1 Two Appraisers, One Dataset"
 ---
 
 **Objective:** Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.
@@ -7,3 +7,139 @@ title: "S1 Two Appraisers, One Dataset (V, Excel)"
 **Key idea:** Reasonable-looking adjustments can add up to any answer you want.
 
 **Prevents:** Mistaking a pile of plausible adjustments for an analysis.
+
+## Watch first
+
+<!-- VIDEO: paste the YouTube embed here. Use the Quarto video shortcode with your YouTube link. Target length: 8 to 10 minutes. -->
+
+The video walks through the example below. The reading adds the numbers.
+
+## The setup
+
+An owner appeals. The subject is a 1,850 square foot house, 14 years old, with a two-car garage. Two appraisers get the same file, the same 80 recent sales, and the same hearing date.
+
+One of them starts with the answer. The other starts with the data.
+
+## Appraiser A: start with the answer
+
+Appraiser A builds a cost approach and lands at $349,000. The office would be more comfortable at a different number, so A reviews the inputs one at a time. Every change below is small, round, and defensible on its own.
+
+| Step | Route to $360,000 | Route to $338,000 |
+|---|---|---|
+| Starting value | $349,000 | $349,000 |
+| Cost rate | $80 to $82 per sq ft: +$3,700 | $80 to $78 per sq ft: -$3,700 |
+| Garage rate | $25 to $26 per sq ft: +$440 | $25 to $24 per sq ft: -$440 |
+| Landscaping | Add $5,000 for mature plantings | Deduct $5,000 for an overgrown lot |
+| Effective age | 14 to 13 years: +$1,800 | 14 to 15 years: -$1,800 |
+| **Result** | **$359,940, call it $360,000** | **$338,060, call it $338,000** |
+
+Same appraiser. Same data. Different boss. The two routes end $21,880 apart, and every step in both routes would survive a casual glance.
+
+## Appraiser B: start with the data
+
+Appraiser B runs a regression on the 80 sales in Excel. Price is the outcome. Size, age, and garage are the inputs. Here is what comes out.
+
+| Item | Result | Plausible range (95%) |
+|---|---|---|
+| Value of the subject | **$352,000** | $321,000 to $384,000 for one property like this |
+| Each added square foot | about $118 | $105 to $132 |
+| Each added year of age | about -$1,100 | -$1,460 to -$740 |
+| Each garage stall | about $8,100 | $2,700 to $13,500 |
+
+Every number comes with a range, and anyone with the same 80 sales and the same steps gets the same result.
+
+## Before and after
+
+:::: {layout-ncol=2}
+::: {.callout-warning title="Before: Appraiser A"}
+**Answer:** $360,000 or $338,000, depending on who asked.
+
+**Why that number?** "It seemed reasonable."
+
+**Range:** none.
+
+**Could a stranger reproduce it?** Only by knowing the target.
+
+**At the hearing:** every question about why this adjustment and not another has no answer.
+:::
+
+::: {.callout-tip title="After: Appraiser B"}
+**Answer:** $352,000.
+
+**Why that number?** The 80 sales say so.
+
+**Range:** $321,000 to $384,000.
+
+**Could a stranger reproduce it?** Yes, from the data and the written steps.
+
+**At the hearing:** one chart, one range, and a method anyone can check.
+:::
+::::
+
+## The reproducibility test
+
+Ask two questions of any analysis, yours included.
+
+1. Could a stranger reach my number from my data and my written method?
+2. Did I settle the method before I knew the answer I wanted?
+
+Appraiser A fails both. The statistical name for A's problem is researcher degrees of freedom: many small, reasonable-looking choices that together can steer a result anywhere inside a range. Section 4.5 covers it in full.
+
+Notice something else. Both of A's answers sit inside B's range. The tweaks were smaller than the noise in the data. A did not land somewhere impossible. A landed somewhere arbitrary, and never computed the range that would have said so. The range was the honest answer all along.
+
+## Try it in Excel
+
+<!-- LINK: add the exercise workbook for this section here. -->
+
+Use the exercise workbook for this section.
+
+1. Rebuild both of Appraiser A's routes with formulas and confirm the totals.
+2. Run Data > Data Analysis > Regression on the 80 sales.
+3. Find the three coefficients and the range around the subject's value.
+4. Write one sentence you could say to an owner who asks why your number is $352,000.
+
+*The 80 sales on this page are simulated for this lesson. Section 0.4 introduces the course dataset.*
+
+::: {.callout-important title="Red Flag"}
+Every adjustment is small, round, and reasonable. The total lands exactly where someone wanted it. No one can say what would have stopped the changes. An adjustment with no source and no range is a guess wearing a suit.
+:::
+
+## Check yourself
+
+**1.** Appraiser A moved the value $10,940 using four reasonable steps. What is the real problem?
+
+a. The steps were too large.
+b. Each step was reasonable, but nothing stopped the process except reaching the target.
+c. A used the wrong cost manual.
+d. Cost rates should never be changed.
+
+<details>
+<summary>Answer</summary>
+b. The problem is the missing stopping rule. A decided on the result first and let reasonable-looking steps fill in the route.
+</details>
+
+**2.** Two analysts start from the same data and reach $360,000 and $338,000. Both can justify every step. What does that tell you?
+
+<details>
+<summary>Answer</summary>
+The method has no stopping rule, so the answer follows the target. Both results fall inside the model's range, which means the range is the real finding and the point value is a choice.
+</details>
+
+**3.** Which statement passes the reproducibility test?
+
+a. "I adjusted the inputs until the value looked right."
+b. "I fit a regression to the 80 listed sales using the written exclusions and report the 95% range."
+c. "The value is $360,000 because the manual says so."
+
+<details>
+<summary>Answer</summary>
+b. A stranger can follow it, repeat it, and get the same answer.
+</details>
+
+## Terms in this section
+
+Reproducibility test, researcher degrees of freedom, regression, prediction, and confidence interval. See the [Glossary](glossary.qmd).
+
+## Next
+
+[0.2 How This Course Works and What It Is Not](s2-how-this-course-works-and-what-it-is-not.qmd)
