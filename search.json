@@ -938,7 +938,7 @@
     "href": "start/s1-two-appraisers-one-dataset.html",
     "title": "0.1 Two Appraisers, One Dataset",
     "section": "",
-    "text": "Objective: Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.\nKey idea: Reasonable-looking adjustments can add up to any answer you want.\nPrevents: Mistaking a pile of plausible adjustments for an analysis.",
+    "text": "Objective: Ask enough questions about your data that you can explain every step and get the same result twice instead of nudging adjustments until the numbers look neat.\nKey idea: Small, defensible adjustments can still be cherry-picked to manufacture any conclusion.\nPrevents: Mistaking subjective line-item tweaking for market proof.",
     "crumbs": [
       "Introduction",
       "0.1 Two Appraisers, One Dataset"
@@ -960,18 +960,18 @@
     "href": "start/s1-two-appraisers-one-dataset.html#the-setup",
     "title": "0.1 Two Appraisers, One Dataset",
     "section": "The setup",
-    "text": "The setup\nAn owner appeals. The subject is a 1,850 square foot house, 14 years old, with a two-car garage. Two appraisers get the same file, the same 80 recent sales, and the same hearing date.\nOne of them starts with the answer. The other starts with the data.",
+    "text": "The setup\nAn owner appeals. The subject is a 1,850 square foot house, 14 years old, with a two-car garage. Two appraisers get the same file, the same 80 recent sales, and the same hearing date.",
     "crumbs": [
       "Introduction",
       "0.1 Two Appraisers, One Dataset"
     ]
   },
   {
-    "objectID": "start/s1-two-appraisers-one-dataset.html#appraiser-a-start-with-the-answer",
-    "href": "start/s1-two-appraisers-one-dataset.html#appraiser-a-start-with-the-answer",
+    "objectID": "start/s1-two-appraisers-one-dataset.html#appraiser-a-adjusting-3-comps-to-fit-a-target",
+    "href": "start/s1-two-appraisers-one-dataset.html#appraiser-a-adjusting-3-comps-to-fit-a-target",
     "title": "0.1 Two Appraisers, One Dataset",
-    "section": "Appraiser A: start with the answer",
-    "text": "Appraiser A: start with the answer\nAppraiser A builds a cost approach and lands at $349,000. The office would be more comfortable at a different number, so A reviews the inputs one at a time. Every change below is small, round, and defensible on its own.\n\n\n\n\n\n\n\n\nStep\nRoute to $360,000\nRoute to $338,000\n\n\n\n\nStarting value\n$349,000\n$349,000\n\n\nCost rate\n$80 to $82 per sq ft: +$3,700\n$80 to $78 per sq ft: -$3,700\n\n\nGarage rate\n$25 to $26 per sq ft: +$440\n$25 to $24 per sq ft: -$440\n\n\nLandscaping\nAdd $5,000 for mature plantings\nDeduct $5,000 for an overgrown lot\n\n\nEffective age\n14 to 13 years: +$1,800\n14 to 15 years: -$1,800\n\n\nResult\n$359,940, call it $360,000\n$338,060, call it $338,000\n\n\n\nSame appraiser. Same data. Different boss. The two routes end $21,880 apart, and every step in both routes would survive a casual glance.",
+    "section": "Appraiser A: Adjusting 3 Comps to Fit a Target",
+    "text": "Appraiser A: Adjusting 3 Comps to Fit a Target\nAppraiser A selects 3 comparables to value the 1,850 sq ft, 14-year-old, 2-car garage subject. Every line-item adjustment below is small and sounds reasonable on its own, yet shifts the conclusion by $22,000.\n\nRoute A1: Nudging High Toward ~$360,000\n\n\n\n\n\n\n\n\n\n\n\nProperty\nSale / Base\nSize Adj.\nAge Adj.\nGarage / Lot Adj.\nAdjusted Value\n\n\n\n\nSubject\n—\n1,850 sq ft\n14 yrs\n2-car\n—\n\n\nComp 1 (1,750 sq ft, 16 yrs, 2-car)\n$342,000\n+$11,000 (+$110/sq ft)\n+$2,400 (+$1,200/yr)\n+$4,000 (lot)\n$359,400\n\n\nComp 2 (1,950 sq ft, 12 yrs, 2-car)\n$366,000\n-$9,000 (-$90/sq ft)\n-$2,000 (-$1,000/yr)\n+$5,000 (lot)\n$360,000\n\n\nComp 3 (1,850 sq ft, 14 yrs, 1-car)\n$348,000\n$0\n$0\n+$12,000 (+1 stall)\n$360,000\n\n\n\nReconciled around ~$360,000.\n\n\nRoute A2: Nudging Low Toward ~$338,000\nSame appraiser. Same 80 sales. Same 3 comps—just a different preferred landing spot.\n\n\n\n\n\n\n\n\n\n\n\nProperty\nSale / Base\nSize Adj.\nAge Adj.\nGarage / Lot Adj.\nAdjusted Value\n\n\n\n\nSubject\n—\n1,850 sq ft\n14 yrs\n2-car\n—\n\n\nComp 1 (1,750 sq ft, 16 yrs, 2-car)\n$342,000\n+$8,000 (+$80/sq ft)\n+$1,600 (+$800/yr)\n-$5,600 (lot/condition)\n$346,000\n\n\nComp 2 (1,950 sq ft, 12 yrs, 2-car)\n$366,000\n-$14,000 (-$140/sq ft)\n-$2,800 (-$1,400/yr)\n-$11,200 (lot/condition)\n$338,000\n\n\nComp 3 (1,850 sq ft, 14 yrs, 1-car)\n$348,000\n$0\n$0\n-$10,000 (+1 stall)\n$338,000\n\n\n\nReconciled around ~$338,000.",
     "crumbs": [
       "Introduction",
       "0.1 Two Appraisers, One Dataset"
@@ -1004,29 +1004,7 @@
     "href": "start/s1-two-appraisers-one-dataset.html#the-reproducibility-test",
     "title": "0.1 Two Appraisers, One Dataset",
     "section": "The reproducibility test",
-    "text": "The reproducibility test\nAsk two questions of any analysis, yours included.\n\nCould a stranger reach my number from my data and my written method?\nDid I settle the method before I knew the answer I wanted?\n\nAppraiser A fails both. The statistical name for A’s problem is researcher degrees of freedom: many small, reasonable-looking choices that together can steer a result anywhere inside a range. Section 4.5 covers it in full.\nNotice something else. Both of A’s answers sit inside B’s range. The tweaks were smaller than the noise in the data. A did not land somewhere impossible. A landed somewhere arbitrary, and never computed the range that would have said so. The range was the honest answer all along.",
-    "crumbs": [
-      "Introduction",
-      "0.1 Two Appraisers, One Dataset"
-    ]
-  },
-  {
-    "objectID": "start/s1-two-appraisers-one-dataset.html#try-it-in-excel",
-    "href": "start/s1-two-appraisers-one-dataset.html#try-it-in-excel",
-    "title": "0.1 Two Appraisers, One Dataset",
-    "section": "Try it in Excel",
-    "text": "Try it in Excel\n\nUse the exercise workbook for this section.\n\nRebuild both of Appraiser A’s routes with formulas and confirm the totals.\nRun Data &gt; Data Analysis &gt; Regression on the 80 sales.\nFind the three coefficients and the range around the subject’s value.\nWrite one sentence you could say to an owner who asks why your number is $352,000.\n\nThe 80 sales on this page are simulated for this lesson. Section 0.4 introduces the course dataset.\n\n\n\n\n\n\nImportantRed Flag\n\n\n\nEvery adjustment is small, round, and reasonable. The total lands exactly where someone wanted it. No one can say what would have stopped the changes. An adjustment with no source and no range is a guess wearing a suit.",
-    "crumbs": [
-      "Introduction",
-      "0.1 Two Appraisers, One Dataset"
-    ]
-  },
-  {
-    "objectID": "start/s1-two-appraisers-one-dataset.html#check-yourself",
-    "href": "start/s1-two-appraisers-one-dataset.html#check-yourself",
-    "title": "0.1 Two Appraisers, One Dataset",
-    "section": "Check yourself",
-    "text": "Check yourself\n1. Appraiser A moved the value $10,940 using four reasonable steps. What is the real problem?\n\nThe steps were too large.\nEach step was reasonable, but nothing stopped the process except reaching the target.\nA used the wrong cost manual.\nCost rates should never be changed.\n\n\n\nAnswer\n\n\nThe problem is the missing stopping rule. A decided on the result first and let reasonable-looking steps fill in the route.\n\n\n2. Two analysts start from the same data and reach $360,000 and $338,000. Both can justify every step. What does that tell you?\n\n\nAnswer\n\nThe method has no stopping rule, so the answer follows the target. Both results fall inside the model’s range, which means the range is the real finding and the point value is a choice.\n\n3. Which statement passes the reproducibility test?\n\n“I adjusted the inputs until the value looked right.”\n“I fit a regression to the 80 listed sales using the written exclusions and report the 95% range.”\n“The value is $360,000 because the manual says so.”\n\n\n\nAnswer\n\n\nA stranger can follow it, repeat it, and get the same answer.",
+    "text": "The reproducibility test\nAsk two questions of any analysis, yours included.\n\nCould a stranger reach my number from my data and my written method?\nDid I settle the method before I knew the answer I wanted?\n\nAppraiser A fails both. The statistical name for A’s problem is researcher degrees of freedom: many small, reasonable-looking choices that together can steer a result anywhere inside a range. Section 4.5 covers it in full.\nNotice something else. Both of A’s answers sit inside B’s range. The tweaks were smaller than the noise in the data. A did not land somewhere impossible. A landed somewhere arbitrary, and never computed the range that would have said so. The range was the honest answer all along.\n\n\n\n\n\n\nImportantRed Flag\n\n\n\nEvery adjustment is small, round, and reasonable. The total lands exactly where someone wanted it. No one can say what would have stopped the changes. An adjustment with no source and no range is a guess wearing a suit.",
     "crumbs": [
       "Introduction",
       "0.1 Two Appraisers, One Dataset"
