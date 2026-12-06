@@ -22,7 +22,7 @@ website:
         target: _blank
   sidebar:
     - id: start
-      title: "Start Here"
+      title: "Introduction"
       style: docked
       collapse-level: 1
       contents:
@@ -32,11 +32,11 @@ website:
           href: start/s2-how-this-course-works-and-what-it-is-not.qmd
         - text: "0.3 From Appraisal Words to Statistics Words"
           href: start/s3-from-appraisal-words-to-statistics-words.qmd
-        - text: "0.4 Meet the Dataset"
+        - text: "0.4 Meet the Dataset: EDA"
           href: start/s4-meet-the-dataset.qmd
         - text: "0.5 Tool Setup: Excel and R in Your Browser"
           href: start/s5-tool-setup-excel-and-r-in-your-browser.qmd
-        - text: "0.6 Math Refresher and Self-Check"
+        - text: "0.6 Math Refresher"
           href: start/s6-math-refresher-and-self-check.qmd
     - id: unit1
       title: "Unit 1: Paired Sales"
@@ -49,33 +49,33 @@ website:
               href: unit1/m01/s1-mean-median-mode.qmd
             - text: "1.2 Spread: Range, IQR, Standard Deviation"
               href: unit1/m01/s2-spread-range-iqr-standard-deviation.qmd
-            - text: "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped"
+            - text: "1.3 The Bell Curve & Z-Scores"
               href: unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.qmd
         - section: "2 Exploratory Data Analysis"
           contents:
-            - text: "2.1 Look Before You Model: Six Charts"
+            - text: "2.1 Charts"
               href: unit1/m02/s1-look-before-you-model-six-charts.qmd
             - text: "2.2 Data Quality in the File"
               href: unit1/m02/s2-data-quality-in-the-file.qmd
             - text: "2.3 Outliers: Find, Classify, Decide, Document"
               href: unit1/m02/s3-outliers-find-classify-decide-document.qmd
-            - text: "2.4 Binning and Subsetting Around the Subject"
+            - text: "2.4 Binning"
               href: unit1/m02/s4-binning-and-subsetting-around-the-subject.qmd
-        - section: "3 Uncertainty and Hypothesis Testing"
+        - section: "3 Beating Uncertainity with Hypothesis Testing"
           contents:
             - text: "3.1 Standard Error and Confidence Intervals"
               href: unit1/m03/s1-standard-error-and-confidence-intervals.qmd
-            - text: "3.2 Sample Size: Why 12 Sales Are Not 120"
+            - text: "3.2 Sample Sizes"
               href: unit1/m03/s2-sample-size-why-12-sales-are-not-120.qmd
             - text: "3.3 Hypothesis Testing in Plain Language"
               href: unit1/m03/s3-hypothesis-testing-in-plain-language.qmd
-            - text: "3.4 The P-Value Is Not a Price Tag"
+            - text: "3.4 The P-Value"
               href: unit1/m03/s4-the-p-value-is-not-a-price-tag.qmd
             - text: "3.5 Parametric vs Non-Parametric"
               href: unit1/m03/s5-parametric-vs-non-parametric.qmd
             - text: "3.6 Q-Q Plots and Shapiro-Wilk"
               href: unit1/m03/s6-q-q-plots-and-shapiro-wilk.qmd
-        - section: "4 Paired Sales: Works and Breaks"
+        - section: "4 Paired Sales Analysis"
           contents:
             - text: "4.1 The Logic of a Paired Sale"
               href: unit1/m04/s1-the-logic-of-a-paired-sale.qmd
@@ -85,7 +85,7 @@ website:
               href: unit1/m04/s3-doing-a-paired-sales-analysis-properly.qmd
             - text: "4.4 Worked Example: One Pair, Ten Pairs, Regression"
               href: unit1/m04/s4-worked-example-one-pair-ten-pairs-regression.qmd
-            - text: "4.5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer"
+            - text: "4.5 Reverse-Engineering a Value"
               href: unit1/m04/s5-reverse-engineering-how-reasonable-adjustments-b.qmd
         - section: "5 Simple Regression"
           contents:
@@ -111,7 +111,7 @@ website:
               href: unit1/m06/s5-omitted-variables-what-a-coefficient-secretly-ab.qmd
             - text: "6.6 From Coefficients to an Adjustment Grid"
               href: unit1/m06/s6-from-coefficients-to-an-adjustment-grid.qmd
-        - section: "7 Diagnostics and Model Building"
+        - section: "7 Model Assumptions"
           contents:
             - text: "7.1 Assumptions Ranked by What Actually Hurts"
               href: unit1/m07/s1-assumptions-ranked-by-what-actually-hurts.qmd
@@ -149,7 +149,7 @@ website:
               href: unit1/m09/s3-calibrating-cost-rates-without-tweaking.qmd
             - text: "9.4 Location, Neighborhoods, and Residual Maps"
               href: unit1/m09/s4-location-neighborhoods-and-residual-maps.qmd
-        - section: "10 Defend It"
+        - section: "10 Defend the Model"
           contents:
             - text: "10.1 The One-Page Analysis Record"
               href: unit1/m10/s1-the-one-page-analysis-record.qmd
