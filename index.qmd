@@ -4,7 +4,7 @@ title: "Statistics for Mass Appraisers"
 
 A plain-language guide to the statistics behind paired sales analysis and the sales ratio study, written for mass appraisers who want their numbers to hold up when someone asks, "How did you get that?"
 
-**New here?** Start with [0.1 Two Appraisers, One Dataset](start/s1-two-appraisers-one-dataset.qmd), then work through the units in order.
+**New here?** Start with [1 Dispersion and Shape](unit1/m01/s1-mean-median-mode.qmd), then work through the units in order.
 
 ## Disclaimer
 
@@ -32,16 +32,4 @@ I built this course to close part of that gap and, honestly, to sharpen my own u
 
 - [IAAO Standard on Ratio Studies](https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf){target="_blank"} (PDF). The authority behind Unit 2.
 - [IAAO website](https://www.iaao.org){target="_blank"}
-
-**Course map**
-
-- [Introduction](start/s1-two-appraisers-one-dataset.qmd): orientation, tools, and a math refresher
-- [Unit 1: Paired Sales](unit1/m01/s1-mean-median-mode.qmd): regression-based adjustments, time adjustments, the cost approach side, and defending an analysis
-- [Unit 2: Sales Ratio](unit2/m01/s1-ratio-level-and-uniformity.qmd): reading, testing, and acting on the ratio study
-- [Glossary](glossary.qmd)
-- [Red-Flag Guide](red-flags.qmd): what to check when reviewing someone else's regression
-
-**Feedback**
-
-- [Feedback form](https://forms.gle/PUz34xzQecN6UPFAA){target="_blank"}
 
