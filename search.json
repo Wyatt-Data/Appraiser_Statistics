@@ -18,7 +18,7 @@
     "text": "Objective: State the one-difference, all-else-equal logic and list the assumptions hiding inside it.\nKey idea: A pair works only if everything else really is equal.\nPrevents: Not knowing what a single pair assumes.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "4 Paired Sales: Works and Breaks",
+      "4 Paired Sales Analysis",
       "4.1 The Logic of a Paired Sale"
     ]
   },
@@ -30,7 +30,7 @@
     "text": "Objective: Select pairs using written rules, document them, combine several pairs, and report a range, in a form suited to a licensing report.\nKey idea: Selection rules written before looking at results are the defense against cherry-picking.\nPrevents: Choosing only the pairs that agree.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "4 Paired Sales: Works and Breaks",
+      "4 Paired Sales Analysis",
       "4.3 Doing a Paired Sales Analysis Properly"
     ]
   },
@@ -42,7 +42,7 @@
     "text": "Objective: Name the fair criticisms (no error bar, hidden differences, selection after the fact) and the real fix.\nKey idea: The concept is sound; the implementation is where it fails.\nPrevents: Citing one pair as proof.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "4 Paired Sales: Works and Breaks",
+      "4 Paired Sales Analysis",
       "4.2 One Pair Is a Sample of One"
     ]
   },
@@ -90,7 +90,7 @@
     "text": "Objective: Answer the likely questions, including why this number, with a chart and a stated range.\nKey idea: A plain-language answer plus a chart beats a table of coefficients.\nPrevents: Freezing, or retreating into jargon.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "10 Defend It",
+      "10 Defend the Model",
       "10.4 Defending to a Board of Equalization"
     ]
   },
@@ -102,7 +102,7 @@
     "text": "Objective: Fill in a record of data, exclusions, method, results, and range that a stranger could reproduce.\nKey idea: If you cannot write it down, you cannot defend it.\nPrevents: Undefendable, unrepeatable work.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "10 Defend It",
+      "10 Defend the Model",
       "10.1 The One-Page Analysis Record"
     ]
   },
@@ -114,7 +114,7 @@
     "text": "Objective: Link each statistical failure to the credibility and reporting requirements.\nKey idea: Each check exists because a standard asks for credible, supportable results.\nPrevents: Not knowing why a check matters.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "10 Defend It",
+      "10 Defend the Model",
       "10.2 Standards Map: Where Each Failure Bites"
     ]
   },
@@ -126,8 +126,8 @@
     "text": "Objective: Show how interval width changes with n and judge whether a sample is large enough.\nKey idea: Precision grows with the square root of n, so doubling the data does not double the precision.\nPrevents: Drawing firm conclusions from a handful of sales.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
-      "3.2 Sample Size: Why 12 Sales Are Not 120"
+      "3 Beating Uncertainity with Hypothesis Testing",
+      "3.2 Sample Sizes"
     ]
   },
   {
@@ -138,7 +138,7 @@
     "text": "Objective: Define a null, read a p-value as how surprising the data is under the null, and explain alpha as a threshold.\nKey idea: A p-value is not the probability the hypothesis is true.\nPrevents: Reading p as proof.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
+      "3 Beating Uncertainity with Hypothesis Testing",
       "3.3 Hypothesis Testing in Plain Language"
     ]
   },
@@ -150,7 +150,7 @@
     "text": "Objective: Build an interval around an estimate and explain SD versus standard error.\nKey idea: SD describes the sales; standard error describes the estimate and shrinks as n grows.\nPrevents: Presenting a point estimate as exact, and mixing up SD and SE.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
+      "3 Beating Uncertainity with Hypothesis Testing",
       "3.1 Standard Error and Confidence Intervals"
     ]
   },
@@ -222,7 +222,7 @@
     "text": "Objective: Rank linearity, influence, constant variance, independence, and residual normality by the damage each does.\nKey idea: Normality matters least; a curve or one sale matters most.\nPrevents: Policing normality while a curve wrecks the model.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
+      "7 Model Assumptions",
       "7.1 Assumptions Ranked by What Actually Hurts"
     ]
   },
@@ -234,7 +234,7 @@
     "text": "Objective: Read a residual plot and recognize a curve, a funnel, and a cluster.\nKey idea: Residuals show what the model missed.\nPrevents: A straight line through a curve.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
+      "7 Model Assumptions",
       "7.2 Residual Plots, Curvature, and Diminishing Returns"
     ]
   },
@@ -246,7 +246,7 @@
     "text": "Objective: Detect overlapping variables with VIF and choose which to drop or combine.\nKey idea: Overlap inflates uncertainty and can flip signs.\nPrevents: ‘Square footage is negative.’\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
+      "7 Model Assumptions",
       "7.3 Multicollinearity and VIF"
     ]
   },
@@ -258,7 +258,7 @@
     "text": "Objective: Use a log price when adjustments should be percentages, and decide whether an interaction is warranted.\nKey idea: Percent markets need log models; interactions are optional and easy to overfit.\nPrevents: Dollar adjustments forced on a percent market.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
+      "7 Model Assumptions",
       "7.6 Transformations and an Optional Interactions Note"
     ]
   },
@@ -340,7 +340,7 @@
     "text": "Objective: Describe every column and what a row represents in the course data.\nKey idea: Know what a column means before it goes in a model.\nPrevents: Modeling variables you do not understand.\n\n\n\n Back to top",
     "crumbs": [
       "Introduction",
-      "0.4 Meet the Dataset"
+      "0.4 Meet the Dataset: EDA"
     ]
   },
   {
@@ -589,7 +589,7 @@
     "text": "Objective: Convert between percent and percentage point, read an exponent, explain what a log does, and complete the baseline quiz.\nKey idea: A log turns multiplication into addition, which is why percent adjustments live there.\nPrevents: Reading a log-model coefficient of 0.04 as four cents.\n\n\n\n Back to top",
     "crumbs": [
       "Introduction",
-      "0.6 Math Refresher and Self-Check"
+      "0.6 Math Refresher"
     ]
   },
   {
@@ -659,7 +659,7 @@
     "text": "Objective: Identify sales that move the model and classify them the same way as outliers.\nKey idea: Influence is not the same as distance from the line.\nPrevents: One odd sale driving a coefficient, or deleting by feel.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
+      "7 Model Assumptions",
       "7.4 Influential Sales: Leverage, DFFITS, DFBETAS"
     ]
   },
@@ -671,7 +671,7 @@
     "text": "Objective: Hold back some sales, predict them, and compare errors with the training fit.\nKey idea: A model that only describes its own sales is not a model.\nPrevents: Overfit models that fail on the next sale.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
+      "7 Model Assumptions",
       "7.7 Validation: Predicting Sales the Model Has Not Seen"
     ]
   },
@@ -683,7 +683,7 @@
     "text": "Objective: Use all three and state the weakness of each.\nKey idea: Stepwise p-values are biased; theory plus AIC/BIC is steadier.\nPrevents: Models built only by dropping high p-values.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "7 Diagnostics and Model Building",
+      "7 Model Assumptions",
       "7.5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand"
     ]
   },
@@ -767,8 +767,8 @@
     "text": "Objective: Say which of coefficient, interval, and p answers how much, and which answers whether it is distinguishable from zero.\nKey idea: A tiny p can sit on a tiny effect, and a huge effect can have a wide interval.\nPrevents: ‘p of 0.001 means the garage adds a lot.’\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
-      "3.4 The P-Value Is Not a Price Tag"
+      "3 Beating Uncertainity with Hypothesis Testing",
+      "3.4 The P-Value"
     ]
   },
   {
@@ -779,7 +779,7 @@
     "text": "Objective: Choose between a mean-based test and a rank-based test given the data’s shape and size.\nKey idea: Rank tests give up a little power to gain safety on skewed or small data.\nPrevents: A t-test on skewed small samples.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
+      "3 Beating Uncertainity with Hypothesis Testing",
       "3.5 Parametric vs Non-Parametric"
     ]
   },
@@ -791,7 +791,7 @@
     "text": "Objective: Read a Q-Q plot, run Shapiro-Wilk, and state what it can and cannot prove.\nKey idea: Passing a normality test is not proof, and the plot carries more weight than the p-value.\nPrevents: Treating p above 0.05 as evidence of normality.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "3 Uncertainty and Hypothesis Testing",
+      "3 Beating Uncertainity with Hypothesis Testing",
       "3.6 Q-Q Plots and Shapiro-Wilk"
     ]
   },
@@ -803,7 +803,7 @@
     "text": "Objective: Turn a model into a value and range for one subject property and into comparable adjustments an owner can follow.\nKey idea: The model describes the market; the appeal asks about one house, so the uncertainty is wider.\nPrevents: Presenting a market average as this property’s exact value.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "10 Defend It",
+      "10 Defend the Model",
       "10.3 From a Market Model to One Appeal"
     ]
   },
@@ -815,7 +815,7 @@
     "text": "Objective: Find planted errors in a full analysis using the red-flag guide.\nKey idea: Errors in someone else’s work teach you about yours.\nPrevents: Missing in your own work what you catch in others’.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "10 Defend It",
+      "10 Defend the Model",
       "10.5 Capstone: Review a Flawed Analysis"
     ]
   },
@@ -828,7 +828,7 @@
     "crumbs": [
       "Unit 1: Paired Sales",
       "2 Exploratory Data Analysis",
-      "2.4 Binning and Subsetting Around the Subject"
+      "2.4 Binning"
     ]
   },
   {
@@ -840,7 +840,7 @@
     "crumbs": [
       "Unit 1: Paired Sales",
       "2 Exploratory Data Analysis",
-      "2.1 Look Before You Model: Six Charts"
+      "2.1 Charts"
     ]
   },
   {
@@ -864,7 +864,7 @@
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
-      "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped"
+      "1.3 The Bell Curve & Z-Scores"
     ]
   },
   {
@@ -875,8 +875,8 @@
     "text": "Objective: Recognize researcher degrees of freedom and apply the reproducibility test.\nKey idea: $80 to $82, a dollar on the garage, and $5,000 for landscaping is not analysis. It is a destination with a route drawn afterward.\nPrevents: Tweaking inputs until the value lands.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "4 Paired Sales: Works and Breaks",
-      "4.5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer"
+      "4 Paired Sales Analysis",
+      "4.5 Reverse-Engineering a Value"
     ]
   },
   {
@@ -887,7 +887,7 @@
     "text": "Objective: Compare the three on the same data and say when they agree and when they do not.\nKey idea: When pairs disagree, the spread is the finding.\nPrevents: Averaging disagreeing pairs without looking at the scatter.\n\n\n\n Back to top",
     "crumbs": [
       "Unit 1: Paired Sales",
-      "4 Paired Sales: Works and Breaks",
+      "4 Paired Sales Analysis",
       "4.4 Worked Example: One Pair, Ten Pairs, Regression"
     ]
   },
