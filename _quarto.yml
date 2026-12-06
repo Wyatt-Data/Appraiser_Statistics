@@ -17,6 +17,8 @@ website:
         href: unit2/m01/s1-ratio-level-and-uniformity.qmd
       - text: "Resources"
         href: glossary.qmd
+      - text: "Feedback"
+        href: https://forms.gle/6BftzBymGCYfL7LVA
   sidebar:
     - id: start
       title: "Start Here"
@@ -213,6 +215,8 @@ website:
       title: "Resources"
       style: docked
       contents:
+        - text: "Home"
+          href: index.qmd
         - glossary.qmd
         - red-flags.qmd
 
