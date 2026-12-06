@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>S1 Mean, Median, Mode (R, Excel) – Statistics for Mass Appraisers</title>
+<title>1.1 Mean, Median, Mode (R, Excel) – Statistics for Mass Appraisers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -520,7 +520,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../unit1/m01/s1-mean-median-mode.html">1 Dispersion and Shape</a></li><li class="breadcrumb-item"><a href="../../unit1/m01/s1-mean-median-mode.html">1.1 Mean, Median, Mode</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">S1 Mean, Median, Mode (R, Excel)</h1>
+<h1 class="title">1.1 Mean, Median, Mode (R, Excel)</h1>
 </div>
 
 
@@ -540,8 +540,197 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Objective:</strong> Choose the right center for a given dataset and explain the choice.</p>
 <p><strong>Key idea:</strong> A few big sales drag the mean; the median resists.</p>
 <p><strong>Prevents:</strong> Calling a skewed average “typical.”</p>
+<section id="three-ways-to-say-typical" class="level2">
+<h2 class="anchored" data-anchor-id="three-ways-to-say-typical">Three ways to say “typical”</h2>
+<p>Only one of them survives a $2 million sale in the neighborhood.</p>
+<ul>
+<li><strong>Mean (the average).</strong> Add every value and divide by how many there are. Every value pulls on it, so an extreme value pulls hard. In Excel: <code>=AVERAGE(range)</code>.</li>
+<li><strong>Median (the middle).</strong> Sort the values and take the one in the middle. With an even count, average the two middle values. It cares about the order of the sales, not how extreme the extremes are. In Excel: <code>=MEDIAN(range)</code>.</li>
+<li><strong>Mode (the most common).</strong> The value that shows up most often. In Excel: <code>=MODE(range)</code>, which also works as <code>=MODE.SNGL(range)</code>.</li>
+</ul>
+<p>When the mean and the median are close, the prices are roughly balanced around the middle. When they are far apart, a few extreme values are pulling the average. Section 1.3 gives that pattern its name, skew.</p>
+</section>
+<section id="worked-example-one-big-sale" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example-one-big-sale">Worked example: one big sale</h2>
+<p>A neighborhood has 30 recent sales, from $249,000 to $450,000. Here is the center three ways, then again after one $2,000,000 sale is added.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>30 sales</th>
+<th>After adding one $2,000,000 sale</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mean</td>
+<td>$340,067</td>
+<td>$393,613</td>
+<td>+$53,546</td>
+</tr>
+<tr class="even">
+<td>Median</td>
+<td>$336,500</td>
+<td>$337,000</td>
+<td>+$500</td>
+</tr>
+<tr class="odd">
+<td>Mode</td>
+<td>$347,000</td>
+<td>$347,000</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>The median of the 30 sales is the average of the 15th and 16th values ($336,000 and $337,000). Adding the big sale moves the middle by one position, from $336,500 to $337,000.</p>
+<p>The mean moved more than 100 times as far as the median. One sale did that.</p>
+<p>The mode here is an accident. Two sales happened to sell at $347,000. It says nothing about the market.</p>
+</section>
+<section id="before-and-after" class="level2">
+<h2 class="anchored" data-anchor-id="before-and-after">Before and after</h2>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Before: reporting the average
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>“The average price in this neighborhood is $393,613.”</p>
+<p>Of the 31 sales, 26 sold for less than that number. A house at $393,613 would be one of the more expensive in the neighborhood, not a typical one.</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>After: reporting the median beside it
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>“The median price is $337,000. The mean is $393,613 because one $2,000,000 sale pulls it up.”</p>
+<p>Half the sales sold for more and half for less. The gap between the two numbers is itself a finding.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="when-the-mode-is-the-right-tool" class="level2">
+<h2 class="anchored" data-anchor-id="when-the-mode-is-the-right-tool">When the mode is the right tool</h2>
+<p>The mode earns its keep with categories. Quality ratings, home styles, and garage types are words, not numbers, so a mean or median of them means nothing. The mode answers the useful question: which one is most common?</p>
+<p>In the same 30 sales, the quality ratings split like this.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Quality</th>
+<th>Sales</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Low</td>
+<td>4</td>
+<td>13%</td>
+</tr>
+<tr class="even">
+<td>Average</td>
+<td>16</td>
+<td>53%</td>
+</tr>
+<tr class="odd">
+<td>Good</td>
+<td>8</td>
+<td>27%</td>
+</tr>
+<tr class="even">
+<td>Excellent</td>
+<td>2</td>
+<td>7%</td>
+</tr>
+</tbody>
+</table>
+<p>The mode is Average, and a bit over half the sales sit there. That is information you can act on when you choose which sales to compare.</p>
+</section>
+<section id="try-it-in-excel" class="level2">
+<h2 class="anchored" data-anchor-id="try-it-in-excel">Try it in Excel</h2>
+<p><a href="../../downloads/1-1-mean-median-mode-exercise.xlsx">Download the workbook for this section</a>.</p>
+<ol type="1">
+<li>On the Center sheet, click each formula and say in words what it does.</li>
+<li>Change the added sale from $2,000,000 to $900,000, then to $400,000. Watch the mean and the median.</li>
+<li>Type a new price over any cell on the Prices sheet. Which of the three measures moves, and which stays put?</li>
+<li>On the Quality sheet, name the most common rating. Explain why the mode of the price column is not a useful number.</li>
+</ol>
+<p><em>The 30 sales on this page are simulated for this lesson. Section 0.4 introduces the course dataset.</em></p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Red Flag
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>An average sale price reported alone, or called “typical” when a few expensive sales drive it. Ask for the median next to it. When the two disagree, the gap is the story.</p>
+</div>
+</div>
+</section>
+<section id="check-yourself" class="level2">
+<h2 class="anchored" data-anchor-id="check-yourself">Check yourself</h2>
+<p><strong>1.</strong> Five sale prices: $300,000, $310,000, $320,000, $330,000, and $1,900,000. Which number best describes a typical sale?</p>
+<ol type="a">
+<li>The mean, $632,000</li>
+<li>The median, $320,000</li>
+<li>The mode</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol start="2" type="a">
+<li>The mean of $632,000 is higher than four of the five sales. One sale drags it. The median ignores how extreme that sale is.</li>
+</ol>
+</details>
+<p><strong>2.</strong> The most expensive sale in a neighborhood doubles in price. What happens to the median and the mean?</p>
+<details>
+<summary>
+Answer
+</summary>
+The mean rises, because the new value is part of the sum. The median stays the same as long as that sale was already above the middle, because only the order matters.
+</details>
+<p><strong>3.</strong> You want to describe the most common garage type in a set of sales (attached, detached, carport, none). Which measure fits?</p>
+<ol type="a">
+<li>Mean</li>
+<li>Median</li>
+<li>Mode</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol start="3" type="a">
+<li>Garage type is a category, so only the mode makes sense.</li>
+</ol>
+</details>
+</section>
+<section id="terms-in-this-section" class="level2">
+<h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in this section</h2>
+<p>Mean, median, mode, skew, and outlier. See the <a href="../../glossary.html">Glossary</a>.</p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
