@@ -1,8 +1,19 @@
 ---
 title: "Statistics for Mass Appraisers"
 ---
+Mass appraisal depends on thousands of data points and countless professional judgments. Yet the statistical tools that could help us test those judgments, explain our conclusions, and improve our work are often overlooked.
 
-A plain-language guide to the statistics behind paired sales analysis and the sales ratio study, written for mass appraisers who want their numbers to hold up when someone asks, "How did you get that?"
+Too often, we calculate figures without understanding what they mean, apply adjustments without adequately supporting them, and produce reports that are difficult to explain, let alone defend. We have no shortage of numbers. What we sometimes lack is an understanding of what those numbers are trying to tell us.
+
+This website is an attempt to remedy that.
+
+Here you'll find practical lessons on statistical concepts, the assumptions behind them, how to interpret common metrics, and how to put them to work in appraisal reporting, including the sales ratio studies.
+
+You needn't be a mathematician, and there's no prize for making things more complicated than they need to be. Statistics are not magic, nor are they something to be feared. They are tools, and like any tool, they're considerably more useful when you know how to use them.
+
+Our work deserves to be understood, our conclusions deserve to be supported, and the public deserves more than a number with a question mark hanging over it.
+
+It's time we got better acquainted with statistics.
 
 **New here?** Start with [1 Dispersion and Shape](unit1/m01/s1-mean-median-mode.qmd), then work through the units in order.
 
@@ -22,14 +33,30 @@ A plain-language guide to the statistics behind paired sales analysis and the sa
 
 ## About the author
 
-I'm Wyatt Williams, a data scientist by training with a master's degree in data analytics and a background in business analytics and economics. I came into property appraisal recently, and one thing stood out right away: statistics are everywhere in the work, and the checks that make them trustworthy are often skipped.
+I'm Wyatt. I work in mass appraisal and come from a background in data science and economics.
 
-I built this course to close part of that gap and, honestly, to sharpen my own understanding along the way. I am not an authority on appraisal practice. I know some statistics, I am still learning the appraisal side, and I want this to be useful to the people who do the work every day. If something here is wrong, I want to hear about it.
+When I entered the appraisal profession, I found a field full of talented people doing important work, but one that could stand to make better use of statistics. It seemed a shame to have so much data at our disposal and so little guidance on what to do with it.
 
-## Quick references
+After several people approached me about teaching and providing workshops, I decided to put together something more permanent: a practical resource that people could keep coming back to when the numbers stopped making sense.
 
-**Official source**
+I don't claim to have all the answers, and I'm certainly not here to tell experienced appraisers how to do their jobs. I simply know a thing or two about statistics, and I'd like to help make those concepts a little less mysterious.
+
+Consider this a place to learn, ask questions, challenge assumptions, and perhaps discover that statistics aren't nearly as troublesome as we've made them out to be.
+
+## Additional references
+
+**Here is the offical IAAO sources for Sales Ratio**
 
 - [IAAO Standard on Ratio Studies](https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf){target="_blank"} (PDF). The authority behind Unit 2.
 - [IAAO website](https://www.iaao.org){target="_blank"}
 
+**StatQuest** is my favorite source for learning statistics. Josh Starmer, the creator of this channel has done a phenomenal job creating videos that I have used throughout this course to help explain confusing topics clearly. 
+
+- [StatQuest Website](https://statquest.org/video_index.html){target="_blank"} 
+- [Youtube - Statistics Fundamentals](https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9){target="_blank"} 
+- [Youtube - Linear Regression and Linear Models](https://www.youtube.com/playlist?list=PLblh5JKOoLUIzaEkCLIUxQFjPIlapw8nU){target="_blank"} 
+
+**Other great resources include:** 
+
+- [Storytelling with Data](https://www.storytellingwithdata.com/chart-guide){target="_blank"} This website offers tutorials on creating all kinds of charts in Excel, but the book is equally valuable for teaching you how to communicate more effectively through data visualization.
+- [Naked Statistics: Stripping the Dread from the Data](https://a.co/d/02dMEK6F){target="_blank"} This book introduces statistical concepts with almost no math, yet fundamentally changed how I think about and use data in my work.
