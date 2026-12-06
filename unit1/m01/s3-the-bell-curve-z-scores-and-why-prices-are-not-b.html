@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>S3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel) – Statistics for Mass Appraisers</title>
+<title>1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel) – Statistics for Mass Appraisers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -521,7 +521,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../unit1/m01/s1-mean-median-mode.html">1 Dispersion and Shape</a></li><li class="breadcrumb-item"><a href="../../unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html">1.3 The Bell Curve &amp; Z-Scores</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">S3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)</h1>
+<h1 class="title">1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)</h1>
 </div>
 
 
@@ -541,8 +541,219 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Objective:</strong> Use the 68/95 picture to say how unusual a value is, and recognize when it does not apply.</p>
 <p><strong>Key idea:</strong> Two standard deviations is about 95% for bell-shaped data; prices are skewed, and a log often fixes that.</p>
 <p><strong>Prevents:</strong> Applying the 95% rule to raw prices, and cleaning skew away as outliers.</p>
+<section id="watch-first" class="level2">
+<h2 class="anchored" data-anchor-id="watch-first">Watch first</h2>
+<!-- VIDEO: paste the YouTube embed here. Use the Quarto video shortcode with your YouTube link. Target length: 8 to 10 minutes. -->
+<p>The video walks through the pictures below. The reading adds the numbers.</p>
+</section>
+<section id="the-bell-curve-and-the-6895-picture" class="level2">
+<h2 class="anchored" data-anchor-id="the-bell-curve-and-the-6895-picture">The bell curve and the 68/95 picture</h2>
+<p>Some data piles up in the middle and thins out evenly on both sides. Plot it and you get a bell. Heights of adults look like this. Test scores often do.</p>
+<p>For data shaped like a bell, standard deviation (SD) has a handy meaning.</p>
+<ul>
+<li>About <strong>68%</strong> of values fall within 1 SD of the mean.</li>
+<li>About <strong>95%</strong> fall within 2 SD.</li>
+<li>Nearly all fall within 3 SD.</li>
+</ul>
+<p>That is the picture behind the phrase “two standard deviations is about 95%.” It describes how individual values scatter, and it only holds for bell-shaped data.</p>
+</section>
+<section id="z-scores-how-far-from-typical" class="level2">
+<h2 class="anchored" data-anchor-id="z-scores-how-far-from-typical">Z-scores: how far from typical</h2>
+<p>A z-score says how many standard deviations a value sits from the mean. A z-score of 0 is dead center. A z-score of 2 is two SDs above the mean. A z-score of -1.5 is one and a half SDs below.</p>
+<p>You will not calculate one by hand. In Excel, <code>=STANDARDIZE(value, mean, sd)</code> does it, as does <code>=(value-mean)/sd</code>.</p>
+<p>For bell-shaped data, a z-score beyond plus or minus 2 happens about 1 time in 20. It is unusual, not impossible.</p>
+<p>Here are three sales from the neighborhood in sections 1.1 and 1.2. Its 30 sales have a mean of $340,067 and an SD of $52,156.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sale</th>
+<th>z-score</th>
+<th>Reading</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>$450,000</td>
+<td>2.11</td>
+<td>Just over 2 SDs above the mean. Unusual, not extreme.</td>
+</tr>
+<tr class="even">
+<td>$249,000</td>
+<td>-1.75</td>
+<td>Within 2 SDs below the mean. Ordinary.</td>
+</tr>
+<tr class="odd">
+<td>$2,000,000 (the added sale)</td>
+<td>31.8</td>
+<td>Far outside anything this neighborhood produces.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="when-the-rule-works-the-neighborhood" class="level2">
+<h2 class="anchored" data-anchor-id="when-the-rule-works-the-neighborhood">When the rule works: the neighborhood</h2>
+<p>Count how many of the 30 sales fall inside 1 and 2 SDs of the mean.</p>
+<ul>
+<li>Within 1 SD ($287,910 to $392,223): <strong>21 of 30</strong>, which is 70%. The picture says about 68%.</li>
+<li>Within 2 SD ($235,754 to $444,379): <strong>29 of 30</strong>, which is 97%. The picture says about 95%.</li>
+</ul>
+<p>The rule works because this neighborhood’s prices are fairly balanced around the middle.</p>
+</section>
+<section id="when-it-fails-a-whole-market" class="level2">
+<h2 class="anchored" data-anchor-id="when-it-fails-a-whole-market">When it fails: a whole market</h2>
+<p>Now take 200 simulated sales from a wide market, from small starter homes to large estates. The mean is $340,595, the median is $304,000, and the SD is $192,833.</p>
+<div class="{=html}">
+<figure style="margin:1.2rem 0;max-width:560px" class="figure">
+<svg viewbox="0 0 360 235" role="img" aria-label="Histogram of 200 sale prices in dollars. Most sales sit between $100,000 and $500,000, with a long tail to the right." style="width:100%;height:auto;font-family:Arial,sans-serif">
+<line x1="12" y1="190" x2="348" y2="190" stroke="#555" stroke-width="1"></line><rect x="13.0" y="172.2" width="26.0" height="17.8" fill="#1b3a5c"></rect><text x="26.0" y="169.2" font-size="9" text-anchor="middle" fill="#333">6</text><rect x="41.0" y="74.5" width="26.0" height="115.5" fill="#1b3a5c"></rect><text x="54.0" y="71.5" font-size="9" text-anchor="middle" fill="#333">39</text><rect x="69.0" y="36.0" width="26.0" height="154.0" fill="#1b3a5c"></rect><text x="82.0" y="33.0" font-size="9" text-anchor="middle" fill="#333">52</text><rect x="97.0" y="47.8" width="26.0" height="142.2" fill="#1b3a5c"></rect><text x="110.0" y="44.8" font-size="9" text-anchor="middle" fill="#333">48</text><rect x="125.0" y="113.0" width="26.0" height="77.0" fill="#1b3a5c"></rect><text x="138.0" y="110.0" font-size="9" text-anchor="middle" fill="#333">26</text><rect x="153.0" y="154.5" width="26.0" height="35.5" fill="#1b3a5c"></rect><text x="166.0" y="151.5" font-size="9" text-anchor="middle" fill="#333">12</text><rect x="181.0" y="175.2" width="26.0" height="14.8" fill="#1b3a5c"></rect><text x="194.0" y="172.2" font-size="9" text-anchor="middle" fill="#333">5</text><rect x="209.0" y="181.1" width="26.0" height="8.9" fill="#1b3a5c"></rect><text x="222.0" y="178.1" font-size="9" text-anchor="middle" fill="#333">3</text><rect x="237.0" y="172.2" width="26.0" height="17.8" fill="#1b3a5c"></rect><text x="250.0" y="169.2" font-size="9" text-anchor="middle" fill="#333">6</text><rect x="265.0" y="190.0" width="26.0" height="0.0" fill="#1b3a5c"></rect><rect x="293.0" y="184.1" width="26.0" height="5.9" fill="#1b3a5c"></rect><text x="306.0" y="181.1" font-size="9" text-anchor="middle" fill="#333">2</text><rect x="321.0" y="187.0" width="26.0" height="3.0" fill="#1b3a5c"></rect><text x="334.0" y="184.0" font-size="9" text-anchor="middle" fill="#333">1</text><line x1="12.0" y1="190" x2="12.0" y2="194" stroke="#555"></line><text x="12.0" y="206" font-size="10" text-anchor="middle" fill="#333">$0</text><line x1="68.0" y1="190" x2="68.0" y2="194" stroke="#555"></line><text x="68.0" y="206" font-size="10" text-anchor="middle" fill="#333">$200k</text><line x1="124.0" y1="190" x2="124.0" y2="194" stroke="#555"></line><text x="124.0" y="206" font-size="10" text-anchor="middle" fill="#333">$400k</text><line x1="180.0" y1="190" x2="180.0" y2="194" stroke="#555"></line><text x="180.0" y="206" font-size="10" text-anchor="middle" fill="#333">$600k</text><line x1="236.0" y1="190" x2="236.0" y2="194" stroke="#555"></line><text x="236.0" y="206" font-size="10" text-anchor="middle" fill="#333">$800k</text><line x1="292.0" y1="190" x2="292.0" y2="194" stroke="#555"></line><text x="292.0" y="206" font-size="10" text-anchor="middle" fill="#333">$1M</text><line x1="348.0" y1="190" x2="348.0" y2="194" stroke="#555"></line><text x="348.0" y="206" font-size="10" text-anchor="end" fill="#333">$1.2M</text><line x1="215.4" y1="24" x2="215.4" y2="190" stroke="#C0392B" stroke-width="1.5" stroke-dasharray="5,4"></line><text x="211.4" y="16" font-size="10" text-anchor="end" fill="#C0392B">mean + 2 SD = $726k</text>
+</svg>
+<figcaption style="font-size:0.9rem;color:#444">
+200 simulated sale prices. Bars show how many sales fall in each $100,000 band. The dashed line marks the mean plus 2 SDs.
+</figcaption>
+</figure>
+</div>
+<p>The pile sits on the left, with a long tail stretching right. Apply the 95% rule anyway and the mean plus or minus 2 SDs runs from <strong>-$45,071 to $726,261</strong>. The rule says a normal sale could be below zero. No sale can.</p>
+<p>Look at where the misses land. The picture predicts about 2.5% of sales above the range and 2.5% below. Here, 12 sales (6%) sit above and none sit below. The total outside the range is close to 5%, which hides the problem. The shape of the data does not match the shape of the rule.</p>
+</section>
+<section id="skew-is-not-the-same-as-outliers" class="level2">
+<h2 class="anchored" data-anchor-id="skew-is-not-the-same-as-outliers">Skew is not the same as outliers</h2>
+<p><strong>Skew</strong> means the data is lopsided, with a long tail on one side. Sale prices are right-skewed. They cannot fall below zero, but nothing stops a few estates from selling far above the rest.</p>
+<p>An <strong>outlier</strong> is a single value that sits far from the others.</p>
+<p>The difference matters at the keyboard. A skewed market produces many high sales. Those sales are not errors. They are the real upper end of the market. Delete them for being “outliers” and you have erased the expensive end of the market from your data. Section 2.3 shows how to sort each flagged sale into an error, an atypical property, or a true extreme.</p>
+</section>
+<section id="logs-make-prices-behave" class="level2">
+<h2 class="anchored" data-anchor-id="logs-make-prices-behave">Logs make prices behave</h2>
+<p>A log turns dollar gaps into percent gaps. On a log scale, each step to the right is the same percentage increase, about 40% in the chart below.</p>
+<div class="{=html}">
+<figure style="margin:1.2rem 0;max-width:560px" class="figure">
+<svg viewbox="0 0 360 235" role="img" aria-label="Histogram of the same 200 sale prices on a log scale. The bars form a roughly symmetric bell shape." style="width:100%;height:auto;font-family:Arial,sans-serif">
+<line x1="12" y1="190" x2="348" y2="190" stroke="#555" stroke-width="1"></line><rect x="13.0" y="187.3" width="31.6" height="2.7" fill="#2e8b7a"></rect><text x="28.8" y="184.3" font-size="9" text-anchor="middle" fill="#333">1</text><rect x="46.6" y="176.5" width="31.6" height="13.5" fill="#2e8b7a"></rect><text x="62.4" y="173.5" font-size="9" text-anchor="middle" fill="#333">5</text><rect x="80.2" y="160.3" width="31.6" height="29.7" fill="#2e8b7a"></rect><text x="96.0" y="157.3" font-size="9" text-anchor="middle" fill="#333">11</text><rect x="113.8" y="114.4" width="31.6" height="75.6" fill="#2e8b7a"></rect><text x="129.6" y="111.4" font-size="9" text-anchor="middle" fill="#333">28</text><rect x="147.4" y="73.8" width="31.6" height="116.2" fill="#2e8b7a"></rect><text x="163.2" y="70.8" font-size="9" text-anchor="middle" fill="#333">43</text><rect x="181.0" y="36.0" width="31.6" height="154.0" fill="#2e8b7a"></rect><text x="196.8" y="33.0" font-size="9" text-anchor="middle" fill="#333">57</text><rect x="214.6" y="103.5" width="31.6" height="86.5" fill="#2e8b7a"></rect><text x="230.4" y="100.5" font-size="9" text-anchor="middle" fill="#333">32</text><rect x="248.2" y="152.2" width="31.6" height="37.8" fill="#2e8b7a"></rect><text x="264.0" y="149.2" font-size="9" text-anchor="middle" fill="#333">14</text><rect x="281.8" y="168.4" width="31.6" height="21.6" fill="#2e8b7a"></rect><text x="297.6" y="165.4" font-size="9" text-anchor="middle" fill="#333">8</text><rect x="315.4" y="187.3" width="31.6" height="2.7" fill="#2e8b7a"></rect><text x="331.2" y="184.3" font-size="9" text-anchor="middle" fill="#333">1</text><line x1="12.0" y1="190" x2="12.0" y2="194" stroke="#555"></line><text x="12.0" y="206" font-size="10" text-anchor="middle" fill="#333">$50k</text><line x1="79.2" y1="190" x2="79.2" y2="194" stroke="#555"></line><text x="79.2" y="206" font-size="10" text-anchor="middle" fill="#333">$100k</text><line x1="146.4" y1="190" x2="146.4" y2="194" stroke="#555"></line><text x="146.4" y="206" font-size="10" text-anchor="middle" fill="#333">$200k</text><line x1="213.6" y1="190" x2="213.6" y2="194" stroke="#555"></line><text x="213.6" y="206" font-size="10" text-anchor="middle" fill="#333">$400k</text><line x1="280.8" y1="190" x2="280.8" y2="194" stroke="#555"></line><text x="280.8" y="206" font-size="10" text-anchor="middle" fill="#333">$800k</text><line x1="348.0" y1="190" x2="348.0" y2="194" stroke="#555"></line><text x="348.0" y="206" font-size="10" text-anchor="end" fill="#333">$1.6M</text>
+</svg>
+<figcaption style="font-size:0.9rem;color:#444">
+The same 200 sales on a log scale. Each step to the right is about 40% higher than the last.
+</figcaption>
+</figure>
+</div>
+<p>The lopsided pile becomes roughly symmetric. Now the 2-SD yardstick means something. In Excel, add a column with <code>=LN(price)</code>, take the average and SD of that column, then convert back with <code>=EXP(...)</code>.</p>
+<p>On these 200 sales, the middle price on the log scale is $294,726, and 2 SDs on either side convert back to <strong>$99,089 to $876,622</strong>. About 94.5% of the sales fall inside, with misses on both ends (5 above, 6 below). The range is lopsided in dollars, the way the market is. Section 0.6 refreshes logs, and section 7.6 uses them for regression.</p>
+</section>
+<section id="one-more-distinction" class="level2">
+<h2 class="anchored" data-anchor-id="one-more-distinction">One more distinction</h2>
+<p>The 2-SD rule describes how individual sales scatter. It is not the interval around an average. How precisely you know an average is a different quantity, called the standard error, and section 3.1 covers it. The standard error shrinks as you add data. The SD does not.</p>
+</section>
+<section id="before-and-after" class="level2">
+<h2 class="anchored" data-anchor-id="before-and-after">Before and after</h2>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Before: the rule applied to raw prices
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>“About 95% of prices fall within 2 SDs of the mean, so anything above $726,261 is an outlier. Delete it.”</p>
+<p>Twelve legitimate sales are removed, the range includes negative prices, and the top of the market is gone from the data.</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>After: shape first, then the rule
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>“The prices are right-skewed, so I check the 2-SD range on the log scale: $99,089 to $876,622.”</p>
+<p>The range fits the shape of the market, and the high sales stay in the data unless they are errors.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="try-it-in-excel" class="level2">
+<h2 class="anchored" data-anchor-id="try-it-in-excel">Try it in Excel</h2>
+<p>Use the Prices sheet from the <a href="../../downloads/1-1-mean-median-mode-exercise.xlsx">1.1 workbook</a>.</p>
+<ol type="1">
+<li>In column E, enter <code>=(B2-AVERAGE($B$2:$B$31))/STDEV($B$2:$B$31)</code> and fill it down to row 31.</li>
+<li>Count the sales beyond plus or minus 2: <code>=COUNTIF(E2:E31,"&gt;2")+COUNTIF(E2:E31,"&lt;-2")</code>.</li>
+<li>Find the share inside 1 SD and inside 2 SD, and compare them with 68% and 95%.</li>
+<li>Compute the z-score for the added $2,000,000 sale, using the mean and SD of the 30 sales.</li>
+<li>In column F, enter <code>=LN(B2)</code> and fill down. Make a histogram of column B and of column F. Does the log version look more balanced?</li>
+</ol>
+<p><em>The sales on this page are simulated for this lesson. Section 0.4 introduces the course dataset.</em></p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Red Flag
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The 2-SD rule applied to raw prices, or the long tail of expensive sales called outliers and deleted. Check the shape of the data first.</p>
+</div>
+</div>
+</section>
+<section id="check-yourself" class="level2">
+<h2 class="anchored" data-anchor-id="check-yourself">Check yourself</h2>
+<p><strong>1.</strong> A $450,000 sale has a z-score of 2.11 in a neighborhood. What does that tell you?</p>
+<ol type="a">
+<li>It is an error and should be deleted.</li>
+<li>It sits a little over 2 SDs above the mean: unusual, but not extreme.</li>
+<li>It is the median.</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol start="2" type="a">
+<li>A z-score beyond 2 is about a 1-in-20 event for bell-shaped data. That makes it worth a look, not an automatic deletion.</li>
+</ol>
+</details>
+<p><strong>2.</strong> A county-wide price set has a mean of $340,595 and an SD of $192,833. Why is “mean minus 2 SDs” a problem?</p>
+<details>
+<summary>
+Answer
+</summary>
+It comes out to -$45,071. Prices cannot be negative, which shows the data is right-skewed and the bell-curve rule does not fit raw prices.
+</details>
+<p><strong>3.</strong> A right-skewed market has many sales above $700,000. Should you delete them as outliers?</p>
+<ol type="a">
+<li>Yes, because they are far from the mean.</li>
+<li>No, because they are the real upper end of the market, unless they are errors.</li>
+<li>Yes, because 95% of sales should be within 2 SDs.</li>
+</ol>
+<details>
+<summary>
+Answer
+</summary>
+<ol start="2" type="a">
+<li>Skew puts many high sales in the data. Deleting them removes part of the market. Check each for errors, and use the median or a log scale for the analysis.</li>
+</ol>
+</details>
+</section>
+<section id="terms-in-this-section" class="level2">
+<h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in this section</h2>
+<p>Normal distribution, z-score, skew, outlier, standard deviation, and log. See the <a href="../../glossary.html">Glossary</a>.</p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

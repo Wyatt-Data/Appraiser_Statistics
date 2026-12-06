@@ -1237,9 +1237,153 @@
   {
     "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html",
     "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html",
-    "title": "S3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
     "section": "",
-    "text": "Objective: Use the 68/95 picture to say how unusual a value is, and recognize when it does not apply.\nKey idea: Two standard deviations is about 95% for bell-shaped data; prices are skewed, and a log often fixes that.\nPrevents: Applying the 95% rule to raw prices, and cleaning skew away as outliers.\n\n\n\n Back to top",
+    "text": "Objective: Use the 68/95 picture to say how unusual a value is, and recognize when it does not apply.\nKey idea: Two standard deviations is about 95% for bell-shaped data; prices are skewed, and a log often fixes that.\nPrevents: Applying the 95% rule to raw prices, and cleaning skew away as outliers.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#watch-first",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#watch-first",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Watch first",
+    "text": "Watch first\n\nThe video walks through the pictures below. The reading adds the numbers.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#the-bell-curve-and-the-6895-picture",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#the-bell-curve-and-the-6895-picture",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "The bell curve and the 68/95 picture",
+    "text": "The bell curve and the 68/95 picture\nSome data piles up in the middle and thins out evenly on both sides. Plot it and you get a bell. Heights of adults look like this. Test scores often do.\nFor data shaped like a bell, standard deviation (SD) has a handy meaning.\n\nAbout 68% of values fall within 1 SD of the mean.\nAbout 95% fall within 2 SD.\nNearly all fall within 3 SD.\n\nThat is the picture behind the phrase “two standard deviations is about 95%.” It describes how individual values scatter, and it only holds for bell-shaped data.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#z-scores-how-far-from-typical",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#z-scores-how-far-from-typical",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Z-scores: how far from typical",
+    "text": "Z-scores: how far from typical\nA z-score says how many standard deviations a value sits from the mean. A z-score of 0 is dead center. A z-score of 2 is two SDs above the mean. A z-score of -1.5 is one and a half SDs below.\nYou will not calculate one by hand. In Excel, =STANDARDIZE(value, mean, sd) does it, as does =(value-mean)/sd.\nFor bell-shaped data, a z-score beyond plus or minus 2 happens about 1 time in 20. It is unusual, not impossible.\nHere are three sales from the neighborhood in sections 1.1 and 1.2. Its 30 sales have a mean of $340,067 and an SD of $52,156.\n\n\n\n\n\n\n\n\nSale\nz-score\nReading\n\n\n\n\n$450,000\n2.11\nJust over 2 SDs above the mean. Unusual, not extreme.\n\n\n$249,000\n-1.75\nWithin 2 SDs below the mean. Ordinary.\n\n\n$2,000,000 (the added sale)\n31.8\nFar outside anything this neighborhood produces.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#when-the-rule-works-the-neighborhood",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#when-the-rule-works-the-neighborhood",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "When the rule works: the neighborhood",
+    "text": "When the rule works: the neighborhood\nCount how many of the 30 sales fall inside 1 and 2 SDs of the mean.\n\nWithin 1 SD ($287,910 to $392,223): 21 of 30, which is 70%. The picture says about 68%.\nWithin 2 SD ($235,754 to $444,379): 29 of 30, which is 97%. The picture says about 95%.\n\nThe rule works because this neighborhood’s prices are fairly balanced around the middle.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#when-it-fails-a-whole-market",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#when-it-fails-a-whole-market",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "When it fails: a whole market",
+    "text": "When it fails: a whole market\nNow take 200 simulated sales from a wide market, from small starter homes to large estates. The mean is $340,595, the median is $304,000, and the SD is $192,833.\n\n\n\n6395248261253621$0$200k$400k$600k$800k$1M$1.2Mmean + 2 SD = $726k\n\n\n200 simulated sale prices. Bars show how many sales fall in each $100,000 band. The dashed line marks the mean plus 2 SDs.\n\n\n\nThe pile sits on the left, with a long tail stretching right. Apply the 95% rule anyway and the mean plus or minus 2 SDs runs from -$45,071 to $726,261. The rule says a normal sale could be below zero. No sale can.\nLook at where the misses land. The picture predicts about 2.5% of sales above the range and 2.5% below. Here, 12 sales (6%) sit above and none sit below. The total outside the range is close to 5%, which hides the problem. The shape of the data does not match the shape of the rule.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#skew-is-not-the-same-as-outliers",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#skew-is-not-the-same-as-outliers",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Skew is not the same as outliers",
+    "text": "Skew is not the same as outliers\nSkew means the data is lopsided, with a long tail on one side. Sale prices are right-skewed. They cannot fall below zero, but nothing stops a few estates from selling far above the rest.\nAn outlier is a single value that sits far from the others.\nThe difference matters at the keyboard. A skewed market produces many high sales. Those sales are not errors. They are the real upper end of the market. Delete them for being “outliers” and you have erased the expensive end of the market from your data. Section 2.3 shows how to sort each flagged sale into an error, an atypical property, or a true extreme.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#logs-make-prices-behave",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#logs-make-prices-behave",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Logs make prices behave",
+    "text": "Logs make prices behave\nA log turns dollar gaps into percent gaps. On a log scale, each step to the right is the same percentage increase, about 40% in the chart below.\n\n\n\n1511284357321481$50k$100k$200k$400k$800k$1.6M\n\n\nThe same 200 sales on a log scale. Each step to the right is about 40% higher than the last.\n\n\n\nThe lopsided pile becomes roughly symmetric. Now the 2-SD yardstick means something. In Excel, add a column with =LN(price), take the average and SD of that column, then convert back with =EXP(...).\nOn these 200 sales, the middle price on the log scale is $294,726, and 2 SDs on either side convert back to $99,089 to $876,622. About 94.5% of the sales fall inside, with misses on both ends (5 above, 6 below). The range is lopsided in dollars, the way the market is. Section 0.6 refreshes logs, and section 7.6 uses them for regression.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#one-more-distinction",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#one-more-distinction",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "One more distinction",
+    "text": "One more distinction\nThe 2-SD rule describes how individual sales scatter. It is not the interval around an average. How precisely you know an average is a different quantity, called the standard error, and section 3.1 covers it. The standard error shrinks as you add data. The SD does not.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#before-and-after",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#before-and-after",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Before and after",
+    "text": "Before and after\n\n\n\n\n\n\n\n\n\nWarningBefore: the rule applied to raw prices\n\n\n\n“About 95% of prices fall within 2 SDs of the mean, so anything above $726,261 is an outlier. Delete it.”\nTwelve legitimate sales are removed, the range includes negative prices, and the top of the market is gone from the data.\n\n\n\n\n\n\n\n\n\n\nTipAfter: shape first, then the rule\n\n\n\n“The prices are right-skewed, so I check the 2-SD range on the log scale: $99,089 to $876,622.”\nThe range fits the shape of the market, and the high sales stay in the data unless they are errors.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#try-it-in-excel",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#try-it-in-excel",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Try it in Excel",
+    "text": "Try it in Excel\nUse the Prices sheet from the 1.1 workbook.\n\nIn column E, enter =(B2-AVERAGE($B$2:$B$31))/STDEV($B$2:$B$31) and fill it down to row 31.\nCount the sales beyond plus or minus 2: =COUNTIF(E2:E31,\"&gt;2\")+COUNTIF(E2:E31,\"&lt;-2\").\nFind the share inside 1 SD and inside 2 SD, and compare them with 68% and 95%.\nCompute the z-score for the added $2,000,000 sale, using the mean and SD of the 30 sales.\nIn column F, enter =LN(B2) and fill down. Make a histogram of column B and of column F. Does the log version look more balanced?\n\nThe sales on this page are simulated for this lesson. Section 0.4 introduces the course dataset.\n\n\n\n\n\n\nImportantRed Flag\n\n\n\nThe 2-SD rule applied to raw prices, or the long tail of expensive sales called outliers and deleted. Check the shape of the data first.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#check-yourself",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#check-yourself",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Check yourself",
+    "text": "Check yourself\n1. A $450,000 sale has a z-score of 2.11 in a neighborhood. What does that tell you?\n\nIt is an error and should be deleted.\nIt sits a little over 2 SDs above the mean: unusual, but not extreme.\nIt is the median.\n\n\n\nAnswer\n\n\nA z-score beyond 2 is about a 1-in-20 event for bell-shaped data. That makes it worth a look, not an automatic deletion.\n\n\n2. A county-wide price set has a mean of $340,595 and an SD of $192,833. Why is “mean minus 2 SDs” a problem?\n\n\nAnswer\n\nIt comes out to -$45,071. Prices cannot be negative, which shows the data is right-skewed and the bell-curve rule does not fit raw prices.\n\n3. A right-skewed market has many sales above $700,000. Should you delete them as outliers?\n\nYes, because they are far from the mean.\nNo, because they are the real upper end of the market, unless they are errors.\nYes, because 95% of sales should be within 2 SDs.\n\n\n\nAnswer\n\n\nSkew puts many high sales in the data. Deleting them removes part of the market. Check each for errors, and use the median or a log scale for the analysis.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#terms-in-this-section",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#terms-in-this-section",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Terms in this section",
+    "text": "Terms in this section\nNormal distribution, z-score, skew, outlier, standard deviation, and log. See the Glossary.",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
