@@ -1,12 +1,11 @@
 ---
-title: "1.1 Mean, Median, Mode (R, Excel)"
+title: "1.1 Mean, Median, Mode"
 ---
+The mean, median, and mode are often referred to as **measures of central tendancy**. In order to understand their importance we must first review distributions, which help explain the shape of the underlying data. There are 3 main types (we will dive into others later), namely, normal distribution (often described as a Gaususin distribtion, or a bell-shaped curve), left-skewed distribution, and a right-skewed distrition. 
 
-**Objective:** Choose the right center for a given dataset and explain the choice.
+![A descriptive caption](images/my-chart.png)
 
-**Key idea:** A few big sales drag the mean; the median resists.
-
-**Prevents:** Calling a skewed average "typical."
+<!-- VIDEO: paste the YouTube embed here. Use the Quarto video shortcode with your YouTube link. Target length: 6 to 8 minutes. -->
 
 ## Three ways to say "typical"
 
@@ -80,36 +79,7 @@ The mode is Average, and a bit over half the sales sit there. That is informatio
 An average sale price reported alone, or called "typical" when a few expensive sales drive it. Ask for the median next to it. When the two disagree, the gap is the story.
 :::
 
-## Check yourself
 
-**1.** Five sale prices: $300,000, $310,000, $320,000, $330,000, and $1,900,000. Which number best describes a typical sale?
-
-a. The mean, $632,000
-b. The median, $320,000
-c. The mode
-
-<details>
-<summary>Answer</summary>
-b. The mean of $632,000 is higher than four of the five sales. One sale drags it. The median ignores how extreme that sale is.
-</details>
-
-**2.** The most expensive sale in a neighborhood doubles in price. What happens to the median and the mean?
-
-<details>
-<summary>Answer</summary>
-The mean rises, because the new value is part of the sum. The median stays the same as long as that sale was already above the middle, because only the order matters.
-</details>
-
-**3.** You want to describe the most common garage type in a set of sales (attached, detached, carport, none). Which measure fits?
-
-a. Mean
-b. Median
-c. Mode
-
-<details>
-<summary>Answer</summary>
-c. Garage type is a category, so only the mode makes sense.
-</details>
 
 ## Terms in this section
 
