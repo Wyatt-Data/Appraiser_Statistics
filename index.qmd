@@ -11,8 +11,6 @@ Here you'll find practical lessons on statistical concepts, the assumptions behi
 
 Our work deserves to be understood, our conclusions deserve to be supported, and the public deserves more than a number with a question mark hanging over it.
 
-**New here?** Start with [1 Dispersion and Shape](unit1/m01/s1-mean-median-mode.qmd), then work through the units in order.
-
 ## Disclaimer
 
 ::: {.callout-note appearance="simple"}
@@ -34,8 +32,6 @@ I'm Wyatt. I work in mass appraisal and come from a background in data science a
 When I entered the appraisal profession, I found a field full of talented people doing important work, but one that could stand to make better use of statistics. It seemed a shame to have so much data at our disposal and so little guidance on what to do with it.
 
 After several people approached me about teaching and providing workshops, I decided to put together something more permanent: a practical resource that people could keep coming back to when the numbers stopped making sense.
-
-I don't claim to have all the answers, and I'm certainly not here to tell experienced appraisers how to do their jobs. I simply know a thing or two about statistics, and I'd like to help make those concepts a little less mysterious.
 
 Consider this a place to learn, ask questions, challenge assumptions, and perhaps discover that statistics aren't nearly as troublesome as we've made them out to be.
 
