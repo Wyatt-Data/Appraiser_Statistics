@@ -16,7 +16,7 @@ website:
       - text: "Unit 2: Sales Ratio"
         href: unit2/m01/s1-ratio-level-and-uniformity.qmd
       - text: "Resources"
-        href: glossary.qmd
+        href: index.qmd
       - text: "Feedback"
         href: https://forms.gle/6BftzBymGCYfL7LVA
         target: _blank
