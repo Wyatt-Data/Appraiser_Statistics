@@ -19,6 +19,7 @@ website:
         href: glossary.qmd
       - text: "Feedback"
         href: https://forms.gle/6BftzBymGCYfL7LVA
+        target: _blank
   sidebar:
     - id: start
       title: "Start Here"
@@ -37,7 +38,6 @@ website:
           href: start/s5-tool-setup-excel-and-r-in-your-browser.qmd
         - text: "0.6 Math Refresher and Self-Check"
           href: start/s6-math-refresher-and-self-check.qmd
-          target: _blank
     - id: unit1
       title: "Unit 1: Paired Sales"
       style: docked
