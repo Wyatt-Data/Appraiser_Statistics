@@ -16,9 +16,9 @@ $$
 IQR = Q3-Q1
 $$
 
-![](/images/Gemini_boxplots.jpeg){fig-align="center" width="65%"}
-
 Unlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.
+
+![](/images/Gemini_boxplots.jpeg){fig-align="center" width="65%"}
 
 We can use the IQR to identify potential outliers using the following rule:
 
@@ -81,6 +81,10 @@ A negative z-score indicates an observation below the mean, while a positive z-s
 As a general rule, observations with z-scores below -2 or above +2 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.
 
 ![](/images/Gemini_zscore.jpeg){fig-align="center" width="65%"}
+
+## Z-scores in Excel
+ 
+You will not calculate one by hand. In Excel, `=STANDARDIZE(value, mean, sd)` does it, as does `=(value-mean)/sd`.
 
 ### The Empirical Rule
 
@@ -148,10 +152,6 @@ On these 200 sales, the middle price on the log scale is $294,726, and 2 SDs on 
 
 We will revisit transformations when we get to regression analysis.
 
-## Z-scores in Excel
- 
-You will not calculate one by hand. In Excel, `=STANDARDIZE(value, mean, sd)` does it, as does `=(value-mean)/sd`.
-
 ## One more distinction
 
 The 2-SD rule describes how individual sales scatter. It is not the interval around an average. How precisely you know an average is a different quantity, called the standard error, and section 3.1 covers it. The standard error shrinks as you add data. The SD does not.
@@ -163,6 +163,18 @@ You will encounter the number 95% frequently in statistics. It is commonly used 
 However, these concepts are related, not interchangeable. The Empirical Rule tells us where individual observations fall within a normal distribution. A 95% confidence interval describes the uncertainty associated with an estimated statistic or model parameter.
 
 We will explore confidence intervals and one-tailed versus two-tailed tests when we get to hypothesis testing.
+
+## Additional Resources
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700" 
+    height="394" 
+    src="https://www.youtube.com/embed/uAxyI_XfqXk?si=Zl47zeCeUPrOW-Rs"
+    title="Z-Scores and Percentiles: Crash Course Statistics #18"
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## Terms in this section
 
