@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>1.2 Spread: Range, IQR, Standard Deviation – Statistics for Mass Appraisers</title>
+<title>1.2 Spread: Range, Standard Deviation – Statistics for Mass Appraisers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -550,7 +550,7 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../unit1/m01/s1-mean-median-mode.html">1 Dispersion and Shape</a></li><li class="breadcrumb-item"><a href="../../unit1/m01/s2-spread-range-iqr-standard-deviation.html">1.2 Spread: Range, IQR, Standard Deviation</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">1.2 Spread: Range, IQR, Standard Deviation</h1>
+<h1 class="title">1.2 Spread: Range, Standard Deviation</h1>
 </div>
 
 
@@ -578,7 +578,7 @@ window.Quarto = {
 </section>
 <section id="measures-of-variability" class="level2">
 <h2 class="anchored" data-anchor-id="measures-of-variability">Measures of Variability</h2>
-<p>There are several ways to measure the spread of data. We will cover the <strong>range</strong>, <strong>interquartile range (IQR)</strong>, and <strong>standard deviation</strong>. We will also introduce <strong>z-scores</strong>, which help us understand how individual observations compare to the rest of a distribution.</p>
+<p>There are several ways to measure the spread of data. We will cover the <strong>range</strong> and <strong>standard deviation</strong>. We will also introduce <strong>interquartile range (IQR)</strong> and <strong>z-scores</strong>, which help us understand how individual observations compare to the rest of a distribution in the next chapter.</p>
 <section id="the-five-number-summary" class="level3">
 <h3 class="anchored" data-anchor-id="the-five-number-summary">The Five-Number Summary</h3>
 <p>One of the simplest ways to understand a dataset is to create a <strong>five-number summary</strong>. It consists of:</p>
@@ -617,17 +617,13 @@ s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
 <li>The population formula divides by the total number of observations (<span class="math inline">\(N\)</span>), while the sample formula divides by one less than the sample size (<span class="math inline">\(n-1\)</span>).</li>
 </ul>
 <p>Why do we divide by <span class="math inline">\(n-1\)</span> for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by <span class="math inline">\(n\)</span> would tend to underestimate the true population variability. Dividing by <span class="math inline">\(n-1\)</span> corrects for this tendency and produces an unbiased estimate of population variance.</p>
-<p><strong>How do we calculate it?</strong></p>
-<p>The process is simpler than the formulas might initially suggest:</p>
-<ol type="1">
-<li>Calculate the mean.</li>
-<li>Subtract the mean from each observation.</li>
-<li>Square each difference.</li>
-<li>Add all the squared differences together.</li>
-<li>Divide by <span class="math inline">\(N\)</span> for a population or <span class="math inline">\(n-1\)</span> for a sample.</li>
-<li>Take the square root.</li>
-</ol>
-<p>The result is the standard deviation.</p>
+<p>Excel makes calculating standard deviation much easier. You don’t need to calculate each step manually. You just need to know which formula to use.</p>
+<p>The two formulas are:</p>
+<ul>
+<li><code>STDEV.P()</code> Use this when your data includes every observation in the population.</li>
+<li><code>STDEV.S()</code> Use this when your data represents a sample of a larger population.</li>
+</ul>
+<p><strong>Remember:</strong> The choice between these two formulas depends on whether you are working with an entire population or a sample.</p>
 </section>
 </section>
 <section id="what-does-standard-deviation-tell-you" class="level2">
@@ -682,7 +678,7 @@ Warning
 </section>
 <section id="terms-in-this-section" class="level2">
 <h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in This Section</h2>
-<p>Range, five-number summary, quartile, interquartile range (IQR), standard deviation (SD), variance, z-score, outlier, skewness, and Empirical Rule.</p>
+<p>Range, five-number summary, quartile, standard deviation (SD), variance</p>
 <p>See the <a href="../../glossary.html">Glossary</a>.</p>
 
 
