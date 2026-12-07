@@ -107,18 +107,6 @@
     ]
   },
   {
-    "objectID": "unit1/m01/s1-mean-median-mode.html#how-to-in-excel",
-    "href": "unit1/m01/s1-mean-median-mode.html#how-to-in-excel",
-    "title": "1.1 Measures of Central Tendency",
-    "section": "How to in Excel",
-    "text": "How to in Excel\n\nMean (the average). Add every value and divide by how many there are. In Excel: =AVERAGE(range).\nMedian (the middle). Sort the values and take the one in the middle. With an even count, average the two middle values. It cares about the order of the sales, not how extreme the extremes are. In Excel: =MEDIAN(range).\nMode (the most frequent). The value that shows up most often. In Excel: =MODE(range).",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.1 Mean, Median, Mode"
-    ]
-  },
-  {
     "objectID": "unit1/m01/s1-mean-median-mode.html#additional-resources",
     "href": "unit1/m01/s1-mean-median-mode.html#additional-resources",
     "title": "1.1 Measures of Central Tendency",
