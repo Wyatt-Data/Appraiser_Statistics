@@ -125,7 +125,7 @@ In our examples above, the $500,000 sale pulls the average considerably higher t
 This illustrates why understanding the distribution of our data is just as important as calculating its average.
 
 ::: {.callout-tip}
-** The mean is always pulled toward the tail of a skewed distribution** 
+The mean is always pulled toward the tail of a skewed distribution
 :::
 
 ## Additional Resources 
