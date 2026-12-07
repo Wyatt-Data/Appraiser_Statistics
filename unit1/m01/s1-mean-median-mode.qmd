@@ -63,8 +63,8 @@ In this example, the mean of $270,000 is considerably higher than four of the fi
 
 In statistics, we use different Greek symbols, including some to distinguish between a population mean and a sample mean.
 
-- **Population mean $\mu$ (pronounced as mu):** The average of every observation in an entire population.
-- **Sample mean $\bar{x}$ (pronounced as x-bar):** The average of observations in a sample, used to estimate the population mean.
+- **Population mean $\mu$** (pronounced as mu): The average of every observation in an entire population.
+- **Sample mean $\bar{x}$** (pronounced as x-bar): The average of observations in a sample, used to estimate the population mean.
 
 The calculation is the same in both cases. The only difference is whether we are averaging the entire population or just a sample of it.
 
