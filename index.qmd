@@ -28,7 +28,7 @@ Our work deserves to be understood, our conclusions deserve to be supported, and
 ## About the Author
 :::: {.columns}
 
-::: {.column width="33%" valign="center"}
+::: {.column width="33%" style="display: flex; align-items: center;"}
 ![](images/Untitled%20design%20(2).png){width=100%}
 :::
 
