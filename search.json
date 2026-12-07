@@ -51,7 +51,7 @@
     "href": "unit1/m01/s1-mean-median-mode.html",
     "title": "1.1 Mean, Median, Mode",
     "section": "",
-    "text": "Before we get into mean, median, and mode, lets first define some statistics terms that might help us understand them.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nExample\n\n\n\n\nPopulation\nThe entire group of individuals or observations being studied.\nAll properties within a market area.\n\n\nParameter\nA numerical measure describing a characteristic of a population.\nThe average market value of all properties in a market area.\n\n\nSample\nA subset of the population selected for analysis.\nA group of recently sold properties selected for study.\n\n\nStatistic\nA numerical measure calculated from a sample.\nThe average sale price of the selected properties.\n\n\n\n\nIn mass apparaisal, we are fortunate enough to have population data. This will be important",
+    "text": "Before we get into mean, median, and mode, lets first define some terms that are commonly used by statisticians. These concepts will help us understand how appraisers use data to draw conclusions about a market.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nExample\n\n\n\n\nPopulation\nThe entire group of individuals or observations being studied.\nAll properties within a market area.\n\n\nParameter\nA numerical measure describing a population.\nThe average market value of all properties in a market area.\n\n\nSample\nA subset of the population selected for analysis.\nA group of recently sold properties selected for study.\n\n\nStatistic\nA numerical measure describing a sample.\nThe average sale price of the selected properties.\n\n\n\n\nIn mass appraisal, we often have property data describing an entire population but rely on a sample of sales to analyze market behavior. Our goal is to use those sales to draw conclusions about the broader market (population).",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -59,11 +59,11 @@
     ]
   },
   {
-    "objectID": "unit1/m01/s1-mean-median-mode.html#population-and-samples",
-    "href": "unit1/m01/s1-mean-median-mode.html#population-and-samples",
+    "objectID": "unit1/m01/s1-mean-median-mode.html#population-and-sample",
+    "href": "unit1/m01/s1-mean-median-mode.html#population-and-sample",
     "title": "1.1 Mean, Median, Mode",
     "section": "",
-    "text": "Before we get into mean, median, and mode, lets first define some statistics terms that might help us understand them.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nExample\n\n\n\n\nPopulation\nThe entire group of individuals or observations being studied.\nAll properties within a market area.\n\n\nParameter\nA numerical measure describing a characteristic of a population.\nThe average market value of all properties in a market area.\n\n\nSample\nA subset of the population selected for analysis.\nA group of recently sold properties selected for study.\n\n\nStatistic\nA numerical measure calculated from a sample.\nThe average sale price of the selected properties.\n\n\n\n\nIn mass apparaisal, we are fortunate enough to have population data. This will be important",
+    "text": "Before we get into mean, median, and mode, lets first define some terms that are commonly used by statisticians. These concepts will help us understand how appraisers use data to draw conclusions about a market.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nExample\n\n\n\n\nPopulation\nThe entire group of individuals or observations being studied.\nAll properties within a market area.\n\n\nParameter\nA numerical measure describing a population.\nThe average market value of all properties in a market area.\n\n\nSample\nA subset of the population selected for analysis.\nA group of recently sold properties selected for study.\n\n\nStatistic\nA numerical measure describing a sample.\nThe average sale price of the selected properties.\n\n\n\n\nIn mass appraisal, we often have property data describing an entire population but rely on a sample of sales to analyze market behavior. Our goal is to use those sales to draw conclusions about the broader market (population).",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -75,7 +75,7 @@
     "href": "unit1/m01/s1-mean-median-mode.html#measures-of-central-tendency",
     "title": "1.1 Mean, Median, Mode",
     "section": "Measures of Central Tendency",
-    "text": "Measures of Central Tendency\nThe mean, median, and mode are often referred to as measures of central tendancy. In order to understand their importance we must first review distributions, which help explain the shape of the underlying data. There are 3 main types of distributions (we will dive into others later), namely, normal distribution (often described as a Gaususin distribtion, or a bell-shaped curve), left-skewed distribution (negative skew), and a right-skewed distrition (positive skew).\n\nWhen do we use which one? It depends on the question that we are trying to answer.\nNotice from the image above that the average always follows the tail. That is one of the dangers of using an average is that one variable can impact everyone\n\nMean (the average). Add every value and divide by how many there are. Every value pulls on it, so an extreme value pulls hard. In Excel: =AVERAGE(range).\nMedian (the middle). Sort the values and take the one in the middle. With an even count, average the two middle values. It cares about the order of the sales, not how extreme the extremes are. In Excel: =MEDIAN(range).\nMode (the most common). The value that shows up most often. In Excel: =MODE(range), which also works as =MODE.SNGL(range).\n\nWhen the mean and the median are close, the prices are roughly balanced around the middle. When they are far apart, a few extreme values are pulling the average. Section 1.3 gives that pattern its name, skew.",
+    "text": "Measures of Central Tendency\nThe mean, median, and mode are often referred to as measures of central tendancy. In order to understand their importance we must first review distributions, which help explain the shape of the population or sample.\nNormal distribution: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.\nLeft-skewed distribution (negative skew): Has a longer tail extending toward lower values.\nRight-skewed distribution (positive skew): Has a longer tail extending toward higher values.\n\nDistribution shape matters when interpreting measures of central tendancy. When the mean and the median are close to the same number, the values are roughly balanced around the middle. When they are far apart, a few extreme values will pull the average towards it.\n\n\n\n\n\n\nTip\n\n\n\n** The mean is always pulled toward the tail of a skewed distribution**",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -83,23 +83,11 @@
     ]
   },
   {
-    "objectID": "unit1/m01/s1-mean-median-mode.html#worked-example-one-big-sale",
-    "href": "unit1/m01/s1-mean-median-mode.html#worked-example-one-big-sale",
+    "objectID": "unit1/m01/s1-mean-median-mode.html#how-to-in-excel",
+    "href": "unit1/m01/s1-mean-median-mode.html#how-to-in-excel",
     "title": "1.1 Mean, Median, Mode",
-    "section": "Worked example: one big sale",
-    "text": "Worked example: one big sale\nA neighborhood has 30 recent sales, from $249,000 to $450,000. Here is the center three ways, then again after one $2,000,000 sale is added.\n\n\n\nMeasure\n30 sales\nAfter adding one $2,000,000 sale\nChange\n\n\n\n\nMean\n$340,067\n$393,613\n+$53,546\n\n\nMedian\n$336,500\n$337,000\n+$500\n\n\nMode\n$347,000\n$347,000\nnone\n\n\n\nThe median of the 30 sales is the average of the 15th and 16th values ($336,000 and $337,000). Adding the big sale moves the middle by one position, from $336,500 to $337,000.\nThe mean moved more than 100 times as far as the median. One sale did that.\nThe mode here is an accident. Two sales happened to sell at $347,000. It says nothing about the market.",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.1 Mean, Median, Mode"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s1-mean-median-mode.html#before-and-after",
-    "href": "unit1/m01/s1-mean-median-mode.html#before-and-after",
-    "title": "1.1 Mean, Median, Mode",
-    "section": "Before and after",
-    "text": "Before and after\n\n\n\n\n\n\n\n\n\nWarningBefore: reporting the average\n\n\n\n“The average price in this neighborhood is $393,613.”\nOf the 31 sales, 26 sold for less than that number. A house at $393,613 would be one of the more expensive in the neighborhood, not a typical one.\n\n\n\n\n\n\n\n\n\n\nTipAfter: reporting the median beside it\n\n\n\n“The median price is $337,000. The mean is $393,613 because one $2,000,000 sale pulls it up.”\nHalf the sales sold for more and half for less. The gap between the two numbers is itself a finding.",
+    "section": "How to in Excel",
+    "text": "How to in Excel\n\nMean (the average). Add every value and divide by how many there are. In Excel: =AVERAGE(range).\nMedian (the middle). Sort the values and take the one in the middle. With an even count, average the two middle values. It cares about the order of the sales, not how extreme the extremes are. In Excel: =MEDIAN(range).\nMode (the most frequent). The value that shows up most often. In Excel: =MODE(range).",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -111,19 +99,7 @@
     "href": "unit1/m01/s1-mean-median-mode.html#when-the-mode-is-the-right-tool",
     "title": "1.1 Mean, Median, Mode",
     "section": "When the mode is the right tool",
-    "text": "When the mode is the right tool\nThe mode earns its keep with categories. Quality ratings, home styles, and garage types are words, not numbers, so a mean or median of them means nothing. The mode answers the useful question: which one is most common?\nIn the same 30 sales, the quality ratings split like this.\n\n\n\nQuality\nSales\nShare\n\n\n\n\nLow\n4\n13%\n\n\nAverage\n16\n53%\n\n\nGood\n8\n27%\n\n\nExcellent\n2\n7%\n\n\n\nThe mode is Average, and a bit over half the sales sit there. That is information you can act on when you choose which sales to compare.",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.1 Mean, Median, Mode"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s1-mean-median-mode.html#try-it-in-excel",
-    "href": "unit1/m01/s1-mean-median-mode.html#try-it-in-excel",
-    "title": "1.1 Mean, Median, Mode",
-    "section": "Try it in Excel",
-    "text": "Try it in Excel\nDownload the workbook for this section.\n\nOn the Center sheet, click each formula and say in words what it does.\nChange the added sale from $2,000,000 to $900,000, then to $400,000. Watch the mean and the median.\nType a new price over any cell on the Prices sheet. Which of the three measures moves, and which stays put?\nOn the Quality sheet, name the most common rating. Explain why the mode of the price column is not a useful number.\n\nThe 30 sales on this page are simulated for this lesson. Section 0.4 introduces the course dataset.\n\n\n\n\n\n\nImportantRed Flag\n\n\n\nAn average sale price reported alone, or called “typical” when a few expensive sales drive it. Ask for the median next to it. When the two disagree, the gap is the story.",
+    "text": "When the mode is the right tool\nThe mode earns its keep with categories. Quality ratings, home styles, and garage types are words, not numbers, so a mean or median of them means nothing. The mode answers the useful question: which one is most common?",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
