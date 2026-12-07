@@ -49,9 +49,9 @@
   {
     "objectID": "unit1/m01/s1-mean-median-mode.html",
     "href": "unit1/m01/s1-mean-median-mode.html",
-    "title": "1.1 Mean, Median, Mode",
+    "title": "1.1 Measures of Central Tendency",
     "section": "",
-    "text": "Before we get into mean, median, and mode, lets first define some terms that are commonly used by statisticians. These concepts will help us understand how appraisers use data to draw conclusions about a market.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nExample\n\n\n\n\nPopulation\nThe entire group of individuals or observations being studied.\nAll properties within a market area.\n\n\nParameter\nA numerical measure describing a population.\nThe average market value of all properties in a market area.\n\n\nSample\nA subset of the population selected for analysis.\nA group of recently sold properties selected for study.\n\n\nStatistic\nA numerical measure describing a sample.\nThe average sale price of the selected properties.\n\n\n\n\n\n\n\n\nIn mass appraisal, we often have property data describing an entire population but rely on a sample of sales to analyze market behavior. Our goal is to use those sales to draw conclusions about the broader market (population).",
+    "text": "In statistics, we distinguish between a population, which is the entire group we want to understand, and a sample, which is a smaller group of observations selected for analysis. Numberic summaries such as an average from the population is known as a parameter and an averge from the sample is known as a statistic.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nAppraisal Example\n\n\n\n\nPopulation\nThe entire group of observations being studied\nAll residential properties within a market area\n\n\nParameter\nA numerical measure describing a population\nThe average sqft of a residential improvement\n\n\nSample\nA subset of the population selected for analysis\nA group of recently sold properties\n\n\nStatistic\nA numerical measure describing a sample\nThe average sale price of the sales this year\n\n\n\nA sample does not automatically represent its population. For example, if most of the recent sales in a neighborhood are larger homes, our analysis may not accurately reflect the market for smaller homes.\nThe consistency of our opinion of value depends, in part, on how well our sample represents the population we are trying to understand.",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -61,9 +61,21 @@
   {
     "objectID": "unit1/m01/s1-mean-median-mode.html#population-and-sample",
     "href": "unit1/m01/s1-mean-median-mode.html#population-and-sample",
-    "title": "1.1 Mean, Median, Mode",
+    "title": "1.1 Measures of Central Tendency",
     "section": "",
-    "text": "Before we get into mean, median, and mode, lets first define some terms that are commonly used by statisticians. These concepts will help us understand how appraisers use data to draw conclusions about a market.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nExample\n\n\n\n\nPopulation\nThe entire group of individuals or observations being studied.\nAll properties within a market area.\n\n\nParameter\nA numerical measure describing a population.\nThe average market value of all properties in a market area.\n\n\nSample\nA subset of the population selected for analysis.\nA group of recently sold properties selected for study.\n\n\nStatistic\nA numerical measure describing a sample.\nThe average sale price of the selected properties.\n\n\n\n\n\n\n\n\nIn mass appraisal, we often have property data describing an entire population but rely on a sample of sales to analyze market behavior. Our goal is to use those sales to draw conclusions about the broader market (population).",
+    "text": "In statistics, we distinguish between a population, which is the entire group we want to understand, and a sample, which is a smaller group of observations selected for analysis. Numberic summaries such as an average from the population is known as a parameter and an averge from the sample is known as a statistic.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nAppraisal Example\n\n\n\n\nPopulation\nThe entire group of observations being studied\nAll residential properties within a market area\n\n\nParameter\nA numerical measure describing a population\nThe average sqft of a residential improvement\n\n\nSample\nA subset of the population selected for analysis\nA group of recently sold properties\n\n\nStatistic\nA numerical measure describing a sample\nThe average sale price of the sales this year\n\n\n\nA sample does not automatically represent its population. For example, if most of the recent sales in a neighborhood are larger homes, our analysis may not accurately reflect the market for smaller homes.\nThe consistency of our opinion of value depends, in part, on how well our sample represents the population we are trying to understand.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.1 Mean, Median, Mode"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s1-mean-median-mode.html#understanding-distributions",
+    "href": "unit1/m01/s1-mean-median-mode.html#understanding-distributions",
+    "title": "1.1 Measures of Central Tendency",
+    "section": "Understanding Distributions",
+    "text": "Understanding Distributions\nA distribution describes how values are spread across a dataset. It shows which values occur frequently, which are less common, and whether observations tend to cluster around a particular range.\nFor example, imagine collecting the sale prices of 100 homes in a neighborhood. A distribution would help us see whether most homes sold within a similar price range or whether prices were spread across a much wider range. Distributions are easiest to visualize using histogram charts.\nThere are 3 types of disstributions that we frequently see in mass appraisal.\nNormal distribution: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.\nLeft-skewed distribution (negative skew): Has a longer tail extending toward lower values.\nRight-skewed distribution (positive skew): Has a longer tail extending toward higher values.\n\n\n\n\n\nDistribution shape matters because it influences how we interpret statistical measures. In a roughly symmetrical distribution, the mean and median tend to be close together.",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -73,9 +85,21 @@
   {
     "objectID": "unit1/m01/s1-mean-median-mode.html#measures-of-central-tendency",
     "href": "unit1/m01/s1-mean-median-mode.html#measures-of-central-tendency",
-    "title": "1.1 Mean, Median, Mode",
+    "title": "1.1 Measures of Central Tendency",
     "section": "Measures of Central Tendency",
-    "text": "Measures of Central Tendency\nThe mean, median, and mode are often referred to as measures of central tendancy. In order to understand their importance we must first review distributions, which help explain the shape of the population or sample.\nNormal distribution: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.\nLeft-skewed distribution (negative skew): Has a longer tail extending toward lower values.\nRight-skewed distribution (positive skew): Has a longer tail extending toward higher values.\n\n\n\n\n\nDistribution shape matters when interpreting measures of central tendancy. When the mean and the median are close to the same number, the values are roughly balanced around the middle. When they are far apart, a few extreme values will pull the average towards it.\n\n\n\n\n\n\nTip\n\n\n\n** The mean is always pulled toward the tail of a skewed distribution**",
+    "text": "Measures of Central Tendency\nThe mean, median, and mode are known as measures of central tendency. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.\n\nMean\nThe mean, commonly called the average, is calculated by adding all observations and dividing by the number of observations.\nFor example, using the five sale prices above:\n\\[\n\\text{Mean} = \\frac{200,000+210,000+215,000+225,000+500,000}{5}\n\\]\n\\[\n\\text{Mean} = \\$270,000\n\\]\nThe mean is useful because it incorporates every observation in the dataset. However, it is sensitive to unusually high or low values.\nIn this example, the mean of $270,000 is considerably higher than four of the five sale prices.\n\n\nMedian\nThe median is the middle value when observations are arranged in numerical order.\nFor an odd number of observations, the median is the middle value. For an even number, it is the average of the two middle values.\nUsing our example:\n\\[\n200,000,\\ 210,000,\\ \\boxed{215,000},\\ 225,000,\\ 500,000\n\\]\nThe median is $215,000.\nUnlike the mean, the median is not substantially influenced by unusually high or low observations. This makes it particularly useful when analyzing real estate markets where sale prices may be skewed.\n\n\nMode\nThe mode is the value or category that appears most frequently in a dataset.\nThe mode is useful when working with information that describes a property rather than measures it. For example, you cannot meaningfully average home styles, quality ratings, or garage types. Instead, the mode tells us which category appears most often.\nA dataset can have one mode, multiple modes, or no mode at all.",
+    "crumbs": [
+      "Unit 1: Paired Sales",
+      "1 Dispersion and Shape",
+      "1.1 Mean, Median, Mode"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s1-mean-median-mode.html#calculating-in-excel",
+    "href": "unit1/m01/s1-mean-median-mode.html#calculating-in-excel",
+    "title": "1.1 Measures of Central Tendency",
+    "section": "Calculating in Excel",
+    "text": "Calculating in Excel\nExcel makes it easy to calculate measures of central tendency without performing the calculations manually.\n\n\n\nMeasure\nExcel Formula\n\n\n\n\nMean\n=AVERAGE(range)\n\n\nMedian\n=MEDIAN(range)\n\n\nMode\n=MODE.SNGL(range)\n\n\n\nFor the five sale prices in our example, the results would be:\n\n\n\nMeasure\nResult\n\n\n\n\nMean\n$270,000\n\n\nMedian\n$215,000\n\n\nMode\nNo mode\n\n\n\nNote: Excel’s MODE.SNGL() function identifies the most frequently occurring numerical value. For categorical information such as home styles or garage types, a PivotTable or frequency count is more appropriate.\n\nOutliers\nAn outlier is an observation that differs substantially from the other values in a dataset.\nIn real estate, an unusually high sale price might result from a luxury property, an atypical transaction, or circumstances that make the sale less representative of the broader market.\nOutliers deserve attention because they can influence statistical summaries, particularly the mean.\nConsider the following five sale prices:\n\n\n\nSale\nSale Price\n\n\n\n\n1\n$200,000\n\n\n2\n$210,000\n\n\n3\n$215,000\n\n\n4\n$225,000\n\n\n5\n$500,000\n\n\n\nThe $500,000 sale pulls the average considerably higher than most of the other sales. The median, however, remains $215,000.\nThis illustrates why understanding the distribution of our data is just as important as calculating its average.\n\n\n\n\n\n\nTip\n\n\n\n** The mean is always pulled toward the tail of a skewed distribution**",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -85,7 +109,7 @@
   {
     "objectID": "unit1/m01/s1-mean-median-mode.html#how-to-in-excel",
     "href": "unit1/m01/s1-mean-median-mode.html#how-to-in-excel",
-    "title": "1.1 Mean, Median, Mode",
+    "title": "1.1 Measures of Central Tendency",
     "section": "How to in Excel",
     "text": "How to in Excel\n\nMean (the average). Add every value and divide by how many there are. In Excel: =AVERAGE(range).\nMedian (the middle). Sort the values and take the one in the middle. With an even count, average the two middle values. It cares about the order of the sales, not how extreme the extremes are. In Excel: =MEDIAN(range).\nMode (the most frequent). The value that shows up most often. In Excel: =MODE(range).",
     "crumbs": [
@@ -95,21 +119,9 @@
     ]
   },
   {
-    "objectID": "unit1/m01/s1-mean-median-mode.html#when-the-mode-is-the-right-tool",
-    "href": "unit1/m01/s1-mean-median-mode.html#when-the-mode-is-the-right-tool",
-    "title": "1.1 Mean, Median, Mode",
-    "section": "When the mode is the right tool",
-    "text": "When the mode is the right tool\nThe mode earns its keep with categories. Quality ratings, home styles, and garage types are words, not numbers, so a mean or median of them means nothing. The mode answers the useful question: which one is most common?",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.1 Mean, Median, Mode"
-    ]
-  },
-  {
     "objectID": "unit1/m01/s1-mean-median-mode.html#additional-resources",
     "href": "unit1/m01/s1-mean-median-mode.html#additional-resources",
-    "title": "1.1 Mean, Median, Mode",
+    "title": "1.1 Measures of Central Tendency",
     "section": "Additional Resources",
     "text": "Additional Resources",
     "crumbs": [
@@ -121,7 +133,7 @@
   {
     "objectID": "unit1/m01/s1-mean-median-mode.html#terms-in-this-section",
     "href": "unit1/m01/s1-mean-median-mode.html#terms-in-this-section",
-    "title": "1.1 Mean, Median, Mode",
+    "title": "1.1 Measures of Central Tendency",
     "section": "Terms in this section",
     "text": "Terms in this section\nMean, median, mode, skew, and outlier. See the Glossary.",
     "crumbs": [
