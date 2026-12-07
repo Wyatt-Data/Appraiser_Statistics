@@ -21,7 +21,7 @@ The following video from StatQuest provides a helpful introduction to variance a
 
 ## Measures of Variability
 
-There are several ways to measure the spread of data. We will cover the **range** and **standard deviation**. We will also introduce **interquartile range (IQR)** and **z-scores**, which help us understand how individual observations compare to the rest of a distribution in the next chapter.
+There are several ways to measure the spread of data. We will cover the **5 number summary** and **standard deviation**. These will be used in the following chapter to calculate the **interquartile range (IQR)** and **z-scores**, which help us identify outliers.
 
 ### The Five-Number Summary
 
@@ -90,8 +90,8 @@ Excel makes calculating standard deviation much easier. You don't need to calcul
 
 The two formulas are:
 
-- `STDEV.P()` Use this when your data includes every observation in the population.
-- `STDEV.S()` Use this when your data represents a sample of a larger population.
+- `STDEV.P(data)` Use this when your data includes every observation in the population.
+- `STDEV.S(data)` Use this when your data represents a sample of a larger population.
 
 **Remember:** The choice between these two formulas depends on whether you are working with an entire population or a sample.
 
