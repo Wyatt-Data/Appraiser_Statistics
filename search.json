@@ -1105,9 +1105,9 @@
   {
     "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
     "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
-    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation",
     "section": "",
-    "text": "Objective: Report a center together with its spread and say what the spread means for confidence in a price.\nKey idea: Scatter is uncertainty; a number without spread is half a number.\nPrevents: Reporting a center with no spread.",
+    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -1115,11 +1115,11 @@
     ]
   },
   {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#watch-first",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#watch-first",
-    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
-    "section": "Watch first",
-    "text": "Watch first\n\nThe video covers the same example as the reading below.",
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#spread-of-data",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#spread-of-data",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation",
+    "section": "",
+    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -1127,11 +1127,11 @@
     ]
   },
   {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#same-center-different-story",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#same-center-different-story",
-    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
-    "section": "Same center, different story",
-    "text": "Same center, different story\nTwo neighborhoods both have a median sale price of $340,000. You value the subject at $340,000 in either one. Are you equally sure of that number?\nNot even close. The answer depends on how far the sales scatter around the center. That scatter is called spread, and it is the part of the story the median leaves out.",
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#measures-of-variability",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#measures-of-variability",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation",
+    "section": "Measures of Variability",
+    "text": "Measures of Variability\nThere are several ways to measure the spread of data. We will cover the range, interquartile range (IQR), and standard deviation. We will also introduce z-scores, which help us understand how individual observations compare to the rest of a distribution.\n\nThe Five-Number Summary\nOne of the simplest ways to understand a dataset is to create a five-number summary. It consists of:\n\nMinimum: The smallest observation.\nFirst Quartile (Q1): The value at the 25th percentile.\nMedian (Q2): The value at the 50th percentile.\nThird Quartile (Q3): The value at the 75th percentile.\nMaximum: The largest observation.\n\nThese five values give us a quick overview of the distribution.\nThe range is the difference between the maximum and minimum values:\n\\[\n\\text{Range} = \\text{Maximum} - \\text{Minimum}\n\\]\nFor example, if residential sales in a neighborhood range from $250,000 to $650,000, the range is $400,000.\nThe range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.\n\n\nStandard Deviation\nAnother way to measure spread is through standard deviation (SD). Standard deviation measures how dispersed observations are around the mean.\nBefore looking at the formulas, remember the distinction between a population and a sample from the previous chapter. We use different formulas depending on which one we are analyzing.\nPopulation standard deviation\nWhen we have every observation in the population, we use:\n\\[\n\\sigma = \\sqrt{\\frac{\\sum (x_i-\\mu)^2}{N}}\n\\]\nSample standard deviation\nWhen we are working with a sample of observations, we use:\n\\[\ns = \\sqrt{\\frac{\\sum (x_i-\\bar{x})^2}{n-1}}\n\\]\nLet’s break down what these formulas actually mean:\n\n\\(x_i\\): An individual observation, such as a property’s sale price.\n\\(\\mu\\): The population mean.\n\\(\\bar{x}\\): The sample mean.\n\\(N\\): The total number of observations in the population.\n\\(n\\): The number of observations in the sample.\n\\(\\sum\\): Add together the values for every observation.\n\\(n-1\\): The adjustment used when estimating population variability from a sample.\n\nThe process is simpler than the formulas might initially suggest:\n\nCalculate the mean.\nSubtract the mean from each observation.\nSquare each difference.\nAdd all the squared differences together.\nDivide by \\(N\\) for a population or \\(n-1\\) for a sample.\nTake the square root.\n\nThe result is the standard deviation.\nWhy do we divide by n-1 for a sample?\nWhen we calculate the mean from a sample, it is generally closer to the sample observations than the true population mean would be. Dividing by \\(n-1\\) instead of \\(n\\) corrects for this tendency and produces an unbiased estimate of the population variance.",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -1139,11 +1139,11 @@
     ]
   },
   {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#three-ways-to-measure-spread",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#three-ways-to-measure-spread",
-    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
-    "section": "Three ways to measure spread",
-    "text": "Three ways to measure spread\n\nRange. The highest sale minus the lowest. In Excel: =MAX(range)-MIN(range). It is easy to read and it rests on only two sales.\nInterquartile range (IQR). The width of the middle half of the sales: the 75th percentile minus the 25th. In Excel: =QUARTILE(range,3)-QUARTILE(range,1). Like the median, it ignores how extreme the extremes are.\nStandard deviation (SD). Roughly how far a typical sale sits from the mean. In Excel: =STDEV(range). It uses every value, so like the mean, extreme values pull on it. You will not calculate it by hand. You will read it.\n\nExcel has more than one quartile method. Use QUARTILE (also written QUARTILE.INC) and stay with it.",
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#what-does-standard-deviation-tell-you",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#what-does-standard-deviation-tell-you",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation",
+    "section": "What Does Standard Deviation Tell You?",
+    "text": "What Does Standard Deviation Tell You?\nStandard deviation is a measure of how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.\nFor example, imagine two neighborhoods with the following statistics:\n\n\n\n\nNeighborhood A\nNeighborhood B\n\n\n\n\nMean sale price\n$400,000\n$400,000\n\n\nStandard deviation\n$25,000\n$100,000\n\n\n\nBoth neighborhoods have the same average sale price, but their distributions are very different.\nIn Neighborhood A, sale prices tend to cluster relatively close to $400,000. In Neighborhood B, sale prices are much more dispersed.\nStandard deviation is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars.\nOne important distinction: standard deviation is not exactly the average distance from the mean. It is calculated using squared differences, which give greater weight to observations farther from the mean. Taking the square root at the end returns the measurement to the original units.\nWhy does this matter in mass appraisal?\nStandard deviation helps us understand how consistent or variable a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.\n\n\n\n\n\n\nWarning\n\n\n\nStandard Deviation is Not Standard Error\nThese two terms are related, but they measure different things.\n\nStandard deviation measures how much individual observations vary.\nStandard error measures how much a sample statistic, such as the mean, is expected to vary across repeated samples.\n\nWe will cover standard error in a later chapter.",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -1151,59 +1151,11 @@
     ]
   },
   {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#worked-example-1-two-neighborhoods",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#worked-example-1-two-neighborhoods",
-    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
-    "section": "Worked example 1: two neighborhoods",
-    "text": "Worked example 1: two neighborhoods\nNine recent sales in each neighborhood, in thousands of dollars.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSales ($000)\nMedian\nMean\nRange\nIQR\nSD\n\n\n\n\nNeighborhood X\n320, 328, 334, 338, 340, 342, 346, 352, 360\n$340,000\n$340,000\n$40,000\n$12,000\n$12,083\n\n\nNeighborhood Y\n250, 280, 310, 330, 340, 360, 380, 400, 410\n$340,000\n$340,000\n$160,000\n$70,000\n$53,852\n\n\n\nThe center is identical. The spread is not.\nIn X, the middle half of the sales falls between $334,000 and $346,000. A $340,000 value sits comfortably among its neighbors. In Y, the middle half runs from $310,000 to $380,000, and sales $50,000 away from your value are ordinary. In Y, $340,000 is a reasonable guess with a wide margin of error, and you should say so.",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#worked-example-2-the-same-30-sales-from-section-1.1",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#worked-example-2-the-same-30-sales-from-section-1.1",
-    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
-    "section": "Worked example 2: the same 30 sales from section 1.1",
-    "text": "Worked example 2: the same 30 sales from section 1.1\nSpread measures react to one extreme sale the same way center measures do.\n\n\n\nMeasure\n30 sales\nAfter adding one $2,000,000 sale\n\n\n\n\nRange\n$201,000\n$1,751,000\n\n\nIQR\n$68,500\n$72,000\n\n\nStandard deviation\n$52,156\n$302,511\n\n\n\nThe range grew almost nine times. The standard deviation grew almost six times. The IQR moved about 5%.\nThe pattern is the one from 1.1: the mean and the standard deviation get dragged by extremes, and the median and the IQR resist. When a dataset has a few extreme sales, report the median and the IQR, and look at the extremes separately.",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#before-and-after",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#before-and-after",
-    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
-    "section": "Before and after",
-    "text": "Before and after\n\n\n\n\n\n\n\n\n\nWarningBefore: a center alone\n\n\n\n“The median sale price is $340,000.”\nA reader has no way to tell whether that number comes from tight, consistent sales or from sales scattered over a $160,000 range.\n\n\n\n\n\n\n\n\n\n\nTipAfter: a center with its spread\n\n\n\n“The median is $340,000. The middle half of sales falls between $310,000 and $380,000.”\nNow the reader knows how much weight $340,000 can carry.",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#try-it-in-excel",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#try-it-in-excel",
-    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
-    "section": "Try it in Excel",
-    "text": "Try it in Excel\nUse the Prices sheet from the 1.1 workbook. Column B holds the 30 sales. Column D holds the same sales plus the added $2,000,000 sale.\n\nIn an empty cell, enter =MAX(B2:B31)-MIN(B2:B31) for the range.\nEnter =QUARTILE(B2:B31,3)-QUARTILE(B2:B31,1) for the IQR.\nEnter =STDEV(B2:B31) for the standard deviation.\nRepeat all three on column D, using D2:D32.\nWrite one sentence saying which of the three measures changed the most, and why.\n\nThe 30 sales are simulated for this lesson. Section 0.4 introduces the course dataset.\n\n\n\n\n\n\nImportantRed Flag\n\n\n\nA median or a mean reported with no measure of spread. A center alone hides how much the sales scatter, and scatter is how uncertain the number really is.",
-    "crumbs": [
-      "Unit 1: Paired Sales",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#check-yourself",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#check-yourself",
-    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
-    "section": "Check yourself",
-    "text": "Check yourself\n1. Two neighborhoods both have a median of $340,000. Neighborhood X has an IQR of $12,000. Neighborhood Y has an IQR of $70,000. Which value do you trust more?\n\nA $340,000 value in X\nA $340,000 value in Y\nBoth equally, since the medians match\n\n\n\nAnswer\n\n\nThe sales in X cluster tightly around the center, so a value there has less room to be wrong.\n\n\n2. Which spread measure resists a single extreme sale the best?\n\nRange\nInterquartile range\nStandard deviation\n\n\n\nAnswer\n\n\nThe IQR looks only at the middle half of the sales. The range and the standard deviation both respond strongly to an extreme value.\n\n\n3. After one $2,000,000 sale is added, the standard deviation goes from $52,156 to $302,511. What does that tell you?\n\n\nAnswer\n\nThe standard deviation uses every value, so one extreme sale inflates it. It behaves like the mean. A large jump is a signal to look at the extreme sale before trusting the number.",
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#identifying-outliers",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#identifying-outliers",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation",
+    "section": "Identifying Outliers",
+    "text": "Identifying Outliers\nAn outlier is an observation that is unusually far away from the rest of the data. Outliers are important in mass appraisal because unusual sales can influence statistical summaries, market analyses, and regression models.\nThere are two common ways to identify potential outliers: the interquartile range and z-scores.\n\nInterquartile Range (IQR)\nThe interquartile range measures the spread of the middle 50% of observations. It is calculated by subtracting the first quartile from the third quartile:\n\\[\nIQR = Q3-Q1\n\\]\nUnlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.\nWe can use the IQR to identify potential outliers using the following rule:\n\\[\n\\text{Lower Fence} = Q1-1.5(IQR)\n\\]\n\\[\n\\text{Upper Fence} = Q3+1.5(IQR)\n\\]\nAny observation below the lower fence or above the upper fence is considered a potential outlier.\nFor example, suppose residential sale prices have the following quartiles:\n\nQ1 = $300,000\nQ3 = $500,000\nIQR = $200,000\n\nOur fences would be:\n\\[\n300,000-1.5(200,000) = 0\n\\]\n\\[\n500,000+1.5(200,000) = 800,000\n\\]\nAny sale below $0 or above $800,000 would be flagged as a potential outlier.\nNotice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.\n\n\nZ-Scores\nAnother way to identify unusual observations is with a z-score. A z-score tells us how many standard deviations an observation is above or below the mean.\nThe formula is:\n\\[\nz = \\frac{x-\\mu}{\\sigma}\n\\]\nWhen working with a sample, we typically use:\n\\[\nz = \\frac{x-\\bar{x}}{s}\n\\]\nFor example, suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A property sells for $500,000.\n\\[\nz = \\frac{500,000-400,000}{50,000}=2\n\\]\nThe property’s z-score is 2. This means its sale price is two standard deviations above the mean.\nA negative z-score indicates an observation below the mean, while a positive z-score indicates an observation above the mean.\nAs a general rule, observations with z-scores below -3 or above +3 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.\n\n\nThe Empirical Rule\nThere is a useful statistical concept called the Empirical Rule, sometimes called the 68-95-99.7 Rule. It describes how data is distributed when the distribution is approximately normal (bell-shaped).\nIt tells us that:\n\nApproximately 68% of observations fall within one standard deviation of the mean.\nApproximately 95% fall within two standard deviations.\nApproximately 99.7% fall within three standard deviations.\n\nFor example, suppose residential sale prices are approximately normally distributed, with a mean of $400,000 and a standard deviation of $50,000.\n\n\n\nRange\nApproximate percentage\n\n\n\n\n$350,000 to $450,000 (±1 SD)\n68%\n\n\n$300,000 to $500,000 (±2 SD)\n95%\n\n\n$250,000 to $550,000 (±3 SD)\n99.7%\n\n\n\nThis gives us a useful way to interpret standard deviations without calculating the z-score of every observation.\nIt is important to remember that the Empirical Rule only applies to distributions that are approximately normal. Real estate data is not always normally distributed, so we should examine the distribution before applying this rule.\n\n\nA Note About the 95% Rule\nYou will encounter the number 95% frequently in statistics. It is commonly used in confidence intervals and hypothesis testing.\nHowever, these concepts are related, not interchangeable. The Empirical Rule tells us where observations fall within a normal distribution. A 95% confidence interval describes the uncertainty associated with an estimated statistic or model parameter.\nWe will explore confidence intervals and one-tailed versus two-tailed tests when we get to hypothesis testing.",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",
@@ -1213,9 +1165,9 @@
   {
     "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#terms-in-this-section",
     "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#terms-in-this-section",
-    "title": "1.2 Spread: Range, IQR, Standard Deviation (B, Excel)",
-    "section": "Terms in this section",
-    "text": "Terms in this section\nRange, quartile, interquartile range (IQR), standard deviation (SD), and outlier. See the Glossary.",
+    "title": "1.2 Spread: Range, IQR, Standard Deviation",
+    "section": "Terms in This Section",
+    "text": "Terms in This Section\nRange, five-number summary, quartile, interquartile range (IQR), standard deviation (SD), variance, z-score, outlier, and Empirical Rule.\nSee the Glossary.",
     "crumbs": [
       "Unit 1: Paired Sales",
       "1 Dispersion and Shape",

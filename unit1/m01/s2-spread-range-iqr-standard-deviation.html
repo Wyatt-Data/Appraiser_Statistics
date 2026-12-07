@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>1.2 Spread: Range, IQR, Standard Deviation (B, Excel) – Statistics for Mass Appraisers</title>
+<title>1.2 Spread: Range, IQR, Standard Deviation – Statistics for Mass Appraisers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -521,7 +550,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../unit1/m01/s1-mean-median-mode.html">1 Dispersion and Shape</a></li><li class="breadcrumb-item"><a href="../../unit1/m01/s2-spread-range-iqr-standard-deviation.html">1.2 Spread: Range, IQR, Standard Deviation</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">1.2 Spread: Range, IQR, Standard Deviation (B, Excel)</h1>
+<h1 class="title">1.2 Spread: Range, IQR, Standard Deviation</h1>
 </div>
 
 
@@ -538,213 +567,225 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><strong>Objective:</strong> Report a center together with its spread and say what the spread means for confidence in a price.</p>
-<p><strong>Key idea:</strong> Scatter is uncertainty; a number without spread is half a number.</p>
-<p><strong>Prevents:</strong> Reporting a center with no spread.</p>
-<section id="watch-first" class="level2">
-<h2 class="anchored" data-anchor-id="watch-first">Watch first</h2>
-<!-- VIDEO: paste the YouTube embed here. Use the Quarto video shortcode with your YouTube link. Target length: 6 to 8 minutes. -->
-<p>The video covers the same example as the reading below.</p>
+<section id="spread-of-data" class="level2">
+<h2 class="anchored" data-anchor-id="spread-of-data">Spread of Data</h2>
+<p>One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.</p>
+<p>This is why understanding the <strong>spread</strong>, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.</p>
+<p>The following video from StatQuest provides a helpful introduction to variance and standard deviation.</p>
+<div style="display: flex; justify-content: center;">
+<p><iframe width="700" height="394" src="https://www.youtube.com/embed/SzZ6GpcfoQY?si=7Wj-j0i1qxcU_PAr" title="Calculating the Mean, Variance and Standard Deviation, Clearly Explained!!!" allowfullscreen=""> </iframe></p>
+</div>
 </section>
-<section id="same-center-different-story" class="level2">
-<h2 class="anchored" data-anchor-id="same-center-different-story">Same center, different story</h2>
-<p>Two neighborhoods both have a median sale price of $340,000. You value the subject at $340,000 in either one. Are you equally sure of that number?</p>
-<p>Not even close. The answer depends on how far the sales scatter around the center. That scatter is called spread, and it is the part of the story the median leaves out.</p>
+<section id="measures-of-variability" class="level2">
+<h2 class="anchored" data-anchor-id="measures-of-variability">Measures of Variability</h2>
+<p>There are several ways to measure the spread of data. We will cover the <strong>range</strong>, <strong>interquartile range (IQR)</strong>, and <strong>standard deviation</strong>. We will also introduce <strong>z-scores</strong>, which help us understand how individual observations compare to the rest of a distribution.</p>
+<section id="the-five-number-summary" class="level3">
+<h3 class="anchored" data-anchor-id="the-five-number-summary">The Five-Number Summary</h3>
+<p>One of the simplest ways to understand a dataset is to create a <strong>five-number summary</strong>. It consists of:</p>
+<ol type="1">
+<li>Minimum: The smallest observation.</li>
+<li>First Quartile (Q1): The value at the 25th percentile.</li>
+<li>Median (Q2): The value at the 50th percentile.</li>
+<li>Third Quartile (Q3): The value at the 75th percentile.</li>
+<li>Maximum: The largest observation.</li>
+</ol>
+<p>These five values give us a quick overview of the distribution.</p>
+<p>The <strong>range</strong> is the difference between the maximum and minimum values:</p>
+<p><span class="math display">\[
+\text{Range} = \text{Maximum} - \text{Minimum}
+\]</span></p>
+<p>For example, if residential sales in a neighborhood range from $250,000 to $650,000, the range is $400,000.</p>
+<p>The range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.</p>
 </section>
-<section id="three-ways-to-measure-spread" class="level2">
-<h2 class="anchored" data-anchor-id="three-ways-to-measure-spread">Three ways to measure spread</h2>
+<section id="standard-deviation" class="level3">
+<h3 class="anchored" data-anchor-id="standard-deviation">Standard Deviation</h3>
+<p>Another way to measure spread is through <strong>standard deviation (SD)</strong>. Standard deviation measures how dispersed observations are around the mean.</p>
+<p>Before looking at the formulas, remember the distinction between a population and a sample from the previous chapter. We use different formulas depending on which one we are analyzing.</p>
+<p><strong>Population standard deviation</strong></p>
+<p>When we have every observation in the population, we use:</p>
+<p><span class="math display">\[
+\sigma = \sqrt{\frac{\sum (x_i-\mu)^2}{N}}
+\]</span></p>
+<p><strong>Sample standard deviation</strong></p>
+<p>When we are working with a sample of observations, we use:</p>
+<p><span class="math display">\[
+s = \sqrt{\frac{\sum (x_i-\bar{x})^2}{n-1}}
+\]</span></p>
+<p>Let’s break down what these formulas actually mean:</p>
 <ul>
-<li><strong>Range.</strong> The highest sale minus the lowest. In Excel: <code>=MAX(range)-MIN(range)</code>. It is easy to read and it rests on only two sales.</li>
-<li><strong>Interquartile range (IQR).</strong> The width of the middle half of the sales: the 75th percentile minus the 25th. In Excel: <code>=QUARTILE(range,3)-QUARTILE(range,1)</code>. Like the median, it ignores how extreme the extremes are.</li>
-<li><strong>Standard deviation (SD).</strong> Roughly how far a typical sale sits from the mean. In Excel: <code>=STDEV(range)</code>. It uses every value, so like the mean, extreme values pull on it. You will not calculate it by hand. You will read it.</li>
+<li><span class="math inline">\(x_i\)</span>: An individual observation, such as a property’s sale price.</li>
+<li><span class="math inline">\(\mu\)</span>: The population mean.</li>
+<li><span class="math inline">\(\bar{x}\)</span>: The sample mean.</li>
+<li><span class="math inline">\(N\)</span>: The total number of observations in the population.</li>
+<li><span class="math inline">\(n\)</span>: The number of observations in the sample.</li>
+<li><span class="math inline">\(\sum\)</span>: Add together the values for every observation.</li>
+<li><span class="math inline">\(n-1\)</span>: The adjustment used when estimating population variability from a sample.</li>
 </ul>
-<p>Excel has more than one quartile method. Use <code>QUARTILE</code> (also written <code>QUARTILE.INC</code>) and stay with it.</p>
+<p>The process is simpler than the formulas might initially suggest:</p>
+<ol type="1">
+<li>Calculate the mean.</li>
+<li>Subtract the mean from each observation.</li>
+<li>Square each difference.</li>
+<li>Add all the squared differences together.</li>
+<li>Divide by <span class="math inline">\(N\)</span> for a population or <span class="math inline">\(n-1\)</span> for a sample.</li>
+<li>Take the square root.</li>
+</ol>
+<p>The result is the standard deviation.</p>
+<p><strong>Why do we divide by n-1 for a sample?</strong></p>
+<p>When we calculate the mean from a sample, it is generally closer to the sample observations than the true population mean would be. Dividing by <span class="math inline">\(n-1\)</span> instead of <span class="math inline">\(n\)</span> corrects for this tendency and produces an unbiased estimate of the population variance.</p>
 </section>
-<section id="worked-example-1-two-neighborhoods" class="level2">
-<h2 class="anchored" data-anchor-id="worked-example-1-two-neighborhoods">Worked example 1: two neighborhoods</h2>
-<p>Nine recent sales in each neighborhood, in thousands of dollars.</p>
+</section>
+<section id="what-does-standard-deviation-tell-you" class="level2">
+<h2 class="anchored" data-anchor-id="what-does-standard-deviation-tell-you">What Does Standard Deviation Tell You?</h2>
+<p>Standard deviation is a measure of how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.</p>
+<p>For example, imagine two neighborhoods with the following statistics:</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-</colgroup>
 <thead>
 <tr class="header">
-<th></th>
-<th>Sales ($000)</th>
-<th>Median</th>
-<th>Mean</th>
-<th>Range</th>
-<th>IQR</th>
-<th>SD</th>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Neighborhood A</th>
+<th style="text-align: right;">Neighborhood B</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Neighborhood X</td>
-<td>320, 328, 334, 338, 340, 342, 346, 352, 360</td>
-<td>$340,000</td>
-<td>$340,000</td>
-<td>$40,000</td>
-<td>$12,000</td>
-<td>$12,083</td>
+<td style="text-align: left;">Mean sale price</td>
+<td style="text-align: right;">$400,000</td>
+<td style="text-align: right;">$400,000</td>
 </tr>
 <tr class="even">
-<td>Neighborhood Y</td>
-<td>250, 280, 310, 330, 340, 360, 380, 400, 410</td>
-<td>$340,000</td>
-<td>$340,000</td>
-<td>$160,000</td>
-<td>$70,000</td>
-<td>$53,852</td>
+<td style="text-align: left;">Standard deviation</td>
+<td style="text-align: right;">$25,000</td>
+<td style="text-align: right;">$100,000</td>
 </tr>
 </tbody>
 </table>
-<p>The center is identical. The spread is not.</p>
-<p>In X, the middle half of the sales falls between $334,000 and $346,000. A $340,000 value sits comfortably among its neighbors. In Y, the middle half runs from $310,000 to $380,000, and sales $50,000 away from your value are ordinary. In Y, $340,000 is a reasonable guess with a wide margin of error, and you should say so.</p>
-</section>
-<section id="worked-example-2-the-same-30-sales-from-section-1.1" class="level2">
-<h2 class="anchored" data-anchor-id="worked-example-2-the-same-30-sales-from-section-1.1">Worked example 2: the same 30 sales from section 1.1</h2>
-<p>Spread measures react to one extreme sale the same way center measures do.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Measure</th>
-<th>30 sales</th>
-<th>After adding one $2,000,000 sale</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Range</td>
-<td>$201,000</td>
-<td>$1,751,000</td>
-</tr>
-<tr class="even">
-<td>IQR</td>
-<td>$68,500</td>
-<td>$72,000</td>
-</tr>
-<tr class="odd">
-<td>Standard deviation</td>
-<td>$52,156</td>
-<td>$302,511</td>
-</tr>
-</tbody>
-</table>
-<p>The range grew almost nine times. The standard deviation grew almost six times. The IQR moved about 5%.</p>
-<p>The pattern is the one from 1.1: the mean and the standard deviation get dragged by extremes, and the median and the IQR resist. When a dataset has a few extreme sales, report the median and the IQR, and look at the extremes separately.</p>
-</section>
-<section id="before-and-after" class="level2">
-<h2 class="anchored" data-anchor-id="before-and-after">Before and after</h2>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<p>Both neighborhoods have the same average sale price, but their distributions are very different.</p>
+<p>In Neighborhood A, sale prices tend to cluster relatively close to $400,000. In Neighborhood B, sale prices are much more dispersed.</p>
+<p>Standard deviation is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars.</p>
+<p>One important distinction: standard deviation is not exactly the average distance from the mean. It is calculated using squared differences, which give greater weight to observations farther from the mean. Taking the square root at the end returns the measurement to the original units.</p>
+<p><strong>Why does this matter in mass appraisal?</strong></p>
+<p>Standard deviation helps us understand how consistent or variable a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.</p>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Warning</span>Before: a center alone
+Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>“The median sale price is $340,000.”</p>
-<p>A reader has no way to tell whether that number comes from tight, consistent sales or from sales scattered over a $160,000 range.</p>
-</div>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>After: a center with its spread
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>“The median is $340,000. The middle half of sales falls between $310,000 and $380,000.”</p>
-<p>Now the reader knows how much weight $340,000 can carry.</p>
-</div>
-</div>
-</div>
+<p><strong>Standard Deviation is Not Standard Error</strong></p>
+<p>These two terms are related, but they measure different things.</p>
+<ul>
+<li><strong>Standard deviation</strong> measures how much individual observations vary.</li>
+<li><strong>Standard error</strong> measures how much a sample statistic, such as the mean, is expected to vary across repeated samples.</li>
+</ul>
+<p>We will cover standard error in a later chapter.</p>
 </div>
 </div>
 </section>
-<section id="try-it-in-excel" class="level2">
-<h2 class="anchored" data-anchor-id="try-it-in-excel">Try it in Excel</h2>
-<p>Use the Prices sheet from the <a href="../../downloads/1-1-mean-median-mode-exercise.xlsx">1.1 workbook</a>. Column B holds the 30 sales. Column D holds the same sales plus the added $2,000,000 sale.</p>
-<ol type="1">
-<li>In an empty cell, enter <code>=MAX(B2:B31)-MIN(B2:B31)</code> for the range.</li>
-<li>Enter <code>=QUARTILE(B2:B31,3)-QUARTILE(B2:B31,1)</code> for the IQR.</li>
-<li>Enter <code>=STDEV(B2:B31)</code> for the standard deviation.</li>
-<li>Repeat all three on column D, using <code>D2:D32</code>.</li>
-<li>Write one sentence saying which of the three measures changed the most, and why.</li>
-</ol>
-<p><em>The 30 sales are simulated for this lesson. Section 0.4 introduces the course dataset.</em></p>
-<div class="callout callout-style-default callout-important callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span>Red Flag
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>A median or a mean reported with no measure of spread. A center alone hides how much the sales scatter, and scatter is how uncertain the number really is.</p>
-</div>
-</div>
+<section id="identifying-outliers" class="level2">
+<h2 class="anchored" data-anchor-id="identifying-outliers">Identifying Outliers</h2>
+<p>An outlier is an observation that is unusually far away from the rest of the data. Outliers are important in mass appraisal because unusual sales can influence statistical summaries, market analyses, and regression models.</p>
+<p>There are two common ways to identify potential outliers: the interquartile range and z-scores.</p>
+<section id="interquartile-range-iqr" class="level3">
+<h3 class="anchored" data-anchor-id="interquartile-range-iqr">Interquartile Range (IQR)</h3>
+<p>The <strong>interquartile range</strong> measures the spread of the middle 50% of observations. It is calculated by subtracting the first quartile from the third quartile:</p>
+<p><span class="math display">\[
+IQR = Q3-Q1
+\]</span></p>
+<p>Unlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.</p>
+<p>We can use the IQR to identify potential outliers using the following rule:</p>
+<p><span class="math display">\[
+\text{Lower Fence} = Q1-1.5(IQR)
+\]</span></p>
+<p><span class="math display">\[
+\text{Upper Fence} = Q3+1.5(IQR)
+\]</span></p>
+<p>Any observation below the lower fence or above the upper fence is considered a potential outlier.</p>
+<p>For example, suppose residential sale prices have the following quartiles:</p>
+<ul>
+<li>Q1 = $300,000</li>
+<li>Q3 = $500,000</li>
+<li>IQR = $200,000</li>
+</ul>
+<p>Our fences would be:</p>
+<p><span class="math display">\[
+300,000-1.5(200,000) = 0
+\]</span></p>
+<p><span class="math display">\[
+500,000+1.5(200,000) = 800,000
+\]</span></p>
+<p>Any sale below $0 or above $800,000 would be flagged as a potential outlier.</p>
+<p>Notice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.</p>
 </section>
-<section id="check-yourself" class="level2">
-<h2 class="anchored" data-anchor-id="check-yourself">Check yourself</h2>
-<p><strong>1.</strong> Two neighborhoods both have a median of $340,000. Neighborhood X has an IQR of $12,000. Neighborhood Y has an IQR of $70,000. Which value do you trust more?</p>
-<ol type="a">
-<li>A $340,000 value in X</li>
-<li>A $340,000 value in Y</li>
-<li>Both equally, since the medians match</li>
-</ol>
-<details>
-<summary>
-Answer
-</summary>
-<ol type="a">
-<li>The sales in X cluster tightly around the center, so a value there has less room to be wrong.</li>
-</ol>
-</details>
-<p><strong>2.</strong> Which spread measure resists a single extreme sale the best?</p>
-<ol type="a">
-<li>Range</li>
-<li>Interquartile range</li>
-<li>Standard deviation</li>
-</ol>
-<details>
-<summary>
-Answer
-</summary>
-<ol start="2" type="a">
-<li>The IQR looks only at the middle half of the sales. The range and the standard deviation both respond strongly to an extreme value.</li>
-</ol>
-</details>
-<p><strong>3.</strong> After one $2,000,000 sale is added, the standard deviation goes from $52,156 to $302,511. What does that tell you?</p>
-<details>
-<summary>
-Answer
-</summary>
-The standard deviation uses every value, so one extreme sale inflates it. It behaves like the mean. A large jump is a signal to look at the extreme sale before trusting the number.
-</details>
+<section id="z-scores" class="level3">
+<h3 class="anchored" data-anchor-id="z-scores">Z-Scores</h3>
+<p>Another way to identify unusual observations is with a <strong>z-score</strong>. A z-score tells us how many standard deviations an observation is above or below the mean.</p>
+<p>The formula is:</p>
+<p><span class="math display">\[
+z = \frac{x-\mu}{\sigma}
+\]</span></p>
+<p>When working with a sample, we typically use:</p>
+<p><span class="math display">\[
+z = \frac{x-\bar{x}}{s}
+\]</span></p>
+<p>For example, suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A property sells for $500,000.</p>
+<p><span class="math display">\[
+z = \frac{500,000-400,000}{50,000}=2
+\]</span></p>
+<p>The property’s z-score is 2. This means its sale price is two standard deviations above the mean.</p>
+<p>A negative z-score indicates an observation below the mean, while a positive z-score indicates an observation above the mean.</p>
+<p>As a general rule, observations with z-scores below -3 or above +3 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.</p>
+</section>
+<section id="the-empirical-rule" class="level3">
+<h3 class="anchored" data-anchor-id="the-empirical-rule">The Empirical Rule</h3>
+<p>There is a useful statistical concept called the <strong>Empirical Rule</strong>, sometimes called the 68-95-99.7 Rule. It describes how data is distributed when the distribution is approximately normal (bell-shaped).</p>
+<p>It tells us that:</p>
+<ul>
+<li>Approximately 68% of observations fall within one standard deviation of the mean.</li>
+<li>Approximately 95% fall within two standard deviations.</li>
+<li>Approximately 99.7% fall within three standard deviations.</li>
+</ul>
+<p>For example, suppose residential sale prices are approximately normally distributed, with a mean of $400,000 and a standard deviation of $50,000.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Range</th>
+<th style="text-align: right;">Approximate percentage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">$350,000 to $450,000 (±1 SD)</td>
+<td style="text-align: right;">68%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$300,000 to $500,000 (±2 SD)</td>
+<td style="text-align: right;">95%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">$250,000 to $550,000 (±3 SD)</td>
+<td style="text-align: right;">99.7%</td>
+</tr>
+</tbody>
+</table>
+<p>This gives us a useful way to interpret standard deviations without calculating the z-score of every observation.</p>
+<p>It is important to remember that the Empirical Rule only applies to distributions that are approximately normal. Real estate data is not always normally distributed, so we should examine the distribution before applying this rule.</p>
+</section>
+<section id="a-note-about-the-95-rule" class="level3">
+<h3 class="anchored" data-anchor-id="a-note-about-the-95-rule">A Note About the 95% Rule</h3>
+<p>You will encounter the number 95% frequently in statistics. It is commonly used in confidence intervals and hypothesis testing.</p>
+<p>However, these concepts are related, not interchangeable. The Empirical Rule tells us where observations fall within a normal distribution. A 95% confidence interval describes the uncertainty associated with an estimated statistic or model parameter.</p>
+<p>We will explore confidence intervals and one-tailed versus two-tailed tests when we get to hypothesis testing.</p>
+</section>
 </section>
 <section id="terms-in-this-section" class="level2">
-<h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in this section</h2>
-<p>Range, quartile, interquartile range (IQR), standard deviation (SD), and outlier. See the <a href="../../glossary.html">Glossary</a>.</p>
+<h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in This Section</h2>
+<p>Range, five-number summary, quartile, interquartile range (IQR), standard deviation (SD), variance, z-score, outlier, and Empirical Rule.</p>
+<p>See the <a href="../../glossary.html">Glossary</a>.</p>
 
 
 </section>
