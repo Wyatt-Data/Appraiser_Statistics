@@ -1,13 +1,30 @@
 ---
 title: "1.1 Mean, Median, Mode"
 ---
+## Population and Samples
+
+Before we get into mean, median, and mode, lets first define some statistics terms that might help us understand them. 
+
+| Concept | Definition | Example |
+|:---|:---|:---|
+| **Population** | The entire group of individuals or observations being studied. | All properties within a market area. |
+| **Parameter** | A numerical measure describing a characteristic of a population. | The average market value of all properties in a market area. |
+| **Sample** | A subset of the population selected for analysis. | A group of recently sold properties selected for study. |
+| **Statistic** | A numerical measure calculated from a sample. | The average sale price of the selected properties. |
+
+![](/images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){width=100%}
+
+In mass apparaisal, we are fortunate enough to have population data. This will be important 
+
 ## Measures of Central Tendency
 
-The mean, median, and mode are often referred to as **measures of central tendancy**. In order to understand their importance we must first review distributions, which help explain the shape of the underlying data. There are 3 main types (we will dive into others later), namely, normal distribution (often described as a Gaususin distribtion, or a bell-shaped curve), left-skewed distribution (negative skew), and a right-skewed distrition (positive skew). 
+The **mean**, **median**, and **mode** are often referred to as **measures of central tendancy**. In order to understand their importance we must first review distributions, which help explain the shape of the underlying data. There are 3 main types of distributions (we will dive into others later), namely, normal distribution (often described as a Gaususin distribtion, or a bell-shaped curve), left-skewed distribution (negative skew), and a right-skewed distrition (positive skew). 
 
-![](/images/Untitled%20design%20(2).png){width=100%}
+![](/images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){width=100%}
 
-Here is the key...
+When do we use which one? It depends on the question that we are trying to answer. 
+
+Notice from the image above that the average always follows the tail. That is one of the dangers of using an average is that one variable can impact everyone
 
 
 - **Mean (the average).** Add every value and divide by how many there are. Every value pulls on it, so an extreme value pulls hard. In Excel: `=AVERAGE(range)`.
