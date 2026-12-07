@@ -577,12 +577,12 @@ window.Quarto = {
 <p><span class="math display">\[
 IQR = Q3-Q1
 \]</span></p>
+<p>Unlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../../images/Gemini_boxplots.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
 </figure>
 </div>
-<p>Unlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.</p>
 <p>We can use the IQR to identify potential outliers using the following rule:</p>
 <p><span class="math display">\[
 \text{Lower Fence} = Q1-1.5(IQR)
@@ -631,6 +631,10 @@ z = \frac{500,000-400,000}{50,000}=2
 </figure>
 </div>
 </section>
+</section>
+<section id="z-scores-in-excel" class="level2">
+<h2 class="anchored" data-anchor-id="z-scores-in-excel">Z-scores in Excel</h2>
+<p>You will not calculate one by hand. In Excel, <code>=STANDARDIZE(value, mean, sd)</code> does it, as does <code>=(value-mean)/sd</code>.</p>
 <section id="the-empirical-rule" class="level3">
 <h3 class="anchored" data-anchor-id="the-empirical-rule">The Empirical Rule</h3>
 <p>There is a useful statistical concept called the <strong>Empirical Rule</strong>, sometimes called the 68-95-99.7 Rule. It describes how data is distributed when the distribution is approximately normal (bell-shaped).</p>
@@ -706,10 +710,6 @@ The same 200 sales on a log scale. Each step to the right is about 40% higher th
 <p>On these 200 sales, the middle price on the log scale is $294,726, and 2 SDs on either side convert back to <strong>$99,089 to $876,622</strong>. About 94.5% of the sales fall inside, with misses on both ends (5 above, 6 below). The range is lopsided in dollars, the way the market is. Section 0.6 refreshes logs, and section 7.6 uses them for regression.</p>
 <p>We will revisit transformations when we get to regression analysis.</p>
 </section>
-<section id="z-scores-in-excel" class="level2">
-<h2 class="anchored" data-anchor-id="z-scores-in-excel">Z-scores in Excel</h2>
-<p>You will not calculate one by hand. In Excel, <code>=STANDARDIZE(value, mean, sd)</code> does it, as does <code>=(value-mean)/sd</code>.</p>
-</section>
 <section id="one-more-distinction" class="level2">
 <h2 class="anchored" data-anchor-id="one-more-distinction">One more distinction</h2>
 <p>The 2-SD rule describes how individual sales scatter. It is not the interval around an average. How precisely you know an average is a different quantity, called the standard error, and section 3.1 covers it. The standard error shrinks as you add data. The SD does not.</p>
@@ -719,6 +719,12 @@ The same 200 sales on a log scale. Each step to the right is about 40% higher th
 <p>However, these concepts are related, not interchangeable. The Empirical Rule tells us where individual observations fall within a normal distribution. A 95% confidence interval describes the uncertainty associated with an estimated statistic or model parameter.</p>
 <p>We will explore confidence intervals and one-tailed versus two-tailed tests when we get to hypothesis testing.</p>
 </section>
+</section>
+<section id="additional-resources" class="level2">
+<h2 class="anchored" data-anchor-id="additional-resources">Additional Resources</h2>
+<div style="display: flex; justify-content: center;">
+<p><iframe width="700" height="394" src="https://www.youtube.com/embed/uAxyI_XfqXk?si=Zl47zeCeUPrOW-Rs" title="Z-Scores and Percentiles: Crash Course Statistics #18" allowfullscreen=""> </iframe></p>
+</div>
 </section>
 <section id="terms-in-this-section" class="level2">
 <h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in this section</h2>
