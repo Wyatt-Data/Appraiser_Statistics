@@ -28,8 +28,8 @@ Our work deserves to be understood, our conclusions deserve to be supported, and
 ## About the Author
 :::: {.columns}
 
-::: {.column width="33%" valign="center" style="margin-top: 200px;"}
-![](images/Untitled%20design%20(2).png)
+::: {.column width="33%"}
+![](images/Untitled%20design%20(2).png){style="margin-top: 200px;"}
 :::
 
 ::: {.column width="67%"}
