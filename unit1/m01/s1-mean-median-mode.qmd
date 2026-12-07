@@ -1,13 +1,14 @@
 ---
 title: "1.1 Mean, Median, Mode"
 ---
-The mean, median, and mode are often referred to as **measures of central tendancy**. In order to understand their importance we must first review distributions, which help explain the shape of the underlying data. There are 3 main types (we will dive into others later), namely, normal distribution (often described as a Gaususin distribtion, or a bell-shaped curve), left-skewed distribution, and a right-skewed distrition. 
+## Measures of Central Tendency
 
-![Distributions](images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){fig-align="center" width=70%}
+The mean, median, and mode are often referred to as **measures of central tendancy**. In order to understand their importance we must first review distributions, which help explain the shape of the underlying data. There are 3 main types (we will dive into others later), namely, normal distribution (often described as a Gaususin distribtion, or a bell-shaped curve), left-skewed distribution (negative skew), and a right-skewed distrition (positive skew). 
 
-## Three ways to say "typical"
+![](../images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){fig-align="center" width=70%}
 
-Only one of them survives a $2 million sale in the neighborhood.
+Here is the key...
+
 
 - **Mean (the average).** Add every value and divide by how many there are. Every value pulls on it, so an extreme value pulls hard. In Excel: `=AVERAGE(range)`.
 - **Median (the middle).** Sort the values and take the one in the middle. With an even count, average the two middle values. It cares about the order of the sales, not how extreme the extremes are. In Excel: `=MEDIAN(range)`.
