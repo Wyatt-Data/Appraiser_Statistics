@@ -537,11 +537,54 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="population-and-samples" class="level2">
+<h2 class="anchored" data-anchor-id="population-and-samples">Population and Samples</h2>
+<p>Before we get into mean, median, and mode, lets first define some statistics terms that might help us understand them.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Concept</th>
+<th style="text-align: left;">Definition</th>
+<th style="text-align: left;">Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Population</strong></td>
+<td style="text-align: left;">The entire group of individuals or observations being studied.</td>
+<td style="text-align: left;">All properties within a market area.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Parameter</strong></td>
+<td style="text-align: left;">A numerical measure describing a characteristic of a population.</td>
+<td style="text-align: left;">The average market value of all properties in a market area.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Sample</strong></td>
+<td style="text-align: left;">A subset of the population selected for analysis.</td>
+<td style="text-align: left;">A group of recently sold properties selected for study.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Statistic</strong></td>
+<td style="text-align: left;">A numerical measure calculated from a sample.</td>
+<td style="text-align: left;">The average sale price of the selected properties.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../../images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg" class="img-fluid" style="width:100.0%"></p>
+<p>In mass apparaisal, we are fortunate enough to have population data. This will be important</p>
+</section>
 <section id="measures-of-central-tendency" class="level2">
 <h2 class="anchored" data-anchor-id="measures-of-central-tendency">Measures of Central Tendency</h2>
-<p>The mean, median, and mode are often referred to as <strong>measures of central tendancy</strong>. In order to understand their importance we must first review distributions, which help explain the shape of the underlying data. There are 3 main types (we will dive into others later), namely, normal distribution (often described as a Gaususin distribtion, or a bell-shaped curve), left-skewed distribution (negative skew), and a right-skewed distrition (positive skew).</p>
-<p><img src="../../images/Untitled design (2).png" class="img-fluid" style="width:100.0%"></p>
-<p>Here is the key…</p>
+<p>The <strong>mean</strong>, <strong>median</strong>, and <strong>mode</strong> are often referred to as <strong>measures of central tendancy</strong>. In order to understand their importance we must first review distributions, which help explain the shape of the underlying data. There are 3 main types of distributions (we will dive into others later), namely, normal distribution (often described as a Gaususin distribtion, or a bell-shaped curve), left-skewed distribution (negative skew), and a right-skewed distrition (positive skew).</p>
+<p><img src="../../images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg" class="img-fluid" style="width:100.0%"></p>
+<p>When do we use which one? It depends on the question that we are trying to answer.</p>
+<p>Notice from the image above that the average always follows the tail. That is one of the dangers of using an average is that one variable can impact everyone</p>
 <ul>
 <li><strong>Mean (the average).</strong> Add every value and divide by how many there are. Every value pulls on it, so an extreme value pulls hard. In Excel: <code>=AVERAGE(range)</code>.</li>
 <li><strong>Median (the middle).</strong> Sort the values and take the one in the middle. With an even count, average the two middle values. It cares about the order of the sales, not how extreme the extremes are. In Excel: <code>=MEDIAN(range)</code>.</li>
