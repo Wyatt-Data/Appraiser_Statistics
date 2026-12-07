@@ -58,6 +58,30 @@ The mean is useful because it incorporates every observation in the dataset. How
 
 In this example, the mean of $270,000 is considerably higher than four of the five sale prices.
 
+::: {.callout-important}
+## Sample Mean and Population Mean
+
+When calculating a mean, the formula is essentially the same whether we are working with a population or a sample. The difference is what the data represents.
+
+- **Population mean (\(\mu\)):** The average of every observation in an entire population. Because all observations are included, this represents the true average of that population.
+- **Sample mean (\(\bar{x}\)):** The average of the observations in a sample, or a smaller group selected from a population. It is used to estimate the population mean when collecting every observation is impractical.
+
+The symbols simply distinguish between these two situations:
+
+| Symbol | Name | Represents |
+|:---:|---|---|
+| \(\mu\) | Population mean | The average of the entire population |
+| \(\bar{x}\) | Sample mean | The average of a sample |
+
+### Example
+
+Suppose an assessor wants to determine the average sale price of all residential properties sold in a county during the year.
+
+If the assessor has access to every qualifying sale, they can calculate the **population mean**, represented by \(\mu\).
+
+However, if the assessor only examines 100 sales selected from a much larger group, they calculate the **sample mean**, represented by \(\bar{x}\). This sample mean can then be used to estimate the average sale price of the entire population.
+:::
+
 ### Median
 
 The **median** is the middle value when observations are arranged in numerical order.
