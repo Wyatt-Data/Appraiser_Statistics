@@ -596,6 +596,16 @@ window.Quarto = {
 \]</span></p>
 <p>For example, if residential sales in a neighborhood range from $250,000 to $650,000, the range is $400,000.</p>
 <p>The range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.</p>
+<p><strong>Calculating the Five-Number Summary in Excel</strong></p>
+<p>Excel makes it easy to calculate the five-number summary using built-in functions:</p>
+<ol type="1">
+<li><strong>Minimum:</strong> <code>=MIN(data)</code> finds the smallest observation.</li>
+<li><strong>First Quartile (Q1):</strong> <code>=QUARTILE.INC(data,1)</code> finds the 25th percentile.</li>
+<li><strong>Median (Q2):</strong> <code>=MEDIAN(data)</code> finds the middle value.</li>
+<li><strong>Third Quartile (Q3):</strong> <code>=QUARTILE.INC(data,3)</code> finds the 75th percentile.</li>
+<li><strong>Maximum:</strong> <code>=MAX(data)</code> finds the largest observation.</li>
+</ol>
+<p>Replace <code>data</code> with the cells containing your observations.</p>
 </section>
 <section id="standard-deviation" class="level3">
 <h3 class="anchored" data-anchor-id="standard-deviation">Standard Deviation</h3>
