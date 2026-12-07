@@ -133,6 +133,19 @@ These two terms are related, but they measure different things.
 We will cover standard error in a later chapter.
 :::
 
+## Additional Resources
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700" 
+    height="394" 
+    src="https://www.youtube.com/embed/R4yfNi_8Kqw?si=m_zuLiB1gHpSBQSc"
+    title="Measures of Spread: Crash Course Statistics #4"
+    allowfullscreen>
+  </iframe>
+</div>
+
+
 ## Terms in This Section
 
 Range, five-number summary, quartile, standard deviation (SD), variance
