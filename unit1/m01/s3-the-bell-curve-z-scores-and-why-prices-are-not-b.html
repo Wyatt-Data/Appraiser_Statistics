@@ -573,10 +573,15 @@ window.Quarto = {
 <p>There are two common ways to identify potential outliers: the interquartile range and z-scores.</p>
 <section id="interquartile-range-iqr" class="level3">
 <h3 class="anchored" data-anchor-id="interquartile-range-iqr">Interquartile Range (IQR)</h3>
-<p>The <strong>interquartile range</strong> measures the spread of the middle 50% of observations. It is calculated by subtracting the first quartile from the third quartile:</p>
+<p>The <strong>interquartile range</strong> measures the spread of the middle 50% of observations, which we have from the 5 number summary. It is calculated by subtracting the first quartile from the third quartile:</p>
 <p><span class="math display">\[
 IQR = Q3-Q1
 \]</span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../images/Gemini_boxplots.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
+</figure>
+</div>
 <p>Unlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.</p>
 <p>We can use the IQR to identify potential outliers using the following rule:</p>
 <p><span class="math display">\[
@@ -605,11 +610,11 @@ IQR = Q3-Q1
 <section id="z-scores" class="level3">
 <h3 class="anchored" data-anchor-id="z-scores">Z-Scores</h3>
 <p>Another way to identify unusual observations is with a <strong>z-score</strong>. A z-score tells us how many standard deviations an observation is above or below the mean.</p>
-<p>The formula is:</p>
+<p>For a population we use the <strong>population mean</strong> and <strong>population standard deviation</strong>:</p>
 <p><span class="math display">\[
 z = \frac{x-\mu}{\sigma}
 \]</span></p>
-<p>For a sample, we use the sample mean and sample standard deviation instead:</p>
+<p>For a sample, we use the <strong>sample mean</strong> and <strong>sample standard deviation</strong> instead:</p>
 <p><span class="math display">\[
 z = \frac{x-\bar{x}}{s}
 \]</span></p>
@@ -619,7 +624,12 @@ z = \frac{500,000-400,000}{50,000}=2
 \]</span></p>
 <p>The property’s z-score is 2. This means its sale price is two standard deviations above the mean.</p>
 <p>A negative z-score indicates an observation below the mean, while a positive z-score indicates an observation above the mean.</p>
-<p>As a general rule, observations with z-scores below -3 or above +3 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.</p>
+<p>As a general rule, observations with z-scores below -2 or above +2 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../images/Gemini_zscore.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
+</figure>
+</div>
 </section>
 <section id="the-empirical-rule" class="level3">
 <h3 class="anchored" data-anchor-id="the-empirical-rule">The Empirical Rule</h3>
@@ -630,7 +640,7 @@ z = \frac{500,000-400,000}{50,000}=2
 <li>Approximately 95% fall within two standard deviations.</li>
 <li>Approximately 99.7% fall within three standard deviations.</li>
 </ul>
-<p>For example, suppose residential sale prices are approximately normally distributed, with a mean of $400,000 and a standard deviation of $50,000.</p>
+<p>For example, suppose residential sale prices from our sample are approximately normally distributed, with a mean of $400,000 and a standard deviation of $50,000.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -661,80 +671,6 @@ z = \frac{500,000-400,000}{50,000}=2
 <p>Real estate prices are often <strong>right-skewed</strong>. This means that most properties sell within a relatively concentrated price range, but a smaller number of expensive properties create a long tail extending to the right.</p>
 <p>Consider a market that includes starter homes, typical residential properties, and multimillion-dollar estates. The majority of sales might fall between $200,000 and $500,000, while a handful of expensive properties sell for considerably more.</p>
 <p>This creates an uneven distribution. The mean gets pulled toward the expensive end of the market, and the standard deviation increases.</p>
-<p>If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations might even extend below $0, which is impossible for a sale price.</p>
-<p>This is why we should always examine the distribution before applying the 68-95-99.7 Rule.</p>
-<p><strong>Skewness is not the same as an outlier.</strong></p>
-<p>A skewed market can contain many legitimate high-value properties. These sales are not necessarily errors or observations that should be removed. Removing them simply because they are far above the mean can erase an important segment of the market.</p>
-<p>One way statisticians address right-skewed data is through a <strong>logarithmic transformation</strong>. Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing methods that assume normality to become more appropriate.</p>
-<p>We will revisit transformations when we get to regression analysis.</p>
-</section>
-<section id="a-note-about-the-95-rule" class="level3">
-<h3 class="anchored" data-anchor-id="a-note-about-the-95-rule">A Note About the 95% Rule</h3>
-<p>You will encounter the number 95% frequently in statistics. It is commonly used in confidence intervals and hypothesis testing.</p>
-<p>However, these concepts are related, not interchangeable. The Empirical Rule tells us where individual observations fall within a normal distribution. A 95% confidence interval describes the uncertainty associated with an estimated statistic or model parameter.</p>
-<p>We will explore confidence intervals and one-tailed versus two-tailed tests when we get to hypothesis testing.</p>
-</section>
-</section>
-<section id="the-bell-curve-and-the-6895-picture" class="level2">
-<h2 class="anchored" data-anchor-id="the-bell-curve-and-the-6895-picture">The bell curve and the 68/95 picture</h2>
-<p>Some data piles up in the middle and thins out evenly on both sides. Plot it and you get a bell. Heights of adults look like this. Test scores often do.</p>
-<p>For data shaped like a bell, standard deviation (SD) has a handy meaning.</p>
-<ul>
-<li>About <strong>68%</strong> of values fall within 1 SD of the mean.</li>
-<li>About <strong>95%</strong> fall within 2 SD.</li>
-<li>Nearly all fall within 3 SD.</li>
-</ul>
-<p>That is the picture behind the phrase “two standard deviations is about 95%.” It describes how individual values scatter, and it only holds for bell-shaped data.</p>
-</section>
-<section id="z-scores-how-far-from-typical" class="level2">
-<h2 class="anchored" data-anchor-id="z-scores-how-far-from-typical">Z-scores: how far from typical</h2>
-<p>A z-score says how many standard deviations a value sits from the mean. A z-score of 0 is dead center. A z-score of 2 is two SDs above the mean. A z-score of -1.5 is one and a half SDs below.</p>
-<p>You will not calculate one by hand. In Excel, <code>=STANDARDIZE(value, mean, sd)</code> does it, as does <code>=(value-mean)/sd</code>.</p>
-<p>For bell-shaped data, a z-score beyond plus or minus 2 happens about 1 time in 20. It is unusual, not impossible.</p>
-<p>Here are three sales from the neighborhood in sections 1.1 and 1.2. Its 30 sales have a mean of $340,067 and an SD of $52,156.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Sale</th>
-<th>z-score</th>
-<th>Reading</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>$450,000</td>
-<td>2.11</td>
-<td>Just over 2 SDs above the mean. Unusual, not extreme.</td>
-</tr>
-<tr class="even">
-<td>$249,000</td>
-<td>-1.75</td>
-<td>Within 2 SDs below the mean. Ordinary.</td>
-</tr>
-<tr class="odd">
-<td>$2,000,000 (the added sale)</td>
-<td>31.8</td>
-<td>Far outside anything this neighborhood produces.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="when-the-rule-works-the-neighborhood" class="level2">
-<h2 class="anchored" data-anchor-id="when-the-rule-works-the-neighborhood">When the rule works: the neighborhood</h2>
-<p>Count how many of the 30 sales fall inside 1 and 2 SDs of the mean.</p>
-<ul>
-<li>Within 1 SD ($287,910 to $392,223): <strong>21 of 30</strong>, which is 70%. The picture says about 68%.</li>
-<li>Within 2 SD ($235,754 to $444,379): <strong>29 of 30</strong>, which is 97%. The picture says about 95%.</li>
-</ul>
-<p>The rule works because this neighborhood’s prices are fairly balanced around the middle.</p>
-</section>
-<section id="when-it-fails-a-whole-market" class="level2">
-<h2 class="anchored" data-anchor-id="when-it-fails-a-whole-market">When it fails: a whole market</h2>
 <p>Now take 200 simulated sales from a wide market, from small starter homes to large estates. The mean is $340,595, the median is $304,000, and the SD is $192,833.</p>
 <div class="{=html}">
 <figure style="margin:1.2rem 0;max-width:560px" class="figure">
@@ -746,14 +682,12 @@ z = \frac{500,000-400,000}{50,000}=2
 </figcaption>
 </figure>
 </div>
-<p>The pile sits on the left, with a long tail stretching right. Apply the 95% rule anyway and the mean plus or minus 2 SDs runs from <strong>-$45,071 to $726,261</strong>. The rule says a normal sale could be below zero. No sale can.</p>
-<p>Look at where the misses land. The picture predicts about 2.5% of sales above the range and 2.5% below. Here, 12 sales (6%) sit above and none sit below. The total outside the range is close to 5%, which hides the problem. The shape of the data does not match the shape of the rule.</p>
+<p>If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations might even extend below $0, which is impossible for a sale price.</p>
+<p>This is why we should always examine the distribution before applying the 68-95-99.7 Rule.</p>
+<p><strong>Skewness is not the same as an outlier.</strong></p>
+<p>A skewed market can contain many legitimate high-value properties. These sales are not necessarily errors or observations that should be removed. Removing them simply because they are far above the mean can erase an important segment of the market.</p>
+<p>One way statisticians address right-skewed data is through a <strong>logarithmic transformation</strong>. Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing methods that assume normality to become more appropriate.</p>
 </section>
-<section id="skew-is-not-the-same-as-outliers" class="level2">
-<h2 class="anchored" data-anchor-id="skew-is-not-the-same-as-outliers">Skew is not the same as outliers</h2>
-<p><strong>Skew</strong> means the data is lopsided, with a long tail on one side. Sale prices are right-skewed. They cannot fall below zero, but nothing stops a few estates from selling far above the rest.</p>
-<p>An <strong>outlier</strong> is a single value that sits far from the others.</p>
-<p>The difference matters at the keyboard. A skewed market produces many high sales. Those sales are not errors. They are the real upper end of the market. Delete them for being “outliers” and you have erased the expensive end of the market from your data. Section 2.3 shows how to sort each flagged sale into an error, an atypical property, or a true extreme.</p>
 </section>
 <section id="logs-make-prices-behave" class="level2">
 <h2 class="anchored" data-anchor-id="logs-make-prices-behave">Logs make prices behave</h2>
@@ -768,64 +702,23 @@ The same 200 sales on a log scale. Each step to the right is about 40% higher th
 </figcaption>
 </figure>
 </div>
-<p>The lopsided pile becomes roughly symmetric. Now the 2-SD yardstick means something. In Excel, add a column with <code>=LN(price)</code>, take the average and SD of that column, then convert back with <code>=EXP(...)</code>.</p>
+<p>The lopsided pile becomes roughly symmetric. Now the 2-SD yardstick means something. In Excel, add a column with <code>=LN(value)</code>, take the average and SD of that column, then convert back with <code>=EXP(...)</code>.</p>
 <p>On these 200 sales, the middle price on the log scale is $294,726, and 2 SDs on either side convert back to <strong>$99,089 to $876,622</strong>. About 94.5% of the sales fall inside, with misses on both ends (5 above, 6 below). The range is lopsided in dollars, the way the market is. Section 0.6 refreshes logs, and section 7.6 uses them for regression.</p>
+<p>We will revisit transformations when we get to regression analysis.</p>
+</section>
+<section id="z-scores-in-excel" class="level2">
+<h2 class="anchored" data-anchor-id="z-scores-in-excel">Z-scores in Excel</h2>
+<p>You will not calculate one by hand. In Excel, <code>=STANDARDIZE(value, mean, sd)</code> does it, as does <code>=(value-mean)/sd</code>.</p>
 </section>
 <section id="one-more-distinction" class="level2">
 <h2 class="anchored" data-anchor-id="one-more-distinction">One more distinction</h2>
 <p>The 2-SD rule describes how individual sales scatter. It is not the interval around an average. How precisely you know an average is a different quantity, called the standard error, and section 3.1 covers it. The standard error shrinks as you add data. The SD does not.</p>
+<section id="a-note-about-the-95-rule" class="level3">
+<h3 class="anchored" data-anchor-id="a-note-about-the-95-rule">A Note About the 95% Rule</h3>
+<p>You will encounter the number 95% frequently in statistics. It is commonly used in confidence intervals and hypothesis testing.</p>
+<p>However, these concepts are related, not interchangeable. The Empirical Rule tells us where individual observations fall within a normal distribution. A 95% confidence interval describes the uncertainty associated with an estimated statistic or model parameter.</p>
+<p>We will explore confidence intervals and one-tailed versus two-tailed tests when we get to hypothesis testing.</p>
 </section>
-<section id="before-and-after" class="level2">
-<h2 class="anchored" data-anchor-id="before-and-after">Before and after</h2>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<div class="callout callout-style-default callout-warning callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Warning</span>Before: the rule applied to raw prices
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>“About 95% of prices fall within 2 SDs of the mean, so anything above $726,261 is an outlier. Delete it.”</p>
-<p>Twelve legitimate sales are removed, the range includes negative prices, and the top of the market is gone from the data.</p>
-</div>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>After: shape first, then the rule
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>“The prices are right-skewed, so I check the 2-SD range on the log scale: $99,089 to $876,622.”</p>
-<p>The range fits the shape of the market, and the high sales stay in the data unless they are errors.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-important callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span>Red Flag
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>The 2-SD rule applied to raw prices, or the long tail of expensive sales called outliers and deleted. Check the shape of the data first.</p>
-</div>
-</div>
 </section>
 <section id="terms-in-this-section" class="level2">
 <h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in this section</h2>
