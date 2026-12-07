@@ -28,11 +28,14 @@ Our work deserves to be understood, our conclusions deserve to be supported, and
 ## About the Author
 :::: {.columns}
 
-::: {.column width="33%" style="display: flex; align-items: center;"}
-![](images/Untitled%20design%20(2).png){width=100%}
+::: {.column width="33%"}
+<div style="display: flex; align-items: center; height: 100%;">
+  ![](images/Untitled%20design%20(2).png){width=100%}
+</div>
 :::
 
 ::: {.column width="67%"}
+<div style="display: flex; align-items: center; height: 100%;">
 I'm Wyatt. I work in mass appraisal and come from a background in data science and economics.
 
 When I entered the appraisal profession, I found a field full of talented people doing important work, but one that could stand to make better use of statistics. It seemed a shame to have so much data at our disposal and so little guidance on what to do with it.
@@ -40,6 +43,7 @@ When I entered the appraisal profession, I found a field full of talented people
 After several people approached me about teaching and providing workshops, I decided to put together something more permanent: a practical resource that people could keep coming back to when the numbers stopped making sense.
 
 Consider this a place to learn, ask questions, challenge assumptions, and perhaps discover that statistics aren't nearly as troublesome as we've made them out to be.
+</div>
 :::
 
 ::::
