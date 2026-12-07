@@ -140,6 +140,18 @@ The mean is always pulled toward the tail of a skewed distribution
   </iframe>
 </div>
 
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700" 
+    height="394" 
+    src="https://www.youtube.com/embed/bPFNxD3Yg6U?si=rhEheM0nF5GLnLdF"
+    title="The Shape of Data: Distributions: Crash Course Statistics #7"
+    allowfullscreen>
+  </iframe>
+</div>
+
+
+
 ## Terms in this section
 
 Mean, median, mode, skew, and outlier. See the [Glossary](../../glossary.qmd).
