@@ -5,7 +5,7 @@ title: "1.2 Spread: Range, IQR, Standard Deviation"
 
 One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.
 
-This is why understanding the **spread**, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.
+This is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.
 
 The following video from StatQuest provides a helpful introduction to variance and standard deviation.
 
@@ -47,7 +47,7 @@ The range is easy to calculate, but it has one major weakness: it is heavily inf
 
 ### Standard Deviation
 
-Another way to measure spread is through **standard deviation (SD)**. Standard deviation measures how dispersed observations are around the mean.
+Another way to measure spread is through **standard deviation (SD)**. Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.
 
 In the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.
 
@@ -100,152 +100,24 @@ For example, imagine two neighborhoods with the following statistics:
 
 Both neighborhoods have the same average sale price, but their distributions are very different.
 
-In Neighborhood A, sale prices tend to cluster relatively close to $400,000. In Neighborhood B, sale prices are much more dispersed.
+In Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.
 
-Standard deviation is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars.
-
-One important distinction: standard deviation is not exactly the average distance from the mean. It is calculated using squared differences, which give greater weight to observations farther from the mean. Taking the square root at the end returns the measurement to the original units.
+One nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret. 
 
 **Why does this matter in mass appraisal?**
 
-Standard deviation helps us understand how consistent or variable a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.
+Standard deviation helps us understand how consistent a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.
 
 ::: {.callout-warning}
 **Standard Deviation Is Not Standard Error**
 
 These two terms are related, but they measure different things.
 
-- **Standard deviation** measures how much individual observations vary.
-- **Standard error** measures how much a sample statistic, such as the mean, is expected to vary across repeated samples.
+- **Standard deviation** Tells us how spread out the numbers in a group are from their average.
+- **Standard error** Tells us how much the average of a sample might change if we took a different sample from the same population.
 
 We will cover standard error in a later chapter.
 :::
-
-## Identifying Outliers
-
-An outlier is an observation that is unusually far away from the rest of the data. Outliers are important in mass appraisal because unusual sales can influence statistical summaries, market analyses, and regression models.
-
-There are two common ways to identify potential outliers: the interquartile range and z-scores.
-
-### Interquartile Range (IQR)
-
-The **interquartile range** measures the spread of the middle 50% of observations. It is calculated by subtracting the first quartile from the third quartile:
-
-$$
-IQR = Q3-Q1
-$$
-
-Unlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.
-
-We can use the IQR to identify potential outliers using the following rule:
-
-$$
-\text{Lower Fence} = Q1-1.5(IQR)
-$$
-
-$$
-\text{Upper Fence} = Q3+1.5(IQR)
-$$
-
-Any observation below the lower fence or above the upper fence is considered a potential outlier.
-
-For example, suppose residential sale prices have the following quartiles:
-
-- Q1 = $300,000
-- Q3 = $500,000
-- IQR = $200,000
-
-Our fences would be:
-
-$$
-300,000-1.5(200,000) = 0
-$$
-
-$$
-500,000+1.5(200,000) = 800,000
-$$
-
-Any sale below $0 or above $800,000 would be flagged as a potential outlier.
-
-Notice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.
-
-### Z-Scores
-
-Another way to identify unusual observations is with a **z-score**. A z-score tells us how many standard deviations an observation is above or below the mean.
-
-The formula is:
-
-$$
-z = \frac{x-\mu}{\sigma}
-$$
-
-For a sample, we use the sample mean and sample standard deviation instead:
-
-$$
-z = \frac{x-\bar{x}}{s}
-$$
-
-For example, suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A property sells for $500,000.
-
-$$
-z = \frac{500,000-400,000}{50,000}=2
-$$
-
-The property's z-score is 2. This means its sale price is two standard deviations above the mean.
-
-A negative z-score indicates an observation below the mean, while a positive z-score indicates an observation above the mean.
-
-As a general rule, observations with z-scores below -3 or above +3 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.
-
-### The Empirical Rule
-
-There is a useful statistical concept called the **Empirical Rule**, sometimes called the 68-95-99.7 Rule. It describes how data is distributed when the distribution is approximately normal (bell-shaped).
-
-It tells us that:
-
-- Approximately 68% of observations fall within one standard deviation of the mean.
-- Approximately 95% fall within two standard deviations.
-- Approximately 99.7% fall within three standard deviations.
-
-For example, suppose residential sale prices are approximately normally distributed, with a mean of $400,000 and a standard deviation of $50,000.
-
-| Range                         | Approximate percentage |
-|:------------------------------|------------------------:|
-| $350,000 to $450,000 (±1 SD)  | 68%                     |
-| $300,000 to $500,000 (±2 SD)  | 95%                     |
-| $250,000 to $550,000 (±3 SD)  | 99.7%                   |
-
-This gives us a useful way to interpret standard deviations without calculating the z-score of every observation.
-
-However, there is an important catch: **the Empirical Rule only works when the distribution is approximately normal.** This is particularly important when working with real estate data.
-
-### When the Empirical Rule Does Not Work
-
-Real estate prices are often **right-skewed**. This means that most properties sell within a relatively concentrated price range, but a smaller number of expensive properties create a long tail extending to the right.
-
-Consider a market that includes starter homes, typical residential properties, and multimillion-dollar estates. The majority of sales might fall between $200,000 and $500,000, while a handful of expensive properties sell for considerably more.
-
-This creates an uneven distribution. The mean gets pulled toward the expensive end of the market, and the standard deviation increases.
-
-If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations might even extend below $0, which is impossible for a sale price.
-
-This is why we should always examine the distribution before applying the 68-95-99.7 Rule.
-
-**Skewness is not the same as an outlier.**
-
-A skewed market can contain many legitimate high-value properties. These sales are not necessarily errors or observations that should be removed. Removing them simply because they are far above the mean can erase an important segment of the market.
-
-One way statisticians address right-skewed data is through a **logarithmic transformation**. Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing methods that assume normality to become more appropriate.
-
-We will revisit transformations when we get to regression analysis.
-
-### A Note About the 95% Rule
-
-You will encounter the number 95% frequently in statistics. It is commonly used in confidence intervals and hypothesis testing.
-
-However, these concepts are related, not interchangeable. The Empirical Rule tells us where individual observations fall within a normal distribution. A 95% confidence interval describes the uncertainty associated with an estimated statistic or model parameter.
-
-We will explore confidence intervals and one-tailed versus two-tailed tests when we get to hypothesis testing.
 
 ## Terms in This Section
 
