@@ -81,10 +81,14 @@ $$
 
 Notice that the formulas are nearly identical. The differences are:
 
+- The population formula calculates $\sigma$ while the sample formula calculates s. (Spread of entire population or a sample.)
 - The population formula uses the population mean ($\mu$), while the sample formula uses the sample mean ($\bar{x}$).
 - The population formula divides by the total number of observations ($N$), while the sample formula divides by one less than the sample size ($n-1$).
+(We use uppercase N for a population and lowercase n for a sample.)
 
 Why do we divide by $n-1$ for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by $n$ would tend to underestimate the true population variability. Dividing by $n-1$ corrects for this tendency and produces an unbiased estimate of population variance.
+
+**Calculating Standard Deviation in Excel**
 
 Excel makes calculating standard deviation much easier. You don't need to calculate each step manually. You just need to know which formula to use.
 
