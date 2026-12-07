@@ -623,10 +623,12 @@ s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
 \]</span></p>
 <p>Notice that the formulas are nearly identical. The differences are:</p>
 <ul>
+<li>The population formula calculates <span class="math inline">\(\sigma\)</span> while the sample formula calculates s. (Spread of entire population or a sample.)</li>
 <li>The population formula uses the population mean (<span class="math inline">\(\mu\)</span>), while the sample formula uses the sample mean (<span class="math inline">\(\bar{x}\)</span>).</li>
-<li>The population formula divides by the total number of observations (<span class="math inline">\(N\)</span>), while the sample formula divides by one less than the sample size (<span class="math inline">\(n-1\)</span>).</li>
+<li>The population formula divides by the total number of observations (<span class="math inline">\(N\)</span>), while the sample formula divides by one less than the sample size (<span class="math inline">\(n-1\)</span>). (We use uppercase N for a population and lowercase n for a sample.)</li>
 </ul>
 <p>Why do we divide by <span class="math inline">\(n-1\)</span> for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by <span class="math inline">\(n\)</span> would tend to underestimate the true population variability. Dividing by <span class="math inline">\(n-1\)</span> corrects for this tendency and produces an unbiased estimate of population variance.</p>
+<p><strong>Calculating Standard Deviation in Excel</strong></p>
 <p>Excel makes calculating standard deviation much easier. You don’t need to calculate each step manually. You just need to know which formula to use.</p>
 <p>The two formulas are:</p>
 <ul>
