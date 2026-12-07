@@ -12,7 +12,7 @@ Before we get into mean, median, and mode, lets first define some terms that are
 | **Sample** | A subset of the population selected for analysis. | A group of recently sold properties selected for study. |
 | **Statistic** | A numerical measure describing a sample. | The average sale price of the selected properties. |
 
-![](/images/Gemini_Generated_Image_h2eo5h2eo5h2eo5h.jpeg){width=100%}
+![](/images/Gemini_Generated_Image_h2eo5h2eo5h2eo5h.jpeg){width=65%}
 
 In mass appraisal, we often have property data describing an entire population but rely on a sample of sales to analyze market behavior. Our goal is to use those sales to draw conclusions about the broader market (population).
 
@@ -26,7 +26,7 @@ Left-skewed distribution (negative skew): Has a longer tail extending toward low
 
 Right-skewed distribution (positive skew): Has a longer tail extending toward higher values.
 
-![](/images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){width=100%}
+![](/images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){width=65%}
 
 Distribution shape matters when interpreting measures of central tendancy. When the mean and the median are close to the same number, the values are roughly balanced around the middle. When they are far apart, a few extreme values will pull the average towards it. 
 
