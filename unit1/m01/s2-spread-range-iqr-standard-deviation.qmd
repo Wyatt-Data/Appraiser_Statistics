@@ -1,5 +1,5 @@
 ---
-title: "1.2 Spread: Range, IQR, Standard Deviation"
+title: "1.2 Spread: Range, Standard Deviation"
 ---
 ## Spread of Data
 
@@ -21,7 +21,7 @@ The following video from StatQuest provides a helpful introduction to variance a
 
 ## Measures of Variability
 
-There are several ways to measure the spread of data. We will cover the **range**, **interquartile range (IQR)**, and **standard deviation**. We will also introduce **z-scores**, which help us understand how individual observations compare to the rest of a distribution.
+There are several ways to measure the spread of data. We will cover the **range** and **standard deviation**. We will also introduce **interquartile range (IQR)** and **z-scores**, which help us understand how individual observations compare to the rest of a distribution in the next chapter.
 
 ### The Five-Number Summary
 
@@ -74,18 +74,14 @@ Notice that the formulas are nearly identical. The differences are:
 
 Why do we divide by $n-1$ for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by $n$ would tend to underestimate the true population variability. Dividing by $n-1$ corrects for this tendency and produces an unbiased estimate of population variance.
 
-**How do we calculate it?**
+Excel makes calculating standard deviation much easier. You don't need to calculate each step manually. You just need to know which formula to use.
 
-The process is simpler than the formulas might initially suggest:
+The two formulas are:
 
-1. Calculate the mean.
-2. Subtract the mean from each observation.
-3. Square each difference.
-4. Add all the squared differences together.
-5. Divide by $N$ for a population or $n-1$ for a sample.
-6. Take the square root.
+- `STDEV.P()` Use this when your data includes every observation in the population.
+- `STDEV.S()` Use this when your data represents a sample of a larger population.
 
-The result is the standard deviation.
+**Remember:** The choice between these two formulas depends on whether you are working with an entire population or a sample.
 
 ## What Does Standard Deviation Tell You?
 
@@ -121,6 +117,6 @@ We will cover standard error in a later chapter.
 
 ## Terms in This Section
 
-Range, five-number summary, quartile, interquartile range (IQR), standard deviation (SD), variance, z-score, outlier, skewness, and Empirical Rule.
+Range, five-number summary, quartile, standard deviation (SD), variance
 
 See the [Glossary](../../glossary.qmd).
