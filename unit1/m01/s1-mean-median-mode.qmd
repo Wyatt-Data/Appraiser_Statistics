@@ -38,7 +38,7 @@ Distribution shape matters because it influences how we interpret statistical me
 
 ## Measures of Central Tendency
 
-The **mean**, **median**, and **mode** are known as measures of central tendency. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.
+The **mean, median, and mode** are known as measures of central tendency. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.
 
 ### Mean
 
