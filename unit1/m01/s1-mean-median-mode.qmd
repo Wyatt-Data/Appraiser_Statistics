@@ -128,13 +128,6 @@ This illustrates why understanding the distribution of our data is just as impor
 ** The mean is always pulled toward the tail of a skewed distribution** 
 :::
 
-
-## How to in Excel
-
-- **Mean (the average).** Add every value and divide by how many there are. In Excel: `=AVERAGE(range)`.
-- **Median (the middle).** Sort the values and take the one in the middle. With an even count, average the two middle values. It cares about the order of the sales, not how extreme the extremes are. In Excel: `=MEDIAN(range)`.
-- **Mode (the most frequent).** The value that shows up most often. In Excel: `=MODE(range)`.
-
 ## Additional Resources 
 
 <div style="display: flex; justify-content: center;">
