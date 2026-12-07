@@ -103,6 +103,8 @@ The two formulas are:
 
 Standard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.
 
+![](/images/Gemini_Generated_Image_fhn3rofhn3rofhn3.jpeg){fig-align="center" width="65%"}
+
 For example, imagine two neighborhoods with the following statistics:
 
 |                    | Neighborhood A | Neighborhood B |
