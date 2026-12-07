@@ -578,7 +578,7 @@ window.Quarto = {
 </section>
 <section id="measures-of-variability" class="level2">
 <h2 class="anchored" data-anchor-id="measures-of-variability">Measures of Variability</h2>
-<p>There are several ways to measure the spread of data. We will cover the <strong>range</strong> and <strong>standard deviation</strong>. We will also introduce <strong>interquartile range (IQR)</strong> and <strong>z-scores</strong>, which help us understand how individual observations compare to the rest of a distribution in the next chapter.</p>
+<p>There are several ways to measure the spread of data. We will cover the <strong>5 number summary</strong> and <strong>standard deviation</strong>. These will be used in the following chapter to calculate the <strong>interquartile range (IQR)</strong> and <strong>z-scores</strong>, which help us identify outliers.</p>
 <section id="the-five-number-summary" class="level3">
 <h3 class="anchored" data-anchor-id="the-five-number-summary">The Five-Number Summary</h3>
 <p>One of the simplest ways to understand a dataset is to create a <strong>five-number summary</strong>. It consists of:</p>
@@ -630,8 +630,8 @@ s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
 <p>Excel makes calculating standard deviation much easier. You don’t need to calculate each step manually. You just need to know which formula to use.</p>
 <p>The two formulas are:</p>
 <ul>
-<li><code>STDEV.P()</code> Use this when your data includes every observation in the population.</li>
-<li><code>STDEV.S()</code> Use this when your data represents a sample of a larger population.</li>
+<li><code>STDEV.P(data)</code> Use this when your data includes every observation in the population.</li>
+<li><code>STDEV.S(data)</code> Use this when your data represents a sample of a larger population.</li>
 </ul>
 <p><strong>Remember:</strong> The choice between these two formulas depends on whether you are working with an entire population or a sample.</p>
 </section>
