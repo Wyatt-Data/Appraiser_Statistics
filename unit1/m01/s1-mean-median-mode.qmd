@@ -1,6 +1,8 @@
 ---
 title: "1.1 Mean, Median, Mode"
 ---
+
+
 ## Population and Sample
 
 Before we get into mean, median, and mode, lets first define some terms that are commonly used by statisticians. These concepts will help us understand how appraisers use data to draw conclusions about a market.
