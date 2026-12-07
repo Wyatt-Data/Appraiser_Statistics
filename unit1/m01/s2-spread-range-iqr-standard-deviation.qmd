@@ -45,6 +45,18 @@ For example, if residential sales in a neighborhood range from $250,000 to $650,
 
 The range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.
 
+**Calculating the Five-Number Summary in Excel**
+
+Excel makes it easy to calculate the five-number summary using built-in functions:
+
+1. **Minimum:** `=MIN(data)` finds the smallest observation.
+2. **First Quartile (Q1):** `=QUARTILE.INC(data,1)` finds the 25th percentile.
+3. **Median (Q2):** `=MEDIAN(data)` finds the middle value.
+4. **Third Quartile (Q3):** `=QUARTILE.INC(data,3)` finds the 75th percentile.
+5. **Maximum:** `=MAX(data)` finds the largest observation.
+
+Replace `data` with the cells containing your observations.
+
 ### Standard Deviation
 
 Another way to measure spread is through **standard deviation (SD)**. Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.
