@@ -29,7 +29,7 @@ Our work deserves to be understood, our conclusions deserve to be supported, and
 :::: {.columns}
 
 ::: {.column width="33%" valign="center"}
-![image_of_me](images/Untitled%20design%20(2).png){width=100%}
+![](images/Untitled%20design%20(2).png){width=100%}
 :::
 
 ::: {.column width="67%"}
@@ -43,9 +43,6 @@ Consider this a place to learn, ask questions, challenge assumptions, and perhap
 :::
 
 ::::
-
-
-
 
 ## Additional References
 
