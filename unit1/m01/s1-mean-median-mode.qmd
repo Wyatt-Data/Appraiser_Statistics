@@ -1,99 +1,48 @@
 ---
 title: "1.1 Mean, Median, Mode"
 ---
-## Population and Samples
+## Population and Sample
 
-Before we get into mean, median, and mode, lets first define some statistics terms that might help us understand them. 
+Before we get into mean, median, and mode, lets first define some terms that are commonly used by statisticians. These concepts will help us understand how appraisers use data to draw conclusions about a market.
 
 | Concept | Definition | Example |
 |:---|:---|:---|
 | **Population** | The entire group of individuals or observations being studied. | All properties within a market area. |
-| **Parameter** | A numerical measure describing a characteristic of a population. | The average market value of all properties in a market area. |
+| **Parameter** | A numerical measure describing a population. | The average market value of all properties in a market area. |
 | **Sample** | A subset of the population selected for analysis. | A group of recently sold properties selected for study. |
-| **Statistic** | A numerical measure calculated from a sample. | The average sale price of the selected properties. |
+| **Statistic** | A numerical measure describing a sample. | The average sale price of the selected properties. |
 
-![](/images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){width=100%}
+![](/images/Gemini_Generated_Image_h2eo5h2eo5h2eo5h.jpeg){width=100%}
 
-In mass apparaisal, we are fortunate enough to have population data. This will be important 
+In mass appraisal, we often have property data describing an entire population but rely on a sample of sales to analyze market behavior. Our goal is to use those sales to draw conclusions about the broader market (population).
 
 ## Measures of Central Tendency
 
-The **mean**, **median**, and **mode** are often referred to as **measures of central tendancy**. In order to understand their importance we must first review distributions, which help explain the shape of the underlying data. There are 3 main types of distributions (we will dive into others later), namely, normal distribution (often described as a Gaususin distribtion, or a bell-shaped curve), left-skewed distribution (negative skew), and a right-skewed distrition (positive skew). 
+The **mean**, **median**, and **mode** are often referred to as **measures of central tendancy**. In order to understand their importance we must first review distributions, which help explain the shape of the population or sample.
+
+Normal distribution: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.
+
+Left-skewed distribution (negative skew): Has a longer tail extending toward lower values.
+
+Right-skewed distribution (positive skew): Has a longer tail extending toward higher values.
 
 ![](/images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){width=100%}
 
-When do we use which one? It depends on the question that we are trying to answer. 
+Distribution shape matters when interpreting measures of central tendancy. When the mean and the median are close to the same number, the values are roughly balanced around the middle. When they are far apart, a few extreme values will pull the average towards it. 
 
-Notice from the image above that the average always follows the tail. That is one of the dangers of using an average is that one variable can impact everyone
+::: {.callout-tip}
+** The mean is always pulled toward the tail of a skewed distribution** 
+:::
 
+## How to in Excel
 
-- **Mean (the average).** Add every value and divide by how many there are. Every value pulls on it, so an extreme value pulls hard. In Excel: `=AVERAGE(range)`.
+- **Mean (the average).** Add every value and divide by how many there are. In Excel: `=AVERAGE(range)`.
 - **Median (the middle).** Sort the values and take the one in the middle. With an even count, average the two middle values. It cares about the order of the sales, not how extreme the extremes are. In Excel: `=MEDIAN(range)`.
-- **Mode (the most common).** The value that shows up most often. In Excel: `=MODE(range)`, which also works as `=MODE.SNGL(range)`.
-
-When the mean and the median are close, the prices are roughly balanced around the middle. When they are far apart, a few extreme values are pulling the average. Section 1.3 gives that pattern its name, skew.
-
-## Worked example: one big sale
-
-A neighborhood has 30 recent sales, from $249,000 to $450,000. Here is the center three ways, then again after one $2,000,000 sale is added.
-
-| Measure | 30 sales | After adding one $2,000,000 sale | Change |
-|---|---|---|---|
-| Mean | $340,067 | $393,613 | +$53,546 |
-| Median | $336,500 | $337,000 | +$500 |
-| Mode | $347,000 | $347,000 | none |
-
-The median of the 30 sales is the average of the 15th and 16th values ($336,000 and $337,000). Adding the big sale moves the middle by one position, from $336,500 to $337,000.
-
-The mean moved more than 100 times as far as the median. One sale did that.
-
-The mode here is an accident. Two sales happened to sell at $347,000. It says nothing about the market.
-
-## Before and after
-
-:::: {layout-ncol=2}
-::: {.callout-warning title="Before: reporting the average"}
-"The average price in this neighborhood is $393,613."
-
-Of the 31 sales, 26 sold for less than that number. A house at $393,613 would be one of the more expensive in the neighborhood, not a typical one.
-:::
-
-::: {.callout-tip title="After: reporting the median beside it"}
-"The median price is $337,000. The mean is $393,613 because one $2,000,000 sale pulls it up."
-
-Half the sales sold for more and half for less. The gap between the two numbers is itself a finding.
-:::
-::::
+- **Mode (the most frequent).** The value that shows up most often. In Excel: `=MODE(range)`.
 
 ## When the mode is the right tool
 
 The mode earns its keep with categories. Quality ratings, home styles, and garage types are words, not numbers, so a mean or median of them means nothing. The mode answers the useful question: which one is most common?
-
-In the same 30 sales, the quality ratings split like this.
-
-| Quality | Sales | Share |
-|---|---|---|
-| Low | 4 | 13% |
-| Average | 16 | 53% |
-| Good | 8 | 27% |
-| Excellent | 2 | 7% |
-
-The mode is Average, and a bit over half the sales sit there. That is information you can act on when you choose which sales to compare.
-
-## Try it in Excel
-
-[Download the workbook for this section](../../downloads/1-1-mean-median-mode-exercise.xlsx).
-
-1. On the Center sheet, click each formula and say in words what it does.
-2. Change the added sale from $2,000,000 to $900,000, then to $400,000. Watch the mean and the median.
-3. Type a new price over any cell on the Prices sheet. Which of the three measures moves, and which stays put?
-4. On the Quality sheet, name the most common rating. Explain why the mode of the price column is not a useful number.
-
-*The 30 sales on this page are simulated for this lesson. Section 0.4 introduces the course dataset.*
-
-::: {.callout-important title="Red Flag"}
-An average sale price reported alone, or called "typical" when a few expensive sales drive it. Ask for the median next to it. When the two disagree, the gap is the story.
-:::
 
 ## Additional Resources 
 
@@ -106,7 +55,6 @@ An average sale price reported alone, or called "typical" when a few expensive s
     allowfullscreen>
   </iframe>
 </div>
-
 
 ## Terms in this section
 
