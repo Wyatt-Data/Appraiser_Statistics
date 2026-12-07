@@ -38,13 +38,13 @@ Distribution shape matters because it influences how we interpret statistical me
 
 ## Measures of Central Tendency
 
-The **mean, median, and mode** are known as measures of central tendency. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.
+The **mean**, **median**, and **mode** are known as measures of central tendency. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.
 
 ### Mean
 
 The **mean**, commonly called the average, is calculated by adding all observations and dividing by the number of observations.
 
-For example, using the five sale prices above:
+For example, using five sale prices:
 
 $$
 \text{Mean} = \frac{200,000+210,000+215,000+225,000+500,000}{5}
@@ -108,19 +108,7 @@ An **outlier** is an observation that differs substantially from the other value
 
 In real estate, an unusually high sale price might result from a luxury property, an atypical transaction, or circumstances that make the sale less representative of the broader market.
 
-Outliers deserve attention because they can influence statistical summaries, particularly the mean.
-
-Consider the following five sale prices:
-
-| Sale | Sale Price |
-|:---|---:|
-| 1 | $200,000 |
-| 2 | $210,000 |
-| 3 | $215,000 |
-| 4 | $225,000 |
-| 5 | $500,000 |
-
-The $500,000 sale pulls the average considerably higher than most of the other sales. The median, however, remains $215,000.
+In our examples above, the $500,000 sale pulls the average considerably higher than most of the other sales. The median, however, remains $215,000.
 
 This illustrates why understanding the distribution of our data is just as important as calculating its average.
 
