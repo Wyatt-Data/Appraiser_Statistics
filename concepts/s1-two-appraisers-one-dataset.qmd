@@ -7,7 +7,7 @@ Insert Questions Here
 
 ## Population and Sample
 
-In statistics, we distinguish between a **population**, which is the entire group we want to understand, and a **sample**, which is a smaller group of observations selected for analysis. Numberic summaries such as an average from the population is known as a **parameter** and an averge from the sample is known as a **statistic**.
+In statistics, we distinguish between a **population**, which is the entire group we want to understand, and a **sample**, which is a smaller group of observations selected for analysis. Numberic summaries such as an average from the population is known as a **parameter** and an average from the sample is known as a **statistic**.
 
 | Concept | Definition | Appraisal Example |
 |:---|:---|:---|
@@ -28,13 +28,13 @@ A **distribution** describes how values are spread across a dataset. It shows wh
 
 For example, imagine collecting the sale prices of 100 homes in a neighborhood. A distribution would help us see whether most homes sold within a similar price range or whether prices were spread across a much wider range. Distributions are easiest to visualize using histogram charts.
 
-There are 3 types of disstributions that we frequently see in mass appraisal.
+There are 3 types of distributions that we frequently see in mass appraisal.
 
-Normal distribution: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.
+**Normal distribution**: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.
 
-Left-skewed distribution (negative skew): Has a longer tail extending toward lower values.
+**Left-skewed distribution** (negative skew): Has a longer tail extending toward lower values.
 
-Right-skewed distribution (positive skew): Has a longer tail extending toward higher values.
+**Right-skewed distribution** (positive skew): Has a longer tail extending toward higher values.
 
 ![](/images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){fig-align="center" width="65%"}
 
@@ -65,9 +65,9 @@ In this example, the mean of $270,000 is considerably higher than four of the fi
 ::: {.callout-important}
 ## Sample Mean and Population Mean
 
-In statistics, we use different Greek symbols, including some to distinguish between a population mean and a sample mean.
+In statistics, various Greek or Latin symbols are used, including some tohat distinguish between a population mean and a sample mean.
 
-- **Population mean $\mu$** (pronounced as mu): The average of every observation in an entire population.
+- **Population mean $\mu$** (pronounced as mu/myu): The average of every observation in an entire population.
 - **Sample mean $\bar{x}$** (pronounced as x-bar): The average of observations in a sample, used to estimate the population mean.
 
 The calculation is the same in both cases. The only difference is whether we are averaging the entire population or just a sample of it.
