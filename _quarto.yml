@@ -25,12 +25,12 @@ website:
       title: "Core Concepts"
       style: docked
       collapse-level: 1
-      content:
+      contents:
         - section: "Core Concepts"
           contents:
             - text: "1.1 Mean, Median, Mode"
               href: concepts/s1-two-appraisers-one-dataset.qmd
-            - text: "1.1 Mean, Median, Mode"
+            - text: "1.2 Measures of Variability"
               href: concepts/s2-measures-of-variability.qmd
     - id: unit1
       title: "Unit 1: Paired Sales"
@@ -38,6 +38,9 @@ website:
       collapse-level: 1
       contents:
         - section: "1 Dispersion and Shape"
+          contents:
+            - text: "1.1 Mean, Median, Mode"
+              href: unit1/m01/s1-mean-median-mode.qmd
           contents:
             - text: "1.1 Mean, Median, Mode"
               href: unit1/m01/s1-mean-median-mode.qmd
