@@ -1,9 +1,157 @@
 ---
-title: "S1 Two Appraisers, One Dataset (V, Excel)"
+title: "1.1 Measures of Central Tendency"
 ---
+## Population and Sample
 
-**Objective:** Compare a tweaked answer with a modeled answer on the same data and say which survives questioning.
+In statistics, we distinguish between a **population**, which is the entire group we want to understand, and a **sample**, which is a smaller group of observations selected for analysis. Numberic summaries such as an average from the population is known as a **parameter** and an averge from the sample is known as a **statistic**.
 
-**Key idea:** Reasonable-looking adjustments can add up to any answer you want.
+| Concept | Definition | Appraisal Example |
+|:---|:---|:---|
+| **Population** | The entire group of observations being studied | All residential properties within a market area |
+| **Parameter** | A numerical measure describing a population | The average sqft of a residential improvement |
+| **Sample** | A subset of the population selected for analysis | A group of recently sold properties |
+| **Statistic** | A numerical measure describing a sample | The average sale price of the sales this year |
 
-**Prevents:** Mistaking a pile of plausible adjustments for an analysis.
+A sample does not automatically represent its population. For example, if most of the recent sales in a neighborhood are larger homes, our analysis may not accurately reflect the market for smaller homes.
+
+The consistency of our opinion of value depends, in part, on how well our sample represents the population we are trying to understand.
+
+![](/images/Gemini_Generated_Image_h2eo5h2eo5h2eo5h.jpeg){fig-align="center" width="65%"}
+
+## Understanding Distributions
+
+A **distribution** describes how values are spread across a dataset. It shows which values occur frequently, which are less common, and whether observations tend to cluster around a particular range.
+
+For example, imagine collecting the sale prices of 100 homes in a neighborhood. A distribution would help us see whether most homes sold within a similar price range or whether prices were spread across a much wider range. Distributions are easiest to visualize using histogram charts.
+
+There are 3 types of disstributions that we frequently see in mass appraisal.
+
+Normal distribution: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.
+
+Left-skewed distribution (negative skew): Has a longer tail extending toward lower values.
+
+Right-skewed distribution (positive skew): Has a longer tail extending toward higher values.
+
+![](/images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){fig-align="center" width="65%"}
+
+Distribution shape matters because it influences how we interpret statistical measures. In a roughly symmetrical distribution, the mean and median tend to be close together.
+
+## Measures of Central Tendency
+
+The **mean**, **median**, and **mode** are known as measures of central tendency. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.
+
+### Mean
+
+The **mean**, commonly called the average, is calculated by adding all observations and dividing by the number of observations.
+
+For example, using five sale prices:
+
+$$
+\text{Mean} = \frac{200,000+210,000+215,000+225,000+500,000}{5}
+$$
+
+$$
+\text{Mean} = \$270,000
+$$
+
+The mean is useful because it incorporates every observation in the dataset. However, it is sensitive to unusually high or low values.
+
+In this example, the mean of $270,000 is considerably higher than four of the five sale prices.
+
+::: {.callout-important}
+## Sample Mean and Population Mean
+
+In statistics, we use different Greek symbols, including some to distinguish between a population mean and a sample mean.
+
+- **Population mean $\mu$** (pronounced as mu): The average of every observation in an entire population.
+- **Sample mean $\bar{x}$** (pronounced as x-bar): The average of observations in a sample, used to estimate the population mean.
+
+The calculation is the same in both cases. The only difference is whether we are averaging the entire population or just a sample of it.
+
+:::
+
+### Median
+
+The **median** is the middle value when observations are arranged in numerical order.
+
+For an odd number of observations, the median is the middle value. For an even number, it is the average of the two middle values.
+
+Using our example:
+
+$$
+200,000,\ 210,000,\ \boxed{215,000},\ 225,000,\ 500,000
+$$
+
+The median is $215,000.
+
+Unlike the mean, the median is not substantially influenced by unusually high or low observations. This makes it particularly useful when analyzing real estate markets where sale prices may be skewed.
+
+### Mode
+
+The **mode** is the value or category that appears most frequently in a dataset.
+
+The mode is useful when working with information that describes a property rather than measures it. For example, you cannot meaningfully average home styles, quality ratings, or garage types. Instead, the mode tells us which category appears most often.
+
+A dataset can have one mode, multiple modes, or no mode at all.
+
+## Calculating in Excel
+
+Excel makes it easy to calculate measures of central tendency without performing the calculations manually.
+
+| Measure | Excel Formula |
+|:---|:---|
+| Mean | `=AVERAGE(range)` |
+| Median | `=MEDIAN(range)` |
+| Mode | `=MODE.SNGL(range)` |
+
+For the five sale prices in our example, the results would be:
+
+| Measure | Result |
+|:---|---:|
+| Mean | $270,000 |
+| Median | $215,000 |
+| Mode | No mode |
+
+**Note:** Excel's `MODE.SNGL()` function identifies the most frequently occurring numerical value. For categorical information such as home styles or garage types, a PivotTable or frequency count is more appropriate.
+
+### Outliers
+
+An **outlier** is an observation that differs substantially from the other values in a dataset.
+
+In real estate, an unusually high sale price might result from a luxury property, an atypical transaction, or circumstances that make the sale less representative of the broader market.
+
+In our examples above, the $500,000 sale pulls the average considerably higher than most of the other sales. The median, however, remains $215,000.
+
+This illustrates why understanding the distribution of our data is just as important as calculating its average.
+
+::: {.callout-tip}
+The mean is always pulled toward the tail of a skewed distribution
+:::
+
+## Additional Resources 
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700" 
+    height="394" 
+    src="https://www.youtube.com/embed/kn83BA7cRNM?si=ncQ4pYLI5_KtwRsj"
+    title="Mean, Median, and Mode: Measures of Central Tendency: Crash Course Statistics #3"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700" 
+    height="394" 
+    src="https://www.youtube.com/embed/bPFNxD3Yg6U?si=rhEheM0nF5GLnLdF"
+    title="The Shape of Data: Distributions: Crash Course Statistics #7"
+    allowfullscreen>
+  </iframe>
+</div>
+
+
+
+## Terms in this section
+
+Mean, median, mode, skew, and outlier. See the [Glossary](../../glossary.qmd).
