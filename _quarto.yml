@@ -41,9 +41,6 @@ website:
           contents:
             - text: "1.1 Mean, Median, Mode"
               href: unit1/m01/s1-mean-median-mode.qmd
-          contents:
-            - text: "1.1 Mean, Median, Mode"
-              href: unit1/m01/s1-mean-median-mode.qmd
             - text: "1.2 Spread: Range, IQR, Standard Deviation"
               href: unit1/m01/s2-spread-range-iqr-standard-deviation.qmd
             - text: "1.3 The Bell Curve & Z-Scores"
