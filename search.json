@@ -15,66 +15,42 @@
     "href": "concepts/s2-measures-of-variability.html",
     "title": "1.2 Spread: Range, Standard Deviation",
     "section": "",
-    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation."
   },
   {
     "objectID": "concepts/s2-measures-of-variability.html#spread-of-data",
     "href": "concepts/s2-measures-of-variability.html#spread-of-data",
     "title": "1.2 Spread: Range, Standard Deviation",
     "section": "",
-    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation."
   },
   {
     "objectID": "concepts/s2-measures-of-variability.html#measures-of-variability",
     "href": "concepts/s2-measures-of-variability.html#measures-of-variability",
     "title": "1.2 Spread: Range, Standard Deviation",
     "section": "Measures of Variability",
-    "text": "Measures of Variability\nThere are several ways to measure the spread of data. We will cover the 5 number summary and standard deviation. These will be used in the following chapter to calculate the interquartile range (IQR) and z-scores, which help us identify outliers.\n\nThe Five-Number Summary\nOne of the simplest ways to understand a dataset is to create a five-number summary. It consists of:\n\nMinimum: The smallest observation.\nFirst Quartile (Q1): The value at the 25th percentile.\nMedian (Q2): The value at the 50th percentile.\nThird Quartile (Q3): The value at the 75th percentile.\nMaximum: The largest observation.\n\nThese five values give us a quick overview of the distribution.\nThe range is the difference between the maximum and minimum values:\n\\[\n\\text{Range} = \\text{Maximum} - \\text{Minimum}\n\\]\nFor example, if residential sales in a neighborhood range from $250,000 to $650,000, the range is $400,000.\nThe range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.\nCalculating the Five-Number Summary in Excel\nExcel makes it easy to calculate the five-number summary using built-in functions:\n\nMinimum: =MIN(data) finds the smallest observation.\nFirst Quartile (Q1): =QUARTILE.INC(data,1) finds the 25th percentile.\nMedian (Q2): =MEDIAN(data) finds the middle value.\nThird Quartile (Q3): =QUARTILE.INC(data,3) finds the 75th percentile.\nMaximum: =MAX(data) finds the largest observation.\n\nReplace data with the cells containing your observations.\n\n\nStandard Deviation\nAnother way to measure spread is through standard deviation (SD). Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.\nIn the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.\nPopulation standard deviation\nWhen we have every observation in the population, we use the population mean (\\(\\mu\\)):\n\\[\n\\sigma = \\sqrt{\\frac{\\sum (x-\\mu)^2}{N}}\n\\]\nSample standard deviation\nWhen we are working with a sample, we use the sample mean (\\(\\bar{x}\\)):\n\\[\ns = \\sqrt{\\frac{\\sum (x-\\bar{x})^2}{n-1}}\n\\]\nNotice that the formulas are nearly identical. The differences are:\n\nThe population formula calculates \\(\\sigma\\) while the sample formula calculates s. (Spread of entire population or a sample.)\nThe population formula uses the population mean (\\(\\mu\\)), while the sample formula uses the sample mean (\\(\\bar{x}\\)).\nThe population formula divides by the total number of observations (\\(N\\)), while the sample formula divides by one less than the sample size (\\(n-1\\)). (We use uppercase N for a population and lowercase n for a sample.)\n\nWhy do we divide by \\(n-1\\) for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by \\(n\\) would tend to underestimate the true population variability. Dividing by \\(n-1\\) corrects for this tendency and produces an unbiased estimate of population variance.\nCalculating Standard Deviation in Excel\nExcel makes calculating standard deviation much easier. You don’t need to calculate each step manually. You just need to know which formula to use.\nThe two formulas are:\n\nSTDEV.P(data) Use this when your data includes every observation in the population.\nSTDEV.S(data) Use this when your data represents a sample of a larger population.\n\nRemember: The choice between these two formulas depends on whether you are working with an entire population or a sample.",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Measures of Variability\nThere are several ways to measure the spread of data. We will cover the 5 number summary and standard deviation. These will be used in the following chapter to calculate the interquartile range (IQR) and z-scores, which help us identify outliers.\n\nThe Five-Number Summary\nOne of the simplest ways to understand a dataset is to create a five-number summary. It consists of:\n\nMinimum: The smallest observation.\nFirst Quartile (Q1): The value at the 25th percentile.\nMedian (Q2): The value at the 50th percentile.\nThird Quartile (Q3): The value at the 75th percentile.\nMaximum: The largest observation.\n\nThese five values give us a quick overview of the distribution.\nThe range is the difference between the maximum and minimum values:\n\\[\n\\text{Range} = \\text{Maximum} - \\text{Minimum}\n\\]\nFor example, if residential sales in a neighborhood range from $250,000 to $650,000, the range is $400,000.\nThe range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.\nCalculating the Five-Number Summary in Excel\nExcel makes it easy to calculate the five-number summary using built-in functions:\n\nMinimum: =MIN(data) finds the smallest observation.\nFirst Quartile (Q1): =QUARTILE.INC(data,1) finds the 25th percentile.\nMedian (Q2): =MEDIAN(data) finds the middle value.\nThird Quartile (Q3): =QUARTILE.INC(data,3) finds the 75th percentile.\nMaximum: =MAX(data) finds the largest observation.\n\nReplace data with the cells containing your observations.\n\n\nStandard Deviation\nAnother way to measure spread is through standard deviation (SD). Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.\nIn the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.\nPopulation standard deviation\nWhen we have every observation in the population, we use the population mean (\\(\\mu\\)):\n\\[\n\\sigma = \\sqrt{\\frac{\\sum (x-\\mu)^2}{N}}\n\\]\nSample standard deviation\nWhen we are working with a sample, we use the sample mean (\\(\\bar{x}\\)):\n\\[\ns = \\sqrt{\\frac{\\sum (x-\\bar{x})^2}{n-1}}\n\\]\nNotice that the formulas are nearly identical. The differences are:\n\nThe population formula calculates \\(\\sigma\\) while the sample formula calculates s. (Spread of entire population or a sample.)\nThe population formula uses the population mean (\\(\\mu\\)), while the sample formula uses the sample mean (\\(\\bar{x}\\)).\nThe population formula divides by the total number of observations (\\(N\\)), while the sample formula divides by one less than the sample size (\\(n-1\\)). (We use uppercase N for a population and lowercase n for a sample.)\n\nWhy do we divide by \\(n-1\\) for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by \\(n\\) would tend to underestimate the true population variability. Dividing by \\(n-1\\) corrects for this tendency and produces an unbiased estimate of population variance.\nCalculating Standard Deviation in Excel\nExcel makes calculating standard deviation much easier. You don’t need to calculate each step manually. You just need to know which formula to use.\nThe two formulas are:\n\nSTDEV.P(data) Use this when your data includes every observation in the population.\nSTDEV.S(data) Use this when your data represents a sample of a larger population.\n\nRemember: The choice between these two formulas depends on whether you are working with an entire population or a sample."
   },
   {
     "objectID": "concepts/s2-measures-of-variability.html#what-does-standard-deviation-tell-you",
     "href": "concepts/s2-measures-of-variability.html#what-does-standard-deviation-tell-you",
     "title": "1.2 Spread: Range, Standard Deviation",
     "section": "What Does Standard Deviation Tell You?",
-    "text": "What Does Standard Deviation Tell You?\nStandard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.\n\n\n\n\n\nFor example, imagine two neighborhoods with the following statistics:\n\n\n\n\nNeighborhood A\nNeighborhood B\n\n\n\n\nMean sale price\n$400,000\n$400,000\n\n\nStandard deviation\n$25,000\n$100,000\n\n\n\nBoth neighborhoods have the same average sale price, but their distributions are very different.\nIn Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.\nOne nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret.\nWhy does this matter in mass appraisal?\nStandard deviation helps us understand how consistent a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.\n\n\n\n\n\n\nWarning\n\n\n\nStandard Deviation Is Not Standard Error\nThese two terms are related, but they measure different things.\n\nStandard deviation Tells us how spread out the numbers in a group are from their average.\nStandard error Tells us how much the average of a sample might change if we took a different sample from the same population.\n\nWe will cover standard error in a later chapter.",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "What Does Standard Deviation Tell You?\nStandard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.\n\n\n\n\n\nFor example, imagine two neighborhoods with the following statistics:\n\n\n\n\nNeighborhood A\nNeighborhood B\n\n\n\n\nMean sale price\n$400,000\n$400,000\n\n\nStandard deviation\n$25,000\n$100,000\n\n\n\nBoth neighborhoods have the same average sale price, but their distributions are very different.\nIn Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.\nOne nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret.\nWhy does this matter in mass appraisal?\nStandard deviation helps us understand how consistent a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.\n\n\n\n\n\n\nWarning\n\n\n\nStandard Deviation Is Not Standard Error\nThese two terms are related, but they measure different things.\n\nStandard deviation Tells us how spread out the numbers in a group are from their average.\nStandard error Tells us how much the average of a sample might change if we took a different sample from the same population.\n\nWe will cover standard error in a later chapter."
   },
   {
     "objectID": "concepts/s2-measures-of-variability.html#additional-resources",
     "href": "concepts/s2-measures-of-variability.html#additional-resources",
     "title": "1.2 Spread: Range, Standard Deviation",
     "section": "Additional Resources",
-    "text": "Additional Resources",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Additional Resources"
   },
   {
     "objectID": "concepts/s2-measures-of-variability.html#terms-in-this-section",
     "href": "concepts/s2-measures-of-variability.html#terms-in-this-section",
     "title": "1.2 Spread: Range, Standard Deviation",
     "section": "Terms in This Section",
-    "text": "Terms in This Section\nRange, five-number summary, quartile, standard deviation (SD), variance\nSee the Glossary.",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Terms in This Section\nRange, five-number summary, quartile, standard deviation (SD), variance\nSee the Glossary."
   },
   {
     "objectID": "unit1/m04/s1-the-logic-of-a-paired-sale.html",
@@ -1397,87 +1373,55 @@
     "href": "concepts/s1-two-appraisers-one-dataset.html",
     "title": "1.1 Measures of Central Tendency",
     "section": "",
-    "text": "Insert Questions Here",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Insert Questions Here"
   },
   {
     "objectID": "concepts/s1-two-appraisers-one-dataset.html#questions",
     "href": "concepts/s1-two-appraisers-one-dataset.html#questions",
     "title": "1.1 Measures of Central Tendency",
     "section": "",
-    "text": "Insert Questions Here",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Insert Questions Here"
   },
   {
     "objectID": "concepts/s1-two-appraisers-one-dataset.html#population-and-sample",
     "href": "concepts/s1-two-appraisers-one-dataset.html#population-and-sample",
     "title": "1.1 Measures of Central Tendency",
     "section": "Population and Sample",
-    "text": "Population and Sample\nIn statistics, we distinguish between a population, which is the entire group we want to understand, and a sample, which is a smaller group of observations selected for analysis. Numberic summaries such as an average from the population is known as a parameter and an averge from the sample is known as a statistic.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nAppraisal Example\n\n\n\n\nPopulation\nThe entire group of observations being studied\nAll residential properties within a market area\n\n\nParameter\nA numerical measure describing a population\nThe average sqft of a residential improvement\n\n\nSample\nA subset of the population selected for analysis\nA group of recently sold properties\n\n\nStatistic\nA numerical measure describing a sample\nThe average sale price of the sales this year\n\n\n\nA sample does not automatically represent its population. For example, if most of the recent sales in a neighborhood are larger homes, our analysis may not accurately reflect the market for smaller homes.\nThe consistency of our opinion of value depends, in part, on how well our sample represents the population we are trying to understand.",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Population and Sample\nIn statistics, we distinguish between a population, which is the entire group we want to understand, and a sample, which is a smaller group of observations selected for analysis. Numberic summaries such as an average from the population is known as a parameter and an averge from the sample is known as a statistic.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nAppraisal Example\n\n\n\n\nPopulation\nThe entire group of observations being studied\nAll residential properties within a market area\n\n\nParameter\nA numerical measure describing a population\nThe average sqft of a residential improvement\n\n\nSample\nA subset of the population selected for analysis\nA group of recently sold properties\n\n\nStatistic\nA numerical measure describing a sample\nThe average sale price of the sales this year\n\n\n\nA sample does not automatically represent its population. For example, if most of the recent sales in a neighborhood are larger homes, our analysis may not accurately reflect the market for smaller homes.\nThe consistency of our opinion of value depends, in part, on how well our sample represents the population we are trying to understand."
   },
   {
     "objectID": "concepts/s1-two-appraisers-one-dataset.html#understanding-distributions",
     "href": "concepts/s1-two-appraisers-one-dataset.html#understanding-distributions",
     "title": "1.1 Measures of Central Tendency",
     "section": "Understanding Distributions",
-    "text": "Understanding Distributions\nA distribution describes how values are spread across a dataset. It shows which values occur frequently, which are less common, and whether observations tend to cluster around a particular range.\nFor example, imagine collecting the sale prices of 100 homes in a neighborhood. A distribution would help us see whether most homes sold within a similar price range or whether prices were spread across a much wider range. Distributions are easiest to visualize using histogram charts.\nThere are 3 types of disstributions that we frequently see in mass appraisal.\nNormal distribution: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.\nLeft-skewed distribution (negative skew): Has a longer tail extending toward lower values.\nRight-skewed distribution (positive skew): Has a longer tail extending toward higher values.\n\n\n\n\n\nDistribution shape matters because it influences how we interpret statistical measures. In a roughly symmetrical distribution, the mean and median tend to be close together.",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Understanding Distributions\nA distribution describes how values are spread across a dataset. It shows which values occur frequently, which are less common, and whether observations tend to cluster around a particular range.\nFor example, imagine collecting the sale prices of 100 homes in a neighborhood. A distribution would help us see whether most homes sold within a similar price range or whether prices were spread across a much wider range. Distributions are easiest to visualize using histogram charts.\nThere are 3 types of disstributions that we frequently see in mass appraisal.\nNormal distribution: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.\nLeft-skewed distribution (negative skew): Has a longer tail extending toward lower values.\nRight-skewed distribution (positive skew): Has a longer tail extending toward higher values.\n\n\n\n\n\nDistribution shape matters because it influences how we interpret statistical measures. In a roughly symmetrical distribution, the mean and median tend to be close together."
   },
   {
     "objectID": "concepts/s1-two-appraisers-one-dataset.html#measures-of-central-tendency",
     "href": "concepts/s1-two-appraisers-one-dataset.html#measures-of-central-tendency",
     "title": "1.1 Measures of Central Tendency",
     "section": "Measures of Central Tendency",
-    "text": "Measures of Central Tendency\nThe mean, median, and mode are known as measures of central tendency. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.\n\nMean\nThe mean, commonly called the average, is calculated by adding all observations and dividing by the number of observations.\nFor example, using five sale prices:\n\\[\n\\text{Mean} = \\frac{200,000+210,000+215,000+225,000+500,000}{5}\n\\]\n\\[\n\\text{Mean} = \\$270,000\n\\]\nThe mean is useful because it incorporates every observation in the dataset. However, it is sensitive to unusually high or low values.\nIn this example, the mean of $270,000 is considerably higher than four of the five sale prices.\n\n\n\n\n\n\nImportantSample Mean and Population Mean\n\n\n\nIn statistics, we use different Greek symbols, including some to distinguish between a population mean and a sample mean.\n\nPopulation mean \\(\\mu\\) (pronounced as mu): The average of every observation in an entire population.\nSample mean \\(\\bar{x}\\) (pronounced as x-bar): The average of observations in a sample, used to estimate the population mean.\n\nThe calculation is the same in both cases. The only difference is whether we are averaging the entire population or just a sample of it.\n\n\n\n\nMedian\nThe median is the middle value when observations are arranged in numerical order.\nFor an odd number of observations, the median is the middle value. For an even number, it is the average of the two middle values.\nUsing our example:\n\\[\n200,000,\\ 210,000,\\ \\boxed{215,000},\\ 225,000,\\ 500,000\n\\]\nThe median is $215,000.\nUnlike the mean, the median is not substantially influenced by unusually high or low observations. This makes it particularly useful when analyzing real estate markets where sale prices may be skewed.\n\n\nMode\nThe mode is the value or category that appears most frequently in a dataset.\nThe mode is useful when working with information that describes a property rather than measures it. For example, you cannot meaningfully average home styles, quality ratings, or garage types. Instead, the mode tells us which category appears most often.\nA dataset can have one mode, multiple modes, or no mode at all.",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Measures of Central Tendency\nThe mean, median, and mode are known as measures of central tendency. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.\n\nMean\nThe mean, commonly called the average, is calculated by adding all observations and dividing by the number of observations.\nFor example, using five sale prices:\n\\[\n\\text{Mean} = \\frac{200,000+210,000+215,000+225,000+500,000}{5}\n\\]\n\\[\n\\text{Mean} = \\$270,000\n\\]\nThe mean is useful because it incorporates every observation in the dataset. However, it is sensitive to unusually high or low values.\nIn this example, the mean of $270,000 is considerably higher than four of the five sale prices.\n\n\n\n\n\n\nImportantSample Mean and Population Mean\n\n\n\nIn statistics, we use different Greek symbols, including some to distinguish between a population mean and a sample mean.\n\nPopulation mean \\(\\mu\\) (pronounced as mu): The average of every observation in an entire population.\nSample mean \\(\\bar{x}\\) (pronounced as x-bar): The average of observations in a sample, used to estimate the population mean.\n\nThe calculation is the same in both cases. The only difference is whether we are averaging the entire population or just a sample of it.\n\n\n\n\nMedian\nThe median is the middle value when observations are arranged in numerical order.\nFor an odd number of observations, the median is the middle value. For an even number, it is the average of the two middle values.\nUsing our example:\n\\[\n200,000,\\ 210,000,\\ \\boxed{215,000},\\ 225,000,\\ 500,000\n\\]\nThe median is $215,000.\nUnlike the mean, the median is not substantially influenced by unusually high or low observations. This makes it particularly useful when analyzing real estate markets where sale prices may be skewed.\n\n\nMode\nThe mode is the value or category that appears most frequently in a dataset.\nThe mode is useful when working with information that describes a property rather than measures it. For example, you cannot meaningfully average home styles, quality ratings, or garage types. Instead, the mode tells us which category appears most often.\nA dataset can have one mode, multiple modes, or no mode at all."
   },
   {
     "objectID": "concepts/s1-two-appraisers-one-dataset.html#calculating-in-excel",
     "href": "concepts/s1-two-appraisers-one-dataset.html#calculating-in-excel",
     "title": "1.1 Measures of Central Tendency",
     "section": "Calculating in Excel",
-    "text": "Calculating in Excel\nExcel makes it easy to calculate measures of central tendency without performing the calculations manually.\n\n\n\nMeasure\nExcel Formula\n\n\n\n\nMean\n=AVERAGE(range)\n\n\nMedian\n=MEDIAN(range)\n\n\nMode\n=MODE.SNGL(range)\n\n\n\nFor the five sale prices in our example, the results would be:\n\n\n\nMeasure\nResult\n\n\n\n\nMean\n$270,000\n\n\nMedian\n$215,000\n\n\nMode\nNo mode\n\n\n\nNote: Excel’s MODE.SNGL() function identifies the most frequently occurring numerical value. For categorical information such as home styles or garage types, a PivotTable or frequency count is more appropriate.\n\nOutliers\nAn outlier is an observation that differs substantially from the other values in a dataset.\nIn real estate, an unusually high sale price might result from a luxury property, an atypical transaction, or circumstances that make the sale less representative of the broader market.\nIn our examples above, the $500,000 sale pulls the average considerably higher than most of the other sales. The median, however, remains $215,000.\nThis illustrates why understanding the distribution of our data is just as important as calculating its average.\n\n\n\n\n\n\nTip\n\n\n\nThe mean is always pulled toward the tail of a skewed distribution",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Calculating in Excel\nExcel makes it easy to calculate measures of central tendency without performing the calculations manually.\n\n\n\nMeasure\nExcel Formula\n\n\n\n\nMean\n=AVERAGE(range)\n\n\nMedian\n=MEDIAN(range)\n\n\nMode\n=MODE.SNGL(range)\n\n\n\nFor the five sale prices in our example, the results would be:\n\n\n\nMeasure\nResult\n\n\n\n\nMean\n$270,000\n\n\nMedian\n$215,000\n\n\nMode\nNo mode\n\n\n\nNote: Excel’s MODE.SNGL() function identifies the most frequently occurring numerical value. For categorical information such as home styles or garage types, a PivotTable or frequency count is more appropriate.\n\nOutliers\nAn outlier is an observation that differs substantially from the other values in a dataset.\nIn real estate, an unusually high sale price might result from a luxury property, an atypical transaction, or circumstances that make the sale less representative of the broader market.\nIn our examples above, the $500,000 sale pulls the average considerably higher than most of the other sales. The median, however, remains $215,000.\nThis illustrates why understanding the distribution of our data is just as important as calculating its average.\n\n\n\n\n\n\nTip\n\n\n\nThe mean is always pulled toward the tail of a skewed distribution"
   },
   {
     "objectID": "concepts/s1-two-appraisers-one-dataset.html#additional-resources",
     "href": "concepts/s1-two-appraisers-one-dataset.html#additional-resources",
     "title": "1.1 Measures of Central Tendency",
     "section": "Additional Resources",
-    "text": "Additional Resources",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Additional Resources"
   },
   {
     "objectID": "concepts/s1-two-appraisers-one-dataset.html#terms-in-this-section",
     "href": "concepts/s1-two-appraisers-one-dataset.html#terms-in-this-section",
     "title": "1.1 Measures of Central Tendency",
     "section": "Terms in this section",
-    "text": "Terms in this section\nMean, median, mode, skew, and outlier. See the Glossary.",
-    "crumbs": [
-      "Core Concepts",
-      "1.1 Mean, Median, Mode"
-    ]
+    "text": "Terms in this section\nMean, median, mode, skew, and outlier. See the Glossary."
   }
 ]
