@@ -11,9 +11,9 @@ website:
     left:
       - text: "Core Concepts"
         href: concepts/s1-two-appraisers-one-dataset.qmd
-      - text: "Unit 1: Paired Sales"
+      - text: "Regression"
         href: unit1/m01/s1-mean-median-mode.qmd
-      - text: "Unit 2: Sales Ratio"
+      - text: "Sales Ratio"
         href: unit2/m01/s1-ratio-level-and-uniformity.qmd
       - text: "Resources"
         href: index.qmd
