@@ -22,14 +22,14 @@ website:
         target: _blank
   sidebar:
     - id: core
-    title: "Core Concepts"
-    style: docked
-    collapse-level:1
-    contents:
-      - text: "1.1 Mean, Median, Mode"
-        href: concepts/s1-two-appraisers-one-dataset.qmd
-      - text: "1.1 Mean, Median, Mode"
-        href: concepts/measures-of-variability.qmd
+      title: "Core Concepts"
+      style: docked
+      collapse-level:1
+      contents:
+        - text: "1.1 Mean, Median, Mode"
+          href: concepts/s1-two-appraisers-one-dataset.qmd
+        - text: "1.1 Mean, Median, Mode"
+          href: concepts/measures-of-variability.qmd
     - id: unit1
       title: "Unit 1: Paired Sales"
       style: docked
