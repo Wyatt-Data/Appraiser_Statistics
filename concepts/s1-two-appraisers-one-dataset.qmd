@@ -1,6 +1,10 @@
 ---
 title: "1.1 Measures of Central Tendency"
 ---
+## Questions
+
+Insert Questions Here
+
 ## Population and Sample
 
 In statistics, we distinguish between a **population**, which is the entire group we want to understand, and a **sample**, which is a smaller group of observations selected for analysis. Numberic summaries such as an average from the population is known as a **parameter** and an averge from the sample is known as a **statistic**.
