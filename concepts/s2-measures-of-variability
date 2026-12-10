@@ -1,0 +1,153 @@
+---
+title: "1.2 Spread: Range, Standard Deviation"
+---
+## Spread of Data
+
+One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.
+
+This is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.
+
+The following video from StatQuest provides a helpful introduction to variance and standard deviation.
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700" 
+    height="394" 
+    src="https://www.youtube.com/embed/SzZ6GpcfoQY?si=7Wj-j0i1qxcU_PAr"
+    title="Calculating the Mean, Variance and Standard Deviation, Clearly Explained!!!"
+    allowfullscreen>
+  </iframe>
+</div>
+
+## Measures of Variability
+
+There are several ways to measure the spread of data. We will cover the **5 number summary** and **standard deviation**. These will be used in the following chapter to calculate the **interquartile range (IQR)** and **z-scores**, which help us identify outliers.
+
+### The Five-Number Summary
+
+One of the simplest ways to understand a dataset is to create a **five-number summary**. It consists of:
+
+1. Minimum: The smallest observation.
+2. First Quartile (Q1): The value at the 25th percentile.
+3. Median (Q2): The value at the 50th percentile.
+4. Third Quartile (Q3): The value at the 75th percentile.
+5. Maximum: The largest observation.
+
+These five values give us a quick overview of the distribution.
+
+The **range** is the difference between the maximum and minimum values:
+
+$$
+\text{Range} = \text{Maximum} - \text{Minimum}
+$$
+
+For example, if residential sales in a neighborhood range from $250,000 to $650,000, the range is $400,000.
+
+The range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.
+
+**Calculating the Five-Number Summary in Excel**
+
+Excel makes it easy to calculate the five-number summary using built-in functions:
+
+1. **Minimum:** `=MIN(data)` finds the smallest observation.
+2. **First Quartile (Q1):** `=QUARTILE.INC(data,1)` finds the 25th percentile.
+3. **Median (Q2):** `=MEDIAN(data)` finds the middle value.
+4. **Third Quartile (Q3):** `=QUARTILE.INC(data,3)` finds the 75th percentile.
+5. **Maximum:** `=MAX(data)` finds the largest observation.
+
+Replace `data` with the cells containing your observations.
+
+### Standard Deviation
+
+Another way to measure spread is through **standard deviation (SD)**. Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.
+
+In the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.
+
+**Population standard deviation**
+
+When we have every observation in the population, we use the population mean ($\mu$):
+
+$$
+\sigma = \sqrt{\frac{\sum (x-\mu)^2}{N}}
+$$
+
+**Sample standard deviation**
+
+When we are working with a sample, we use the sample mean ($\bar{x}$):
+
+$$
+s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
+$$
+
+Notice that the formulas are nearly identical. The differences are:
+
+- The population formula calculates $\sigma$ while the sample formula calculates s. (Spread of entire population or a sample.)
+- The population formula uses the population mean ($\mu$), while the sample formula uses the sample mean ($\bar{x}$).
+- The population formula divides by the total number of observations ($N$), while the sample formula divides by one less than the sample size ($n-1$).
+(We use uppercase N for a population and lowercase n for a sample.)
+
+Why do we divide by $n-1$ for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by $n$ would tend to underestimate the true population variability. Dividing by $n-1$ corrects for this tendency and produces an unbiased estimate of population variance.
+
+**Calculating Standard Deviation in Excel**
+
+Excel makes calculating standard deviation much easier. You don't need to calculate each step manually. You just need to know which formula to use.
+
+The two formulas are:
+
+- `STDEV.P(data)` Use this when your data includes every observation in the population.
+- `STDEV.S(data)` Use this when your data represents a sample of a larger population.
+
+**Remember:** The choice between these two formulas depends on whether you are working with an entire population or a sample.
+
+## What Does Standard Deviation Tell You?
+
+Standard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.
+
+![](/images/Gemini_Generated_Image_fhn3rofhn3rofhn3.jpeg){fig-align="center" width="65%"}
+
+For example, imagine two neighborhoods with the following statistics:
+
+|                    | Neighborhood A | Neighborhood B |
+|:-------------------|---------------:|---------------:|
+| Mean sale price    |       $400,000 |       $400,000 |
+| Standard deviation |        $25,000 |       $100,000 |
+
+Both neighborhoods have the same average sale price, but their distributions are very different.
+
+In Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.
+
+One nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret. 
+
+**Why does this matter in mass appraisal?**
+
+Standard deviation helps us understand how consistent a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.
+
+::: {.callout-warning}
+**Standard Deviation Is Not Standard Error**
+
+These two terms are related, but they measure different things.
+
+- **Standard deviation** Tells us how spread out the numbers in a group are from their average.
+- **Standard error** Tells us how much the average of a sample might change if we took a different sample from the same population.
+
+We will cover standard error in a later chapter.
+:::
+
+## Additional Resources
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700" 
+    height="394" 
+    src="https://www.youtube.com/embed/R4yfNi_8Kqw?si=m_zuLiB1gHpSBQSc"
+    title="Measures of Spread: Crash Course Statistics #4"
+    allowfullscreen>
+  </iframe>
+</div>
+
+
+## Terms in This Section
+
+Range, five-number summary, quartile, standard deviation (SD), variance
+
+See the [Glossary](../../glossary.qmd).
