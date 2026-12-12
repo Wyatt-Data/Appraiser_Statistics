@@ -1,0 +1,425 @@
+---
+title: "1.5 Statistical Bias (B)"
+---
+
+## Introduction
+
+Statistics can be mathematically correct and still lead us to the wrong conclusion.
+
+A calculation may be performed perfectly, a regression model may fit the data, and a chart may accurately display the results. Yet the conclusion can still be misleading because of the data we collected, the observations we excluded, or the assumptions we brought to the analysis.
+
+This is the problem of **statistical bias**.
+
+Bias occurs when something systematically influences our data, analysis, or interpretation in a way that distorts the conclusions we draw. Sometimes it happens during data collection. Other times, it happens when we interpret the results.
+
+Understanding bias is important because statistical analysis is only as reliable as the reasoning behind it. The following are some of the most common forms of bias and statistical mistakes to watch for.
+
+## 1. Selection Bias
+
+Selection bias occurs when the observations included in an analysis are not representative of the population we want to understand.
+
+Imagine an appraiser wants to estimate the typical sale price of residential properties in a neighborhood. Instead of examining all available sales, they select only properties that sold through traditional real estate transactions.
+
+What might be missing?
+
+- Properties transferred between family members.
+- Foreclosures and distressed sales.
+- New construction.
+- Properties sold under unusual circumstances.
+
+Depending on the question being asked, excluding these observations may be appropriate. But if the appraiser then treats the remaining sales as representative of the entire market, the analysis may be biased.
+
+The important distinction is that **the sample must represent the population we intend to study**.
+
+A large sample does not automatically solve this problem. A dataset containing 10,000 unrepresentative observations can be less useful than a carefully selected sample of 500.
+
+## 2. Survivorship Bias
+
+Survivorship bias occurs when we focus only on observations that remain in a dataset while ignoring those that have disappeared.
+
+This can create a misleading picture because the observations that remain may be systematically different from those that were excluded.
+
+Consider an appraiser studying properties that have appreciated significantly over the past ten years. They examine properties that still exist in the market and have sufficient historical records.
+
+But what about properties that were demolished, substantially remodeled, combined with other parcels, or otherwise removed from the dataset?
+
+If the properties that remain are systematically different from those that disappeared, the analysis may overstate or understate the market trend.
+
+A more familiar example comes from investing. If we examine only investment funds that are still operating, we may conclude that fund performance is better than it actually was. Poorly performing funds may have closed, leaving only the survivors.
+
+**The lesson:** Always ask what is missing from the dataset and whether those missing observations differ from the ones that remain.
+
+## 3. Confirmation Bias
+
+Confirmation bias occurs when we favor information that supports what we already believe while overlooking or dismissing information that contradicts it.
+
+This is particularly dangerous because it can influence every stage of statistical analysis.
+
+Imagine an appraiser believes that properties with remodeled kitchens sell for substantially more than comparable properties without them.
+
+While analyzing sales, the appraiser might:
+- Pay more attention to sales that support the belief.
+- Dismiss contradictory sales as unusual.
+- Select variables that reinforce the expected relationship.
+- Interpret ambiguous results in favor of the original assumption.
+
+The problem is not necessarily intentional manipulation. People naturally tend to notice and remember information that confirms their existing beliefs.
+
+One way to reduce confirmation bias is to approach analysis with a question rather than a predetermined answer.
+
+Instead of asking, "How much value does a remodeled kitchen add?" consider asking, "Is there evidence of a consistent relationship between kitchen condition and sale price?"
+
+The second question leaves room for the data to challenge the original assumption.
+
+**The lesson:** Good analysis should attempt to disprove our assumptions, not simply confirm them.
+
+## 4. Publication Bias
+
+Publication bias occurs when certain results are more likely to be reported or published than others.
+
+For example, imagine researchers conduct 100 studies examining whether a particular property feature affects sale prices. Most find no statistically significant relationship, but a handful report a strong relationship.
+
+Those few positive findings may receive more attention and be more likely to appear in published reports.
+
+If we review only the published findings, we may believe the relationship is much more consistent than it actually is.
+
+This problem can also occur in business reporting. A report might highlight a successful valuation model while leaving unsuccessful experiments undocumented.
+
+**The lesson:** The results we see are not necessarily representative of all the results that were produced.
+
+## 5. Recall Bias
+
+Recall bias occurs when people remember or report past events inaccurately.
+
+This is especially common when data relies on surveys, interviews, or personal recollections.
+
+For example, imagine asking property owners how much they spent renovating their homes five years ago. Some may remember accurately, while others may underestimate, overestimate, or forget certain expenses.
+
+The problem becomes more serious when the accuracy of someone's memory is related to the subject being studied.
+
+For example, a property owner who recently experienced a large increase in assessed value may remember past renovations differently than someone who did not.
+
+Whenever possible, recorded information is preferable to relying entirely on memory.
+
+**The lesson:** A person's recollection of an event is not necessarily an accurate record of that event.
+
+## 6. Nonresponse Bias
+
+Nonresponse bias occurs when people who do not participate in a survey or study differ systematically from those who do.
+
+Imagine a county surveys property owners about their satisfaction with the assessment process.
+
+Owners who are particularly dissatisfied may be more motivated to respond. Owners who are satisfied or indifferent may ignore the survey.
+
+If the county uses the responses to estimate overall satisfaction, the results may be misleading.
+
+The issue is not simply that some people failed to respond. It is that the people who responded may differ from those who did not.
+
+**The lesson:** A survey's results can be biased even when the questions are well written and the responses are accurately recorded.
+
+## 7. Healthy User Bias
+
+Healthy user bias occurs when people who participate in a particular activity or use a particular product differ from those who do not, often in ways that influence the outcome being studied.
+
+For example, imagine comparing the health outcomes of people who regularly exercise with those who do not.
+
+It would be tempting to attribute every difference in health outcomes to exercise. However, people who exercise regularly may also have different diets, incomes, medical habits, and lifestyles.
+
+The same issue can appear in property analysis.
+
+For example, properties that receive extensive maintenance may also be owned by people who have greater financial resources. If those properties sell for more, it may be difficult to separate the effect of maintenance from the other characteristics associated with ownership.
+
+**The lesson:** The groups being compared may differ in more ways than the one we are studying.
+
+## 8. Measurement Bias
+
+Measurement bias occurs when data is collected or recorded in a way that systematically distorts the actual value being measured.
+
+For example, imagine that one appraiser consistently records property condition more favorably than another. Even if both appraisers inspect properties carefully, their ratings may not be directly comparable.
+
+Other examples include:
+- Inconsistent definitions of property condition.
+- Incorrectly recorded square footage.
+- Different methods of measuring finished living area.
+- Inconsistent treatment of basement space.
+- Outdated or inaccurate property characteristics.
+
+Measurement bias can be particularly difficult to detect because the dataset may appear complete and consistent.
+
+**The lesson:** Consistent data definitions and collection procedures are essential for reliable analysis.
+
+## 9. Anchoring Bias
+
+Anchoring bias occurs when we rely too heavily on an initial piece of information when making a judgment.
+
+For example, an appraiser may begin an analysis with a property's previous assessed value. Even after reviewing new sales and market conditions, that original value may influence the final estimate.
+
+The previous value becomes an anchor.
+
+Anchoring can also occur when an appraiser sees an asking price, an owner's estimate, or another appraiser's opinion before independently analyzing a property.
+
+The initial number may influence the final conclusion more than the evidence justifies.
+
+**The lesson:** Establish an independent opinion before allowing an initial estimate or outside opinion to influence the analysis.
+
+## 10. Availability Bias
+
+Availability bias occurs when we judge how common or important something is based on how easily examples come to mind.
+
+For example, an appraiser may remember several unusually high sales in a neighborhood and conclude that property values are increasing rapidly.
+
+Those sales may be memorable precisely because they are unusual. They may not represent the broader market.
+
+This can lead us to give too much weight to recent, dramatic, or personally memorable observations.
+
+**The lesson:** Memorable examples are not necessarily representative examples. Examine the full dataset rather than relying on the observations that stand out.
+
+## 11. Omitted Variable Bias
+
+Omitted variable bias occurs when an important variable is excluded from an analysis, causing the estimated relationship between other variables to be misleading.
+
+Imagine building a regression model to estimate residential sale prices using square footage alone.
+
+The model may show that larger homes sell for more. However, it may also incorrectly attribute some of the price difference to square footage when the homes differ in location, age, condition, or other important characteristics.
+
+If an omitted variable is related to both the explanatory variable and the outcome, the estimated relationship can become biased.
+
+This is one reason multiple regression can be useful. It allows us to account for several property characteristics simultaneously.
+
+However, adding more variables does not automatically eliminate bias. We still need to understand the market and identify which variables matter.
+
+**The lesson:** A model can produce a convincing relationship while leaving out important factors that influence the outcome.
+
+## 12. Confounding Variables
+
+A confounding variable is a factor that is related to both the variable being studied and the outcome.
+
+Confounding can make it difficult to determine whether an observed relationship is genuine or whether another factor is responsible.
+
+For example, imagine an analysis finds that homes with swimming pools sell for more than homes without swimming pools.
+
+Does the pool itself explain the difference?
+
+Perhaps homes with pools are also more likely to be larger, newer, or located in higher-value neighborhoods. These characteristics may explain some or all of the observed price difference.
+
+The pool and the sale price are associated, but the relationship may be influenced by other variables.
+
+Confounding is closely related to omitted variable bias, but the terms are not interchangeable. A confounder is the underlying variable creating the problem, while omitted variable bias describes a potential distortion in the estimated relationship.
+
+**The lesson:** Before interpreting a relationship, consider what other variables might explain it.
+
+## 13. Correlation Does Not Equal Causation
+
+Correlation describes a statistical relationship between two variables. Causation means that a change in one variable produces a change in another.
+
+These are not the same thing.
+
+Imagine a dataset shows that homes with larger garages tend to sell for more.
+
+It would be incorrect to conclude that increasing garage size necessarily causes a higher sale price. Larger garages may be associated with larger homes, newer construction, or more expensive neighborhoods.
+
+There are several possible explanations for a correlation:
+
+1. One variable causes the other.
+2. The second variable causes the first.
+3. A third variable influences both.
+4. The relationship is coincidental.
+
+Statistical analysis can help identify relationships, but establishing causation usually requires stronger evidence and careful research design.
+
+**The lesson:** An observed relationship is a starting point for investigation, not proof of cause and effect.
+
+## 14. Simpson's Paradox
+
+Simpson's paradox occurs when a relationship observed within several individual groups reverses or disappears when those groups are combined.
+
+Imagine comparing sale prices between two neighborhoods.
+
+Within each neighborhood, newer homes sell for more than older homes. However, when all sales are combined, the overall data might show newer homes selling for less.
+
+How could this happen?
+
+The two groups may have very different compositions. For example, most newer homes might be located in a lower-value neighborhood, while most older homes might be located in a higher-value neighborhood.
+
+When the data is combined, the difference between neighborhoods can overwhelm the relationship between age and price.
+
+This is why analyzing data at different levels of detail is important.
+
+**The lesson:** An overall average can hide relationships that become apparent when the data is separated into meaningful groups.
+
+## 15. Data Mining and P-Hacking
+
+Data mining occurs when we search through large amounts of data for patterns without a clear question or sufficient consideration of whether those patterns are meaningful.
+
+Imagine testing dozens of property characteristics against sale price. Eventually, some variable may appear to have a strong statistical relationship simply by chance.
+
+The more relationships we test, the more likely we are to find something that looks significant even when no meaningful relationship exists.
+
+P-hacking is a related problem. It occurs when an analyst repeatedly changes the analysis, variables, or sample until a statistically significant result appears.
+
+For example, an analyst might:
+- Remove observations until a desired relationship appears.
+- Test numerous variables but report only the significant ones.
+- Change the model specification repeatedly.
+- Stop collecting data once a desired result is reached.
+
+Exploration is a legitimate part of data analysis. The problem occurs when exploratory findings are presented as though they were planned, independently verified conclusions.
+
+**The lesson:** Patterns discovered through exploration should be tested and validated before being treated as reliable findings.
+
+## 16. Small Sample Bias and Overgeneralization
+
+A small sample does not necessarily produce an incorrect result, but it can produce estimates that are highly uncertain.
+
+Imagine an appraiser evaluates three vacant land sales and finds that the average price per acre is $25,000.
+
+That figure may be mathematically correct for those three sales. However, it may not represent the broader market.
+
+A single unusual transaction could substantially change the average.
+
+The problem becomes worse when a small sample is used to make broad conclusions about an entire market.
+
+This is why sample size, variability, and representativeness must be considered together.
+
+**The lesson:** Be cautious about drawing broad conclusions from a small number of observations.
+
+## 17. Regression to the Mean
+
+Regression to the mean occurs when an unusually high or low observation is followed by an observation that is closer to the average.
+
+Imagine a property sells for an unusually high price compared with similar properties. If the property sells again under ordinary market conditions, the next sale may be closer to the market average.
+
+This does not necessarily mean the property lost value. The original sale may simply have been unusually high.
+
+The same principle applies to assessment ratios, appraisal errors, and market statistics. An unusually high or low result may be followed by a more typical result even without any meaningful change in the underlying conditions.
+
+**The lesson:** Do not assume that an extreme observation represents a lasting pattern. Some extreme results occur by chance.
+
+## 18. Base Rate Neglect
+
+Base rate neglect occurs when we focus on a specific piece of information while ignoring how common or uncommon something is overall.
+
+For example, imagine a model identifies a small group of properties as potentially overvalued. The model may have a high accuracy rate when identifying unusual properties, but if only a small percentage of properties are actually overvalued, many of the flagged properties may not be overvalued.
+
+The overall prevalence of the condition matters.
+
+This is especially important when interpreting classification models, screening tools, and statistical predictions.
+
+**The lesson:** A model's accuracy does not tell the entire story. Consider how common the outcome is before interpreting a prediction.
+
+## 19. Ecological Fallacy
+
+The ecological fallacy occurs when we assume that relationships observed across groups must also apply to individuals within those groups.
+
+For example, imagine a neighborhood has a high average household income and high average property values.
+
+It would be incorrect to assume that every household in that neighborhood has a high income or that every property has a high value.
+
+Group-level statistics describe groups. They do not necessarily describe each individual within those groups.
+
+This distinction matters when working with census data, neighborhood statistics, and geographic valuation models.
+
+**The lesson:** Do not automatically apply group-level patterns to individual properties or property owners.
+
+## 20. Misleading Averages
+
+An average can be mathematically correct while still creating a misleading impression.
+
+Consider two neighborhoods with the following sale prices:
+
+| Neighborhood A | Neighborhood B |
+|:--|--:|
+| $250,000 | $200,000 |
+| $260,000 | $220,000 |
+| $270,000 | $240,000 |
+| $280,000 | $260,000 |
+| $500,000 | $800,000 |
+
+Neighborhood B has a higher average sale price, but most of its sales are lower than those in Neighborhood A.
+
+The unusually high sale in Neighborhood B pulls its mean upward.
+
+This is why we introduced the mean, median, and measures of spread in earlier sections. No single summary statistic tells us everything about a dataset.
+
+**The lesson:** Always consider the distribution behind an average. Look for outliers, skewness, and differences in variability.
+
+## 21. Percentage and Rate Confusion
+
+Percentages can be presented in ways that make changes appear larger or smaller than they really are.
+
+Consider an assessment ratio increasing from 90% to 95%.
+
+That is an increase of **5 percentage points**, not 5 percent.
+
+The relative percentage increase is approximately 5.56%.
+
+These are different ways of describing the same change, and confusing them can lead to misleading conclusions.
+
+Rates also require careful interpretation. A change in the number of sales, for example, does not necessarily mean the market itself has grown or declined. We need to consider the size of the population or market being measured.
+
+**The lesson:** Be precise about whether you are describing a percentage, percentage-point change, or rate.
+
+## 22. False Precision
+
+False precision occurs when a result is presented with more detail than the underlying data can reasonably support.
+
+For example, a model may estimate a property's value at $347,286.
+
+The number looks precise, but that does not mean the property's true market value is known to the nearest dollar.
+
+The model is an estimate based on available data, assumptions, and uncertainty.
+
+Presenting excessive decimal places or overly specific estimates can create a false sense of confidence.
+
+**The lesson:** The precision of a calculation is not the same as the accuracy of an estimate.
+
+## A Practical Checklist
+
+Before accepting a statistical result, take a moment to ask the following questions:
+
+- [ ] Is the sample representative of the population I want to study?
+- [ ] What observations might be missing from the dataset?
+- [ ] Could the missing observations be systematically different?
+- [ ] Am I favoring results that support what I already believe?
+- [ ] Were the variables measured consistently?
+- [ ] Could other variables explain the relationship I am observing?
+- [ ] Am I confusing correlation with causation?
+- [ ] Is the sample large enough to support the conclusion?
+- [ ] Could an outlier or unusual observation be influencing the result?
+- [ ] Have I tested the model or finding using data that was not used to develop it?
+- [ ] Does the conclusion go further than the evidence supports?
+
+## Final Thought
+
+Statistics are powerful because they allow us to identify patterns, quantify relationships, and draw conclusions from data. But those conclusions are only as reliable as the information and reasoning behind them.
+
+The greatest danger is not always making a mathematical mistake. Sometimes it is producing a mathematically correct answer to the wrong question.
+
+As appraisers, we should be willing to question our data, challenge our assumptions, and recognize the limitations of our analysis. A good statistical analysis does not simply support an opinion. It helps us determine whether that opinion is justified.
+
+## Terms in This Section
+
+| Term | Definition |
+|:--|:--|
+| Statistical bias | A systematic distortion in data collection, analysis, or interpretation. |
+| Selection bias | A problem that occurs when the observations included in a study are not representative of the intended population. |
+| Survivorship bias | Focusing on observations that remain while overlooking those that have disappeared. |
+| Confirmation bias | Favoring information that supports existing beliefs while overlooking contradictory evidence. |
+| Publication bias | The tendency for certain findings to be reported or published more often than others. |
+| Recall bias | Inaccuracies that occur when people remember or report past events. |
+| Nonresponse bias | A problem that occurs when people who do not respond differ systematically from those who do. |
+| Healthy user bias | Differences between people who participate in an activity and those who do not, which may influence observed outcomes. |
+| Measurement bias | Systematic errors in how information is measured or recorded. |
+| Anchoring bias | Relying too heavily on an initial piece of information when making a judgment. |
+| Availability bias | Judging how common something is based on how easily examples come to mind. |
+| Omitted variable bias | Distortion in an estimated relationship caused by leaving out an important variable. |
+| Confounding variable | A variable related to both the explanatory variable and the outcome, potentially distorting their observed relationship. |
+| Correlation | A statistical relationship between two variables. |
+| Causation | A relationship in which a change in one variable produces a change in another. |
+| Simpson's paradox | A situation in which a relationship observed within groups reverses or disappears when the groups are combined. |
+| Data mining | Searching through data for patterns, sometimes without a sufficiently defined question or validation process. |
+| P-hacking | Repeatedly changing an analysis until a statistically significant result is obtained. |
+| Regression to the mean | The tendency for unusually high or low observations to be followed by observations closer to the average. |
+| Base rate neglect | Ignoring the overall frequency of an outcome when interpreting specific information. |
+| Ecological fallacy | Incorrectly applying group-level relationships to individuals within those groups. |
+| False precision | Presenting a result with more numerical detail than the data can reasonably support. |
