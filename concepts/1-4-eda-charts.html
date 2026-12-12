@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-a14099ced6e44f410ca43af757115374.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b6afc5ad380646081dd9fc7d147f6fd8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -273,6 +273,38 @@ window.Quarto = {
 </ul>
 <p><strong>Watch out:</strong> A change in average sale price does not necessarily indicate appreciation. The composition of sales may have changed. For example, an increase in the number of large homes selling could increase the average price even if individual property values have remained relatively stable.</p>
 </section>
+</section>
+<section id="histograms" class="level2">
+<h2 class="anchored" data-anchor-id="histograms">Histograms</h2>
+<p>A histogram shows the distribution of numerical data by grouping observations into intervals, called <strong>bins</strong>. The height of each bar represents the number of observations within that interval.</p>
+<p>Histograms are particularly useful for understanding how property values are distributed across a market.</p>
+<p>For example, a histogram of residential sale prices can help us identify:</p>
+<ul>
+<li>Where most sales are concentrated.</li>
+<li>Whether the distribution is symmetrical or skewed.</li>
+<li>Whether there are multiple peaks in the data.</li>
+<li>Whether unusually high or low observations are present.</li>
+</ul>
+<p>Unlike a bar chart, the bars in a histogram touch because the intervals represent continuous numerical ranges rather than separate categories.</p>
+<p><strong>When to use:</strong> Use histograms when you want to understand the distribution of a numerical variable, such as sale price, square footage, acreage, or price per square foot.</p>
+<p><strong>Watch out for:</strong> The number and width of bins can change how a histogram looks. Too few bins can hide important patterns, while too many can make the distribution difficult to interpret.</p>
+</section>
+<section id="box-plots" class="level2">
+<h2 class="anchored" data-anchor-id="box-plots">Box Plots</h2>
+<p>A box plot, sometimes called a box-and-whisker plot, summarizes a dataset using five key values:</p>
+<ol type="1">
+<li>Minimum</li>
+<li>First quartile (Q1)</li>
+<li>Median (Q2)</li>
+<li>Third quartile (Q3)</li>
+<li>Maximum</li>
+</ol>
+<p>The box represents the interquartile range (IQR), which contains the middle 50% of observations. The line inside the box represents the median.</p>
+<p>Whiskers extend beyond the box to show the range of the data. In many statistical programs, whiskers extend to the most extreme observations within 1.5 times the IQR. Observations beyond that range are displayed as individual points and flagged as potential outliers.</p>
+<p>Box plots are especially useful when comparing distributions across multiple groups.</p>
+<p>For example, an appraiser could compare residential sale prices across several neighborhoods. A box plot makes it easier to see differences in typical sale prices, variability, and potential outliers.</p>
+<p><strong>When to use:</strong> Use box plots when comparing the distribution of a numerical variable across categories, such as neighborhoods, property types, or market areas.</p>
+<p><strong>Watch out for:</strong> Box plots summarize distributions but do not show every observation. Two datasets can have similar box plots while having very different underlying distributions. Consider using a histogram or scatter plot when you need to investigate the individual observations.</p>
 <section id="bar-and-column-charts" class="level3">
 <h3 class="anchored" data-anchor-id="bar-and-column-charts">Bar and Column Charts</h3>
 <p><strong>Use when comparing categories or groups.</strong></p>
