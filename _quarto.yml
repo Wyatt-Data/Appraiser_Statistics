@@ -10,7 +10,7 @@ website:
     search: true
     left:
       - text: "Core Concepts"
-        href: concepts/s1-two-appraisers-one-dataset.qmd
+        href: concepts/1-1-measures-central-tendency.qmd
       - text: "Regression"
         href: unit1/m01/s1-mean-median-mode.qmd
       - text: "Sales Ratio"
@@ -29,11 +29,11 @@ website:
         - section: "Core Concepts"
           contents:
             - text: "1.1 Measures of Central Tendency"
-              href: concepts/s1-two-appraisers-one-dataset.qmd
+              href: concepts/1-1measures-central-tendency.qmd
             - text: "1.2 Measures of Variability"
-              href: concepts/s2-measures-of-variability.qmd
+              href: concepts/1-2-measures-variability.qmd
             - text: "1.3 Outliers and Standardization"
-              href: concepts/s2-measures-of-variability.qmd
+              href: concepts/1-3-irq-z-score.qmd
     - id: unit1
       title: "Unit 1: Paired Sales"
       style: docked
