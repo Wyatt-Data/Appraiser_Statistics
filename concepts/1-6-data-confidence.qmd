@@ -29,10 +29,10 @@ In mass appraisal, the population might be all qualifying residential sales in a
 |:--|:--|
 | Population | All qualifying residential sales in a market during the year |
 | Sample | The 40 qualifying sales available for analysis |
-| Population mean (\(\mu\)) | The true average sale price of all sales in the population |
-| Sample mean (\(\bar{x}\)) | The average sale price of the 40 sales in our sample |
-| Population standard deviation (\(\sigma\)) | The spread of all sale prices in the population |
-| Sample standard deviation (\(s\)) | The spread of sale prices in our sample |
+| Population mean ($\mu$) | The true average sale price of all sales in the population |
+| Sample mean ($bar{x}$) | The average sale price of the 40 sales in our sample |
+| Population standard deviation ($\sigma$) | The spread of all sale prices in the population |
+| Sample standard deviation ($s$) | The spread of sale prices in our sample |
 
 In practice, we usually do not know the population mean or population standard deviation. If we did, there would be little need to estimate them. Instead, we use sample statistics to learn about the population parameters.
 
