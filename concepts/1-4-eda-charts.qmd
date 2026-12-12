@@ -1,0 +1,252 @@
+
+---
+title: "1.4 Visualizing Data and Exploratory Analysis (B, Excel)"
+---
+
+## Why Visualize Data?
+
+Before performing statistical analysis, we should first understand the data we are working with. This process is called **exploratory data analysis (EDA)**.
+
+EDA involves examining data to identify patterns, relationships, unusual observations, and potential problems before drawing conclusions or building statistical models.
+
+We have already learned several ways to summarize data:
+
+- **Central tendency:** Mean, median, and mode.
+- **Variability:** Range, interquartile range, and standard deviation.
+- **Outliers:** IQR fences and z-scores.
+
+These statistics tell us a great deal, but they do not tell us everything. Two datasets can have identical averages and standard deviations while having very different distributions.
+
+Visualizations help us see what summary statistics might miss.
+
+For mass appraisers, this is particularly important. Before developing adjustments, examining market trends, or building valuation models, we should understand how our sales data behaves.
+
+## Choosing the Right Chart
+
+You do not need dozens of different chart types. Three will handle most of the visual analysis you will encounter in mass appraisal.
+
+### Line Charts
+
+**Use when examining changes over time.**
+
+Line charts connect observations in chronological order, making them useful for identifying trends and changes in market conditions.
+
+Common applications include:
+
+- Median sale price by month or year.
+- Sales volume over time.
+- Assessment-to-sale ratios over time.
+- Median price per square foot by quarter.
+- Changes in inventory or market activity.
+
+When examining a market trend, look for:
+
+- **General direction:** Is the market increasing, decreasing, or remaining stable?
+- **Rate of change:** Are prices changing gradually or rapidly?
+- **Unusual movements:** Are there sudden increases or decreases that warrant investigation?
+- **Seasonality:** Do certain months consistently experience different market activity?
+
+**Watch out:** A change in average sale price does not necessarily indicate appreciation. The composition of sales may have changed. For example, an increase in the number of large homes selling could increase the average price even if individual property values have remained relatively stable.
+
+### Bar and Column Charts
+
+**Use when comparing categories or groups.**
+
+Bar charts display horizontal bars, while column charts display vertical bars. Both are useful for comparing measurements across different categories.
+
+Common applications include:
+
+- Median sale price by neighborhood.
+- Sales volume by property class.
+- Assessment-to-sale ratios by market area.
+- Average price per square foot by subdivision.
+- Median living area across property types.
+
+When comparing groups, look for:
+
+- Differences between categories.
+- Groups that are unusually high or low.
+- Similarities between market segments.
+- Categories that may warrant additional investigation.
+
+**Watch out:** Always consider whether the groups being compared are actually comparable. Differences in property characteristics, location, quality, or condition may explain some of the variation.
+
+### Scatter Plots
+
+**Use when examining relationships between two numerical variables.**
+
+A scatter plot displays individual observations as points. Each point represents one observation with an X-value and a Y-value.
+
+For example:
+
+- X-axis: Living area (square feet).
+- Y-axis: Sale price (dollars).
+
+Each point represents an individual property sale.
+
+Scatter plots are particularly useful because they allow us to examine relationships that may not be obvious from summary statistics.
+
+Look for:
+
+- **Positive relationships:** As one variable increases, the other generally increases.
+- **Negative relationships:** As one variable increases, the other generally decreases.
+- **No clear relationship:** The points do not follow a recognizable pattern.
+- **Clusters:** Groups of observations that appear to behave differently.
+- **Outliers:** Individual observations that fall far away from the general pattern.
+
+Scatter plots are especially useful when exploring potential relationships between sale price and property characteristics such as living area, age, acreage, or quality.
+
+**Watch out:** Correlation does not establish causation. A relationship between two variables does not mean one directly causes the other. Other property characteristics may influence the relationship.
+
+We will revisit scatter plots when we introduce correlation and regression analysis.
+
+## Charts That Often Do More Harm Than Good
+
+Not every chart is useful. Some visualizations make comparisons unnecessarily difficult or can create misleading impressions.
+
+### Pie Charts
+
+Pie charts attempt to show how individual categories contribute to a whole.
+
+The problem is that people generally have a harder time comparing angles and areas than comparing lengths.
+
+For example, comparing two neighborhoods with 18% and 21% of total sales is much easier with a bar chart than with two similarly sized slices.
+
+Pie charts also become increasingly difficult to interpret as the number of categories increases.
+
+**Recommendation:** Use a bar chart instead. It is generally easier to compare values and identify differences.
+
+### 3D Charts
+
+Three-dimensional charts may look impressive, but they often distort the appearance of the data.
+
+Perspective, depth, and overlapping elements can make values difficult to compare accurately.
+
+**Recommendation:** Stick with two-dimensional charts. The purpose is to communicate information, not decorate a report.
+
+## Five Things to Watch Out For
+
+A chart can display mathematically correct data and still communicate the wrong message. Pay attention to these common problems.
+
+### 1. Truncated Axes
+
+One of the easiest ways to exaggerate a difference is to manipulate the scale of the vertical axis.
+
+Consider two neighborhoods with median sale prices of $300,000 and $310,000.
+
+If the vertical axis begins at $0, the difference appears relatively small. If the axis begins at $295,000, the difference appears much more dramatic.
+
+Neither scale changes the underlying data, but the visual impression is very different.
+
+For bar and column charts, the vertical or horizontal axis should generally begin at zero because the length of each bar represents its value.
+
+Line charts and scatter plots are different. Their axes do not always need to begin at zero, particularly when examining relatively small changes within a narrow range.
+
+However, whenever you use a truncated axis, make sure the reader understands the scale.
+
+### 2. Bar Charts That Do Not Start at Zero
+
+This deserves special attention because bar charts represent values through the length of their bars.
+
+Suppose one neighborhood has a median sale price of $300,000 and another has a median sale price of $350,000.
+
+If the axis begins at $250,000, the second bar will appear three times as long as the first, even though its actual value is only about 17% higher.
+
+This creates a misleading visual comparison.
+
+**Rule of thumb:** Start bar and column chart axes at zero. If you need to emphasize small differences, consider using a dot plot or a table instead.
+
+### 3. Confusing Percentage Change With Percentage Points
+
+This is a common mistake when examining assessment-to-sale ratios, appreciation, and other percentages.
+
+Suppose an assessment-to-sale ratio increases from 90% to 95%.
+
+The difference is **5 percentage points**, not 5%.
+
+The actual percentage increase is calculated as:
+
+$$
+\frac{95-90}{90}\times100=5.56\%
+$$
+
+These are two different measurements:
+
+- Percentage-point change: 5 points.
+- Percentage change: 5.56%.
+
+This distinction matters when communicating changes in market statistics. Always be clear about which measurement you are reporting.
+
+### 4. Comparing Averages Without Considering Distribution
+
+Two neighborhoods might have identical median sale prices but very different distributions.
+
+One neighborhood might have most sales concentrated around $350,000, while another has a much wider range of prices.
+
+Looking only at the median would hide this difference.
+
+This is why we introduced measures of variability and outlier detection earlier in the course.
+
+When comparing groups, consider whether the mean or median tells the whole story. Look at the spread of the data and investigate unusual observations.
+
+### 5. Too Much Information
+
+A chart with too many categories, colors, labels, or data series can become difficult to interpret.
+
+For example, plotting monthly sale prices for 20 neighborhoods on a single line chart might technically display all the information, but it would be difficult to identify meaningful patterns.
+
+**Recommendation:** Simplify the visualization. Separate groups into individual charts, filter the data, or focus on the comparisons that actually matter.
+
+A good chart should make an important observation easier to recognize, not require the reader to decipher the entire dataset.
+
+## A Few Good Habits
+
+Before sharing a chart or including it in a report, ask yourself:
+
+- Does the chart have a descriptive title?
+- Are both axes clearly labeled?
+- Are dollar amounts, percentages, and other units identified?
+- Is the scale appropriate?
+- Are the categories being compared reasonably similar?
+- Does the chart accurately represent the underlying data?
+- Can someone understand the main takeaway without needing an explanation?
+
+Remember, the goal is not to make a chart look impressive. It is to make the information understandable.
+
+## Tools for Creating Visualizations
+
+**Excel**
+
+Excel is more than sufficient for most basic exploratory data analysis. It provides line charts, bar and column charts, scatter plots, trendlines, and many other tools.
+
+For most appraisers, this is the best place to start.
+
+**Power BI**
+
+Microsoft Power BI allows you to connect multiple data sources and create interactive reports and dashboards.
+
+For example, an assessor could create a dashboard showing sale prices, sales volume, and assessment-to-sale ratios across different neighborhoods. Users could filter by property class, year, or market area and immediately see the results.
+
+**Looker Studio**
+
+Google Looker Studio provides similar reporting and visualization capabilities through a browser-based platform.
+
+Both Power BI and Looker Studio are useful when you want to move beyond individual spreadsheets and create repeatable reports that others can interact with.
+
+You do not need to learn all three. Start with Excel and explore other tools as your reporting needs become more complex.
+
+## Final Thought: Explore Before You Analyze
+
+Exploratory data analysis is not about finding a chart that supports a conclusion you have already reached. It is about examining the data with an open mind and discovering what it actually contains.
+
+Before building a model or making an adjustment, take the time to look at the sales.
+
+Are there unusual observations? Do certain neighborhoods behave differently? Are prices increasing consistently? Does living area appear related to sale price? Are there patterns that suggest the market should be divided into different segments?
+
+These questions help determine what analysis should come next.
+
+**Statistics help us quantify what we observe. Visualization helps us recognize what we might otherwise miss.**
+
+## Terms in This Section
+
+Exploratory data analysis (EDA), line chart, bar chart, column chart, scatter plot, correlation, trendline, truncated axis, percentage change, percentage points, and data visualization.
