@@ -1,543 +1,26 @@
 [
   {
-    "objectID": "red-flags.html",
-    "href": "red-flags.html",
-    "title": "Red-Flag Guide",
+    "objectID": "unit2/m02/s3-binning-and-stratification.html",
+    "href": "unit2/m02/s3-binning-and-stratification.html",
+    "title": "S3 Binning and Stratification (R, Excel T7)",
     "section": "",
-    "text": "Back to top",
-    "crumbs": [
-      "Resources",
-      "Red-Flag Guide"
-    ]
-  },
-  {
-    "objectID": "concepts/1-2-measures-variability.html",
-    "href": "concepts/1-2-measures-variability.html",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "",
-    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation."
-  },
-  {
-    "objectID": "concepts/1-2-measures-variability.html#spread-of-data",
-    "href": "concepts/1-2-measures-variability.html#spread-of-data",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "",
-    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation."
-  },
-  {
-    "objectID": "concepts/1-2-measures-variability.html#measures-of-variability",
-    "href": "concepts/1-2-measures-variability.html#measures-of-variability",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "Measures of Variability",
-    "text": "Measures of Variability\nThere are several ways to measure the spread of data. We will cover the 5 number summary and standard deviation. These will be used in the following chapter to calculate the interquartile range (IQR) and z-scores, which help us identify outliers.\n\nThe Five-Number Summary\nOne of the simplest ways to understand a dataset is to create a five-number summary. It consists of:\n\nMinimum: The smallest observation.\nFirst Quartile (Q1): The value at the 25th percentile.\nMedian (Q2): The value at the 50th percentile.\nThird Quartile (Q3): The value at the 75th percentile.\nMaximum: The largest observation.\n\nThese five values give us a quick overview of the distribution.\nThe range is the difference between the maximum and minimum values:\n\\[\n\\text{Range} = \\text{Maximum} - \\text{Minimum}\n\\]\nFor example, if residential sales in a neighborhood range from $250,000 to $650,000, the range is $400,000.\nThe range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.\nCalculating the Five-Number Summary in Excel\nExcel makes it easy to calculate the five-number summary using built-in functions:\n\nMinimum: =MIN(data) finds the smallest observation.\nFirst Quartile (Q1): =QUARTILE.INC(data,1) finds the 25th percentile.\nMedian (Q2): =MEDIAN(data) finds the middle value.\nThird Quartile (Q3): =QUARTILE.INC(data,3) finds the 75th percentile.\nMaximum: =MAX(data) finds the largest observation.\n\nReplace data with the cells containing your observations.\n\n\nStandard Deviation\nAnother way to measure spread is through standard deviation (SD). Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.\nIn the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.\nPopulation standard deviation\nWhen we have every observation in the population, we use the population mean (\\(\\mu\\)):\n\\[\n\\sigma = \\sqrt{\\frac{\\sum (x-\\mu)^2}{N}}\n\\]\nSample standard deviation\nWhen we are working with a sample, we use the sample mean (\\(\\bar{x}\\)):\n\\[\ns = \\sqrt{\\frac{\\sum (x-\\bar{x})^2}{n-1}}\n\\]\nNotice that the formulas are nearly identical. The differences are:\n\nThe population formula calculates \\(\\sigma\\) while the sample formula calculates s. (Spread of entire population or a sample.)\nThe population formula uses the population mean (\\(\\mu\\)), while the sample formula uses the sample mean (\\(\\bar{x}\\)).\nThe population formula divides by the total number of observations (\\(N\\)), while the sample formula divides by one less than the sample size (\\(n-1\\)). (We use uppercase N for a population and lowercase n for a sample.)\n\nWhy do we divide by \\(n-1\\) for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by \\(n\\) would tend to underestimate the true population variability. Dividing by \\(n-1\\) corrects for this tendency and produces an unbiased estimate of population variance.\nCalculating Standard Deviation in Excel\nExcel makes calculating standard deviation much easier. You don’t need to calculate each step manually. You just need to know which formula to use.\nThe two formulas are:\n\nSTDEV.P(data) Use this when your data includes every observation in the population.\nSTDEV.S(data) Use this when your data represents a sample of a larger population.\n\nRemember: The choice between these two formulas depends on whether you are working with an entire population or a sample."
-  },
-  {
-    "objectID": "concepts/1-2-measures-variability.html#what-does-standard-deviation-tell-you",
-    "href": "concepts/1-2-measures-variability.html#what-does-standard-deviation-tell-you",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "What Does Standard Deviation Tell You?",
-    "text": "What Does Standard Deviation Tell You?\nStandard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.\n\n\n\n\n\nFor example, imagine two neighborhoods with the following statistics:\n\n\n\n\nNeighborhood A\nNeighborhood B\n\n\n\n\nMean sale price\n$400,000\n$400,000\n\n\nStandard deviation\n$25,000\n$100,000\n\n\n\nBoth neighborhoods have the same average sale price, but their distributions are very different.\nIn Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.\nOne nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret.\nWhy does this matter in mass appraisal?\nStandard deviation helps us understand how consistent a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.\n\n\n\n\n\n\nWarning\n\n\n\nStandard Deviation Is Not Standard Error\nThese two terms are related, but they measure different things.\n\nStandard deviation Tells us how spread out the numbers in a group are from their average.\nStandard error Tells us how much the average of a sample might change if we took a different sample from the same population.\n\nWe will cover standard error in a later chapter."
-  },
-  {
-    "objectID": "concepts/1-2-measures-variability.html#additional-resources",
-    "href": "concepts/1-2-measures-variability.html#additional-resources",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "Additional Resources",
-    "text": "Additional Resources"
-  },
-  {
-    "objectID": "concepts/1-2-measures-variability.html#terms-in-this-section",
-    "href": "concepts/1-2-measures-variability.html#terms-in-this-section",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "Terms in This Section",
-    "text": "Terms in This Section\nRange, five-number summary, quartile, standard deviation (SD), variance\nSee the Glossary."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Statistics for Mass Appraisers",
-    "section": "",
-    "text": "Mass appraisal depends on thousands of data points and countless professional judgments. Yet the statistical tools that could help us test those judgments, explain our conclusions, and improve our work are often overlooked.\nToo often, we calculate figures without understanding what they mean, apply adjustments without adequately supporting them, and produce reports that are difficult to explain, let alone defend. We have no shortage of numbers. What we sometimes lack is an understanding of what those numbers are trying to tell us.\nThis website is an attempt to remedy that. It’s time we got better acquainted with statistics.\nHere you’ll find practical lessons on statistical concepts, the assumptions behind them, how to interpret common metrics, and how to put them to work in appraisal reporting, including the sales ratio studies. Statistics is a tool, and like any tool, it’s considerably more useful when you know how to use it.\nOur work deserves to be understood, our conclusions deserve to be supported, and the public deserves more than a number with a question mark hanging over it.",
-    "crumbs": [
-      "Resources",
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#disclaimer",
-    "href": "index.html#disclaimer",
-    "title": "Statistics for Mass Appraisers",
-    "section": "Disclaimer",
-    "text": "Disclaimer\n\n\n\n\n\n\nThis is an independent educational guide. It is not affiliated with, endorsed by, sponsored by, or reviewed by any government agency, regulator, licensing body, or professional organization, including the International Association of Assessing Officers (IAAO).\nEverything here is one person’s interpretation. All text, examples, and opinions are my own. Nothing on this site declares accepted appraisal practice, and nothing on it is legal, tax, appraisal, or other professional advice. It does not replace the standards, statutes, administrative rules, or office procedures that apply to your work. Please follow all state and governing rules before adhearing to my advice.\nIAAO material is referenced as a study aid only. IAAO owns its publications. For official requirements, read the official documents, not this summary.\nThe data is public or fabricated. No data from any employer or government office appears on this site.\nErrors are possible. I have worked to make this accurate, but you use it at your own risk. If you find a mistake, please tell me through the feedback form.",
-    "crumbs": [
-      "Resources",
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#about-the-author",
-    "href": "index.html#about-the-author",
-    "title": "Statistics for Mass Appraisers",
-    "section": "About the Author",
-    "text": "About the Author\n\n\n\n\nI’m Wyatt. I work in mass appraisal and come from a background in data science.\nWhen I entered the appraisal profession, I found a field full of talented people doing important work, but one that could stand to make better use of statistics. It seemed a shame to have so much data at our disposal and so little guidance on what to do with it.\nAfter several people approached me about teaching and providing workshops, I decided to put together something more permanent: a practical resource that people could keep coming back to when the numbers stopped making sense.\nConsider this a place to learn, ask questions, challenge assumptions, and perhaps discover that statistics aren’t nearly as troublesome as we’ve made them out to be.",
-    "crumbs": [
-      "Resources",
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#additional-references",
-    "href": "index.html#additional-references",
-    "title": "Statistics for Mass Appraisers",
-    "section": "Additional References",
-    "text": "Additional References\nHere is the offical IAAO sources for Sales Ratio\n\nIAAO Standard on Ratio Studies (PDF). The authority behind Unit 2.\nIAAO website\n\nStatQuest is a great silly way to learn statistics. Josh Starmer, the creator of this channel has done a phenomenal job creating videos that I have used throughout this course to help explain confusing topics clearly.\n\nStatQuest Website\nYoutube - Statistics Fundamentals\nYoutube - Linear Regression and Linear Models\n\nCrash Course is also featured heavily throughout this course.\n\nYoutube - Crash Course: Statistics\n\nOther Great Resources Include:\n\nStorytelling with Data This website offers tutorials on creating all kinds of charts in Excel, but the book is equally valuable for teaching you how to communicate more effectively through data visualization.\nNaked Statistics: Stripping the Dread from the Data This book introduces statistical concepts with almost no math, yet fundamentally changed how I think about and use data in my work.",
-    "crumbs": [
-      "Resources",
-      "Home"
-    ]
-  },
-  {
-    "objectID": "unit1/m04/s4-worked-example-one-pair-ten-pairs-regression.html",
-    "href": "unit1/m04/s4-worked-example-one-pair-ten-pairs-regression.html",
-    "title": "S4 Worked Example: One Pair, Ten Pairs, Regression (B, Excel)",
-    "section": "",
-    "text": "Objective: Compare the three on the same data and say when they agree and when they do not.\nKey idea: When pairs disagree, the spread is the finding.\nPrevents: Averaging disagreeing pairs without looking at the scatter.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "4 Paired Sales Analysis",
-      "4.4 Worked Example: One Pair, Ten Pairs, Regression"
-    ]
-  },
-  {
-    "objectID": "unit1/m04/s5-reverse-engineering-how-reasonable-adjustments-b.html",
-    "href": "unit1/m04/s5-reverse-engineering-how-reasonable-adjustments-b.html",
-    "title": "S5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer (V, Excel)",
-    "section": "",
-    "text": "Objective: Recognize researcher degrees of freedom and apply the reproducibility test.\nKey idea: $80 to $82, a dollar on the garage, and $5,000 for landscaping is not analysis. It is a destination with a route drawn afterward.\nPrevents: Tweaking inputs until the value lands.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "4 Paired Sales Analysis",
-      "4.5 Reverse-Engineering a Value"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html",
-    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html",
-    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
-    "section": "",
-    "text": "An outlier is an observation that is unusually far away from the rest of the data. Outliers are important in mass appraisal because unusual sales can influence statistical summaries, market analyses, and regression models.\nThere are two common ways to identify potential outliers: the interquartile range and z-scores.\n\n\nThe interquartile range measures the spread of the middle 50% of observations, which we have from the 5 number summary. It is calculated by subtracting the first quartile from the third quartile:\n\\[\nIQR = Q3-Q1\n\\]\nUnlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.\n\n\n\n\n\nWe can use the IQR to identify potential outliers using the following rule:\n\\[\n\\text{Lower Fence} = Q1-1.5(IQR)\n\\]\n\\[\n\\text{Upper Fence} = Q3+1.5(IQR)\n\\]\nAny observation below the lower fence or above the upper fence is considered a potential outlier.\nFor example, suppose residential sale prices have the following quartiles:\n\nQ1 = $300,000\nQ3 = $500,000\nIQR = $200,000\n\nOur fences would be:\n\\[\n300,000-1.5(200,000) = 0\n\\]\n\\[\n500,000+1.5(200,000) = 800,000\n\\]\nAny sale below $0 or above $800,000 would be flagged as a potential outlier.\nNotice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.\n\n\n\nAnother way to identify unusual observations is with a z-score. A z-score tells us how many standard deviations an observation is above or below the mean.\nFor a population we use the population mean and population standard deviation:\n\\[\nz = \\frac{x-\\mu}{\\sigma}\n\\]\nFor a sample, we use the sample mean and sample standard deviation instead:\n\\[\nz = \\frac{x-\\bar{x}}{s}\n\\]\nFor example, suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A property sells for $500,000.\n\\[\nz = \\frac{500,000-400,000}{50,000}=2\n\\]\nThe property’s z-score is 2. This means its sale price is two standard deviations above the mean.\nA negative z-score indicates an observation below the mean, while a positive z-score indicates an observation above the mean.\nAs a general rule, observations with z-scores below -2 or above +2 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.3 The Bell Curve & Z-Scores"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#identifying-outliers",
-    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#identifying-outliers",
-    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
-    "section": "",
-    "text": "An outlier is an observation that is unusually far away from the rest of the data. Outliers are important in mass appraisal because unusual sales can influence statistical summaries, market analyses, and regression models.\nThere are two common ways to identify potential outliers: the interquartile range and z-scores.\n\n\nThe interquartile range measures the spread of the middle 50% of observations, which we have from the 5 number summary. It is calculated by subtracting the first quartile from the third quartile:\n\\[\nIQR = Q3-Q1\n\\]\nUnlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.\n\n\n\n\n\nWe can use the IQR to identify potential outliers using the following rule:\n\\[\n\\text{Lower Fence} = Q1-1.5(IQR)\n\\]\n\\[\n\\text{Upper Fence} = Q3+1.5(IQR)\n\\]\nAny observation below the lower fence or above the upper fence is considered a potential outlier.\nFor example, suppose residential sale prices have the following quartiles:\n\nQ1 = $300,000\nQ3 = $500,000\nIQR = $200,000\n\nOur fences would be:\n\\[\n300,000-1.5(200,000) = 0\n\\]\n\\[\n500,000+1.5(200,000) = 800,000\n\\]\nAny sale below $0 or above $800,000 would be flagged as a potential outlier.\nNotice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.\n\n\n\nAnother way to identify unusual observations is with a z-score. A z-score tells us how many standard deviations an observation is above or below the mean.\nFor a population we use the population mean and population standard deviation:\n\\[\nz = \\frac{x-\\mu}{\\sigma}\n\\]\nFor a sample, we use the sample mean and sample standard deviation instead:\n\\[\nz = \\frac{x-\\bar{x}}{s}\n\\]\nFor example, suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A property sells for $500,000.\n\\[\nz = \\frac{500,000-400,000}{50,000}=2\n\\]\nThe property’s z-score is 2. This means its sale price is two standard deviations above the mean.\nA negative z-score indicates an observation below the mean, while a positive z-score indicates an observation above the mean.\nAs a general rule, observations with z-scores below -2 or above +2 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.3 The Bell Curve & Z-Scores"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#z-scores-in-excel",
-    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#z-scores-in-excel",
-    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
-    "section": "Z-scores in Excel",
-    "text": "Z-scores in Excel\nYou will not calculate one by hand. In Excel, =STANDARDIZE(value, mean, sd) does it, as does =(value-mean)/sd.\n\nThe Empirical Rule\nThere is a useful statistical concept called the Empirical Rule, sometimes called the 68-95-99.7 Rule. It describes how data is distributed when the distribution is approximately normal (bell-shaped).\nIt tells us that:\n\nApproximately 68% of observations fall within one standard deviation of the mean.\nApproximately 95% fall within two standard deviations.\nApproximately 99.7% fall within three standard deviations.\n\nFor example, suppose residential sale prices from our sample are approximately normally distributed, with a mean of $400,000 and a standard deviation of $50,000.\n\n\n\nRange\nApproximate percentage\n\n\n\n\n$350,000 to $450,000 (±1 SD)\n68%\n\n\n$300,000 to $500,000 (±2 SD)\n95%\n\n\n$250,000 to $550,000 (±3 SD)\n99.7%\n\n\n\nThis gives us a useful way to interpret standard deviations without calculating the z-score of every observation.\nHowever, there is an important catch: the Empirical Rule only works when the distribution is approximately normal. This is particularly important when working with real estate data.\n\n\nWhen the Empirical Rule Does Not Work\nReal estate prices are often right-skewed. This means that most properties sell within a relatively concentrated price range, but a smaller number of expensive properties create a long tail extending to the right.\nConsider a market that includes starter homes, typical residential properties, and multimillion-dollar estates. The majority of sales might fall between $200,000 and $500,000, while a handful of expensive properties sell for considerably more.\nThis creates an uneven distribution. The mean gets pulled toward the expensive end of the market, and the standard deviation increases.\nNow take 200 simulated sales from a wide market, from small starter homes to large estates. The mean is $340,595, the median is $304,000, and the SD is $192,833.\n\n\n\n6395248261253621$0$200k$400k$600k$800k$1M$1.2Mmean + 2 SD = $726k\n\n\n200 simulated sale prices. Bars show how many sales fall in each $100,000 band. The dashed line marks the mean plus 2 SDs.\n\n\n\nIf we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations might even extend below $0, which is impossible for a sale price.\nThis is why we should always examine the distribution before applying the 68-95-99.7 Rule.\nSkewness is not the same as an outlier.\nA skewed market can contain many legitimate high-value properties. These sales are not necessarily errors or observations that should be removed. Removing them simply because they are far above the mean can erase an important segment of the market.\nOne way statisticians address right-skewed data is through a logarithmic transformation. Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing methods that assume normality to become more appropriate.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.3 The Bell Curve & Z-Scores"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#logs-make-prices-behave",
-    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#logs-make-prices-behave",
-    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
-    "section": "Logs make prices behave",
-    "text": "Logs make prices behave\nA log turns dollar gaps into percent gaps. On a log scale, each step to the right is the same percentage increase, about 40% in the chart below.\n\n\n\n1511284357321481$50k$100k$200k$400k$800k$1.6M\n\n\nThe same 200 sales on a log scale. Each step to the right is about 40% higher than the last.\n\n\n\nThe lopsided pile becomes roughly symmetric. Now the 2-SD yardstick means something. In Excel, add a column with =LN(value), take the average and SD of that column, then convert back with =EXP(...).\nOn these 200 sales, the middle price on the log scale is $294,726, and 2 SDs on either side convert back to $99,089 to $876,622. About 94.5% of the sales fall inside, with misses on both ends (5 above, 6 below). The range is lopsided in dollars, the way the market is. Section 0.6 refreshes logs, and section 7.6 uses them for regression.\nWe will revisit transformations when we get to regression analysis.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.3 The Bell Curve & Z-Scores"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#one-more-distinction",
-    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#one-more-distinction",
-    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
-    "section": "One more distinction",
-    "text": "One more distinction\nThe 2-SD rule describes how individual sales scatter. It is not the interval around an average. How precisely you know an average is a different quantity, called the standard error, and section 3.1 covers it. The standard error shrinks as you add data. The SD does not.\n\nA Note About the 95% Rule\nYou will encounter the number 95% frequently in statistics. It is commonly used in confidence intervals and hypothesis testing.\nHowever, these concepts are related, not interchangeable. The Empirical Rule tells us where individual observations fall within a normal distribution. A 95% confidence interval describes the uncertainty associated with an estimated statistic or model parameter.\nWe will explore confidence intervals and one-tailed versus two-tailed tests when we get to hypothesis testing.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.3 The Bell Curve & Z-Scores"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#additional-resources",
-    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#additional-resources",
-    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
-    "section": "Additional Resources",
-    "text": "Additional Resources",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.3 The Bell Curve & Z-Scores"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#terms-in-this-section",
-    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#terms-in-this-section",
-    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
-    "section": "Terms in this section",
-    "text": "Terms in this section\nNormal distribution, z-score, skew, outlier, standard deviation, and log. See the Glossary.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.3 The Bell Curve & Z-Scores"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "",
-    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#spread-of-data",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#spread-of-data",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "",
-    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#measures-of-variability",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#measures-of-variability",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "Measures of Variability",
-    "text": "Measures of Variability\nThere are several ways to measure the spread of data. We will cover the 5 number summary and standard deviation. These will be used in the following chapter to calculate the interquartile range (IQR) and z-scores, which help us identify outliers.\n\nThe Five-Number Summary\nOne of the simplest ways to understand a dataset is to create a five-number summary. It consists of:\n\nMinimum: The smallest observation.\nFirst Quartile (Q1): The value at the 25th percentile.\nMedian (Q2): The value at the 50th percentile.\nThird Quartile (Q3): The value at the 75th percentile.\nMaximum: The largest observation.\n\nThese five values give us a quick overview of the distribution.\nThe range is the difference between the maximum and minimum values:\n\\[\n\\text{Range} = \\text{Maximum} - \\text{Minimum}\n\\]\nFor example, if residential sales in a neighborhood range from $250,000 to $650,000, the range is $400,000.\nThe range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.\nCalculating the Five-Number Summary in Excel\nExcel makes it easy to calculate the five-number summary using built-in functions:\n\nMinimum: =MIN(data) finds the smallest observation.\nFirst Quartile (Q1): =QUARTILE.INC(data,1) finds the 25th percentile.\nMedian (Q2): =MEDIAN(data) finds the middle value.\nThird Quartile (Q3): =QUARTILE.INC(data,3) finds the 75th percentile.\nMaximum: =MAX(data) finds the largest observation.\n\nReplace data with the cells containing your observations.\n\n\nStandard Deviation\nAnother way to measure spread is through standard deviation (SD). Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.\nIn the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.\nPopulation standard deviation\nWhen we have every observation in the population, we use the population mean (\\(\\mu\\)):\n\\[\n\\sigma = \\sqrt{\\frac{\\sum (x-\\mu)^2}{N}}\n\\]\nSample standard deviation\nWhen we are working with a sample, we use the sample mean (\\(\\bar{x}\\)):\n\\[\ns = \\sqrt{\\frac{\\sum (x-\\bar{x})^2}{n-1}}\n\\]\nNotice that the formulas are nearly identical. The differences are:\n\nThe population formula calculates \\(\\sigma\\) while the sample formula calculates s. (Spread of entire population or a sample.)\nThe population formula uses the population mean (\\(\\mu\\)), while the sample formula uses the sample mean (\\(\\bar{x}\\)).\nThe population formula divides by the total number of observations (\\(N\\)), while the sample formula divides by one less than the sample size (\\(n-1\\)). (We use uppercase N for a population and lowercase n for a sample.)\n\nWhy do we divide by \\(n-1\\) for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by \\(n\\) would tend to underestimate the true population variability. Dividing by \\(n-1\\) corrects for this tendency and produces an unbiased estimate of population variance.\nCalculating Standard Deviation in Excel\nExcel makes calculating standard deviation much easier. You don’t need to calculate each step manually. You just need to know which formula to use.\nThe two formulas are:\n\nSTDEV.P(data) Use this when your data includes every observation in the population.\nSTDEV.S(data) Use this when your data represents a sample of a larger population.\n\nRemember: The choice between these two formulas depends on whether you are working with an entire population or a sample.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#what-does-standard-deviation-tell-you",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#what-does-standard-deviation-tell-you",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "What Does Standard Deviation Tell You?",
-    "text": "What Does Standard Deviation Tell You?\nStandard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.\n\n\n\n\n\nFor example, imagine two neighborhoods with the following statistics:\n\n\n\n\nNeighborhood A\nNeighborhood B\n\n\n\n\nMean sale price\n$400,000\n$400,000\n\n\nStandard deviation\n$25,000\n$100,000\n\n\n\nBoth neighborhoods have the same average sale price, but their distributions are very different.\nIn Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.\nOne nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret.\nWhy does this matter in mass appraisal?\nStandard deviation helps us understand how consistent a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.\n\n\n\n\n\n\nWarning\n\n\n\nStandard Deviation Is Not Standard Error\nThese two terms are related, but they measure different things.\n\nStandard deviation Tells us how spread out the numbers in a group are from their average.\nStandard error Tells us how much the average of a sample might change if we took a different sample from the same population.\n\nWe will cover standard error in a later chapter.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#additional-resources",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#additional-resources",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "Additional Resources",
-    "text": "Additional Resources",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#terms-in-this-section",
-    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#terms-in-this-section",
-    "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "Terms in This Section",
-    "text": "Terms in This Section\nRange, five-number summary, quartile, standard deviation (SD), variance\nSee the Glossary.",
-    "crumbs": [
-      "Regression",
-      "1 Dispersion and Shape",
-      "1.2 Spread: Range, IQR, Standard Deviation"
-    ]
-  },
-  {
-    "objectID": "unit1/m02/s1-look-before-you-model-six-charts.html",
-    "href": "unit1/m02/s1-look-before-you-model-six-charts.html",
-    "title": "S1 Look Before You Model: Six Charts (B, Excel T1)",
-    "section": "",
-    "text": "Objective: Build and read a histogram, box plot, scatter plot, grouped scatter, time plot, and missing-data check.\nKey idea: Pictures find problems that summary numbers hide.\nPrevents: Fitting a model to data you never looked at.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "2 Exploratory Data Analysis",
-      "2.1 Charts"
-    ]
-  },
-  {
-    "objectID": "unit1/m02/s4-binning-and-subsetting-around-the-subject.html",
-    "href": "unit1/m02/s4-binning-and-subsetting-around-the-subject.html",
-    "title": "S4 Binning and Subsetting Around the Subject (R, Excel)",
-    "section": "",
-    "text": "Objective: Bracket the data on size, age, date, and area, and state what the smaller sample costs in precision.\nKey idea: Staying near the subject avoids extrapolation, but too small a bin makes noise look like signal.\nPrevents: Over-pooled data and thin samples.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "2 Exploratory Data Analysis",
-      "2.4 Binning"
-    ]
-  },
-  {
-    "objectID": "unit1/m10/s5-capstone-review-a-flawed-analysis.html",
-    "href": "unit1/m10/s5-capstone-review-a-flawed-analysis.html",
-    "title": "S5 Capstone: Review a Flawed Analysis (R, quiz)",
-    "section": "",
-    "text": "Objective: Find planted errors in a full analysis using the red-flag guide.\nKey idea: Errors in someone else’s work teach you about yours.\nPrevents: Missing in your own work what you catch in others’.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "10 Defend the Model",
-      "10.5 Capstone: Review a Flawed Analysis"
-    ]
-  },
-  {
-    "objectID": "unit1/m10/s3-from-a-market-model-to-one-appeal.html",
-    "href": "unit1/m10/s3-from-a-market-model-to-one-appeal.html",
-    "title": "S3 From a Market Model to One Appeal (B, Excel T2, T6)",
-    "section": "",
-    "text": "Objective: Turn a model into a value and range for one subject property and into comparable adjustments an owner can follow.\nKey idea: The model describes the market; the appeal asks about one house, so the uncertainty is wider.\nPrevents: Presenting a market average as this property’s exact value.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "10 Defend the Model",
-      "10.3 From a Market Model to One Appeal"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s6-q-q-plots-and-shapiro-wilk.html",
-    "href": "unit1/m03/s6-q-q-plots-and-shapiro-wilk.html",
-    "title": "S6 Q-Q Plots and Shapiro-Wilk (B, Excel plot template, browser R)",
-    "section": "",
-    "text": "Objective: Read a Q-Q plot, run Shapiro-Wilk, and state what it can and cannot prove.\nKey idea: Passing a normality test is not proof, and the plot carries more weight than the p-value.\nPrevents: Treating p above 0.05 as evidence of normality.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "3 Beating Uncertainity with Hypothesis Testing",
-      "3.6 Q-Q Plots and Shapiro-Wilk"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s5-parametric-vs-non-parametric.html",
-    "href": "unit1/m03/s5-parametric-vs-non-parametric.html",
-    "title": "S5 Parametric vs Non-Parametric (R, browser R)",
-    "section": "",
-    "text": "Objective: Choose between a mean-based test and a rank-based test given the data’s shape and size.\nKey idea: Rank tests give up a little power to gain safety on skewed or small data.\nPrevents: A t-test on skewed small samples.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "3 Beating Uncertainity with Hypothesis Testing",
-      "3.5 Parametric vs Non-Parametric"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s4-the-p-value-is-not-a-price-tag.html",
-    "href": "unit1/m03/s4-the-p-value-is-not-a-price-tag.html",
-    "title": "S4 The P-Value Is Not a Price Tag (R, Excel)",
-    "section": "",
-    "text": "Objective: Say which of coefficient, interval, and p answers how much, and which answers whether it is distinguishable from zero.\nKey idea: A tiny p can sit on a tiny effect, and a huge effect can have a wide interval.\nPrevents: ‘p of 0.001 means the garage adds a lot.’\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "3 Beating Uncertainity with Hypothesis Testing",
-      "3.4 The P-Value"
-    ]
-  },
-  {
-    "objectID": "unit1/m06/s2-dummy-variables-for-categories.html",
-    "href": "unit1/m06/s2-dummy-variables-for-categories.html",
-    "title": "S2 Dummy Variables for Categories (B, Excel T2)",
-    "section": "",
-    "text": "Objective: Encode quality, condition, garage type, and neighborhood, name the reference category, and avoid the dummy trap.\nKey idea: Each dummy is measured against the category you left out.\nPrevents: Coding quality as 1 to 5 on a line, or dropping the wrong category.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "6 Multiple Regression",
-      "6.2 Dummy Variables for Categories"
-    ]
-  },
-  {
-    "objectID": "unit1/m06/s6-from-coefficients-to-an-adjustment-grid.html",
-    "href": "unit1/m06/s6-from-coefficients-to-an-adjustment-grid.html",
-    "title": "S6 From Coefficients to an Adjustment Grid (B, Excel T2)",
-    "section": "",
-    "text": "Objective: Convert coefficients to adjustments with a range and sense-check each against the market.\nKey idea: Every adjustment comes with an interval.\nPrevents: False precision and adjustments with no stated uncertainty.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "6 Multiple Regression",
-      "6.6 From Coefficients to an Adjustment Grid"
-    ]
-  },
-  {
-    "objectID": "unit1/m06/s3-reading-the-full-output.html",
-    "href": "unit1/m06/s3-reading-the-full-output.html",
-    "title": "S3 Reading the Full Output (R, Excel)",
-    "section": "",
-    "text": "Objective: Use adjusted R-squared, RMSE, F, and intervals for their separate jobs.\nKey idea: R-squared always rises when variables are added; that does not mean the model improved.\nPrevents: Chasing R-squared.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "6 Multiple Regression",
-      "6.3 Reading the Full Output"
-    ]
-  },
-  {
-    "objectID": "unit1/m08/s4-alternatives-and-tradeoffs.html",
-    "href": "unit1/m08/s4-alternatives-and-tradeoffs.html",
-    "title": "S4 Alternatives and Tradeoffs (R)",
-    "section": "",
-    "text": "Objective: Compare month dummies, segmented trends, and smoothing in a table.\nKey idea: There is no single method; the tradeoffs are the lesson.\nPrevents: Believing there is one answer.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "8 Time (Market) Adjustments",
-      "8.4 Alternatives and Tradeoffs"
-    ]
-  },
-  {
-    "objectID": "unit1/m08/s1-what-a-time-adjustment-does.html",
-    "href": "unit1/m08/s1-what-a-time-adjustment-does.html",
-    "title": "S1 What a Time Adjustment Does (R, Excel)",
-    "section": "",
-    "text": "Objective: State its purpose and the two families of method.\nKey idea: It is a correction for market movement, not a patch.\nPrevents: An unexplained adjustment.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "8 Time (Market) Adjustments",
-      "8.1 What a Time Adjustment Does"
-    ]
-  },
-  {
-    "objectID": "unit1/m08/s2-why-straight-lines-and-high-order-polynomials-fa.html",
-    "href": "unit1/m08/s2-why-straight-lines-and-high-order-polynomials-fa.html",
-    "title": "S2 Why Straight Lines and High-Order Polynomials Fail (R, Excel)",
-    "section": "",
-    "text": "Objective: Show a line missing a turning market and a polynomial swinging at the ends.\nKey idea: Flexible is not the same as accurate.\nPrevents: Both.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "8 Time (Market) Adjustments",
-      "8.2 Why Straight Lines and High-Order Polynomials Fail"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s5-simplifying-the-model-backward-selection-aic-bic.html",
-    "href": "unit1/m07/s5-simplifying-the-model-backward-selection-aic-bic.html",
-    "title": "S5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand (R, browser R)",
-    "section": "",
-    "text": "Objective: Use all three and state the weakness of each.\nKey idea: Stepwise p-values are biased; theory plus AIC/BIC is steadier.\nPrevents: Models built only by dropping high p-values.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "7 Model Assumptions",
-      "7.5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s7-validation-predicting-sales-the-model-has-not-se.html",
-    "href": "unit1/m07/s7-validation-predicting-sales-the-model-has-not-se.html",
-    "title": "S7 Validation: Predicting Sales the Model Has Not Seen (R, Excel T2)",
-    "section": "",
-    "text": "Objective: Hold back some sales, predict them, and compare errors with the training fit.\nKey idea: A model that only describes its own sales is not a model.\nPrevents: Overfit models that fail on the next sale.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "7 Model Assumptions",
-      "7.7 Validation: Predicting Sales the Model Has Not Seen"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s4-influential-sales-leverage-dffits-dfbetas.html",
-    "href": "unit1/m07/s4-influential-sales-leverage-dffits-dfbetas.html",
-    "title": "S4 Influential Sales: Leverage, DFFITS, DFBETAS (R, browser R)",
-    "section": "",
-    "text": "Objective: Identify sales that move the model and classify them the same way as outliers.\nKey idea: Influence is not the same as distance from the line.\nPrevents: One odd sale driving a coefficient, or deleting by feel.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "7 Model Assumptions",
-      "7.4 Influential Sales: Leverage, DFFITS, DFBETAS"
-    ]
-  },
-  {
-    "objectID": "unit1/m05/s4-the-intercept-and-extrapolation.html",
-    "href": "unit1/m05/s4-the-intercept-and-extrapolation.html",
-    "title": "S4 The Intercept and Extrapolation (R, Excel)",
-    "section": "",
-    "text": "Objective: Center the model on the subject so the intercept means something, and stay inside the data range.\nKey idea: Zero square feet is not a house; never force the intercept to zero.\nPrevents: Zero-intercept models and out-of-range predictions.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "5 Simple Regression",
-      "5.4 The Intercept and Extrapolation"
-    ]
-  },
-  {
-    "objectID": "unit1/m05/s1-the-line-of-best-fit.html",
-    "href": "unit1/m05/s1-the-line-of-best-fit.html",
-    "title": "S1 The Line of Best Fit (B, Excel T2)",
-    "section": "",
-    "text": "Objective: Explain slope and intercept in a sentence and how the line is chosen.\nKey idea: The line minimizes the total squared miss; it is a summary, not a law.\nPrevents: Eyeballed trend lines.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "5 Simple Regression",
-      "5.1 The Line of Best Fit"
-    ]
-  },
-  {
-    "objectID": "unit1/m09/s3-calibrating-cost-rates-without-tweaking.html",
-    "href": "unit1/m09/s3-calibrating-cost-rates-without-tweaking.html",
-    "title": "S3 Calibrating Cost Rates Without Tweaking (R, Excel T5)",
-    "section": "",
-    "text": "Objective: Derive a local multiplier from sales with an interval and document it.\nKey idea: Calibration has a stopping rule; tweaking does not.\nPrevents: Nudging a rate until the value lands.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "9 The Cost Approach Side",
-      "9.3 Calibrating Cost Rates Without Tweaking"
-    ]
-  },
-  {
-    "objectID": "unit1/m09/s1-cost-approach-and-land-value.html",
-    "href": "unit1/m09/s1-cost-approach-and-land-value.html",
-    "title": "S1 Cost Approach and Land Value (B, Excel T5)",
-    "section": "",
-    "text": "Objective: Describe land plus improvements minus depreciation, and fit land value showing diminishing returns.\nKey idea: Bigger lots add less per acre, so a flat rate is wrong.\nPrevents: One dollar per square foot for every lot size.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "9 The Cost Approach Side",
-      "9.1 Cost Approach and Land Value"
-    ]
-  },
-  {
-    "objectID": "unit2/m04/s2-prd.html",
-    "href": "unit2/m04/s2-prd.html",
-    "title": "S2 PRD (R, Excel)",
-    "section": "",
-    "text": "Objective: Explain what PRD signals and what distorts it.\nKey idea: A few large sales can swing it.\nPrevents: Overreacting to PRD alone.\n\n\n\n Back to top",
+    "text": "Objective: Build strata and decide when one is too small to report.\nKey idea: Small strata are noisy.\nPrevents: Reporting a stratum of 8 sales as reliable.\n\n\n\n Back to top",
     "crumbs": [
       "Sales Ratio",
-      "14 Uniformity",
-      "14.2 PRD"
+      "12 EDA for Ratios",
+      "12.3 Binning and Stratification"
     ]
   },
   {
-    "objectID": "unit2/m04/s4-when-measures-disagree.html",
-    "href": "unit2/m04/s4-when-measures-disagree.html",
-    "title": "S4 When Measures Disagree (R)",
+    "objectID": "unit2/m02/s1-six-charts-for-ratios.html",
+    "href": "unit2/m02/s1-six-charts-for-ratios.html",
+    "title": "S1 Six Charts for Ratios (B, Excel T7)",
     "section": "",
-    "text": "Objective: Reconcile COD, PRD, and PRB.\nKey idea: Disagreement is information.\nPrevents: Reporting only the flattering measure.\n\n\n\n Back to top",
+    "text": "Objective: Build histogram, box plot, ratio versus price, by area, by type, and over time.\nKey idea: Patterns in the charts predict failures in the statistics.\nPrevents: Running statistics on ratios never examined.\n\n\n\n Back to top",
     "crumbs": [
       "Sales Ratio",
-      "14 Uniformity",
-      "14.4 When Measures Disagree"
+      "12 EDA for Ratios",
+      "12.1 Six Charts for Ratios"
     ]
   },
   {
@@ -553,27 +36,15 @@
     ]
   },
   {
-    "objectID": "unit2/m01/s2-the-sample-valid-sales-time-adjustment-sales-cha.html",
-    "href": "unit2/m01/s2-the-sample-valid-sales-time-adjustment-sales-cha.html",
-    "title": "S2 The Sample: Valid Sales, Time Adjustment, Sales Chasing (R, Excel)",
+    "objectID": "unit2/m03/s3-are-ratios-normal.html",
+    "href": "unit2/m03/s3-are-ratios-normal.html",
+    "title": "S3 Are Ratios Normal? (R, browser R T8)",
     "section": "",
-    "text": "Objective: Show how sample choices move the statistics.\nKey idea: The sample can be shaped, and the shape shows up in the result.\nPrevents: Shaping the sample or the values to shape the statistic.\n\n\n\n Back to top",
+    "text": "Objective: Run and read normality checks on ratios.\nKey idea: Ratios are usually skewed.\nPrevents: Choosing a test by habit.\n\n\n\n Back to top",
     "crumbs": [
       "Sales Ratio",
-      "11 What the Ratio Study Is",
-      "11.2 The Sample: Valid Sales, Time Adjustment, Sales Chasing"
-    ]
-  },
-  {
-    "objectID": "unit2/m02/s2-outliers-in-ratio-data.html",
-    "href": "unit2/m02/s2-outliers-in-ratio-data.html",
-    "title": "S2 Outliers in Ratio Data (R, Excel T7)",
-    "section": "",
-    "text": "Objective: Apply the Standard’s trimming approach and see its effect on COD.\nKey idea: Trimming changes the answer, so document it.\nPrevents: Trimming to improve COD.\n\n\n\n Back to top",
-    "crumbs": [
-      "Sales Ratio",
-      "12 EDA for Ratios",
-      "12.2 Outliers in Ratio Data"
+      "13 Level and Testing",
+      "13.3 Are Ratios Normal?"
     ]
   },
   {
@@ -589,27 +60,27 @@
     ]
   },
   {
-    "objectID": "unit2/m03/s2-confidence-interval-for-the-median-ratio.html",
-    "href": "unit2/m03/s2-confidence-interval-for-the-median-ratio.html",
-    "title": "S2 Confidence Interval for the Median Ratio (B, Excel T7)",
+    "objectID": "unit2/m04/s4-when-measures-disagree.html",
+    "href": "unit2/m04/s4-when-measures-disagree.html",
+    "title": "S4 When Measures Disagree (R)",
     "section": "",
-    "text": "Objective: Read the interval against the acceptable range.\nKey idea: Compare an interval to a range, not a point.\nPrevents: Comparing a bare estimate to a range.\n\n\n\n Back to top",
+    "text": "Objective: Reconcile COD, PRD, and PRB.\nKey idea: Disagreement is information.\nPrevents: Reporting only the flattering measure.\n\n\n\n Back to top",
     "crumbs": [
       "Sales Ratio",
-      "13 Level and Testing",
-      "13.2 Confidence Interval for the Median Ratio"
+      "14 Uniformity",
+      "14.4 When Measures Disagree"
     ]
   },
   {
-    "objectID": "unit2/m05/s3-defending-a-ratio-study.html",
-    "href": "unit2/m05/s3-defending-a-ratio-study.html",
-    "title": "S3 Defending a Ratio Study (V, Excel)",
+    "objectID": "unit2/m04/s2-prd.html",
+    "href": "unit2/m04/s2-prd.html",
+    "title": "S2 PRD (R, Excel)",
     "section": "",
-    "text": "Objective: Answer common challenges with before and after examples.\nKey idea: Decisions made before seeing results are your defense.\nPrevents: Stratification fishing and after-the-fact sampling.\n\n\n\n Back to top",
+    "text": "Objective: Explain what PRD signals and what distorts it.\nKey idea: A few large sales can swing it.\nPrevents: Overreacting to PRD alone.\n\n\n\n Back to top",
     "crumbs": [
       "Sales Ratio",
-      "15 From Study to Action",
-      "15.3 Defending a Ratio Study"
+      "14 Uniformity",
+      "14.2 PRD"
     ]
   },
   {
@@ -622,6 +93,140 @@
       "Sales Ratio",
       "15 From Study to Action",
       "15.1 Using the Ratio to Set Multipliers"
+    ]
+  },
+  {
+    "objectID": "unit2/m05/s2-preparing-the-report.html",
+    "href": "unit2/m05/s2-preparing-the-report.html",
+    "title": "S2 Preparing the Report (R, T9)",
+    "section": "",
+    "text": "Objective: Assemble report contents and documentation tied to Standard 6.\nKey idea: An auditor should be able to retrace every step.\nPrevents: A report no one can audit.\n\n\n\n Back to top",
+    "crumbs": [
+      "Sales Ratio",
+      "15 From Study to Action",
+      "15.2 Preparing the Report"
+    ]
+  },
+  {
+    "objectID": "concepts/1-1-measures-central-tendency.html",
+    "href": "concepts/1-1-measures-central-tendency.html",
+    "title": "1.1 Measures of Central Tendency",
+    "section": "",
+    "text": "Insert Questions Here"
+  },
+  {
+    "objectID": "concepts/1-1-measures-central-tendency.html#questions",
+    "href": "concepts/1-1-measures-central-tendency.html#questions",
+    "title": "1.1 Measures of Central Tendency",
+    "section": "",
+    "text": "Insert Questions Here"
+  },
+  {
+    "objectID": "concepts/1-1-measures-central-tendency.html#population-and-sample",
+    "href": "concepts/1-1-measures-central-tendency.html#population-and-sample",
+    "title": "1.1 Measures of Central Tendency",
+    "section": "Population and Sample",
+    "text": "Population and Sample\nIn statistics, we distinguish between a population, which is the entire group we want to understand, and a sample, which is a smaller group of observations selected for analysis. Numberic summaries such as an average from the population is known as a parameter and an average from the sample is known as a statistic.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nAppraisal Example\n\n\n\n\nPopulation\nThe entire group of observations being studied\nAll residential properties within a market area\n\n\nParameter\nA numerical measure describing a population\nThe average sqft of a residential improvement\n\n\nSample\nA subset of the population selected for analysis\nA group of recently sold properties\n\n\nStatistic\nA numerical measure describing a sample\nThe average sale price of the sales this year\n\n\n\nA sample does not automatically represent its population. For example, if most of the recent sales in a neighborhood are larger homes, our analysis may not accurately reflect the market for smaller homes.\nThe consistency of our opinion of value depends, in part, on how well our sample represents the population we are trying to understand."
+  },
+  {
+    "objectID": "concepts/1-1-measures-central-tendency.html#understanding-distributions",
+    "href": "concepts/1-1-measures-central-tendency.html#understanding-distributions",
+    "title": "1.1 Measures of Central Tendency",
+    "section": "Understanding Distributions",
+    "text": "Understanding Distributions\nA distribution describes how values are spread across a dataset. It shows which values occur frequently, which are less common, and whether observations tend to cluster around a particular range.\nFor example, imagine collecting the sale prices of 100 homes in a neighborhood. A distribution would help us see whether most homes sold within a similar price range or whether prices were spread across a much wider range. Distributions are easiest to visualize using histogram charts.\nThere are 3 types of distributions that we frequently see in mass appraisal.\nNormal distribution: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.\nLeft-skewed distribution (negative skew): Has a longer tail extending toward lower values.\nRight-skewed distribution (positive skew): Has a longer tail extending toward higher values.\n\n\n\n\n\nDistribution shape matters because it influences how we interpret statistical measures. In a roughly symmetrical distribution, the mean and median tend to be close together."
+  },
+  {
+    "objectID": "concepts/1-1-measures-central-tendency.html#measures-of-central-tendency",
+    "href": "concepts/1-1-measures-central-tendency.html#measures-of-central-tendency",
+    "title": "1.1 Measures of Central Tendency",
+    "section": "Measures of Central Tendency",
+    "text": "Measures of Central Tendency\nThe mean, median, and mode are known as measures of central tendency. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.\n\nMean\nThe mean, commonly called the average, is calculated by adding all observations and dividing by the number of observations.\nFor example, using five sale prices:\n\\[\n\\text{Mean} = \\frac{200,000+210,000+215,000+225,000+500,000}{5}\n\\]\n\\[\n\\text{Mean} = \\$270,000\n\\]\nThe mean is useful because it incorporates every observation in the dataset. However, it is sensitive to unusually high or low values.\nIn this example, the mean of $270,000 is considerably higher than four of the five sale prices.\n\n\n\n\n\n\nImportantSample Mean and Population Mean\n\n\n\nIn statistics, various Greek or Latin symbols are used, including some tohat distinguish between a population mean and a sample mean.\n\nPopulation mean \\(\\mu\\) (pronounced as mu/myu): The average of every observation in an entire population.\nSample mean \\(\\bar{x}\\) (pronounced as x-bar): The average of observations in a sample, used to estimate the population mean.\n\nThe calculation is the same in both cases. The only difference is whether we are averaging the entire population or just a sample of it.\n\n\n\n\nMedian\nThe median is the middle value when observations are arranged in numerical order.\nFor an odd number of observations, the median is the middle value. For an even number, it is the average of the two middle values.\nUsing our example:\n\\[\n200,000,\\ 210,000,\\ \\boxed{215,000},\\ 225,000,\\ 500,000\n\\]\nThe median is $215,000.\nUnlike the mean, the median is not substantially influenced by unusually high or low observations. This makes it particularly useful when analyzing real estate markets where sale prices may be skewed.\n\n\nMode\nThe mode is the value or category that appears most frequently in a dataset.\nThe mode is useful when working with information that describes a property rather than measures it. For example, you cannot meaningfully average home styles, quality ratings, or garage types. Instead, the mode tells us which category appears most often.\nA dataset can have one mode, multiple modes, or no mode at all."
+  },
+  {
+    "objectID": "concepts/1-1-measures-central-tendency.html#calculating-in-excel",
+    "href": "concepts/1-1-measures-central-tendency.html#calculating-in-excel",
+    "title": "1.1 Measures of Central Tendency",
+    "section": "Calculating in Excel",
+    "text": "Calculating in Excel\nExcel makes it easy to calculate measures of central tendency without performing the calculations manually.\n\n\n\nMeasure\nExcel Formula\n\n\n\n\nMean\n=AVERAGE(range)\n\n\nMedian\n=MEDIAN(range)\n\n\nMode\n=MODE.SNGL(range)\n\n\n\nFor the five sale prices in our example, the results would be:\n\n\n\nMeasure\nResult\n\n\n\n\nMean\n$270,000\n\n\nMedian\n$215,000\n\n\nMode\nNo mode\n\n\n\nNote: Excel’s MODE.SNGL() function identifies the most frequently occurring numerical value. For categorical information such as home styles or garage types, a PivotTable or frequency count is more appropriate.\n\nOutliers\nAn outlier is an observation that differs substantially from the other values in a dataset.\nIn real estate, an unusually high sale price might result from a luxury property, an atypical transaction, or circumstances that make the sale less representative of the broader market.\nIn our examples above, the $500,000 sale pulls the average considerably higher than most of the other sales. The median, however, remains $215,000.\nThis illustrates why understanding the distribution of our data is just as important as calculating its average.\n\n\n\n\n\n\nTip\n\n\n\nThe mean is always pulled toward the tail of a skewed distribution"
+  },
+  {
+    "objectID": "concepts/1-1-measures-central-tendency.html#additional-resources",
+    "href": "concepts/1-1-measures-central-tendency.html#additional-resources",
+    "title": "1.1 Measures of Central Tendency",
+    "section": "Additional Resources",
+    "text": "Additional Resources"
+  },
+  {
+    "objectID": "concepts/1-1-measures-central-tendency.html#terms-in-this-section",
+    "href": "concepts/1-1-measures-central-tendency.html#terms-in-this-section",
+    "title": "1.1 Measures of Central Tendency",
+    "section": "Terms in this section",
+    "text": "Terms in this section\nMean, median, mode, skew, and outlier. See the Glossary."
+  },
+  {
+    "objectID": "concepts/1-2-measures-variability.html",
+    "href": "concepts/1-2-measures-variability.html",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "",
+    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
+    "crumbs": [
+      "Core Concepts",
+      "1.2 Measures of Variability"
+    ]
+  },
+  {
+    "objectID": "concepts/1-2-measures-variability.html#spread-of-data",
+    "href": "concepts/1-2-measures-variability.html#spread-of-data",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "",
+    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
+    "crumbs": [
+      "Core Concepts",
+      "1.2 Measures of Variability"
+    ]
+  },
+  {
+    "objectID": "concepts/1-2-measures-variability.html#measures-of-variability",
+    "href": "concepts/1-2-measures-variability.html#measures-of-variability",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "Measures of Variability",
+    "text": "Measures of Variability\nThere are several ways to measure the spread of data. We will cover the 5 number summary and standard deviation. These will be used in the following chapter to calculate the interquartile range (IQR) and z-scores, which help us identify outliers.\n\nThe Five-Number Summary\nOne of the simplest ways to understand a dataset is to create a five-number summary. It consists of:\n\nMinimum: The smallest observation.\nFirst Quartile (Q1): The value at the 25th percentile.\nMedian (Q2): The value at the 50th percentile.\nThird Quartile (Q3): The value at the 75th percentile.\nMaximum: The largest observation.\n\nThese five values give us a quick overview of the distribution.\nThe range is the difference between the maximum and minimum values:\n\\[\n\\text{Range} = \\text{Maximum} - \\text{Minimum}\n\\]\nFor example, if residential sales in a neighborhood range from $250,000 to $650,000, the range is $400,000.\nThe range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.\nCalculating the Five-Number Summary in Excel\nExcel makes it easy to calculate the five-number summary using built-in functions:\n\nMinimum: =MIN(data) finds the smallest observation.\nFirst Quartile (Q1): =QUARTILE.INC(data,1) finds the 25th percentile.\nMedian (Q2): =MEDIAN(data) finds the middle value.\nThird Quartile (Q3): =QUARTILE.INC(data,3) finds the 75th percentile.\nMaximum: =MAX(data) finds the largest observation.\n\nReplace data with the cells containing your observations.\n\n\nStandard Deviation\nAnother way to measure spread is through standard deviation (SD). Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.\nIn the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.\nPopulation standard deviation\nWhen we have every observation in the population, we use the population mean (\\(\\mu\\)):\n\\[\n\\sigma = \\sqrt{\\frac{\\sum (x-\\mu)^2}{N}}\n\\]\nSample standard deviation\nWhen we are working with a sample, we use the sample mean (\\(\\bar{x}\\)):\n\\[\ns = \\sqrt{\\frac{\\sum (x-\\bar{x})^2}{n-1}}\n\\]\nNotice that the formulas are nearly identical. The differences are:\n\nThe population formula calculates \\(\\sigma\\) while the sample formula calculates s. (Spread of entire population or a sample.)\nThe population formula uses the population mean (\\(\\mu\\)), while the sample formula uses the sample mean (\\(\\bar{x}\\)).\nThe population formula divides by the total number of observations (\\(N\\)), while the sample formula divides by one less than the sample size (\\(n-1\\)). (We use uppercase N for a population and lowercase n for a sample.)\n\nWhy do we divide by \\(n-1\\) for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by \\(n\\) would tend to underestimate the true population variability. Dividing by \\(n-1\\) corrects for this tendency and produces an unbiased estimate of population variance.\nCalculating Standard Deviation in Excel\nExcel makes calculating standard deviation much easier. You don’t need to calculate each step manually. You just need to know which formula to use.\nThe two formulas are:\n\nSTDEV.P(data) Use this when your data includes every observation in the population.\nSTDEV.S(data) Use this when your data represents a sample of a larger population.\n\nRemember: The choice between these two formulas depends on whether you are working with an entire population or a sample.",
+    "crumbs": [
+      "Core Concepts",
+      "1.2 Measures of Variability"
+    ]
+  },
+  {
+    "objectID": "concepts/1-2-measures-variability.html#what-does-standard-deviation-tell-you",
+    "href": "concepts/1-2-measures-variability.html#what-does-standard-deviation-tell-you",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "What Does Standard Deviation Tell You?",
+    "text": "What Does Standard Deviation Tell You?\nStandard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.\n\n\n\n\n\nFor example, imagine two neighborhoods with the following statistics:\n\n\n\n\nNeighborhood A\nNeighborhood B\n\n\n\n\nMean sale price\n$400,000\n$400,000\n\n\nStandard deviation\n$25,000\n$100,000\n\n\n\nBoth neighborhoods have the same average sale price, but their distributions are very different.\nIn Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.\nOne nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret.\nWhy does this matter in mass appraisal?\nStandard deviation helps us understand how consistent a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.\n\n\n\n\n\n\nWarning\n\n\n\nStandard Deviation Is Not Standard Error\nThese two terms are related, but they measure different things.\n\nStandard deviation Tells us how spread out the numbers in a group are from their average.\nStandard error Tells us how much the average of a sample might change if we took a different sample from the same population.\n\nWe will cover standard error in a later chapter.",
+    "crumbs": [
+      "Core Concepts",
+      "1.2 Measures of Variability"
+    ]
+  },
+  {
+    "objectID": "concepts/1-2-measures-variability.html#additional-resources",
+    "href": "concepts/1-2-measures-variability.html#additional-resources",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "Additional Resources",
+    "text": "Additional Resources",
+    "crumbs": [
+      "Core Concepts",
+      "1.2 Measures of Variability"
+    ]
+  },
+  {
+    "objectID": "concepts/1-2-measures-variability.html#terms-in-this-section",
+    "href": "concepts/1-2-measures-variability.html#terms-in-this-section",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "Terms in This Section",
+    "text": "Terms in This Section\nRange, five-number summary, quartile, standard deviation (SD), variance\nSee the Glossary.",
+    "crumbs": [
+      "Core Concepts",
+      "1.2 Measures of Variability"
     ]
   },
   {
@@ -889,123 +494,15 @@
     ]
   },
   {
-    "objectID": "unit2/m05/s4-capstone-a-full-ratio-study.html",
-    "href": "unit2/m05/s4-capstone-a-full-ratio-study.html",
-    "title": "S4 Capstone: A Full Ratio Study (R, Excel and browser R, quiz)",
+    "objectID": "unit1/m09/s1-cost-approach-and-land-value.html",
+    "href": "unit1/m09/s1-cost-approach-and-land-value.html",
+    "title": "S1 Cost Approach and Land Value (B, Excel T5)",
     "section": "",
-    "text": "Objective: Run an end-to-end study on sample data.\nKey idea: The sequence matters as much as the pieces.\nPrevents: Knowing the pieces but not the order.\n\n\n\n Back to top",
-    "crumbs": [
-      "Sales Ratio",
-      "15 From Study to Action",
-      "15.4 Capstone: A Full Ratio Study"
-    ]
-  },
-  {
-    "objectID": "unit2/m05/s2-preparing-the-report.html",
-    "href": "unit2/m05/s2-preparing-the-report.html",
-    "title": "S2 Preparing the Report (R, T9)",
-    "section": "",
-    "text": "Objective: Assemble report contents and documentation tied to Standard 6.\nKey idea: An auditor should be able to retrace every step.\nPrevents: A report no one can audit.\n\n\n\n Back to top",
-    "crumbs": [
-      "Sales Ratio",
-      "15 From Study to Action",
-      "15.2 Preparing the Report"
-    ]
-  },
-  {
-    "objectID": "unit2/m03/s1-median-mean-weighted-mean.html",
-    "href": "unit2/m03/s1-median-mean-weighted-mean.html",
-    "title": "S1 Median, Mean, Weighted Mean (R, Excel)",
-    "section": "",
-    "text": "Objective: Say what each measures and why the median leads.\nKey idea: The weighted mean favors expensive properties.\nPrevents: Reporting the wrong center.\n\n\n\n Back to top",
-    "crumbs": [
-      "Sales Ratio",
-      "13 Level and Testing",
-      "13.1 Median, Mean, Weighted Mean"
-    ]
-  },
-  {
-    "objectID": "unit2/m03/s3-are-ratios-normal.html",
-    "href": "unit2/m03/s3-are-ratios-normal.html",
-    "title": "S3 Are Ratios Normal? (R, browser R T8)",
-    "section": "",
-    "text": "Objective: Run and read normality checks on ratios.\nKey idea: Ratios are usually skewed.\nPrevents: Choosing a test by habit.\n\n\n\n Back to top",
-    "crumbs": [
-      "Sales Ratio",
-      "13 Level and Testing",
-      "13.3 Are Ratios Normal?"
-    ]
-  },
-  {
-    "objectID": "unit2/m02/s3-binning-and-stratification.html",
-    "href": "unit2/m02/s3-binning-and-stratification.html",
-    "title": "S3 Binning and Stratification (R, Excel T7)",
-    "section": "",
-    "text": "Objective: Build strata and decide when one is too small to report.\nKey idea: Small strata are noisy.\nPrevents: Reporting a stratum of 8 sales as reliable.\n\n\n\n Back to top",
-    "crumbs": [
-      "Sales Ratio",
-      "12 EDA for Ratios",
-      "12.3 Binning and Stratification"
-    ]
-  },
-  {
-    "objectID": "unit2/m02/s1-six-charts-for-ratios.html",
-    "href": "unit2/m02/s1-six-charts-for-ratios.html",
-    "title": "S1 Six Charts for Ratios (B, Excel T7)",
-    "section": "",
-    "text": "Objective: Build histogram, box plot, ratio versus price, by area, by type, and over time.\nKey idea: Patterns in the charts predict failures in the statistics.\nPrevents: Running statistics on ratios never examined.\n\n\n\n Back to top",
-    "crumbs": [
-      "Sales Ratio",
-      "12 EDA for Ratios",
-      "12.1 Six Charts for Ratios"
-    ]
-  },
-  {
-    "objectID": "unit2/m01/s3-reading-the-state-s-report.html",
-    "href": "unit2/m01/s3-reading-the-state-s-report.html",
-    "title": "S3 Reading the State’s Report (R)",
-    "section": "",
-    "text": "Objective: Locate each statistic and acceptable range in the report.\nKey idea: Every number has a source and a reason.\nPrevents: Taking the report as a verdict rather than a measurement.\n\n\n\n Back to top",
-    "crumbs": [
-      "Sales Ratio",
-      "11 What the Ratio Study Is",
-      "11.3 Reading the State's Report"
-    ]
-  },
-  {
-    "objectID": "unit2/m04/s1-cod.html",
-    "href": "unit2/m04/s1-cod.html",
-    "title": "S1 COD (B, Excel)",
-    "section": "",
-    "text": "Objective: Compute and interpret COD with its sample size.\nKey idea: Small samples make COD swing.\nPrevents: Reading COD without n.\n\n\n\n Back to top",
-    "crumbs": [
-      "Sales Ratio",
-      "14 Uniformity",
-      "14.1 COD"
-    ]
-  },
-  {
-    "objectID": "unit2/m04/s3-prb.html",
-    "href": "unit2/m04/s3-prb.html",
-    "title": "S3 PRB (B, Excel using Unit 1 regression)",
-    "section": "",
-    "text": "Objective: Regress the ratio on a value proxy and read the coefficient.\nKey idea: PRB reads how the ratio changes as value doubles.\nPrevents: Misreading sign and size.\n\n\n\n Back to top",
-    "crumbs": [
-      "Sales Ratio",
-      "14 Uniformity",
-      "14.3 PRB"
-    ]
-  },
-  {
-    "objectID": "unit1/m09/s4-location-neighborhoods-and-residual-maps.html",
-    "href": "unit1/m09/s4-location-neighborhoods-and-residual-maps.html",
-    "title": "S4 Location, Neighborhoods, and Residual Maps (R)",
-    "section": "",
-    "text": "Objective: Plot residuals by area and spot clustering, conceptually.\nKey idea: Location effects hide in the residuals.\nPrevents: Ignoring spatial patterns.\n\n\n\n Back to top",
+    "text": "Objective: Describe land plus improvements minus depreciation, and fit land value showing diminishing returns.\nKey idea: Bigger lots add less per acre, so a flat rate is wrong.\nPrevents: One dollar per square foot for every lot size.\n\n\n\n Back to top",
     "crumbs": [
       "Regression",
       "9 The Cost Approach Side",
-      "9.4 Location, Neighborhoods, and Residual Maps"
+      "9.1 Cost Approach and Land Value"
     ]
   },
   {
@@ -1021,90 +518,6 @@
     ]
   },
   {
-    "objectID": "unit1/m05/s2-reading-regression-output.html",
-    "href": "unit1/m05/s2-reading-regression-output.html",
-    "title": "S2 Reading Regression Output (R, Excel T2)",
-    "section": "",
-    "text": "Objective: Locate coefficient, SE, t, p, interval, and R-squared in the output and say which question each answers.\nKey idea: Each column answers a different question.\nPrevents: Reading the wrong column.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "5 Simple Regression",
-      "5.2 Reading Regression Output"
-    ]
-  },
-  {
-    "objectID": "unit1/m05/s3-residuals-fitted-vs-actual-rmse.html",
-    "href": "unit1/m05/s3-residuals-fitted-vs-actual-rmse.html",
-    "title": "S3 Residuals, Fitted vs Actual, RMSE (R, Excel T2)",
-    "section": "",
-    "text": "Objective: Compute and explain RMSE as the typical dollar miss and compare it with R-squared.\nKey idea: A high R-squared can hide a $40,000 average miss.\nPrevents: Trusting R-squared alone.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "5 Simple Regression",
-      "5.3 Residuals, Fitted vs Actual, RMSE"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s6-transformations-and-an-optional-interactions-not.html",
-    "href": "unit1/m07/s6-transformations-and-an-optional-interactions-not.html",
-    "title": "S6 Transformations and an Optional Interactions Note (R, browser R)",
-    "section": "",
-    "text": "Objective: Use a log price when adjustments should be percentages, and decide whether an interaction is warranted.\nKey idea: Percent markets need log models; interactions are optional and easy to overfit.\nPrevents: Dollar adjustments forced on a percent market.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "7 Model Assumptions",
-      "7.6 Transformations and an Optional Interactions Note"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s3-multicollinearity-and-vif.html",
-    "href": "unit1/m07/s3-multicollinearity-and-vif.html",
-    "title": "S3 Multicollinearity and VIF (B, Excel T3 and browser R)",
-    "section": "",
-    "text": "Objective: Detect overlapping variables with VIF and choose which to drop or combine.\nKey idea: Overlap inflates uncertainty and can flip signs.\nPrevents: ‘Square footage is negative.’\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "7 Model Assumptions",
-      "7.3 Multicollinearity and VIF"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s2-residual-plots-curvature-and-diminishing-returns.html",
-    "href": "unit1/m07/s2-residual-plots-curvature-and-diminishing-returns.html",
-    "title": "S2 Residual Plots, Curvature, and Diminishing Returns (R, Excel and browser R)",
-    "section": "",
-    "text": "Objective: Read a residual plot and recognize a curve, a funnel, and a cluster.\nKey idea: Residuals show what the model missed.\nPrevents: A straight line through a curve.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "7 Model Assumptions",
-      "7.2 Residual Plots, Curvature, and Diminishing Returns"
-    ]
-  },
-  {
-    "objectID": "unit1/m07/s1-assumptions-ranked-by-what-actually-hurts.html",
-    "href": "unit1/m07/s1-assumptions-ranked-by-what-actually-hurts.html",
-    "title": "S1 Assumptions Ranked by What Actually Hurts (V, Excel and browser R)",
-    "section": "",
-    "text": "Objective: Rank linearity, influence, constant variance, independence, and residual normality by the damage each does.\nKey idea: Normality matters least; a curve or one sale matters most.\nPrevents: Policing normality while a curve wrecks the model.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "7 Model Assumptions",
-      "7.1 Assumptions Ranked by What Actually Hurts"
-    ]
-  },
-  {
-    "objectID": "unit1/m08/s3-moving-averages.html",
-    "href": "unit1/m08/s3-moving-averages.html",
-    "title": "S3 Moving Averages (V, Excel T4)",
-    "section": "",
-    "text": "Objective: Choose a window, explain lag, the endpoint problem, and the mix problem, and build the series on mix-controlled values.\nKey idea: A moving average of raw prices tracks what sold, not only the market.\nPrevents: Reading a lagging average as the current market, and picking the window to get an answer.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "8 Time (Market) Adjustments",
-      "8.3 Moving Averages"
-    ]
-  },
-  {
     "objectID": "unit1/m08/s5-worked-example-through-a-market-turn.html",
     "href": "unit1/m08/s5-worked-example-through-a-market-turn.html",
     "title": "S5 Worked Example Through a Market Turn (B, Excel T4)",
@@ -1117,75 +530,51 @@
     ]
   },
   {
-    "objectID": "unit1/m06/s5-omitted-variables-what-a-coefficient-secretly-ab.html",
-    "href": "unit1/m06/s5-omitted-variables-what-a-coefficient-secretly-ab.html",
-    "title": "S5 Omitted Variables: What a Coefficient Secretly Absorbs (R, Excel)",
+    "objectID": "unit1/m08/s1-what-a-time-adjustment-does.html",
+    "href": "unit1/m08/s1-what-a-time-adjustment-does.html",
+    "title": "S1 What a Time Adjustment Does (R, Excel)",
     "section": "",
-    "text": "Objective: Show how a missing variable (quality, location) loads onto a present one (garage, square feet) and test for it.\nKey idea: A garage coefficient may be measuring a better neighborhood.\nPrevents: Defending a coefficient that is really something else.\n\n\n\n Back to top",
+    "text": "Objective: State its purpose and the two families of method.\nKey idea: It is a correction for market movement, not a patch.\nPrevents: An unexplained adjustment.\n\n\n\n Back to top",
     "crumbs": [
       "Regression",
-      "6 Multiple Regression",
-      "6.5 Omitted Variables: What a Coefficient Secretly Absorbs"
+      "8 Time (Market) Adjustments",
+      "8.1 What a Time Adjustment Does"
     ]
   },
   {
-    "objectID": "unit1/m06/s1-holding-everything-else-constant.html",
-    "href": "unit1/m06/s1-holding-everything-else-constant.html",
-    "title": "S1 Holding Everything Else Constant (V, Excel)",
+    "objectID": "unit1/m08/s2-why-straight-lines-and-high-order-polynomials-fa.html",
+    "href": "unit1/m08/s2-why-straight-lines-and-high-order-polynomials-fa.html",
+    "title": "S2 Why Straight Lines and High-Order Polynomials Fail (R, Excel)",
     "section": "",
-    "text": "Objective: Interpret a coefficient as an effect with the other variables fixed.\nKey idea: A coefficient is a feature’s value only if the model has the rest right.\nPrevents: Reading a coefficient as a standalone price.\n\n\n\n Back to top",
+    "text": "Objective: Show a line missing a turning market and a polynomial swinging at the ends.\nKey idea: Flexible is not the same as accurate.\nPrevents: Both.\n\n\n\n Back to top",
     "crumbs": [
       "Regression",
-      "6 Multiple Regression",
-      "6.1 Holding Everything Else Constant"
+      "8 Time (Market) Adjustments",
+      "8.2 Why Straight Lines and High-Order Polynomials Fail"
     ]
   },
   {
-    "objectID": "unit1/m06/s4-how-many-variables-can-your-data-afford.html",
-    "href": "unit1/m06/s4-how-many-variables-can-your-data-afford.html",
-    "title": "S4 How Many Variables Can Your Data Afford (R, Excel)",
+    "objectID": "unit1/m02/s1-look-before-you-model-six-charts.html",
+    "href": "unit1/m02/s1-look-before-you-model-six-charts.html",
+    "title": "S1 Look Before You Model: Six Charts (B, Excel T1)",
     "section": "",
-    "text": "Objective: Match model size to sample size using a stated rule of thumb.\nKey idea: More variables than the data supports memorizes noise.\nPrevents: A 14-variable model on 40 sales.\n\n\n\n Back to top",
+    "text": "Objective: Build and read a histogram, box plot, scatter plot, grouped scatter, time plot, and missing-data check.\nKey idea: Pictures find problems that summary numbers hide.\nPrevents: Fitting a model to data you never looked at.\n\n\n\n Back to top",
     "crumbs": [
       "Regression",
-      "6 Multiple Regression",
-      "6.4 How Many Variables Can Your Data Afford"
+      "2 Exploratory Data Analysis",
+      "2.1 Charts"
     ]
   },
   {
-    "objectID": "unit1/m03/s1-standard-error-and-confidence-intervals.html",
-    "href": "unit1/m03/s1-standard-error-and-confidence-intervals.html",
-    "title": "S1 Standard Error and Confidence Intervals (R, Excel)",
+    "objectID": "unit1/m02/s2-data-quality-in-the-file.html",
+    "href": "unit1/m02/s2-data-quality-in-the-file.html",
+    "title": "S2 Data Quality in the File (R, Excel T1)",
     "section": "",
-    "text": "Objective: Build an interval around an estimate and explain SD versus standard error.\nKey idea: SD describes the sales; standard error describes the estimate and shrinks as n grows.\nPrevents: Presenting a point estimate as exact, and mixing up SD and SE.\n\n\n\n Back to top",
+    "text": "Objective: Spot impossible values, duplicates, unit mix-ups, inconsistent condition ratings, and non-market sales by their statistical symptoms.\nKey idea: Bad data looks like a pattern if you only look at the model.\nPrevents: A typo or a non-market sale steering a coefficient.\n\n\n\n Back to top",
     "crumbs": [
       "Regression",
-      "3 Beating Uncertainity with Hypothesis Testing",
-      "3.1 Standard Error and Confidence Intervals"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s3-hypothesis-testing-in-plain-language.html",
-    "href": "unit1/m03/s3-hypothesis-testing-in-plain-language.html",
-    "title": "S3 Hypothesis Testing in Plain Language (V, Excel)",
-    "section": "",
-    "text": "Objective: Define a null, read a p-value as how surprising the data is under the null, and explain alpha as a threshold.\nKey idea: A p-value is not the probability the hypothesis is true.\nPrevents: Reading p as proof.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "3 Beating Uncertainity with Hypothesis Testing",
-      "3.3 Hypothesis Testing in Plain Language"
-    ]
-  },
-  {
-    "objectID": "unit1/m03/s2-sample-size-why-12-sales-are-not-120.html",
-    "href": "unit1/m03/s2-sample-size-why-12-sales-are-not-120.html",
-    "title": "S2 Sample Size: Why 12 Sales Are Not 120 (R, Excel)",
-    "section": "",
-    "text": "Objective: Show how interval width changes with n and judge whether a sample is large enough.\nKey idea: Precision grows with the square root of n, so doubling the data does not double the precision.\nPrevents: Drawing firm conclusions from a handful of sales.\n\n\n\n Back to top",
-    "crumbs": [
-      "Regression",
-      "3 Beating Uncertainity with Hypothesis Testing",
-      "3.2 Sample Sizes"
+      "2 Exploratory Data Analysis",
+      "2.2 Data Quality in the File"
     ]
   },
   {
@@ -1213,39 +602,495 @@
     ]
   },
   {
-    "objectID": "unit1/m10/s4-defending-to-a-board-of-equalization.html",
-    "href": "unit1/m10/s4-defending-to-a-board-of-equalization.html",
-    "title": "S4 Defending to a Board of Equalization (V, Excel)",
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html",
+    "title": "1.2 Spread: Range, Standard Deviation",
     "section": "",
-    "text": "Objective: Answer the likely questions, including why this number, with a chart and a stated range.\nKey idea: A plain-language answer plus a chart beats a table of coefficients.\nPrevents: Freezing, or retreating into jargon.\n\n\n\n Back to top",
+    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
     "crumbs": [
       "Regression",
-      "10 Defend the Model",
-      "10.4 Defending to a Board of Equalization"
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
     ]
   },
   {
-    "objectID": "unit1/m02/s3-outliers-find-classify-decide-document.html",
-    "href": "unit1/m02/s3-outliers-find-classify-decide-document.html",
-    "title": "S3 Outliers: Find, Classify, Decide, Document (B, Excel T1)",
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#spread-of-data",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#spread-of-data",
+    "title": "1.2 Spread: Range, Standard Deviation",
     "section": "",
-    "text": "Objective: Flag points with Tukey fences, sort each into error, atypical property, or true extreme, and write the reason.\nKey idea: Removing a point requires a reason that does not mention the result.\nPrevents: Deleting points to raise R-squared.\n\n\n\n Back to top",
+    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
     "crumbs": [
       "Regression",
-      "2 Exploratory Data Analysis",
-      "2.3 Outliers: Find, Classify, Decide, Document"
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
     ]
   },
   {
-    "objectID": "unit1/m02/s2-data-quality-in-the-file.html",
-    "href": "unit1/m02/s2-data-quality-in-the-file.html",
-    "title": "S2 Data Quality in the File (R, Excel T1)",
-    "section": "",
-    "text": "Objective: Spot impossible values, duplicates, unit mix-ups, inconsistent condition ratings, and non-market sales by their statistical symptoms.\nKey idea: Bad data looks like a pattern if you only look at the model.\nPrevents: A typo or a non-market sale steering a coefficient.\n\n\n\n Back to top",
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#measures-of-variability",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#measures-of-variability",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "Measures of Variability",
+    "text": "Measures of Variability\nThere are several ways to measure the spread of data. We will cover the 5 number summary and standard deviation. These will be used in the following chapter to calculate the interquartile range (IQR) and z-scores, which help us identify outliers.\n\nThe Five-Number Summary\nOne of the simplest ways to understand a dataset is to create a five-number summary. It consists of:\n\nMinimum: The smallest observation.\nFirst Quartile (Q1): The value at the 25th percentile.\nMedian (Q2): The value at the 50th percentile.\nThird Quartile (Q3): The value at the 75th percentile.\nMaximum: The largest observation.\n\nThese five values give us a quick overview of the distribution.\nThe range is the difference between the maximum and minimum values:\n\\[\n\\text{Range} = \\text{Maximum} - \\text{Minimum}\n\\]\nFor example, if residential sales in a neighborhood range from $250,000 to $650,000, the range is $400,000.\nThe range is easy to calculate, but it has one major weakness: it is heavily influenced by extreme observations. A single unusually expensive sale can substantially increase the range, even if nearly every other property sold within a much narrower price range.\nCalculating the Five-Number Summary in Excel\nExcel makes it easy to calculate the five-number summary using built-in functions:\n\nMinimum: =MIN(data) finds the smallest observation.\nFirst Quartile (Q1): =QUARTILE.INC(data,1) finds the 25th percentile.\nMedian (Q2): =MEDIAN(data) finds the middle value.\nThird Quartile (Q3): =QUARTILE.INC(data,3) finds the 75th percentile.\nMaximum: =MAX(data) finds the largest observation.\n\nReplace data with the cells containing your observations.\n\n\nStandard Deviation\nAnother way to measure spread is through standard deviation (SD). Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.\nIn the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.\nPopulation standard deviation\nWhen we have every observation in the population, we use the population mean (\\(\\mu\\)):\n\\[\n\\sigma = \\sqrt{\\frac{\\sum (x-\\mu)^2}{N}}\n\\]\nSample standard deviation\nWhen we are working with a sample, we use the sample mean (\\(\\bar{x}\\)):\n\\[\ns = \\sqrt{\\frac{\\sum (x-\\bar{x})^2}{n-1}}\n\\]\nNotice that the formulas are nearly identical. The differences are:\n\nThe population formula calculates \\(\\sigma\\) while the sample formula calculates s. (Spread of entire population or a sample.)\nThe population formula uses the population mean (\\(\\mu\\)), while the sample formula uses the sample mean (\\(\\bar{x}\\)).\nThe population formula divides by the total number of observations (\\(N\\)), while the sample formula divides by one less than the sample size (\\(n-1\\)). (We use uppercase N for a population and lowercase n for a sample.)\n\nWhy do we divide by \\(n-1\\) for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by \\(n\\) would tend to underestimate the true population variability. Dividing by \\(n-1\\) corrects for this tendency and produces an unbiased estimate of population variance.\nCalculating Standard Deviation in Excel\nExcel makes calculating standard deviation much easier. You don’t need to calculate each step manually. You just need to know which formula to use.\nThe two formulas are:\n\nSTDEV.P(data) Use this when your data includes every observation in the population.\nSTDEV.S(data) Use this when your data represents a sample of a larger population.\n\nRemember: The choice between these two formulas depends on whether you are working with an entire population or a sample.",
     "crumbs": [
       "Regression",
-      "2 Exploratory Data Analysis",
-      "2.2 Data Quality in the File"
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#what-does-standard-deviation-tell-you",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#what-does-standard-deviation-tell-you",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "What Does Standard Deviation Tell You?",
+    "text": "What Does Standard Deviation Tell You?\nStandard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.\n\n\n\n\n\nFor example, imagine two neighborhoods with the following statistics:\n\n\n\n\nNeighborhood A\nNeighborhood B\n\n\n\n\nMean sale price\n$400,000\n$400,000\n\n\nStandard deviation\n$25,000\n$100,000\n\n\n\nBoth neighborhoods have the same average sale price, but their distributions are very different.\nIn Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.\nOne nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret.\nWhy does this matter in mass appraisal?\nStandard deviation helps us understand how consistent a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.\n\n\n\n\n\n\nWarning\n\n\n\nStandard Deviation Is Not Standard Error\nThese two terms are related, but they measure different things.\n\nStandard deviation Tells us how spread out the numbers in a group are from their average.\nStandard error Tells us how much the average of a sample might change if we took a different sample from the same population.\n\nWe will cover standard error in a later chapter.",
+    "crumbs": [
+      "Regression",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#additional-resources",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#additional-resources",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "Additional Resources",
+    "text": "Additional Resources",
+    "crumbs": [
+      "Regression",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#terms-in-this-section",
+    "href": "unit1/m01/s2-spread-range-iqr-standard-deviation.html#terms-in-this-section",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "Terms in This Section",
+    "text": "Terms in This Section\nRange, five-number summary, quartile, standard deviation (SD), variance\nSee the Glossary.",
+    "crumbs": [
+      "Regression",
+      "1 Dispersion and Shape",
+      "1.2 Spread: Range, IQR, Standard Deviation"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "",
+    "text": "An outlier is an observation that is unusually far away from the rest of the data. Outliers are important in mass appraisal because unusual sales can influence statistical summaries, market analyses, and regression models.\nThere are two common ways to identify potential outliers: the interquartile range and z-scores.\n\n\nThe interquartile range measures the spread of the middle 50% of observations, which we have from the 5 number summary. It is calculated by subtracting the first quartile from the third quartile:\n\\[\nIQR = Q3-Q1\n\\]\nUnlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.\n\n\n\n\n\nWe can use the IQR to identify potential outliers using the following rule:\n\\[\n\\text{Lower Fence} = Q1-1.5(IQR)\n\\]\n\\[\n\\text{Upper Fence} = Q3+1.5(IQR)\n\\]\nAny observation below the lower fence or above the upper fence is considered a potential outlier.\nFor example, suppose residential sale prices have the following quartiles:\n\nQ1 = $300,000\nQ3 = $500,000\nIQR = $200,000\n\nOur fences would be:\n\\[\n300,000-1.5(200,000) = 0\n\\]\n\\[\n500,000+1.5(200,000) = 800,000\n\\]\nAny sale below $0 or above $800,000 would be flagged as a potential outlier.\nNotice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.\n\n\n\nAnother way to identify unusual observations is with a z-score. A z-score tells us how many standard deviations an observation is above or below the mean.\nFor a population we use the population mean and population standard deviation:\n\\[\nz = \\frac{x-\\mu}{\\sigma}\n\\]\nFor a sample, we use the sample mean and sample standard deviation instead:\n\\[\nz = \\frac{x-\\bar{x}}{s}\n\\]\nFor example, suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A property sells for $500,000.\n\\[\nz = \\frac{500,000-400,000}{50,000}=2\n\\]\nThe property’s z-score is 2. This means its sale price is two standard deviations above the mean.\nA negative z-score indicates an observation below the mean, while a positive z-score indicates an observation above the mean.\nAs a general rule, observations with z-scores below -2 or above +2 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.",
+    "crumbs": [
+      "Regression",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#identifying-outliers",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#identifying-outliers",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "",
+    "text": "An outlier is an observation that is unusually far away from the rest of the data. Outliers are important in mass appraisal because unusual sales can influence statistical summaries, market analyses, and regression models.\nThere are two common ways to identify potential outliers: the interquartile range and z-scores.\n\n\nThe interquartile range measures the spread of the middle 50% of observations, which we have from the 5 number summary. It is calculated by subtracting the first quartile from the third quartile:\n\\[\nIQR = Q3-Q1\n\\]\nUnlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.\n\n\n\n\n\nWe can use the IQR to identify potential outliers using the following rule:\n\\[\n\\text{Lower Fence} = Q1-1.5(IQR)\n\\]\n\\[\n\\text{Upper Fence} = Q3+1.5(IQR)\n\\]\nAny observation below the lower fence or above the upper fence is considered a potential outlier.\nFor example, suppose residential sale prices have the following quartiles:\n\nQ1 = $300,000\nQ3 = $500,000\nIQR = $200,000\n\nOur fences would be:\n\\[\n300,000-1.5(200,000) = 0\n\\]\n\\[\n500,000+1.5(200,000) = 800,000\n\\]\nAny sale below $0 or above $800,000 would be flagged as a potential outlier.\nNotice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.\n\n\n\nAnother way to identify unusual observations is with a z-score. A z-score tells us how many standard deviations an observation is above or below the mean.\nFor a population we use the population mean and population standard deviation:\n\\[\nz = \\frac{x-\\mu}{\\sigma}\n\\]\nFor a sample, we use the sample mean and sample standard deviation instead:\n\\[\nz = \\frac{x-\\bar{x}}{s}\n\\]\nFor example, suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A property sells for $500,000.\n\\[\nz = \\frac{500,000-400,000}{50,000}=2\n\\]\nThe property’s z-score is 2. This means its sale price is two standard deviations above the mean.\nA negative z-score indicates an observation below the mean, while a positive z-score indicates an observation above the mean.\nAs a general rule, observations with z-scores below -2 or above +2 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.",
+    "crumbs": [
+      "Regression",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#z-scores-in-excel",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#z-scores-in-excel",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Z-scores in Excel",
+    "text": "Z-scores in Excel\nYou will not calculate one by hand. In Excel, =STANDARDIZE(value, mean, sd) does it, as does =(value-mean)/sd.\n\nThe Empirical Rule\nThere is a useful statistical concept called the Empirical Rule, sometimes called the 68-95-99.7 Rule. It describes how data is distributed when the distribution is approximately normal (bell-shaped).\nIt tells us that:\n\nApproximately 68% of observations fall within one standard deviation of the mean.\nApproximately 95% fall within two standard deviations.\nApproximately 99.7% fall within three standard deviations.\n\nFor example, suppose residential sale prices from our sample are approximately normally distributed, with a mean of $400,000 and a standard deviation of $50,000.\n\n\n\nRange\nApproximate percentage\n\n\n\n\n$350,000 to $450,000 (±1 SD)\n68%\n\n\n$300,000 to $500,000 (±2 SD)\n95%\n\n\n$250,000 to $550,000 (±3 SD)\n99.7%\n\n\n\nThis gives us a useful way to interpret standard deviations without calculating the z-score of every observation.\nHowever, there is an important catch: the Empirical Rule only works when the distribution is approximately normal. This is particularly important when working with real estate data.\n\n\nWhen the Empirical Rule Does Not Work\nReal estate prices are often right-skewed. This means that most properties sell within a relatively concentrated price range, but a smaller number of expensive properties create a long tail extending to the right.\nConsider a market that includes starter homes, typical residential properties, and multimillion-dollar estates. The majority of sales might fall between $200,000 and $500,000, while a handful of expensive properties sell for considerably more.\nThis creates an uneven distribution. The mean gets pulled toward the expensive end of the market, and the standard deviation increases.\nNow take 200 simulated sales from a wide market, from small starter homes to large estates. The mean is $340,595, the median is $304,000, and the SD is $192,833.\n\n\n\n6395248261253621$0$200k$400k$600k$800k$1M$1.2Mmean + 2 SD = $726k\n\n\n200 simulated sale prices. Bars show how many sales fall in each $100,000 band. The dashed line marks the mean plus 2 SDs.\n\n\n\nIf we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations might even extend below $0, which is impossible for a sale price.\nThis is why we should always examine the distribution before applying the 68-95-99.7 Rule.\nSkewness is not the same as an outlier.\nA skewed market can contain many legitimate high-value properties. These sales are not necessarily errors or observations that should be removed. Removing them simply because they are far above the mean can erase an important segment of the market.\nOne way statisticians address right-skewed data is through a logarithmic transformation. Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing methods that assume normality to become more appropriate.",
+    "crumbs": [
+      "Regression",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#logs-make-prices-behave",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#logs-make-prices-behave",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Logs make prices behave",
+    "text": "Logs make prices behave\nA log turns dollar gaps into percent gaps. On a log scale, each step to the right is the same percentage increase, about 40% in the chart below.\n\n\n\n1511284357321481$50k$100k$200k$400k$800k$1.6M\n\n\nThe same 200 sales on a log scale. Each step to the right is about 40% higher than the last.\n\n\n\nThe lopsided pile becomes roughly symmetric. Now the 2-SD yardstick means something. In Excel, add a column with =LN(value), take the average and SD of that column, then convert back with =EXP(...).\nOn these 200 sales, the middle price on the log scale is $294,726, and 2 SDs on either side convert back to $99,089 to $876,622. About 94.5% of the sales fall inside, with misses on both ends (5 above, 6 below). The range is lopsided in dollars, the way the market is. Section 0.6 refreshes logs, and section 7.6 uses them for regression.\nWe will revisit transformations when we get to regression analysis.",
+    "crumbs": [
+      "Regression",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#one-more-distinction",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#one-more-distinction",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "One more distinction",
+    "text": "One more distinction\nThe 2-SD rule describes how individual sales scatter. It is not the interval around an average. How precisely you know an average is a different quantity, called the standard error, and section 3.1 covers it. The standard error shrinks as you add data. The SD does not.\n\nA Note About the 95% Rule\nYou will encounter the number 95% frequently in statistics. It is commonly used in confidence intervals and hypothesis testing.\nHowever, these concepts are related, not interchangeable. The Empirical Rule tells us where individual observations fall within a normal distribution. A 95% confidence interval describes the uncertainty associated with an estimated statistic or model parameter.\nWe will explore confidence intervals and one-tailed versus two-tailed tests when we get to hypothesis testing.",
+    "crumbs": [
+      "Regression",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#additional-resources",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#additional-resources",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Additional Resources",
+    "text": "Additional Resources",
+    "crumbs": [
+      "Regression",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#terms-in-this-section",
+    "href": "unit1/m01/s3-the-bell-curve-z-scores-and-why-prices-are-not-b.html#terms-in-this-section",
+    "title": "1.3 The Bell Curve, Z-Scores, and Why Prices Are Not Bell-Shaped (B, Excel)",
+    "section": "Terms in this section",
+    "text": "Terms in this section\nNormal distribution, z-score, skew, outlier, standard deviation, and log. See the Glossary.",
+    "crumbs": [
+      "Regression",
+      "1 Dispersion and Shape",
+      "1.3 The Bell Curve & Z-Scores"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s1-assumptions-ranked-by-what-actually-hurts.html",
+    "href": "unit1/m07/s1-assumptions-ranked-by-what-actually-hurts.html",
+    "title": "S1 Assumptions Ranked by What Actually Hurts (V, Excel and browser R)",
+    "section": "",
+    "text": "Objective: Rank linearity, influence, constant variance, independence, and residual normality by the damage each does.\nKey idea: Normality matters least; a curve or one sale matters most.\nPrevents: Policing normality while a curve wrecks the model.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "7 Model Assumptions",
+      "7.1 Assumptions Ranked by What Actually Hurts"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s5-simplifying-the-model-backward-selection-aic-bic.html",
+    "href": "unit1/m07/s5-simplifying-the-model-backward-selection-aic-bic.html",
+    "title": "S5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand (R, browser R)",
+    "section": "",
+    "text": "Objective: Use all three and state the weakness of each.\nKey idea: Stepwise p-values are biased; theory plus AIC/BIC is steadier.\nPrevents: Models built only by dropping high p-values.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "7 Model Assumptions",
+      "7.5 Simplifying the Model: Backward Selection, AIC/BIC, By Hand"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s7-validation-predicting-sales-the-model-has-not-se.html",
+    "href": "unit1/m07/s7-validation-predicting-sales-the-model-has-not-se.html",
+    "title": "S7 Validation: Predicting Sales the Model Has Not Seen (R, Excel T2)",
+    "section": "",
+    "text": "Objective: Hold back some sales, predict them, and compare errors with the training fit.\nKey idea: A model that only describes its own sales is not a model.\nPrevents: Overfit models that fail on the next sale.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "7 Model Assumptions",
+      "7.7 Validation: Predicting Sales the Model Has Not Seen"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s2-dummy-variables-for-categories.html",
+    "href": "unit1/m06/s2-dummy-variables-for-categories.html",
+    "title": "S2 Dummy Variables for Categories (B, Excel T2)",
+    "section": "",
+    "text": "Objective: Encode quality, condition, garage type, and neighborhood, name the reference category, and avoid the dummy trap.\nKey idea: Each dummy is measured against the category you left out.\nPrevents: Coding quality as 1 to 5 on a line, or dropping the wrong category.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "6 Multiple Regression",
+      "6.2 Dummy Variables for Categories"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s3-reading-the-full-output.html",
+    "href": "unit1/m06/s3-reading-the-full-output.html",
+    "title": "S3 Reading the Full Output (R, Excel)",
+    "section": "",
+    "text": "Objective: Use adjusted R-squared, RMSE, F, and intervals for their separate jobs.\nKey idea: R-squared always rises when variables are added; that does not mean the model improved.\nPrevents: Chasing R-squared.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "6 Multiple Regression",
+      "6.3 Reading the Full Output"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s5-omitted-variables-what-a-coefficient-secretly-ab.html",
+    "href": "unit1/m06/s5-omitted-variables-what-a-coefficient-secretly-ab.html",
+    "title": "S5 Omitted Variables: What a Coefficient Secretly Absorbs (R, Excel)",
+    "section": "",
+    "text": "Objective: Show how a missing variable (quality, location) loads onto a present one (garage, square feet) and test for it.\nKey idea: A garage coefficient may be measuring a better neighborhood.\nPrevents: Defending a coefficient that is really something else.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "6 Multiple Regression",
+      "6.5 Omitted Variables: What a Coefficient Secretly Absorbs"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s3-hypothesis-testing-in-plain-language.html",
+    "href": "unit1/m03/s3-hypothesis-testing-in-plain-language.html",
+    "title": "S3 Hypothesis Testing in Plain Language (V, Excel)",
+    "section": "",
+    "text": "Objective: Define a null, read a p-value as how surprising the data is under the null, and explain alpha as a threshold.\nKey idea: A p-value is not the probability the hypothesis is true.\nPrevents: Reading p as proof.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "3 Beating Uncertainity with Hypothesis Testing",
+      "3.3 Hypothesis Testing in Plain Language"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s4-the-p-value-is-not-a-price-tag.html",
+    "href": "unit1/m03/s4-the-p-value-is-not-a-price-tag.html",
+    "title": "S4 The P-Value Is Not a Price Tag (R, Excel)",
+    "section": "",
+    "text": "Objective: Say which of coefficient, interval, and p answers how much, and which answers whether it is distinguishable from zero.\nKey idea: A tiny p can sit on a tiny effect, and a huge effect can have a wide interval.\nPrevents: ‘p of 0.001 means the garage adds a lot.’\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "3 Beating Uncertainity with Hypothesis Testing",
+      "3.4 The P-Value"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s6-q-q-plots-and-shapiro-wilk.html",
+    "href": "unit1/m03/s6-q-q-plots-and-shapiro-wilk.html",
+    "title": "S6 Q-Q Plots and Shapiro-Wilk (B, Excel plot template, browser R)",
+    "section": "",
+    "text": "Objective: Read a Q-Q plot, run Shapiro-Wilk, and state what it can and cannot prove.\nKey idea: Passing a normality test is not proof, and the plot carries more weight than the p-value.\nPrevents: Treating p above 0.05 as evidence of normality.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "3 Beating Uncertainity with Hypothesis Testing",
+      "3.6 Q-Q Plots and Shapiro-Wilk"
+    ]
+  },
+  {
+    "objectID": "unit1/m04/s4-worked-example-one-pair-ten-pairs-regression.html",
+    "href": "unit1/m04/s4-worked-example-one-pair-ten-pairs-regression.html",
+    "title": "S4 Worked Example: One Pair, Ten Pairs, Regression (B, Excel)",
+    "section": "",
+    "text": "Objective: Compare the three on the same data and say when they agree and when they do not.\nKey idea: When pairs disagree, the spread is the finding.\nPrevents: Averaging disagreeing pairs without looking at the scatter.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "4 Paired Sales Analysis",
+      "4.4 Worked Example: One Pair, Ten Pairs, Regression"
+    ]
+  },
+  {
+    "objectID": "unit1/m04/s1-the-logic-of-a-paired-sale.html",
+    "href": "unit1/m04/s1-the-logic-of-a-paired-sale.html",
+    "title": "S1 The Logic of a Paired Sale (R, Excel)",
+    "section": "",
+    "text": "Objective: State the one-difference, all-else-equal logic and list the assumptions hiding inside it.\nKey idea: A pair works only if everything else really is equal.\nPrevents: Not knowing what a single pair assumes.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "4 Paired Sales Analysis",
+      "4.1 The Logic of a Paired Sale"
+    ]
+  },
+  {
+    "objectID": "unit1/m04/s2-one-pair-is-a-sample-of-one.html",
+    "href": "unit1/m04/s2-one-pair-is-a-sample-of-one.html",
+    "title": "S2 One Pair Is a Sample of One (R)",
+    "section": "",
+    "text": "Objective: Name the fair criticisms (no error bar, hidden differences, selection after the fact) and the real fix.\nKey idea: The concept is sound; the implementation is where it fails.\nPrevents: Citing one pair as proof.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "4 Paired Sales Analysis",
+      "4.2 One Pair Is a Sample of One"
+    ]
+  },
+  {
+    "objectID": "unit1/m05/s4-the-intercept-and-extrapolation.html",
+    "href": "unit1/m05/s4-the-intercept-and-extrapolation.html",
+    "title": "S4 The Intercept and Extrapolation (R, Excel)",
+    "section": "",
+    "text": "Objective: Center the model on the subject so the intercept means something, and stay inside the data range.\nKey idea: Zero square feet is not a house; never force the intercept to zero.\nPrevents: Zero-intercept models and out-of-range predictions.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "5 Simple Regression",
+      "5.4 The Intercept and Extrapolation"
+    ]
+  },
+  {
+    "objectID": "unit1/m05/s1-the-line-of-best-fit.html",
+    "href": "unit1/m05/s1-the-line-of-best-fit.html",
+    "title": "S1 The Line of Best Fit (B, Excel T2)",
+    "section": "",
+    "text": "Objective: Explain slope and intercept in a sentence and how the line is chosen.\nKey idea: The line minimizes the total squared miss; it is a summary, not a law.\nPrevents: Eyeballed trend lines.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "5 Simple Regression",
+      "5.1 The Line of Best Fit"
+    ]
+  },
+  {
+    "objectID": "unit1/m05/s2-reading-regression-output.html",
+    "href": "unit1/m05/s2-reading-regression-output.html",
+    "title": "S2 Reading Regression Output (R, Excel T2)",
+    "section": "",
+    "text": "Objective: Locate coefficient, SE, t, p, interval, and R-squared in the output and say which question each answers.\nKey idea: Each column answers a different question.\nPrevents: Reading the wrong column.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "5 Simple Regression",
+      "5.2 Reading Regression Output"
+    ]
+  },
+  {
+    "objectID": "unit1/m05/s3-residuals-fitted-vs-actual-rmse.html",
+    "href": "unit1/m05/s3-residuals-fitted-vs-actual-rmse.html",
+    "title": "S3 Residuals, Fitted vs Actual, RMSE (R, Excel T2)",
+    "section": "",
+    "text": "Objective: Compute and explain RMSE as the typical dollar miss and compare it with R-squared.\nKey idea: A high R-squared can hide a $40,000 average miss.\nPrevents: Trusting R-squared alone.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "5 Simple Regression",
+      "5.3 Residuals, Fitted vs Actual, RMSE"
+    ]
+  },
+  {
+    "objectID": "unit1/m04/s3-doing-a-paired-sales-analysis-properly.html",
+    "href": "unit1/m04/s3-doing-a-paired-sales-analysis-properly.html",
+    "title": "S3 Doing a Paired Sales Analysis Properly (R, T10)",
+    "section": "",
+    "text": "Objective: Select pairs using written rules, document them, combine several pairs, and report a range, in a form suited to a licensing report.\nKey idea: Selection rules written before looking at results are the defense against cherry-picking.\nPrevents: Choosing only the pairs that agree.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "4 Paired Sales Analysis",
+      "4.3 Doing a Paired Sales Analysis Properly"
+    ]
+  },
+  {
+    "objectID": "unit1/m04/s5-reverse-engineering-how-reasonable-adjustments-b.html",
+    "href": "unit1/m04/s5-reverse-engineering-how-reasonable-adjustments-b.html",
+    "title": "S5 Reverse-Engineering: How Reasonable Adjustments Build a Predetermined Answer (V, Excel)",
+    "section": "",
+    "text": "Objective: Recognize researcher degrees of freedom and apply the reproducibility test.\nKey idea: $80 to $82, a dollar on the garage, and $5,000 for landscaping is not analysis. It is a destination with a route drawn afterward.\nPrevents: Tweaking inputs until the value lands.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "4 Paired Sales Analysis",
+      "4.5 Reverse-Engineering a Value"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s1-standard-error-and-confidence-intervals.html",
+    "href": "unit1/m03/s1-standard-error-and-confidence-intervals.html",
+    "title": "S1 Standard Error and Confidence Intervals (R, Excel)",
+    "section": "",
+    "text": "Objective: Build an interval around an estimate and explain SD versus standard error.\nKey idea: SD describes the sales; standard error describes the estimate and shrinks as n grows.\nPrevents: Presenting a point estimate as exact, and mixing up SD and SE.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "3 Beating Uncertainity with Hypothesis Testing",
+      "3.1 Standard Error and Confidence Intervals"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s2-sample-size-why-12-sales-are-not-120.html",
+    "href": "unit1/m03/s2-sample-size-why-12-sales-are-not-120.html",
+    "title": "S2 Sample Size: Why 12 Sales Are Not 120 (R, Excel)",
+    "section": "",
+    "text": "Objective: Show how interval width changes with n and judge whether a sample is large enough.\nKey idea: Precision grows with the square root of n, so doubling the data does not double the precision.\nPrevents: Drawing firm conclusions from a handful of sales.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "3 Beating Uncertainity with Hypothesis Testing",
+      "3.2 Sample Sizes"
+    ]
+  },
+  {
+    "objectID": "unit1/m03/s5-parametric-vs-non-parametric.html",
+    "href": "unit1/m03/s5-parametric-vs-non-parametric.html",
+    "title": "S5 Parametric vs Non-Parametric (R, browser R)",
+    "section": "",
+    "text": "Objective: Choose between a mean-based test and a rank-based test given the data’s shape and size.\nKey idea: Rank tests give up a little power to gain safety on skewed or small data.\nPrevents: A t-test on skewed small samples.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "3 Beating Uncertainity with Hypothesis Testing",
+      "3.5 Parametric vs Non-Parametric"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s6-from-coefficients-to-an-adjustment-grid.html",
+    "href": "unit1/m06/s6-from-coefficients-to-an-adjustment-grid.html",
+    "title": "S6 From Coefficients to an Adjustment Grid (B, Excel T2)",
+    "section": "",
+    "text": "Objective: Convert coefficients to adjustments with a range and sense-check each against the market.\nKey idea: Every adjustment comes with an interval.\nPrevents: False precision and adjustments with no stated uncertainty.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "6 Multiple Regression",
+      "6.6 From Coefficients to an Adjustment Grid"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s1-holding-everything-else-constant.html",
+    "href": "unit1/m06/s1-holding-everything-else-constant.html",
+    "title": "S1 Holding Everything Else Constant (V, Excel)",
+    "section": "",
+    "text": "Objective: Interpret a coefficient as an effect with the other variables fixed.\nKey idea: A coefficient is a feature’s value only if the model has the rest right.\nPrevents: Reading a coefficient as a standalone price.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "6 Multiple Regression",
+      "6.1 Holding Everything Else Constant"
+    ]
+  },
+  {
+    "objectID": "unit1/m06/s4-how-many-variables-can-your-data-afford.html",
+    "href": "unit1/m06/s4-how-many-variables-can-your-data-afford.html",
+    "title": "S4 How Many Variables Can Your Data Afford (R, Excel)",
+    "section": "",
+    "text": "Objective: Match model size to sample size using a stated rule of thumb.\nKey idea: More variables than the data supports memorizes noise.\nPrevents: A 14-variable model on 40 sales.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "6 Multiple Regression",
+      "6.4 How Many Variables Can Your Data Afford"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s6-transformations-and-an-optional-interactions-not.html",
+    "href": "unit1/m07/s6-transformations-and-an-optional-interactions-not.html",
+    "title": "S6 Transformations and an Optional Interactions Note (R, browser R)",
+    "section": "",
+    "text": "Objective: Use a log price when adjustments should be percentages, and decide whether an interaction is warranted.\nKey idea: Percent markets need log models; interactions are optional and easy to overfit.\nPrevents: Dollar adjustments forced on a percent market.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "7 Model Assumptions",
+      "7.6 Transformations and an Optional Interactions Note"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s4-influential-sales-leverage-dffits-dfbetas.html",
+    "href": "unit1/m07/s4-influential-sales-leverage-dffits-dfbetas.html",
+    "title": "S4 Influential Sales: Leverage, DFFITS, DFBETAS (R, browser R)",
+    "section": "",
+    "text": "Objective: Identify sales that move the model and classify them the same way as outliers.\nKey idea: Influence is not the same as distance from the line.\nPrevents: One odd sale driving a coefficient, or deleting by feel.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "7 Model Assumptions",
+      "7.4 Influential Sales: Leverage, DFFITS, DFBETAS"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s2-residual-plots-curvature-and-diminishing-returns.html",
+    "href": "unit1/m07/s2-residual-plots-curvature-and-diminishing-returns.html",
+    "title": "S2 Residual Plots, Curvature, and Diminishing Returns (R, Excel and browser R)",
+    "section": "",
+    "text": "Objective: Read a residual plot and recognize a curve, a funnel, and a cluster.\nKey idea: Residuals show what the model missed.\nPrevents: A straight line through a curve.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "7 Model Assumptions",
+      "7.2 Residual Plots, Curvature, and Diminishing Returns"
+    ]
+  },
+  {
+    "objectID": "unit1/m07/s3-multicollinearity-and-vif.html",
+    "href": "unit1/m07/s3-multicollinearity-and-vif.html",
+    "title": "S3 Multicollinearity and VIF (B, Excel T3 and browser R)",
+    "section": "",
+    "text": "Objective: Detect overlapping variables with VIF and choose which to drop or combine.\nKey idea: Overlap inflates uncertainty and can flip signs.\nPrevents: ‘Square footage is negative.’\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "7 Model Assumptions",
+      "7.3 Multicollinearity and VIF"
     ]
   },
   {
@@ -1333,96 +1178,167 @@
     ]
   },
   {
-    "objectID": "unit1/m04/s2-one-pair-is-a-sample-of-one.html",
-    "href": "unit1/m04/s2-one-pair-is-a-sample-of-one.html",
-    "title": "S2 One Pair Is a Sample of One (R)",
+    "objectID": "unit1/m10/s4-defending-to-a-board-of-equalization.html",
+    "href": "unit1/m10/s4-defending-to-a-board-of-equalization.html",
+    "title": "S4 Defending to a Board of Equalization (V, Excel)",
     "section": "",
-    "text": "Objective: Name the fair criticisms (no error bar, hidden differences, selection after the fact) and the real fix.\nKey idea: The concept is sound; the implementation is where it fails.\nPrevents: Citing one pair as proof.\n\n\n\n Back to top",
+    "text": "Objective: Answer the likely questions, including why this number, with a chart and a stated range.\nKey idea: A plain-language answer plus a chart beats a table of coefficients.\nPrevents: Freezing, or retreating into jargon.\n\n\n\n Back to top",
     "crumbs": [
       "Regression",
-      "4 Paired Sales Analysis",
-      "4.2 One Pair Is a Sample of One"
+      "10 Defend the Model",
+      "10.4 Defending to a Board of Equalization"
     ]
   },
   {
-    "objectID": "unit1/m04/s3-doing-a-paired-sales-analysis-properly.html",
-    "href": "unit1/m04/s3-doing-a-paired-sales-analysis-properly.html",
-    "title": "S3 Doing a Paired Sales Analysis Properly (R, T10)",
+    "objectID": "unit1/m10/s3-from-a-market-model-to-one-appeal.html",
+    "href": "unit1/m10/s3-from-a-market-model-to-one-appeal.html",
+    "title": "S3 From a Market Model to One Appeal (B, Excel T2, T6)",
     "section": "",
-    "text": "Objective: Select pairs using written rules, document them, combine several pairs, and report a range, in a form suited to a licensing report.\nKey idea: Selection rules written before looking at results are the defense against cherry-picking.\nPrevents: Choosing only the pairs that agree.\n\n\n\n Back to top",
+    "text": "Objective: Turn a model into a value and range for one subject property and into comparable adjustments an owner can follow.\nKey idea: The model describes the market; the appeal asks about one house, so the uncertainty is wider.\nPrevents: Presenting a market average as this property’s exact value.\n\n\n\n Back to top",
     "crumbs": [
       "Regression",
-      "4 Paired Sales Analysis",
-      "4.3 Doing a Paired Sales Analysis Properly"
+      "10 Defend the Model",
+      "10.3 From a Market Model to One Appeal"
     ]
   },
   {
-    "objectID": "unit1/m04/s1-the-logic-of-a-paired-sale.html",
-    "href": "unit1/m04/s1-the-logic-of-a-paired-sale.html",
-    "title": "S1 The Logic of a Paired Sale (R, Excel)",
+    "objectID": "unit1/m10/s5-capstone-review-a-flawed-analysis.html",
+    "href": "unit1/m10/s5-capstone-review-a-flawed-analysis.html",
+    "title": "S5 Capstone: Review a Flawed Analysis (R, quiz)",
     "section": "",
-    "text": "Objective: State the one-difference, all-else-equal logic and list the assumptions hiding inside it.\nKey idea: A pair works only if everything else really is equal.\nPrevents: Not knowing what a single pair assumes.\n\n\n\n Back to top",
+    "text": "Objective: Find planted errors in a full analysis using the red-flag guide.\nKey idea: Errors in someone else’s work teach you about yours.\nPrevents: Missing in your own work what you catch in others’.\n\n\n\n Back to top",
     "crumbs": [
       "Regression",
-      "4 Paired Sales Analysis",
-      "4.1 The Logic of a Paired Sale"
+      "10 Defend the Model",
+      "10.5 Capstone: Review a Flawed Analysis"
     ]
   },
   {
-    "objectID": "concepts/1-1-measures-central-tendency.html",
-    "href": "concepts/1-1-measures-central-tendency.html",
-    "title": "1.1 Measures of Central Tendency",
+    "objectID": "unit1/m02/s4-binning-and-subsetting-around-the-subject.html",
+    "href": "unit1/m02/s4-binning-and-subsetting-around-the-subject.html",
+    "title": "S4 Binning and Subsetting Around the Subject (R, Excel)",
     "section": "",
-    "text": "Insert Questions Here"
+    "text": "Objective: Bracket the data on size, age, date, and area, and state what the smaller sample costs in precision.\nKey idea: Staying near the subject avoids extrapolation, but too small a bin makes noise look like signal.\nPrevents: Over-pooled data and thin samples.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "2 Exploratory Data Analysis",
+      "2.4 Binning"
+    ]
   },
   {
-    "objectID": "concepts/1-1-measures-central-tendency.html#questions",
-    "href": "concepts/1-1-measures-central-tendency.html#questions",
-    "title": "1.1 Measures of Central Tendency",
+    "objectID": "unit1/m02/s3-outliers-find-classify-decide-document.html",
+    "href": "unit1/m02/s3-outliers-find-classify-decide-document.html",
+    "title": "S3 Outliers: Find, Classify, Decide, Document (B, Excel T1)",
     "section": "",
-    "text": "Insert Questions Here"
+    "text": "Objective: Flag points with Tukey fences, sort each into error, atypical property, or true extreme, and write the reason.\nKey idea: Removing a point requires a reason that does not mention the result.\nPrevents: Deleting points to raise R-squared.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "2 Exploratory Data Analysis",
+      "2.3 Outliers: Find, Classify, Decide, Document"
+    ]
   },
   {
-    "objectID": "concepts/1-1-measures-central-tendency.html#population-and-sample",
-    "href": "concepts/1-1-measures-central-tendency.html#population-and-sample",
-    "title": "1.1 Measures of Central Tendency",
-    "section": "Population and Sample",
-    "text": "Population and Sample\nIn statistics, we distinguish between a population, which is the entire group we want to understand, and a sample, which is a smaller group of observations selected for analysis. Numberic summaries such as an average from the population is known as a parameter and an average from the sample is known as a statistic.\n\n\n\n\n\n\n\n\nConcept\nDefinition\nAppraisal Example\n\n\n\n\nPopulation\nThe entire group of observations being studied\nAll residential properties within a market area\n\n\nParameter\nA numerical measure describing a population\nThe average sqft of a residential improvement\n\n\nSample\nA subset of the population selected for analysis\nA group of recently sold properties\n\n\nStatistic\nA numerical measure describing a sample\nThe average sale price of the sales this year\n\n\n\nA sample does not automatically represent its population. For example, if most of the recent sales in a neighborhood are larger homes, our analysis may not accurately reflect the market for smaller homes.\nThe consistency of our opinion of value depends, in part, on how well our sample represents the population we are trying to understand."
+    "objectID": "unit1/m08/s3-moving-averages.html",
+    "href": "unit1/m08/s3-moving-averages.html",
+    "title": "S3 Moving Averages (V, Excel T4)",
+    "section": "",
+    "text": "Objective: Choose a window, explain lag, the endpoint problem, and the mix problem, and build the series on mix-controlled values.\nKey idea: A moving average of raw prices tracks what sold, not only the market.\nPrevents: Reading a lagging average as the current market, and picking the window to get an answer.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "8 Time (Market) Adjustments",
+      "8.3 Moving Averages"
+    ]
   },
   {
-    "objectID": "concepts/1-1-measures-central-tendency.html#understanding-distributions",
-    "href": "concepts/1-1-measures-central-tendency.html#understanding-distributions",
-    "title": "1.1 Measures of Central Tendency",
-    "section": "Understanding Distributions",
-    "text": "Understanding Distributions\nA distribution describes how values are spread across a dataset. It shows which values occur frequently, which are less common, and whether observations tend to cluster around a particular range.\nFor example, imagine collecting the sale prices of 100 homes in a neighborhood. A distribution would help us see whether most homes sold within a similar price range or whether prices were spread across a much wider range. Distributions are easiest to visualize using histogram charts.\nThere are 3 types of distributions that we frequently see in mass appraisal.\nNormal distribution: Symmetrical and bell-shaped, with observations clustered around the center. It is also known as a Gaussian distribution.\nLeft-skewed distribution (negative skew): Has a longer tail extending toward lower values.\nRight-skewed distribution (positive skew): Has a longer tail extending toward higher values.\n\n\n\n\n\nDistribution shape matters because it influences how we interpret statistical measures. In a roughly symmetrical distribution, the mean and median tend to be close together."
+    "objectID": "unit1/m08/s4-alternatives-and-tradeoffs.html",
+    "href": "unit1/m08/s4-alternatives-and-tradeoffs.html",
+    "title": "S4 Alternatives and Tradeoffs (R)",
+    "section": "",
+    "text": "Objective: Compare month dummies, segmented trends, and smoothing in a table.\nKey idea: There is no single method; the tradeoffs are the lesson.\nPrevents: Believing there is one answer.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "8 Time (Market) Adjustments",
+      "8.4 Alternatives and Tradeoffs"
+    ]
   },
   {
-    "objectID": "concepts/1-1-measures-central-tendency.html#measures-of-central-tendency",
-    "href": "concepts/1-1-measures-central-tendency.html#measures-of-central-tendency",
-    "title": "1.1 Measures of Central Tendency",
-    "section": "Measures of Central Tendency",
-    "text": "Measures of Central Tendency\nThe mean, median, and mode are known as measures of central tendency. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.\n\nMean\nThe mean, commonly called the average, is calculated by adding all observations and dividing by the number of observations.\nFor example, using five sale prices:\n\\[\n\\text{Mean} = \\frac{200,000+210,000+215,000+225,000+500,000}{5}\n\\]\n\\[\n\\text{Mean} = \\$270,000\n\\]\nThe mean is useful because it incorporates every observation in the dataset. However, it is sensitive to unusually high or low values.\nIn this example, the mean of $270,000 is considerably higher than four of the five sale prices.\n\n\n\n\n\n\nImportantSample Mean and Population Mean\n\n\n\nIn statistics, various Greek or Latin symbols are used, including some tohat distinguish between a population mean and a sample mean.\n\nPopulation mean \\(\\mu\\) (pronounced as mu/myu): The average of every observation in an entire population.\nSample mean \\(\\bar{x}\\) (pronounced as x-bar): The average of observations in a sample, used to estimate the population mean.\n\nThe calculation is the same in both cases. The only difference is whether we are averaging the entire population or just a sample of it.\n\n\n\n\nMedian\nThe median is the middle value when observations are arranged in numerical order.\nFor an odd number of observations, the median is the middle value. For an even number, it is the average of the two middle values.\nUsing our example:\n\\[\n200,000,\\ 210,000,\\ \\boxed{215,000},\\ 225,000,\\ 500,000\n\\]\nThe median is $215,000.\nUnlike the mean, the median is not substantially influenced by unusually high or low observations. This makes it particularly useful when analyzing real estate markets where sale prices may be skewed.\n\n\nMode\nThe mode is the value or category that appears most frequently in a dataset.\nThe mode is useful when working with information that describes a property rather than measures it. For example, you cannot meaningfully average home styles, quality ratings, or garage types. Instead, the mode tells us which category appears most often.\nA dataset can have one mode, multiple modes, or no mode at all."
+    "objectID": "unit1/m09/s3-calibrating-cost-rates-without-tweaking.html",
+    "href": "unit1/m09/s3-calibrating-cost-rates-without-tweaking.html",
+    "title": "S3 Calibrating Cost Rates Without Tweaking (R, Excel T5)",
+    "section": "",
+    "text": "Objective: Derive a local multiplier from sales with an interval and document it.\nKey idea: Calibration has a stopping rule; tweaking does not.\nPrevents: Nudging a rate until the value lands.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "9 The Cost Approach Side",
+      "9.3 Calibrating Cost Rates Without Tweaking"
+    ]
   },
   {
-    "objectID": "concepts/1-1-measures-central-tendency.html#calculating-in-excel",
-    "href": "concepts/1-1-measures-central-tendency.html#calculating-in-excel",
-    "title": "1.1 Measures of Central Tendency",
-    "section": "Calculating in Excel",
-    "text": "Calculating in Excel\nExcel makes it easy to calculate measures of central tendency without performing the calculations manually.\n\n\n\nMeasure\nExcel Formula\n\n\n\n\nMean\n=AVERAGE(range)\n\n\nMedian\n=MEDIAN(range)\n\n\nMode\n=MODE.SNGL(range)\n\n\n\nFor the five sale prices in our example, the results would be:\n\n\n\nMeasure\nResult\n\n\n\n\nMean\n$270,000\n\n\nMedian\n$215,000\n\n\nMode\nNo mode\n\n\n\nNote: Excel’s MODE.SNGL() function identifies the most frequently occurring numerical value. For categorical information such as home styles or garage types, a PivotTable or frequency count is more appropriate.\n\nOutliers\nAn outlier is an observation that differs substantially from the other values in a dataset.\nIn real estate, an unusually high sale price might result from a luxury property, an atypical transaction, or circumstances that make the sale less representative of the broader market.\nIn our examples above, the $500,000 sale pulls the average considerably higher than most of the other sales. The median, however, remains $215,000.\nThis illustrates why understanding the distribution of our data is just as important as calculating its average.\n\n\n\n\n\n\nTip\n\n\n\nThe mean is always pulled toward the tail of a skewed distribution"
+    "objectID": "unit1/m09/s4-location-neighborhoods-and-residual-maps.html",
+    "href": "unit1/m09/s4-location-neighborhoods-and-residual-maps.html",
+    "title": "S4 Location, Neighborhoods, and Residual Maps (R)",
+    "section": "",
+    "text": "Objective: Plot residuals by area and spot clustering, conceptually.\nKey idea: Location effects hide in the residuals.\nPrevents: Ignoring spatial patterns.\n\n\n\n Back to top",
+    "crumbs": [
+      "Regression",
+      "9 The Cost Approach Side",
+      "9.4 Location, Neighborhoods, and Residual Maps"
+    ]
   },
   {
-    "objectID": "concepts/1-1-measures-central-tendency.html#additional-resources",
-    "href": "concepts/1-1-measures-central-tendency.html#additional-resources",
-    "title": "1.1 Measures of Central Tendency",
-    "section": "Additional Resources",
-    "text": "Additional Resources"
+    "objectID": "red-flags.html",
+    "href": "red-flags.html",
+    "title": "Red-Flag Guide",
+    "section": "",
+    "text": "Back to top",
+    "crumbs": [
+      "Resources",
+      "Red-Flag Guide"
+    ]
   },
   {
-    "objectID": "concepts/1-1-measures-central-tendency.html#terms-in-this-section",
-    "href": "concepts/1-1-measures-central-tendency.html#terms-in-this-section",
-    "title": "1.1 Measures of Central Tendency",
-    "section": "Terms in this section",
-    "text": "Terms in this section\nMean, median, mode, skew, and outlier. See the Glossary."
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Statistics for Mass Appraisers",
+    "section": "",
+    "text": "Mass appraisal depends on thousands of data points and countless professional judgments. Yet the statistical tools that could help us test those judgments, explain our conclusions, and improve our work are often overlooked.\nToo often, we calculate figures without understanding what they mean, apply adjustments without adequately supporting them, and produce reports that are difficult to explain, let alone defend. We have no shortage of numbers. What we sometimes lack is an understanding of what those numbers are trying to tell us.\nThis website is an attempt to remedy that. It’s time we got better acquainted with statistics.\nHere you’ll find practical lessons on statistical concepts, the assumptions behind them, how to interpret common metrics, and how to put them to work in appraisal reporting, including the sales ratio studies. Statistics is a tool, and like any tool, it’s considerably more useful when you know how to use it.\nOur work deserves to be understood, our conclusions deserve to be supported, and the public deserves more than a number with a question mark hanging over it.",
+    "crumbs": [
+      "Resources",
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#disclaimer",
+    "href": "index.html#disclaimer",
+    "title": "Statistics for Mass Appraisers",
+    "section": "Disclaimer",
+    "text": "Disclaimer\n\n\n\n\n\n\nThis is an independent educational guide. It is not affiliated with, endorsed by, sponsored by, or reviewed by any government agency, regulator, licensing body, or professional organization, including the International Association of Assessing Officers (IAAO).\nEverything here is one person’s interpretation. All text, examples, and opinions are my own. Nothing on this site declares accepted appraisal practice, and nothing on it is legal, tax, appraisal, or other professional advice. It does not replace the standards, statutes, administrative rules, or office procedures that apply to your work. Please follow all state and governing rules before adhearing to my advice.\nIAAO material is referenced as a study aid only. IAAO owns its publications. For official requirements, read the official documents, not this summary.\nThe data is public or fabricated. No data from any employer or government office appears on this site.\nErrors are possible. I have worked to make this accurate, but you use it at your own risk. If you find a mistake, please tell me through the feedback form.",
+    "crumbs": [
+      "Resources",
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#about-the-author",
+    "href": "index.html#about-the-author",
+    "title": "Statistics for Mass Appraisers",
+    "section": "About the Author",
+    "text": "About the Author\n\n\n\n\nI’m Wyatt. I work in mass appraisal and come from a background in data science.\nWhen I entered the appraisal profession, I found a field full of talented people doing important work, but one that could stand to make better use of statistics. It seemed a shame to have so much data at our disposal and so little guidance on what to do with it.\nAfter several people approached me about teaching and providing workshops, I decided to put together something more permanent: a practical resource that people could keep coming back to when the numbers stopped making sense.\nConsider this a place to learn, ask questions, challenge assumptions, and perhaps discover that statistics aren’t nearly as troublesome as we’ve made them out to be.",
+    "crumbs": [
+      "Resources",
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#additional-references",
+    "href": "index.html#additional-references",
+    "title": "Statistics for Mass Appraisers",
+    "section": "Additional References",
+    "text": "Additional References\nHere is the offical IAAO sources for Sales Ratio\n\nIAAO Standard on Ratio Studies (PDF). The authority behind Unit 2.\nIAAO website\n\nStatQuest is a great silly way to learn statistics. Josh Starmer, the creator of this channel has done a phenomenal job creating videos that I have used throughout this course to help explain confusing topics clearly.\n\nStatQuest Website\nYoutube - Statistics Fundamentals\nYoutube - Linear Regression and Linear Models\n\nCrash Course is also featured heavily throughout this course.\n\nYoutube - Crash Course: Statistics\n\nOther Great Resources Include:\n\nStorytelling with Data This website offers tutorials on creating all kinds of charts in Excel, but the book is equally valuable for teaching you how to communicate more effectively through data visualization.\nNaked Statistics: Stripping the Dread from the Data This book introduces statistical concepts with almost no math, yet fundamentally changed how I think about and use data in my work.",
+    "crumbs": [
+      "Resources",
+      "Home"
+    ]
   },
   {
     "objectID": "concepts/1-3-iqr-z-score.html",
@@ -1472,5 +1388,113 @@
     "title": "1.3 Outliers and Standardization",
     "section": "Terms in this section",
     "text": "Terms in this section\nNormal distribution, z-score, skew, outlier, standard deviation, and log. See the Glossary."
+  },
+  {
+    "objectID": "unit2/m05/s3-defending-a-ratio-study.html",
+    "href": "unit2/m05/s3-defending-a-ratio-study.html",
+    "title": "S3 Defending a Ratio Study (V, Excel)",
+    "section": "",
+    "text": "Objective: Answer common challenges with before and after examples.\nKey idea: Decisions made before seeing results are your defense.\nPrevents: Stratification fishing and after-the-fact sampling.\n\n\n\n Back to top",
+    "crumbs": [
+      "Sales Ratio",
+      "15 From Study to Action",
+      "15.3 Defending a Ratio Study"
+    ]
+  },
+  {
+    "objectID": "unit2/m05/s4-capstone-a-full-ratio-study.html",
+    "href": "unit2/m05/s4-capstone-a-full-ratio-study.html",
+    "title": "S4 Capstone: A Full Ratio Study (R, Excel and browser R, quiz)",
+    "section": "",
+    "text": "Objective: Run an end-to-end study on sample data.\nKey idea: The sequence matters as much as the pieces.\nPrevents: Knowing the pieces but not the order.\n\n\n\n Back to top",
+    "crumbs": [
+      "Sales Ratio",
+      "15 From Study to Action",
+      "15.4 Capstone: A Full Ratio Study"
+    ]
+  },
+  {
+    "objectID": "unit2/m04/s3-prb.html",
+    "href": "unit2/m04/s3-prb.html",
+    "title": "S3 PRB (B, Excel using Unit 1 regression)",
+    "section": "",
+    "text": "Objective: Regress the ratio on a value proxy and read the coefficient.\nKey idea: PRB reads how the ratio changes as value doubles.\nPrevents: Misreading sign and size.\n\n\n\n Back to top",
+    "crumbs": [
+      "Sales Ratio",
+      "14 Uniformity",
+      "14.3 PRB"
+    ]
+  },
+  {
+    "objectID": "unit2/m04/s1-cod.html",
+    "href": "unit2/m04/s1-cod.html",
+    "title": "S1 COD (B, Excel)",
+    "section": "",
+    "text": "Objective: Compute and interpret COD with its sample size.\nKey idea: Small samples make COD swing.\nPrevents: Reading COD without n.\n\n\n\n Back to top",
+    "crumbs": [
+      "Sales Ratio",
+      "14 Uniformity",
+      "14.1 COD"
+    ]
+  },
+  {
+    "objectID": "unit2/m03/s1-median-mean-weighted-mean.html",
+    "href": "unit2/m03/s1-median-mean-weighted-mean.html",
+    "title": "S1 Median, Mean, Weighted Mean (R, Excel)",
+    "section": "",
+    "text": "Objective: Say what each measures and why the median leads.\nKey idea: The weighted mean favors expensive properties.\nPrevents: Reporting the wrong center.\n\n\n\n Back to top",
+    "crumbs": [
+      "Sales Ratio",
+      "13 Level and Testing",
+      "13.1 Median, Mean, Weighted Mean"
+    ]
+  },
+  {
+    "objectID": "unit2/m03/s2-confidence-interval-for-the-median-ratio.html",
+    "href": "unit2/m03/s2-confidence-interval-for-the-median-ratio.html",
+    "title": "S2 Confidence Interval for the Median Ratio (B, Excel T7)",
+    "section": "",
+    "text": "Objective: Read the interval against the acceptable range.\nKey idea: Compare an interval to a range, not a point.\nPrevents: Comparing a bare estimate to a range.\n\n\n\n Back to top",
+    "crumbs": [
+      "Sales Ratio",
+      "13 Level and Testing",
+      "13.2 Confidence Interval for the Median Ratio"
+    ]
+  },
+  {
+    "objectID": "unit2/m01/s3-reading-the-state-s-report.html",
+    "href": "unit2/m01/s3-reading-the-state-s-report.html",
+    "title": "S3 Reading the State’s Report (R)",
+    "section": "",
+    "text": "Objective: Locate each statistic and acceptable range in the report.\nKey idea: Every number has a source and a reason.\nPrevents: Taking the report as a verdict rather than a measurement.\n\n\n\n Back to top",
+    "crumbs": [
+      "Sales Ratio",
+      "11 What the Ratio Study Is",
+      "11.3 Reading the State's Report"
+    ]
+  },
+  {
+    "objectID": "unit2/m01/s2-the-sample-valid-sales-time-adjustment-sales-cha.html",
+    "href": "unit2/m01/s2-the-sample-valid-sales-time-adjustment-sales-cha.html",
+    "title": "S2 The Sample: Valid Sales, Time Adjustment, Sales Chasing (R, Excel)",
+    "section": "",
+    "text": "Objective: Show how sample choices move the statistics.\nKey idea: The sample can be shaped, and the shape shows up in the result.\nPrevents: Shaping the sample or the values to shape the statistic.\n\n\n\n Back to top",
+    "crumbs": [
+      "Sales Ratio",
+      "11 What the Ratio Study Is",
+      "11.2 The Sample: Valid Sales, Time Adjustment, Sales Chasing"
+    ]
+  },
+  {
+    "objectID": "unit2/m02/s2-outliers-in-ratio-data.html",
+    "href": "unit2/m02/s2-outliers-in-ratio-data.html",
+    "title": "S2 Outliers in Ratio Data (R, Excel T7)",
+    "section": "",
+    "text": "Objective: Apply the Standard’s trimming approach and see its effect on COD.\nKey idea: Trimming changes the answer, so document it.\nPrevents: Trimming to improve COD.\n\n\n\n Back to top",
+    "crumbs": [
+      "Sales Ratio",
+      "12 EDA for Ratios",
+      "12.2 Outliers in Ratio Data"
+    ]
   }
 ]
