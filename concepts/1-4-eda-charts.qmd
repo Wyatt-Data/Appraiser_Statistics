@@ -48,6 +48,47 @@ When examining a market trend, look for:
 
 **Watch out:** A change in average sale price does not necessarily indicate appreciation. The composition of sales may have changed. For example, an increase in the number of large homes selling could increase the average price even if individual property values have remained relatively stable.
 
+## Histograms
+
+A histogram shows the distribution of numerical data by grouping observations into intervals, called **bins**. The height of each bar represents the number of observations within that interval.
+
+Histograms are particularly useful for understanding how property values are distributed across a market.
+
+For example, a histogram of residential sale prices can help us identify:
+
+- Where most sales are concentrated.
+- Whether the distribution is symmetrical or skewed.
+- Whether there are multiple peaks in the data.
+- Whether unusually high or low observations are present.
+
+Unlike a bar chart, the bars in a histogram touch because the intervals represent continuous numerical ranges rather than separate categories.
+
+**When to use:** Use histograms when you want to understand the distribution of a numerical variable, such as sale price, square footage, acreage, or price per square foot.
+
+**Watch out for:** The number and width of bins can change how a histogram looks. Too few bins can hide important patterns, while too many can make the distribution difficult to interpret.
+
+## Box Plots
+
+A box plot, sometimes called a box-and-whisker plot, summarizes a dataset using five key values:
+
+1. Minimum
+2. First quartile (Q1)
+3. Median (Q2)
+4. Third quartile (Q3)
+5. Maximum
+
+The box represents the interquartile range (IQR), which contains the middle 50% of observations. The line inside the box represents the median.
+
+Whiskers extend beyond the box to show the range of the data. In many statistical programs, whiskers extend to the most extreme observations within 1.5 times the IQR. Observations beyond that range are displayed as individual points and flagged as potential outliers.
+
+Box plots are especially useful when comparing distributions across multiple groups.
+
+For example, an appraiser could compare residential sale prices across several neighborhoods. A box plot makes it easier to see differences in typical sale prices, variability, and potential outliers.
+
+**When to use:** Use box plots when comparing the distribution of a numerical variable across categories, such as neighborhoods, property types, or market areas.
+
+**Watch out for:** Box plots summarize distributions but do not show every observation. Two datasets can have similar box plots while having very different underlying distributions. Consider using a histogram or scatter plot when you need to investigate the individual observations.
+
 ### Bar and Column Charts
 
 **Use when comparing categories or groups.**
