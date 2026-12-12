@@ -29,7 +29,7 @@ website:
         - section: "Core Concepts"
           contents:
             - text: "1.1 Measures of Central Tendency"
-              href: concepts/1-1measures-central-tendency.qmd
+              href: concepts/1-1-measures-central-tendency.qmd
             - text: "1.2 Measures of Variability"
               href: concepts/1-2-measures-variability.qmd
             - text: "1.3 Outliers and Standardization"
