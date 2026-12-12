@@ -25,7 +25,7 @@ There are several ways to measure the spread of data. We will cover the **5 numb
 
 ### The Five-Number Summary
 
-One of the simplest ways to understand a dataset is to create a **five-number summary**. It consists of:
+One of the simplest ways to understand the spread of a dataset is to create a **five-number summary**. It consists of:
 
 1. Minimum: The smallest observation.
 2. First Quartile (Q1): The value at the 25th percentile.
@@ -81,7 +81,7 @@ $$
 
 Notice that the formulas are nearly identical. The differences are:
 
-- The population formula calculates $\sigma$ while the sample formula calculates s. (Spread of entire population or a sample.)
+- The population formula calculates $\sigma$ while the sample formula calculates $s$.
 - The population formula uses the population mean ($\mu$), while the sample formula uses the sample mean ($\bar{x}$).
 - The population formula divides by the total number of observations ($N$), while the sample formula divides by one less than the sample size ($n-1$).
 (We use uppercase N for a population and lowercase n for a sample.)
@@ -95,7 +95,7 @@ Excel makes calculating standard deviation much easier. You don't need to calcul
 The two formulas are:
 
 - `STDEV.P(data)` Use this when your data includes every observation in the population.
-- `STDEV.S(data)` Use this when your data represents a sample of a larger population.
+- `STDEV.S(data)` Use this when your data represents a sample.
 
 **Remember:** The choice between these two formulas depends on whether you are working with an entire population or a sample.
 
@@ -120,7 +120,7 @@ One nice thing about standard deviation is that it is expressed in the same unit
 
 **Why does this matter in mass appraisal?**
 
-Standard deviation helps us understand how consistent a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.
+Standard deviation helps us understand how consistent a population or sample is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.
 
 ::: {.callout-warning}
 **Standard Deviation Is Not Standard Error**
@@ -130,15 +130,15 @@ These two terms are related, but they measure different things.
 - **Standard deviation** Tells us how spread out the numbers in a group are from their average.
 - **Standard error** Tells us how much the average of a sample might change if we took a different sample from the same population.
 
-We will cover standard error in a later chapter.
+We will cover standard error in 1.6 Standard Errors and Confidence Intervals.
 :::
 
 ## Additional Resources
 
 <div style="display: flex; justify-content: center;">
   <iframe 
-    width="700" 
-    height="394" 
+    width="65%" 
+    style="aspect-ratio: 16 / 9; height: auto;"
     src="https://www.youtube.com/embed/R4yfNi_8Kqw?si=m_zuLiB1gHpSBQSc"
     title="Measures of Spread: Crash Course Statistics #4"
     allowfullscreen>
