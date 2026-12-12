@@ -34,6 +34,10 @@ website:
               href: concepts/1-2-measures-variability.qmd
             - text: "1.3 Outliers and Standardization"
               href: concepts/1-3-irq-z-score.qmd
+            - text: "1.4 EDA and Charts"
+              href: concepts/1-4-eda-charts.qmd
+            - text: "1.5 Statistical Bias"
+              href: concepts/1-5-statistical-bias.qmd
     - id: unit1
       title: "Unit 1: Paired Sales"
       style: docked
