@@ -1,0 +1,482 @@
+
+# 1.8 Comparing Groups: T-Tests and ANOVA
+
+## Choosing the Right Test
+
+Appraisers frequently need to determine whether two or more groups differ in some meaningful way. For example:
+
+- Do homes with finished basements sell for more than homes without them?
+- Is the average sale price different between two neighborhoods?
+- Did a reassessment result in a measurable change in assessed values?
+- Do three different property classes have different average assessment ratios?
+
+These questions involve comparing groups or comparing a sample against a known value. The appropriate test depends primarily on three things:
+
+1. **How many groups are being compared?**
+2. **Are the observations independent or related?**
+3. **Are we comparing means or examining differences in distributions or ranks?**
+
+The following guide will help determine which test to use.
+
+### Quick Selection Guide
+
+| Comparison | Parametric Test | Non-Parametric Alternative |
+|---|---|---|
+| One sample vs. a known value | One-sample t-test | Sign test / Wilcoxon signed-rank |
+| Two independent groups | Independent two-sample t-test | Mann-Whitney U |
+| Two related measurements | Paired t-test | Wilcoxon signed-rank |
+| Three or more independent groups | One-way ANOVA | Kruskal-Wallis |
+| Three or more related measurements | Repeated-measures ANOVA | Friedman |
+| Two categorical factors | Two-way ANOVA | Specialized rank-based or permutation methods |
+
+The non-parametric alternatives generally compare ranks or distributions rather than directly testing differences in means.
+
+### Independent vs. Paired Samples
+
+This distinction is especially important.
+
+**Independent samples** consist of observations that are unrelated to one another. One property's sale price does not depend on another property's sale price.
+
+Example: Comparing sale prices between homes in two different neighborhoods.
+
+**Paired samples** consist of related observations, usually two measurements of the same subject or matched subjects.
+
+Example: Comparing assessed values for the same properties before and after a reassessment.
+
+A useful rule: If each observation in one group has a natural counterpart in the other group, a paired test may be appropriate.
+
+### Parametric vs. Non-Parametric Tests
+
+Parametric tests make assumptions about the underlying data, most notably the distribution of the observations or model errors. They typically compare means.
+
+Non-parametric tests make fewer assumptions about the underlying distribution. They often work with ranks instead of the original measurements.
+
+Neither approach is automatically better. The choice depends on the data, the research question, and whether the assumptions of the test are reasonably satisfied.
+
+A few considerations:
+
+- Observations should be independent unless the test explicitly accounts for pairing or repeated measurements.
+- T-tests and ANOVA assume approximate normality of the relevant errors or differences. This is particularly important with small samples.
+- Traditional independent t-tests and ordinary ANOVA assume equal population variances. Welch's t-test and Welch's ANOVA relax this assumption.
+- Non-parametric tests are not a universal solution to poor data. They do not correct for dependent observations, poor sampling, or problematic data collection.
+
+## Running T-Tests in Excel
+
+Excel provides several ways to conduct t-tests. The easiest is through the Analysis ToolPak, an add-in that provides statistical analysis tools.
+
+### Enabling the Analysis ToolPak
+
+If you have not already enabled it:
+
+1. Open Excel and select **File**.
+2. Select **Options**.
+3. Select **Add-ins**.
+4. At the bottom, select **Excel Add-ins** and click **Go**.
+5. Check **Analysis ToolPak** and click **OK**.
+
+You should now see **Data Analysis** under the Data tab.
+
+### One-Sample T-Test
+
+A one-sample t-test determines whether the mean of a sample differs significantly from a specified value.
+
+**Appraisal Example**
+
+Suppose we want to determine whether the average sale price of residential properties in a particular market differs from $350,000.
+
+Our hypotheses are:
+
+- Null hypothesis: The population mean sale price is $350,000.
+- Alternative hypothesis: The population mean sale price is different from $350,000.
+
+Excel's Analysis ToolPak does not include a dedicated one-sample t-test, but we can calculate one using standard Excel formulas.
+
+Suppose sale prices are stored in cells A2:A51.
+
+First, calculate the following:
+
+| Calculation | Excel Formula |
+|---|---|
+| Sample size | `=COUNT(A2:A51)` |
+| Sample mean | `=AVERAGE(A2:A51)` |
+| Sample standard deviation | `=STDEV.S(A2:A51)` |
+| Standard error | `=B3/SQRT(B1)` |
+
+Assume the sample size is in B1, the mean is in B2, and the standard deviation is in B3.
+
+Calculate the t-statistic:
+
+`=(B2-350000)/(B3/SQRT(B1))`
+
+Then calculate the two-tailed p-value:
+
+`=T.DIST.2T(ABS(B4),B1-1)`
+
+Here, B4 contains the calculated t-statistic.
+
+**Interpreting the Result**
+
+If the p-value is below our chosen significance level, commonly 0.05, we reject the null hypothesis. There is evidence that the population mean differs from $350,000.
+
+If the p-value is greater than 0.05, we fail to reject the null hypothesis. We do not have sufficient evidence to conclude that the population mean differs from $350,000.
+
+### Independent Two-Sample T-Test
+
+An independent two-sample t-test compares the means of two unrelated groups.
+
+**Appraisal Example**
+
+Suppose we want to determine whether residential properties with finished basements sell for more than properties without finished basements.
+
+We have two groups:
+
+- Group 1: Properties with finished basements.
+- Group 2: Properties without finished basements.
+
+Our hypotheses are:
+
+- Null hypothesis: The two population means are equal.
+- Alternative hypothesis: The two population means are different.
+
+**Preparing the Data**
+
+Place the sale prices for each group in separate columns.
+
+| Finished Basement | No Finished Basement |
+|---:|---:|
+| $410,000 | $365,000 |
+| $425,000 | $350,000 |
+| $395,000 | $370,000 |
+| $440,000 | $355,000 |
+| $420,000 | $380,000 |
+
+**Running the Test**
+
+1. Select **Data**.
+2. Select **Data Analysis**.
+3. Choose **t-Test: Two-Sample Assuming Unequal Variances**.
+4. Select the input ranges for each group.
+5. Set the hypothesized mean difference to 0.
+6. Set the significance level to 0.05.
+7. Select an output location and click OK.
+
+The unequal variances version is also known as Welch's t-test. It does not require the two populations to have equal variances and is generally a sensible default for independent groups.
+
+**Interpreting the Output**
+
+Focus on these three values:
+
+- **Mean:** The average for each group.
+- **t Stat:** The calculated test statistic.
+- **P(T<=t) two-tail:** The two-tailed p-value.
+
+If the two-tailed p-value is below 0.05, there is evidence of a difference between the population means.
+
+Importantly, a statistically significant difference does not establish that the basement itself caused the difference. Other property characteristics may explain some or all of the observed premium.
+
+### Paired Two-Sample T-Test
+
+A paired t-test compares two related measurements.
+
+Instead of comparing two unrelated groups, it examines the differences within each pair.
+
+**Appraisal Example**
+
+Suppose we want to determine whether a reassessment changed the assessed values of residential properties.
+
+We collect assessed values for the same 30 properties before and after reassessment.
+
+Our hypotheses are:
+
+- Null hypothesis: The mean difference between the two assessments is zero.
+- Alternative hypothesis: The mean difference is not zero.
+
+**Preparing the Data**
+
+Place the two measurements side by side, ensuring each row represents the same property.
+
+| Property | Before Reassessment | After Reassessment |
+|---|---:|---:|
+| 1 | $300,000 | $315,000 |
+| 2 | $325,000 | $330,000 |
+| 3 | $280,000 | $295,000 |
+| 4 | $350,000 | $360,000 |
+| 5 | $310,000 | $325,000 |
+
+**Running the Test**
+
+1. Select **Data**.
+2. Select **Data Analysis**.
+3. Choose **t-Test: Paired Two Sample for Means**.
+4. Select the first and second measurement ranges.
+5. Set the hypothesized mean difference to 0.
+6. Set alpha to 0.05.
+7. Select an output location and click OK.
+
+**Interpreting the Output**
+
+Look at the two-tailed p-value.
+
+If it is below 0.05, there is evidence that the mean assessed value changed between the two measurements.
+
+The paired test is useful because it accounts for the fact that the observations come from the same properties. We are examining the changes within properties rather than treating all measurements as unrelated.
+
+## Non-Parametric Alternatives to T-Tests
+
+When the assumptions of a t-test are not reasonably satisfied, a non-parametric alternative may be appropriate.
+
+These tests generally use ranks instead of comparing means directly.
+
+### Sign Test and Wilcoxon Signed-Rank Test
+
+These tests can be used when comparing a sample against a known value or when comparing paired observations.
+
+**Sign Test**
+
+The sign test examines whether observations tend to fall above or below a specified value. For paired observations, it examines whether positive differences occur more frequently than negative differences.
+
+It does not consider the magnitude of the differences.
+
+**Wilcoxon Signed-Rank Test**
+
+The Wilcoxon signed-rank test considers both the direction and the ranked magnitude of differences.
+
+It is generally more informative than the sign test when its assumptions are satisfied.
+
+For example, we could use it to examine whether reassessed values tend to increase or decrease relative to their previous values.
+
+### Mann-Whitney U Test
+
+The Mann-Whitney U test is the non-parametric counterpart commonly used for an independent two-sample t-test.
+
+Instead of comparing group means, it compares the ranks of observations between two independent groups.
+
+**Appraisal Example**
+
+Suppose we want to compare sale prices between two neighborhoods, but the distributions are highly skewed and contain substantial outliers.
+
+The Mann-Whitney U test can help determine whether observations from one neighborhood tend to have higher values than observations from the other.
+
+One important distinction: It is not automatically a test of whether the two population medians differ. That interpretation requires additional assumptions about the shapes of the distributions.
+
+### Running Non-Parametric Tests in Excel
+
+Excel's Analysis ToolPak does not provide built-in options for the sign test, Wilcoxon signed-rank test, or Mann-Whitney U test.
+
+These tests can be calculated using Excel formulas, but the process requires additional steps, particularly when calculating exact p-values or handling tied observations.
+
+For practical purposes, statistical add-ins or dedicated statistical software can make these analyses easier.
+
+## Running ANOVA in Excel
+
+So far, we have compared one or two groups. But what happens when we want to compare three or more?
+
+Running multiple t-tests is generally not the best solution. Each additional test increases the likelihood of obtaining a statistically significant result simply by chance.
+
+Analysis of Variance (ANOVA) addresses this problem by testing whether there is evidence that at least one group mean differs from the others.
+
+### One-Way ANOVA
+
+One-way ANOVA compares the means of three or more independent groups based on one categorical factor.
+
+**Appraisal Example**
+
+Suppose we want to determine whether average residential sale prices differ between three neighborhoods.
+
+Our hypotheses are:
+
+- Null hypothesis: All three population means are equal.
+- Alternative hypothesis: At least one population mean differs.
+
+**Preparing the Data**
+
+Arrange the sale prices into separate columns, with each column representing a neighborhood.
+
+| Neighborhood A | Neighborhood B | Neighborhood C |
+|---:|---:|---:|
+| $310,000 | $350,000 | $395,000 |
+| $320,000 | $360,000 | $405,000 |
+| $305,000 | $355,000 | $415,000 |
+| $315,000 | $365,000 | $400,000 |
+| $325,000 | $345,000 | $410,000 |
+
+**Running the Test**
+
+1. Select **Data**.
+2. Select **Data Analysis**.
+3. Choose **ANOVA: Single Factor**.
+4. Select the entire data range, including column headings.
+5. Choose **Grouped By: Columns**.
+6. Check **Labels in First Row** if applicable.
+7. Set alpha to 0.05.
+8. Select an output location and click OK.
+
+**Interpreting the Output**
+
+The ANOVA output contains several values, but the most important is the p-value.
+
+If the p-value is below 0.05, we reject the null hypothesis. There is evidence that at least one neighborhood has a different population mean sale price.
+
+If the p-value is above 0.05, we fail to reject the null hypothesis.
+
+ANOVA does not tell us which specific neighborhoods differ. It only tells us whether there is evidence of a difference somewhere among the groups.
+
+**What Happens After a Significant ANOVA?**
+
+If the result is statistically significant, we may want to determine which groups differ.
+
+This requires a post-hoc test, such as Tukey's Honestly Significant Difference (HSD).
+
+Post-hoc testing compares individual groups while accounting for the increased risk of false positives from multiple comparisons.
+
+Excel's standard Analysis ToolPak does not provide Tukey's HSD. A statistical add-in or another statistical program may be necessary.
+
+### Two-Way ANOVA
+
+Two-way ANOVA examines the relationship between a numerical outcome and two categorical factors.
+
+Unlike one-way ANOVA, it allows us to examine two different factors simultaneously.
+
+**Appraisal Example**
+
+Suppose we want to examine whether average sale prices vary by:
+
+- Neighborhood.
+- Property type.
+
+We might want to know whether neighborhood is associated with sale prices, whether property type is associated with sale prices, and whether the relationship between neighborhood and sale price differs depending on property type.
+
+That third question is known as an **interaction effect**.
+
+**Running the Test in Excel**
+
+Excel offers two options:
+
+- ANOVA: Two-Factor With Replication.
+- ANOVA: Two-Factor Without Replication.
+
+**With Replication**
+
+Use this when you have multiple observations for each combination of factors.
+
+For example, you have several residential sales and several commercial sales in each neighborhood.
+
+1. Arrange the data in a balanced table with repeated observations for each combination of factors.
+2. Select **Data Analysis**.
+3. Choose **ANOVA: Two-Factor With Replication**.
+4. Select the input range.
+5. Specify the number of observations per group (rows per sample).
+6. Set alpha to 0.05.
+7. Run the analysis.
+
+This version allows you to examine the main effects of both factors and their interaction.
+
+**Without Replication**
+
+Use this when you have only one observation for each combination of factors.
+
+For example, you have one summary value for each combination of neighborhood and property type.
+
+1. Arrange the data in a rectangular table.
+2. Select **Data Analysis**.
+3. Choose **ANOVA: Two-Factor Without Replication**.
+4. Select the input range.
+5. Set alpha to 0.05.
+6. Run the analysis.
+
+This version examines the two main effects but cannot independently estimate an interaction effect.
+
+**An Important Limitation**
+
+Excel's standard two-way ANOVA procedures have restrictions on data layout and assumptions. In particular, the two-factor procedure without replication cannot separate interaction from residual error.
+
+For more complicated appraisal datasets, statistical software may be more appropriate.
+
+### Repeated-Measures ANOVA
+
+Repeated-measures ANOVA is used when the same subjects are measured three or more times, or under three or more related conditions.
+
+**Appraisal Example**
+
+Suppose we want to examine how assessed values change across three consecutive reassessment cycles for the same properties.
+
+Each property contributes three observations:
+
+- Assessment cycle 1.
+- Assessment cycle 2.
+- Assessment cycle 3.
+
+Unlike ordinary one-way ANOVA, these observations are related because they come from the same properties.
+
+The null hypothesis is that the population means across all three measurement periods are equal.
+
+Excel's standard Analysis ToolPak does not provide a dedicated repeated-measures ANOVA procedure. Although its two-factor without replication procedure can sometimes be used for a simple balanced blocked design, it does not provide the full diagnostics and flexibility of a dedicated repeated-measures analysis.
+
+For this type of analysis, dedicated statistical software is generally preferable.
+
+## Non-Parametric Alternatives to ANOVA
+
+ANOVA has non-parametric counterparts that can be useful when the assumptions of the traditional procedure are not appropriate.
+
+### Kruskal-Wallis Test
+
+The Kruskal-Wallis test is the non-parametric counterpart commonly used for one-way ANOVA.
+
+It compares three or more independent groups using ranked observations.
+
+**Appraisal Example**
+
+Suppose we want to compare sale prices across five neighborhoods, but the distributions are heavily skewed.
+
+Rather than comparing the group means, the Kruskal-Wallis test examines whether the groups have different rank distributions.
+
+If the test is statistically significant, we know that at least one group differs. Additional pairwise testing is necessary to identify where the differences occur.
+
+### Friedman Test
+
+The Friedman test is the non-parametric counterpart commonly used for repeated-measures ANOVA.
+
+It is appropriate when the same subjects are measured under three or more related conditions.
+
+**Appraisal Example**
+
+Suppose we want to compare the assessed values of the same properties across three reassessment cycles.
+
+The Friedman test ranks the measurements within each property and evaluates whether the ranks differ systematically across the measurement periods.
+
+### Running These Tests
+
+Like the other non-parametric tests discussed in this chapter, neither Kruskal-Wallis nor Friedman is included in Excel's standard Analysis ToolPak.
+
+You can use statistical add-ins or dedicated statistical software to perform these tests.
+
+## Summary Reference
+
+The following table provides a quick reference for selecting an appropriate test.
+
+| Research Question | Recommended Test |
+|---|---|
+| Does a sample mean differ from a known value? | One-sample t-test |
+| Do two independent group means differ? | Independent t-test (Welch) |
+| Do two related measurements differ? | Paired t-test |
+| Do three or more independent group means differ? | One-way ANOVA |
+| Do two categorical factors affect a numerical outcome? | Two-way ANOVA |
+| Do three or more related measurements differ? | Repeated-measures ANOVA |
+
+| Non-Parametric Alternative | Used For |
+|---|---|
+| Sign test | One sample or paired observations |
+| Wilcoxon signed-rank | One sample or paired observations |
+| Mann-Whitney U | Two independent groups |
+| Kruskal-Wallis | Three or more independent groups |
+| Friedman | Three or more related groups |
+
+## A Final Consideration
+
+T-tests and ANOVA are useful tools for identifying differences between groups. They can help appraisers investigate market behavior, evaluate assessment changes, and examine whether observed differences warrant further investigation.
+
+However, identifying a difference is only the beginning of the analysis.
+
+A statistical test does not explain why a difference exists, whether it is attributable to a particular property characteristic, or whether it should result in an adjustment to value.
+
+Those questions require additional analysis, market knowledge, and professional judgment.
