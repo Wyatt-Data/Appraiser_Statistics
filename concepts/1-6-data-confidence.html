@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -319,7 +348,9 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Standard deviation (SD)</strong> describes how spread out individual observations are around their mean.</p>
 <p><strong>Standard error (SE)</strong> describes how much the sample mean would tend to vary from sample to sample.</p>
 <p>The standard error of a sample mean is estimated using:</p>
-<p>[ SE = ]</p>
+<p><span class="math display">\[
+SE = \frac{s}{\sqrt{n}}
+\]</span></p>
 <p>Where:</p>
 <ul>
 <li>(s) is the sample standard deviation.</li>
@@ -334,7 +365,9 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p>The standard deviation of $45,000 describes the variation among the individual sale prices.</p>
 <p>The standard error is:</p>
-<p>[ SE = $8,216 ]</p>
+<p><span class="math display">\[
+SE = \frac{45,000}{\sqrt{30}} \approx \$8,216
+\]</span></p>
 <p>The standard error of approximately $8,216 describes the estimated variability of the sample mean across repeated samples of this size.</p>
 <p>It does <strong>not</strong> mean that individual property values are typically off by $8,216. It is not a measure of the spread of sale prices, nor is it an estimate of the error in an individual appraisal.</p>
 <table class="caption-top table">
@@ -368,7 +401,9 @@ ul.task-list li input[type="checkbox"] {
 <section id="why-does-standard-error-decrease-as-sample-size-increases" class="level3">
 <h3 class="anchored" data-anchor-id="why-does-standard-error-decrease-as-sample-size-increases">Why Does Standard Error Decrease as Sample Size Increases?</h3>
 <p>Look again at the standard error formula:</p>
-<p>[ SE = ]</p>
+<p><span class="math display">\[
+SE = \frac{s}{\sqrt{n}}
+\]</span></p>
 <p>If the standard deviation stays the same, increasing the sample size reduces the standard error.</p>
 <p>This means that larger samples generally produce more precise estimates of the population mean.</p>
 <p>However, the improvement is not proportional to the increase in sample size. Because sample size is under a square root, we need four times as many observations to cut the standard error in half.</p>
@@ -405,20 +440,28 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="confidence-intervals">Confidence Intervals</h2>
 <p>A sample mean gives us a single estimate of the population mean. A <strong>confidence interval</strong> gives us a range of plausible values for that population mean, based on the sample and a chosen confidence level.</p>
 <p>A confidence interval for a population mean, when the population standard deviation is unknown, is calculated as:</p>
-<p>[ {x} t^* () ]</p>
+<p><span class="math display">\[
+\bar{x} \pm t^* \left(\frac{s}{\sqrt{n}}\right)
+\]</span></p>
 <p>Where:</p>
 <ul>
-<li>({x}) is the sample mean.</li>
-<li>(t^*) is the critical value from the t-distribution.</li>
-<li>(s) is the sample standard deviation.</li>
-<li>(n) is the sample size.</li>
-<li>() is the standard error.</li>
+<li><span class="math inline">\(\bar{x}\)</span> is the sample mean.</li>
+<li><span class="math inline">\(t^*\)</span> is the critical value from the t-distribution.</li>
+<li><span class="math inline">\(s\)</span> is the sample standard deviation.</li>
+<li><span class="math inline">\(n\)</span> is the sample size.</li>
+<li><span class="math inline">\(\frac{s}{\sqrt{n}}\)</span> is the standard error.</li>
 </ul>
 <p>The amount added to and subtracted from the sample mean is called the <strong>margin of error</strong>.</p>
-<p>[ ME = t^* SE ]</p>
+<p><span class="math display">\[
+ME = t^* \times SE
+\]</span></p>
 <p>The lower and upper confidence limits are:</p>
-<p>[ = {x} - ME ]</p>
-<p>[ = {x} + ME ]</p>
+<p><span class="math display">\[
+\text{Lower limit} = \bar{x} - ME
+\]</span></p>
+<p><span class="math display">\[
+\text{Upper limit} = \bar{x} + ME
+\]</span></p>
 <section id="why-use-the-t-distribution" class="level3">
 <h3 class="anchored" data-anchor-id="why-use-the-t-distribution">Why Use the t-Distribution?</h3>
 <p>In most appraisal analyses, we do not know the population standard deviation. We estimate it using the sample standard deviation.</p>
@@ -426,14 +469,18 @@ ul.task-list li input[type="checkbox"] {
 <p>The t-distribution is similar to the normal distribution, but it has heavier tails. This accounts for the additional uncertainty that comes from estimating the population standard deviation using a sample.</p>
 <p>As the sample size increases, the t-distribution becomes increasingly similar to the standard normal distribution.</p>
 <p>The critical t-value depends on the confidence level and the degrees of freedom. For a one-sample confidence interval:</p>
-<p>[ df = n - 1 ]</p>
+<p><span class="math display">\[
+df = n - 1
+\]</span></p>
 <p>For example, a sample of 30 observations has 29 degrees of freedom.</p>
 <p>You do not need to memorize critical t-values. Excel can calculate them for you.</p>
 </section>
 <section id="what-does-a-95-confidence-interval-mean" class="level3">
 <h3 class="anchored" data-anchor-id="what-does-a-95-confidence-interval-mean">What Does a 95% Confidence Interval Mean?</h3>
 <p>Suppose we calculate a 95% confidence interval for the average sale price in a market:</p>
-<p>[ $335,000 $365,000 ]</p>
+<p><span class="math display">\[
+\$335,000 \text{ to } \$365,000
+\]</span></p>
 <p>A practical interpretation is:</p>
 <p>“We are 95% confident that the population’s average sale price falls between $335,000 and $365,000.”</p>
 <p>The confidence level describes how reliable the method is over repeated samples. If we repeatedly drew samples in the same way and constructed a 95% confidence interval each time, approximately 95% of those intervals would contain the true population mean.</p>
