@@ -99,9 +99,9 @@ Standard deviation and standard error sound similar, but they describe different
 
 The standard error of a sample mean is estimated using:
 
-\[
+$$
 SE = \frac{s}{\sqrt{n}}
-\]
+$$
 
 Where:
 
@@ -119,9 +119,9 @@ The standard deviation of $45,000 describes the variation among the individual s
 
 The standard error is:
 
-\[
+$$
 SE = \frac{45,000}{\sqrt{30}} \approx \$8,216
-\]
+$$
 
 The standard error of approximately $8,216 describes the estimated variability of the sample mean across repeated samples of this size.
 
@@ -140,9 +140,9 @@ A useful way to remember the distinction:
 
 Look again at the standard error formula:
 
-\[
+$$
 SE = \frac{s}{\sqrt{n}}
-\]
+$$
 
 If the standard deviation stays the same, increasing the sample size reduces the standard error.
 
@@ -165,33 +165,33 @@ A sample mean gives us a single estimate of the population mean. A **confidence 
 
 A confidence interval for a population mean, when the population standard deviation is unknown, is calculated as:
 
-\[
+$$
 \bar{x} \pm t^* \left(\frac{s}{\sqrt{n}}\right)
-\]
+$$
 
 Where:
 
-- \(\bar{x}\) is the sample mean.
-- \(t^*\) is the critical value from the t-distribution.
-- \(s\) is the sample standard deviation.
-- \(n\) is the sample size.
-- \(\frac{s}{\sqrt{n}}\) is the standard error.
+- $\bar{x}$ is the sample mean.
+- $t^*$ is the critical value from the t-distribution.
+- $s$ is the sample standard deviation.
+- $n$ is the sample size.
+- $\frac{s}{\sqrt{n}}$ is the standard error.
 
 The amount added to and subtracted from the sample mean is called the **margin of error**.
 
-\[
+$$
 ME = t^* \times SE
-\]
+$$
 
 The lower and upper confidence limits are:
 
-\[
+$$
 \text{Lower limit} = \bar{x} - ME
-\]
+$$
 
-\[
+$$
 \text{Upper limit} = \bar{x} + ME
-\]
+$$
 
 ### Why Use the t-Distribution?
 
@@ -205,9 +205,9 @@ As the sample size increases, the t-distribution becomes increasingly similar to
 
 The critical t-value depends on the confidence level and the degrees of freedom. For a one-sample confidence interval:
 
-\[
+$$
 df = n - 1
-\]
+$$
 
 For example, a sample of 30 observations has 29 degrees of freedom.
 
@@ -217,9 +217,9 @@ You do not need to memorize critical t-values. Excel can calculate them for you.
 
 Suppose we calculate a 95% confidence interval for the average sale price in a market:
 
-\[
+$$
 \$335,000 \text{ to } \$365,000
-\]
+$$
 
 A practical interpretation is:
 
