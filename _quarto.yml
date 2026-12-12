@@ -40,6 +40,8 @@ website:
               href: concepts/1-5-statistical-bias.qmd
             - text: "1.6 Standard Error and Confidence Intervals"
               href: concepts/1-6-data-confidence.qmd
+            - text: "1.7 Hypothesis Testing and P-Values"
+              href: concepts/1-7-hypothesis-p-value.qmd
     - id: unit1
       title: "Unit 1: Paired Sales"
       style: docked
