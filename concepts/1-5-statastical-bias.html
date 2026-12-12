@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1.5 Statistical Bias (B) – Statistics for Mass Appraisers</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a14099ced6e44f410ca43af757115374.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Statistics for Mass Appraisers</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../concepts/1-1-measures-central-tendency.html"> 
+<span class="menu-text">Core Concepts</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../unit1/m01/s1-mean-median-mode.html"> 
+<span class="menu-text">Regression</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../unit2/m01/s1-ratio-level-and-uniformity.html"> 
+<span class="menu-text">Sales Ratio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://forms.gle/6BftzBymGCYfL7LVA" target="_blank"> 
+<span class="menu-text">Feedback</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">1.5 Statistical Bias (B)</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Statistics can be mathematically correct and still lead us to the wrong conclusion.</p>
+<p>A calculation may be performed perfectly, a regression model may fit the data, and a chart may accurately display the results. Yet the conclusion can still be misleading because of the data we collected, the observations we excluded, or the assumptions we brought to the analysis.</p>
+<p>This is the problem of <strong>statistical bias</strong>.</p>
+<p>Bias occurs when something systematically influences our data, analysis, or interpretation in a way that distorts the conclusions we draw. Sometimes it happens during data collection. Other times, it happens when we interpret the results.</p>
+<p>Understanding bias is important because statistical analysis is only as reliable as the reasoning behind it. The following are some of the most common forms of bias and statistical mistakes to watch for.</p>
+</section>
+<section id="selection-bias" class="level2">
+<h2 class="anchored" data-anchor-id="selection-bias">1. Selection Bias</h2>
+<p>Selection bias occurs when the observations included in an analysis are not representative of the population we want to understand.</p>
+<p>Imagine an appraiser wants to estimate the typical sale price of residential properties in a neighborhood. Instead of examining all available sales, they select only properties that sold through traditional real estate transactions.</p>
+<p>What might be missing?</p>
+<ul>
+<li>Properties transferred between family members.</li>
+<li>Foreclosures and distressed sales.</li>
+<li>New construction.</li>
+<li>Properties sold under unusual circumstances.</li>
+</ul>
+<p>Depending on the question being asked, excluding these observations may be appropriate. But if the appraiser then treats the remaining sales as representative of the entire market, the analysis may be biased.</p>
+<p>The important distinction is that <strong>the sample must represent the population we intend to study</strong>.</p>
+<p>A large sample does not automatically solve this problem. A dataset containing 10,000 unrepresentative observations can be less useful than a carefully selected sample of 500.</p>
+</section>
+<section id="survivorship-bias" class="level2">
+<h2 class="anchored" data-anchor-id="survivorship-bias">2. Survivorship Bias</h2>
+<p>Survivorship bias occurs when we focus only on observations that remain in a dataset while ignoring those that have disappeared.</p>
+<p>This can create a misleading picture because the observations that remain may be systematically different from those that were excluded.</p>
+<p>Consider an appraiser studying properties that have appreciated significantly over the past ten years. They examine properties that still exist in the market and have sufficient historical records.</p>
+<p>But what about properties that were demolished, substantially remodeled, combined with other parcels, or otherwise removed from the dataset?</p>
+<p>If the properties that remain are systematically different from those that disappeared, the analysis may overstate or understate the market trend.</p>
+<p>A more familiar example comes from investing. If we examine only investment funds that are still operating, we may conclude that fund performance is better than it actually was. Poorly performing funds may have closed, leaving only the survivors.</p>
+<p><strong>The lesson:</strong> Always ask what is missing from the dataset and whether those missing observations differ from the ones that remain.</p>
+</section>
+<section id="confirmation-bias" class="level2">
+<h2 class="anchored" data-anchor-id="confirmation-bias">3. Confirmation Bias</h2>
+<p>Confirmation bias occurs when we favor information that supports what we already believe while overlooking or dismissing information that contradicts it.</p>
+<p>This is particularly dangerous because it can influence every stage of statistical analysis.</p>
+<p>Imagine an appraiser believes that properties with remodeled kitchens sell for substantially more than comparable properties without them.</p>
+<p>While analyzing sales, the appraiser might: - Pay more attention to sales that support the belief. - Dismiss contradictory sales as unusual. - Select variables that reinforce the expected relationship. - Interpret ambiguous results in favor of the original assumption.</p>
+<p>The problem is not necessarily intentional manipulation. People naturally tend to notice and remember information that confirms their existing beliefs.</p>
+<p>One way to reduce confirmation bias is to approach analysis with a question rather than a predetermined answer.</p>
+<p>Instead of asking, “How much value does a remodeled kitchen add?” consider asking, “Is there evidence of a consistent relationship between kitchen condition and sale price?”</p>
+<p>The second question leaves room for the data to challenge the original assumption.</p>
+<p><strong>The lesson:</strong> Good analysis should attempt to disprove our assumptions, not simply confirm them.</p>
+</section>
+<section id="publication-bias" class="level2">
+<h2 class="anchored" data-anchor-id="publication-bias">4. Publication Bias</h2>
+<p>Publication bias occurs when certain results are more likely to be reported or published than others.</p>
+<p>For example, imagine researchers conduct 100 studies examining whether a particular property feature affects sale prices. Most find no statistically significant relationship, but a handful report a strong relationship.</p>
+<p>Those few positive findings may receive more attention and be more likely to appear in published reports.</p>
+<p>If we review only the published findings, we may believe the relationship is much more consistent than it actually is.</p>
+<p>This problem can also occur in business reporting. A report might highlight a successful valuation model while leaving unsuccessful experiments undocumented.</p>
+<p><strong>The lesson:</strong> The results we see are not necessarily representative of all the results that were produced.</p>
+</section>
+<section id="recall-bias" class="level2">
+<h2 class="anchored" data-anchor-id="recall-bias">5. Recall Bias</h2>
+<p>Recall bias occurs when people remember or report past events inaccurately.</p>
+<p>This is especially common when data relies on surveys, interviews, or personal recollections.</p>
+<p>For example, imagine asking property owners how much they spent renovating their homes five years ago. Some may remember accurately, while others may underestimate, overestimate, or forget certain expenses.</p>
+<p>The problem becomes more serious when the accuracy of someone’s memory is related to the subject being studied.</p>
+<p>For example, a property owner who recently experienced a large increase in assessed value may remember past renovations differently than someone who did not.</p>
+<p>Whenever possible, recorded information is preferable to relying entirely on memory.</p>
+<p><strong>The lesson:</strong> A person’s recollection of an event is not necessarily an accurate record of that event.</p>
+</section>
+<section id="nonresponse-bias" class="level2">
+<h2 class="anchored" data-anchor-id="nonresponse-bias">6. Nonresponse Bias</h2>
+<p>Nonresponse bias occurs when people who do not participate in a survey or study differ systematically from those who do.</p>
+<p>Imagine a county surveys property owners about their satisfaction with the assessment process.</p>
+<p>Owners who are particularly dissatisfied may be more motivated to respond. Owners who are satisfied or indifferent may ignore the survey.</p>
+<p>If the county uses the responses to estimate overall satisfaction, the results may be misleading.</p>
+<p>The issue is not simply that some people failed to respond. It is that the people who responded may differ from those who did not.</p>
+<p><strong>The lesson:</strong> A survey’s results can be biased even when the questions are well written and the responses are accurately recorded.</p>
+</section>
+<section id="healthy-user-bias" class="level2">
+<h2 class="anchored" data-anchor-id="healthy-user-bias">7. Healthy User Bias</h2>
+<p>Healthy user bias occurs when people who participate in a particular activity or use a particular product differ from those who do not, often in ways that influence the outcome being studied.</p>
+<p>For example, imagine comparing the health outcomes of people who regularly exercise with those who do not.</p>
+<p>It would be tempting to attribute every difference in health outcomes to exercise. However, people who exercise regularly may also have different diets, incomes, medical habits, and lifestyles.</p>
+<p>The same issue can appear in property analysis.</p>
+<p>For example, properties that receive extensive maintenance may also be owned by people who have greater financial resources. If those properties sell for more, it may be difficult to separate the effect of maintenance from the other characteristics associated with ownership.</p>
+<p><strong>The lesson:</strong> The groups being compared may differ in more ways than the one we are studying.</p>
+</section>
+<section id="measurement-bias" class="level2">
+<h2 class="anchored" data-anchor-id="measurement-bias">8. Measurement Bias</h2>
+<p>Measurement bias occurs when data is collected or recorded in a way that systematically distorts the actual value being measured.</p>
+<p>For example, imagine that one appraiser consistently records property condition more favorably than another. Even if both appraisers inspect properties carefully, their ratings may not be directly comparable.</p>
+<p>Other examples include: - Inconsistent definitions of property condition. - Incorrectly recorded square footage. - Different methods of measuring finished living area. - Inconsistent treatment of basement space. - Outdated or inaccurate property characteristics.</p>
+<p>Measurement bias can be particularly difficult to detect because the dataset may appear complete and consistent.</p>
+<p><strong>The lesson:</strong> Consistent data definitions and collection procedures are essential for reliable analysis.</p>
+</section>
+<section id="anchoring-bias" class="level2">
+<h2 class="anchored" data-anchor-id="anchoring-bias">9. Anchoring Bias</h2>
+<p>Anchoring bias occurs when we rely too heavily on an initial piece of information when making a judgment.</p>
+<p>For example, an appraiser may begin an analysis with a property’s previous assessed value. Even after reviewing new sales and market conditions, that original value may influence the final estimate.</p>
+<p>The previous value becomes an anchor.</p>
+<p>Anchoring can also occur when an appraiser sees an asking price, an owner’s estimate, or another appraiser’s opinion before independently analyzing a property.</p>
+<p>The initial number may influence the final conclusion more than the evidence justifies.</p>
+<p><strong>The lesson:</strong> Establish an independent opinion before allowing an initial estimate or outside opinion to influence the analysis.</p>
+</section>
+<section id="availability-bias" class="level2">
+<h2 class="anchored" data-anchor-id="availability-bias">10. Availability Bias</h2>
+<p>Availability bias occurs when we judge how common or important something is based on how easily examples come to mind.</p>
+<p>For example, an appraiser may remember several unusually high sales in a neighborhood and conclude that property values are increasing rapidly.</p>
+<p>Those sales may be memorable precisely because they are unusual. They may not represent the broader market.</p>
+<p>This can lead us to give too much weight to recent, dramatic, or personally memorable observations.</p>
+<p><strong>The lesson:</strong> Memorable examples are not necessarily representative examples. Examine the full dataset rather than relying on the observations that stand out.</p>
+</section>
+<section id="omitted-variable-bias" class="level2">
+<h2 class="anchored" data-anchor-id="omitted-variable-bias">11. Omitted Variable Bias</h2>
+<p>Omitted variable bias occurs when an important variable is excluded from an analysis, causing the estimated relationship between other variables to be misleading.</p>
+<p>Imagine building a regression model to estimate residential sale prices using square footage alone.</p>
+<p>The model may show that larger homes sell for more. However, it may also incorrectly attribute some of the price difference to square footage when the homes differ in location, age, condition, or other important characteristics.</p>
+<p>If an omitted variable is related to both the explanatory variable and the outcome, the estimated relationship can become biased.</p>
+<p>This is one reason multiple regression can be useful. It allows us to account for several property characteristics simultaneously.</p>
+<p>However, adding more variables does not automatically eliminate bias. We still need to understand the market and identify which variables matter.</p>
+<p><strong>The lesson:</strong> A model can produce a convincing relationship while leaving out important factors that influence the outcome.</p>
+</section>
+<section id="confounding-variables" class="level2">
+<h2 class="anchored" data-anchor-id="confounding-variables">12. Confounding Variables</h2>
+<p>A confounding variable is a factor that is related to both the variable being studied and the outcome.</p>
+<p>Confounding can make it difficult to determine whether an observed relationship is genuine or whether another factor is responsible.</p>
+<p>For example, imagine an analysis finds that homes with swimming pools sell for more than homes without swimming pools.</p>
+<p>Does the pool itself explain the difference?</p>
+<p>Perhaps homes with pools are also more likely to be larger, newer, or located in higher-value neighborhoods. These characteristics may explain some or all of the observed price difference.</p>
+<p>The pool and the sale price are associated, but the relationship may be influenced by other variables.</p>
+<p>Confounding is closely related to omitted variable bias, but the terms are not interchangeable. A confounder is the underlying variable creating the problem, while omitted variable bias describes a potential distortion in the estimated relationship.</p>
+<p><strong>The lesson:</strong> Before interpreting a relationship, consider what other variables might explain it.</p>
+</section>
+<section id="correlation-does-not-equal-causation" class="level2">
+<h2 class="anchored" data-anchor-id="correlation-does-not-equal-causation">13. Correlation Does Not Equal Causation</h2>
+<p>Correlation describes a statistical relationship between two variables. Causation means that a change in one variable produces a change in another.</p>
+<p>These are not the same thing.</p>
+<p>Imagine a dataset shows that homes with larger garages tend to sell for more.</p>
+<p>It would be incorrect to conclude that increasing garage size necessarily causes a higher sale price. Larger garages may be associated with larger homes, newer construction, or more expensive neighborhoods.</p>
+<p>There are several possible explanations for a correlation:</p>
+<ol type="1">
+<li>One variable causes the other.</li>
+<li>The second variable causes the first.</li>
+<li>A third variable influences both.</li>
+<li>The relationship is coincidental.</li>
+</ol>
+<p>Statistical analysis can help identify relationships, but establishing causation usually requires stronger evidence and careful research design.</p>
+<p><strong>The lesson:</strong> An observed relationship is a starting point for investigation, not proof of cause and effect.</p>
+</section>
+<section id="simpsons-paradox" class="level2">
+<h2 class="anchored" data-anchor-id="simpsons-paradox">14. Simpson’s Paradox</h2>
+<p>Simpson’s paradox occurs when a relationship observed within several individual groups reverses or disappears when those groups are combined.</p>
+<p>Imagine comparing sale prices between two neighborhoods.</p>
+<p>Within each neighborhood, newer homes sell for more than older homes. However, when all sales are combined, the overall data might show newer homes selling for less.</p>
+<p>How could this happen?</p>
+<p>The two groups may have very different compositions. For example, most newer homes might be located in a lower-value neighborhood, while most older homes might be located in a higher-value neighborhood.</p>
+<p>When the data is combined, the difference between neighborhoods can overwhelm the relationship between age and price.</p>
+<p>This is why analyzing data at different levels of detail is important.</p>
+<p><strong>The lesson:</strong> An overall average can hide relationships that become apparent when the data is separated into meaningful groups.</p>
+</section>
+<section id="data-mining-and-p-hacking" class="level2">
+<h2 class="anchored" data-anchor-id="data-mining-and-p-hacking">15. Data Mining and P-Hacking</h2>
+<p>Data mining occurs when we search through large amounts of data for patterns without a clear question or sufficient consideration of whether those patterns are meaningful.</p>
+<p>Imagine testing dozens of property characteristics against sale price. Eventually, some variable may appear to have a strong statistical relationship simply by chance.</p>
+<p>The more relationships we test, the more likely we are to find something that looks significant even when no meaningful relationship exists.</p>
+<p>P-hacking is a related problem. It occurs when an analyst repeatedly changes the analysis, variables, or sample until a statistically significant result appears.</p>
+<p>For example, an analyst might: - Remove observations until a desired relationship appears. - Test numerous variables but report only the significant ones. - Change the model specification repeatedly. - Stop collecting data once a desired result is reached.</p>
+<p>Exploration is a legitimate part of data analysis. The problem occurs when exploratory findings are presented as though they were planned, independently verified conclusions.</p>
+<p><strong>The lesson:</strong> Patterns discovered through exploration should be tested and validated before being treated as reliable findings.</p>
+</section>
+<section id="small-sample-bias-and-overgeneralization" class="level2">
+<h2 class="anchored" data-anchor-id="small-sample-bias-and-overgeneralization">16. Small Sample Bias and Overgeneralization</h2>
+<p>A small sample does not necessarily produce an incorrect result, but it can produce estimates that are highly uncertain.</p>
+<p>Imagine an appraiser evaluates three vacant land sales and finds that the average price per acre is $25,000.</p>
+<p>That figure may be mathematically correct for those three sales. However, it may not represent the broader market.</p>
+<p>A single unusual transaction could substantially change the average.</p>
+<p>The problem becomes worse when a small sample is used to make broad conclusions about an entire market.</p>
+<p>This is why sample size, variability, and representativeness must be considered together.</p>
+<p><strong>The lesson:</strong> Be cautious about drawing broad conclusions from a small number of observations.</p>
+</section>
+<section id="regression-to-the-mean" class="level2">
+<h2 class="anchored" data-anchor-id="regression-to-the-mean">17. Regression to the Mean</h2>
+<p>Regression to the mean occurs when an unusually high or low observation is followed by an observation that is closer to the average.</p>
+<p>Imagine a property sells for an unusually high price compared with similar properties. If the property sells again under ordinary market conditions, the next sale may be closer to the market average.</p>
+<p>This does not necessarily mean the property lost value. The original sale may simply have been unusually high.</p>
+<p>The same principle applies to assessment ratios, appraisal errors, and market statistics. An unusually high or low result may be followed by a more typical result even without any meaningful change in the underlying conditions.</p>
+<p><strong>The lesson:</strong> Do not assume that an extreme observation represents a lasting pattern. Some extreme results occur by chance.</p>
+</section>
+<section id="base-rate-neglect" class="level2">
+<h2 class="anchored" data-anchor-id="base-rate-neglect">18. Base Rate Neglect</h2>
+<p>Base rate neglect occurs when we focus on a specific piece of information while ignoring how common or uncommon something is overall.</p>
+<p>For example, imagine a model identifies a small group of properties as potentially overvalued. The model may have a high accuracy rate when identifying unusual properties, but if only a small percentage of properties are actually overvalued, many of the flagged properties may not be overvalued.</p>
+<p>The overall prevalence of the condition matters.</p>
+<p>This is especially important when interpreting classification models, screening tools, and statistical predictions.</p>
+<p><strong>The lesson:</strong> A model’s accuracy does not tell the entire story. Consider how common the outcome is before interpreting a prediction.</p>
+</section>
+<section id="ecological-fallacy" class="level2">
+<h2 class="anchored" data-anchor-id="ecological-fallacy">19. Ecological Fallacy</h2>
+<p>The ecological fallacy occurs when we assume that relationships observed across groups must also apply to individuals within those groups.</p>
+<p>For example, imagine a neighborhood has a high average household income and high average property values.</p>
+<p>It would be incorrect to assume that every household in that neighborhood has a high income or that every property has a high value.</p>
+<p>Group-level statistics describe groups. They do not necessarily describe each individual within those groups.</p>
+<p>This distinction matters when working with census data, neighborhood statistics, and geographic valuation models.</p>
+<p><strong>The lesson:</strong> Do not automatically apply group-level patterns to individual properties or property owners.</p>
+</section>
+<section id="misleading-averages" class="level2">
+<h2 class="anchored" data-anchor-id="misleading-averages">20. Misleading Averages</h2>
+<p>An average can be mathematically correct while still creating a misleading impression.</p>
+<p>Consider two neighborhoods with the following sale prices:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Neighborhood A</th>
+<th style="text-align: right;">Neighborhood B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">$250,000</td>
+<td style="text-align: right;">$200,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$260,000</td>
+<td style="text-align: right;">$220,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">$270,000</td>
+<td style="text-align: right;">$240,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$280,000</td>
+<td style="text-align: right;">$260,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">$500,000</td>
+<td style="text-align: right;">$800,000</td>
+</tr>
+</tbody>
+</table>
+<p>Neighborhood B has a higher average sale price, but most of its sales are lower than those in Neighborhood A.</p>
+<p>The unusually high sale in Neighborhood B pulls its mean upward.</p>
+<p>This is why we introduced the mean, median, and measures of spread in earlier sections. No single summary statistic tells us everything about a dataset.</p>
+<p><strong>The lesson:</strong> Always consider the distribution behind an average. Look for outliers, skewness, and differences in variability.</p>
+</section>
+<section id="percentage-and-rate-confusion" class="level2">
+<h2 class="anchored" data-anchor-id="percentage-and-rate-confusion">21. Percentage and Rate Confusion</h2>
+<p>Percentages can be presented in ways that make changes appear larger or smaller than they really are.</p>
+<p>Consider an assessment ratio increasing from 90% to 95%.</p>
+<p>That is an increase of <strong>5 percentage points</strong>, not 5 percent.</p>
+<p>The relative percentage increase is approximately 5.56%.</p>
+<p>These are different ways of describing the same change, and confusing them can lead to misleading conclusions.</p>
+<p>Rates also require careful interpretation. A change in the number of sales, for example, does not necessarily mean the market itself has grown or declined. We need to consider the size of the population or market being measured.</p>
+<p><strong>The lesson:</strong> Be precise about whether you are describing a percentage, percentage-point change, or rate.</p>
+</section>
+<section id="false-precision" class="level2">
+<h2 class="anchored" data-anchor-id="false-precision">22. False Precision</h2>
+<p>False precision occurs when a result is presented with more detail than the underlying data can reasonably support.</p>
+<p>For example, a model may estimate a property’s value at $347,286.</p>
+<p>The number looks precise, but that does not mean the property’s true market value is known to the nearest dollar.</p>
+<p>The model is an estimate based on available data, assumptions, and uncertainty.</p>
+<p>Presenting excessive decimal places or overly specific estimates can create a false sense of confidence.</p>
+<p><strong>The lesson:</strong> The precision of a calculation is not the same as the accuracy of an estimate.</p>
+</section>
+<section id="a-practical-checklist" class="level2">
+<h2 class="anchored" data-anchor-id="a-practical-checklist">A Practical Checklist</h2>
+<p>Before accepting a statistical result, take a moment to ask the following questions:</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Is the sample representative of the population I want to study?</label></li>
+<li><label><input type="checkbox">What observations might be missing from the dataset?</label></li>
+<li><label><input type="checkbox">Could the missing observations be systematically different?</label></li>
+<li><label><input type="checkbox">Am I favoring results that support what I already believe?</label></li>
+<li><label><input type="checkbox">Were the variables measured consistently?</label></li>
+<li><label><input type="checkbox">Could other variables explain the relationship I am observing?</label></li>
+<li><label><input type="checkbox">Am I confusing correlation with causation?</label></li>
+<li><label><input type="checkbox">Is the sample large enough to support the conclusion?</label></li>
+<li><label><input type="checkbox">Could an outlier or unusual observation be influencing the result?</label></li>
+<li><label><input type="checkbox">Have I tested the model or finding using data that was not used to develop it?</label></li>
+<li><label><input type="checkbox">Does the conclusion go further than the evidence supports?</label></li>
+</ul>
+</section>
+<section id="final-thought" class="level2">
+<h2 class="anchored" data-anchor-id="final-thought">Final Thought</h2>
+<p>Statistics are powerful because they allow us to identify patterns, quantify relationships, and draw conclusions from data. But those conclusions are only as reliable as the information and reasoning behind them.</p>
+<p>The greatest danger is not always making a mathematical mistake. Sometimes it is producing a mathematically correct answer to the wrong question.</p>
+<p>As appraisers, we should be willing to question our data, challenge our assumptions, and recognize the limitations of our analysis. A good statistical analysis does not simply support an opinion. It helps us determine whether that opinion is justified.</p>
+</section>
+<section id="terms-in-this-section" class="level2">
+<h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in This Section</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Term</th>
+<th style="text-align: left;">Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Statistical bias</td>
+<td style="text-align: left;">A systematic distortion in data collection, analysis, or interpretation.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Selection bias</td>
+<td style="text-align: left;">A problem that occurs when the observations included in a study are not representative of the intended population.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Survivorship bias</td>
+<td style="text-align: left;">Focusing on observations that remain while overlooking those that have disappeared.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Confirmation bias</td>
+<td style="text-align: left;">Favoring information that supports existing beliefs while overlooking contradictory evidence.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Publication bias</td>
+<td style="text-align: left;">The tendency for certain findings to be reported or published more often than others.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Recall bias</td>
+<td style="text-align: left;">Inaccuracies that occur when people remember or report past events.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nonresponse bias</td>
+<td style="text-align: left;">A problem that occurs when people who do not respond differ systematically from those who do.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Healthy user bias</td>
+<td style="text-align: left;">Differences between people who participate in an activity and those who do not, which may influence observed outcomes.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Measurement bias</td>
+<td style="text-align: left;">Systematic errors in how information is measured or recorded.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Anchoring bias</td>
+<td style="text-align: left;">Relying too heavily on an initial piece of information when making a judgment.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Availability bias</td>
+<td style="text-align: left;">Judging how common something is based on how easily examples come to mind.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Omitted variable bias</td>
+<td style="text-align: left;">Distortion in an estimated relationship caused by leaving out an important variable.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Confounding variable</td>
+<td style="text-align: left;">A variable related to both the explanatory variable and the outcome, potentially distorting their observed relationship.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Correlation</td>
+<td style="text-align: left;">A statistical relationship between two variables.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Causation</td>
+<td style="text-align: left;">A relationship in which a change in one variable produces a change in another.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Simpson’s paradox</td>
+<td style="text-align: left;">A situation in which a relationship observed within groups reverses or disappears when the groups are combined.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Data mining</td>
+<td style="text-align: left;">Searching through data for patterns, sometimes without a sufficiently defined question or validation process.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">P-hacking</td>
+<td style="text-align: left;">Repeatedly changing an analysis until a statistically significant result is obtained.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Regression to the mean</td>
+<td style="text-align: left;">The tendency for unusually high or low observations to be followed by observations closer to the average.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Base rate neglect</td>
+<td style="text-align: left;">Ignoring the overall frequency of an outcome when interpreting specific information.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ecological fallacy</td>
+<td style="text-align: left;">Incorrectly applying group-level relationships to individuals within those groups.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">False precision</td>
+<td style="text-align: left;">Presenting a result with more numerical detail than the data can reasonably support.</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Wyatt-Data\.github\.io\/Appraiser_Statistics\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
