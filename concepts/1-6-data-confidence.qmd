@@ -1,0 +1,465 @@
+
+---
+title: "1.6 Standard Error and Confidence Intervals"
+---
+
+## From Describing Sales to Understanding a Market
+
+In the previous sections, we focused on describing the sales we have. We calculated averages, measured variation, identified unusual observations, and used charts to look for patterns.
+
+But appraisers are often interested in something larger than the sales in front of them. We want to understand the broader market those sales represent.
+
+For example, suppose a neighborhood has 40 qualifying residential sales during the year. We can calculate the average sale price of those 40 properties. But what if we want to use those sales to understand the market more generally, rather than simply describe those particular transactions?
+
+This introduces a new branch of statistics called **inferential statistics**.
+
+Descriptive statistics summarize the data we observe. Inferential statistics use a sample to draw conclusions about a larger population.
+
+This chapter introduces the ideas behind that process. We will look at why sample size matters, how sample means behave, and how to communicate the uncertainty surrounding an estimate.
+
+## Population and Sample
+
+Before discussing standard error and confidence intervals, it is important to distinguish between a population and a sample.
+
+A **population** is the entire group we want to understand. A **sample** is the subset of that population for which we have observations.
+
+In mass appraisal, the population might be all qualifying residential sales in a market area over a defined period. Our sample might be the sales available to us after applying reasonable criteria.
+
+| Concept | Example |
+|:--|:--|
+| Population | All qualifying residential sales in a market during the year |
+| Sample | The 40 qualifying sales available for analysis |
+| Population mean (\(\mu\)) | The true average sale price of all sales in the population |
+| Sample mean (\(\bar{x}\)) | The average sale price of the 40 sales in our sample |
+| Population standard deviation (\(\sigma\)) | The spread of all sale prices in the population |
+| Sample standard deviation (\(s\)) | The spread of sale prices in our sample |
+
+In practice, we usually do not know the population mean or population standard deviation. If we did, there would be little need to estimate them. Instead, we use sample statistics to learn about the population parameters.
+
+The sample mean, for example, is an estimate of the population mean.
+
+That estimate is useful, but it is not guaranteed to equal the population mean. A different sample would likely produce a different result. This is called **sampling variability**.
+
+## The Law of Large Numbers
+
+The Law of Large Numbers describes what happens as we collect more observations.
+
+As the sample size increases, the sample mean tends to get closer to the population mean, provided the observations are drawn from the population in an appropriate way.
+
+Imagine that we want to estimate the average sale price in a market. We begin with a small sample of sales and calculate the mean. Then we add more sales and calculate the mean again.
+
+The estimate will move as new observations are added. With a sufficiently large, representative sample, it will generally become more stable and tend toward the population mean.
+
+This does not mean that every additional sale will move the average closer to the population mean. An individual observation can move the estimate in either direction. The principle describes what happens over the long run as the number of observations grows.
+
+**For appraisers:** A mean calculated from a handful of sales may be heavily influenced by the particular properties that happened to sell. More relevant sales can make the estimate more stable, but only if they represent the market we are trying to understand.
+
+A large sample does not fix a biased sample. If the sales systematically exclude an important segment of the market, collecting more of the same kind of sales may simply give us a more precise estimate of the wrong population.
+
+## The Central Limit Theorem
+
+The Central Limit Theorem explains why we can use probability distributions to make inferences about a population mean.
+
+Imagine repeatedly taking random samples of the same size from a population and calculating the mean of each sample.
+
+Each sample will produce a slightly different mean. If we collect all those sample means and plot them, we create a **sampling distribution of the sample mean**.
+
+The Central Limit Theorem tells us that, under appropriate conditions, this sampling distribution becomes approximately normal as the sample size increases, even if the original population of individual observations is not normally distributed.
+
+This distinction is important:
+
+- The distribution of individual sale prices describes how sale prices vary.
+- The sampling distribution of the mean describes how sample averages vary from sample to sample.
+
+These are not the same distribution.
+
+For example, individual sale prices in a market may be right-skewed because a relatively small number of expensive properties sell for much more than the typical home. The distribution of sample means can still become approximately normal as sample size increases, provided the sampling conditions are appropriate.
+
+The Central Limit Theorem is one of the reasons we can estimate the uncertainty around a sample mean and use that estimate in confidence intervals and hypothesis tests.
+
+### How Large Does the Sample Need to Be?
+
+You may hear that a sample of 30 is large enough for the Central Limit Theorem to apply. This is a common guideline, not a universal rule.
+
+The sample size needed depends on the shape of the population distribution and the sampling process. If the population is fairly symmetrical, the sampling distribution may become approximately normal with a smaller sample. If the population is highly skewed or contains extreme values, a larger sample may be needed.
+
+For property sales, this matters because sale prices can be skewed and markets can contain distinct property types or submarkets.
+
+A sample of 30 sales is not automatically sufficient simply because it contains 30 observations. The sales must also be relevant to the population being studied, and the data should be examined for unusual observations and meaningful differences between groups.
+
+**For appraisers:** Treat 30 as a useful starting point for discussion, not a rule that guarantees a reliable estimate.
+
+## Standard Deviation vs. Standard Error
+
+Standard deviation and standard error sound similar, but they describe different things.
+
+**Standard deviation (SD)** describes how spread out individual observations are around their mean.
+
+**Standard error (SE)** describes how much the sample mean would tend to vary from sample to sample.
+
+The standard error of a sample mean is estimated using:
+
+\[
+SE = \frac{s}{\sqrt{n}}
+\]
+
+Where:
+
+- \(s\) is the sample standard deviation.
+- \(n\) is the sample size.
+- \(\sqrt{n}\) is the square root of the sample size.
+
+Consider a sample of 30 residential sales:
+
+- Mean sale price: $350,000
+- Sample standard deviation: $45,000
+- Sample size: 30
+
+The standard deviation of $45,000 describes the variation among the individual sale prices.
+
+The standard error is:
+
+\[
+SE = \frac{45,000}{\sqrt{30}} \approx \$8,216
+\]
+
+The standard error of approximately $8,216 describes the estimated variability of the sample mean across repeated samples of this size.
+
+It does **not** mean that individual property values are typically off by $8,216. It is not a measure of the spread of sale prices, nor is it an estimate of the error in an individual appraisal.
+
+| Measure | What it describes | Appraisal example |
+|:--|:--|:--|
+| Standard deviation | Variation among individual observations | How much sale prices vary within a market |
+| Standard error | Variation in an estimate across samples | How much the sample mean would vary across repeated samples |
+
+A useful way to remember the distinction:
+
+**Standard deviation describes the sales. Standard error describes the precision of the estimate.**
+
+### Why Does Standard Error Decrease as Sample Size Increases?
+
+Look again at the standard error formula:
+
+\[
+SE = \frac{s}{\sqrt{n}}
+\]
+
+If the standard deviation stays the same, increasing the sample size reduces the standard error.
+
+This means that larger samples generally produce more precise estimates of the population mean.
+
+However, the improvement is not proportional to the increase in sample size. Because sample size is under a square root, we need four times as many observations to cut the standard error in half.
+
+| Change in sample size | Effect on standard error |
+|:--|:--|
+| 2 times as many observations | SE becomes about 71% as large |
+| 4 times as many observations | SE becomes half as large |
+| 9 times as many observations | SE becomes one-third as large |
+| 16 times as many observations | SE becomes one-quarter as large |
+
+This is an important practical consideration. Collecting more data improves precision, but each additional observation generally contributes less improvement than the one before it.
+
+## Confidence Intervals
+
+A sample mean gives us a single estimate of the population mean. A **confidence interval** gives us a range of plausible values for that population mean, based on the sample and a chosen confidence level.
+
+A confidence interval for a population mean, when the population standard deviation is unknown, is calculated as:
+
+\[
+\bar{x} \pm t^* \left(\frac{s}{\sqrt{n}}\right)
+\]
+
+Where:
+
+- \(\bar{x}\) is the sample mean.
+- \(t^*\) is the critical value from the t-distribution.
+- \(s\) is the sample standard deviation.
+- \(n\) is the sample size.
+- \(\frac{s}{\sqrt{n}}\) is the standard error.
+
+The amount added to and subtracted from the sample mean is called the **margin of error**.
+
+\[
+ME = t^* \times SE
+\]
+
+The lower and upper confidence limits are:
+
+\[
+\text{Lower limit} = \bar{x} - ME
+\]
+
+\[
+\text{Upper limit} = \bar{x} + ME
+\]
+
+### Why Use the t-Distribution?
+
+In most appraisal analyses, we do not know the population standard deviation. We estimate it using the sample standard deviation.
+
+When estimating a population mean this way, we use the **t-distribution** to calculate the confidence interval.
+
+The t-distribution is similar to the normal distribution, but it has heavier tails. This accounts for the additional uncertainty that comes from estimating the population standard deviation using a sample.
+
+As the sample size increases, the t-distribution becomes increasingly similar to the standard normal distribution.
+
+The critical t-value depends on the confidence level and the degrees of freedom. For a one-sample confidence interval:
+
+\[
+df = n - 1
+\]
+
+For example, a sample of 30 observations has 29 degrees of freedom.
+
+You do not need to memorize critical t-values. Excel can calculate them for you.
+
+### What Does a 95% Confidence Interval Mean?
+
+Suppose we calculate a 95% confidence interval for the average sale price in a market:
+
+\[
+\$335,000 \text{ to } \$365,000
+\]
+
+A practical interpretation is:
+
+"We are 95% confident that the population's average sale price falls between $335,000 and $365,000."
+
+The confidence level describes how reliable the method is over repeated samples. If we repeatedly drew samples in the same way and constructed a 95% confidence interval each time, approximately 95% of those intervals would contain the true population mean.
+
+For interpreting an individual interval, the important point is that the interval communicates uncertainty around the estimate. It does not guarantee that the population mean is inside the interval.
+
+A confidence interval also depends on the assumptions behind the method. It does not correct for biased sampling, inaccurate measurements, or an incorrectly defined population.
+
+### A Confidence Interval Is Not a Range of Individual Sale Prices
+
+This distinction is especially important.
+
+A confidence interval around the mean describes uncertainty about the **population mean**. It does not describe where individual sale prices are expected to fall.
+
+Suppose a market has:
+
+- Mean sale price: $350,000
+- Standard deviation: $45,000
+- 95% confidence interval for the mean: approximately $333,000 to $367,000
+
+The confidence interval is relatively narrow because it describes the uncertainty around the average.
+
+Individual sale prices may vary much more widely. Many sales could fall outside that interval without contradicting the confidence interval.
+
+| Measure | Question it answers |
+|:--|:--|
+| Standard deviation | How much do individual sale prices vary? |
+| Confidence interval for the mean | How precisely have we estimated the market's average sale price? |
+| Prediction interval | What range might contain an individual future observation? |
+
+A confidence interval should not be presented as the expected range of property values in a market. It is an interval for a population parameter, such as the mean.
+
+## How Sample Size Affects Confidence Intervals
+
+Let's look at how sample size changes the precision of an estimate.
+
+Assume we are analyzing a market with:
+
+- Sample mean: $350,000
+- Sample standard deviation: $45,000
+
+For this exercise, we will hold the mean and standard deviation constant and calculate a 95% confidence interval using three different sample sizes.
+
+| Sample size | Standard error | Approx. margin of error | Approx. 95% confidence interval |
+|---:|---:|---:|:--|
+| 12 | $12,990 | $28,600 | $321,400 to $378,600 |
+| 30 | $8,216 | $16,800 | $333,200 to $366,800 |
+| 120 | $4,107 | $8,100 | $341,900 to $358,100 |
+
+The exact results may vary slightly due to rounding.
+
+Notice how the interval becomes narrower as the sample size increases. The sample mean remains the same, but our estimate becomes more precise.
+
+Going from 12 sales to 120 sales gives us ten times as many observations, but it does not make the estimate ten times more precise. The margin of error falls to roughly 28% of its original size.
+
+This is the square root relationship at work.
+
+### What Does Collecting More Data Buy Us?
+
+A larger sample generally buys us:
+
+- A smaller standard error.
+- A narrower confidence interval.
+- A more stable estimate of the population mean.
+- Less sensitivity to the particular observations included in the sample.
+
+But collecting more data also has costs.
+
+- More time may be required to collect and verify observations.
+- Additional sales may come from less comparable properties or different market segments.
+- Expanding the sample too broadly can mix populations that should be analyzed separately.
+- A larger sample does not eliminate measurement error or selection bias.
+
+The objective is not simply to collect as many sales as possible. It is to collect enough relevant, reliable sales to support the question being asked.
+
+**More data is valuable when it provides more information about the population we intend to study.**
+
+## Calculating a Confidence Interval in Excel
+
+Let's calculate a 95% confidence interval for a sample of residential sales.
+
+Assume the sale prices are listed in cells `B2:B31`.
+
+We will calculate the sample mean, sample standard deviation, standard error, critical t-value, margin of error, and confidence limits.
+
+### Step 1: Calculate the Sample Mean
+
+Use:
+
+```excel
+=AVERAGE(B2:B31)
+```
+
+This calculates the average sale price in the sample.
+
+### Step 2: Calculate the Sample Standard Deviation
+
+Use:
+
+```excel
+=STDEV.S(B2:B31)
+```
+
+We use `STDEV.S` because our sales are being treated as a sample of a larger population.
+
+### Step 3: Calculate the Sample Size
+
+Use:
+
+```excel
+=COUNT(B2:B31)
+```
+
+This counts the numerical observations in the range.
+
+### Step 4: Calculate the Standard Error
+
+Use:
+
+```excel
+=STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))
+```
+
+This divides the sample standard deviation by the square root of the sample size.
+
+### Step 5: Calculate the Critical t-Value
+
+For a 95% confidence interval, use:
+
+```excel
+=T.INV.2T(0.05,COUNT(B2:B31)-1)
+```
+
+The first argument, `0.05`, represents the total area outside the middle 95% of the t-distribution. The second argument is the degrees of freedom, calculated as sample size minus one.
+
+### Step 6: Calculate the Margin of Error
+
+Use:
+
+```excel
+=T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))
+```
+
+This multiplies the critical t-value by the standard error.
+
+### Step 7: Calculate the Confidence Limits
+
+Lower confidence limit:
+
+```excel
+=AVERAGE(B2:B31)-T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))
+```
+
+Upper confidence limit:
+
+```excel
+=AVERAGE(B2:B31)+T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))
+```
+
+You now have the lower and upper limits of a 95% confidence interval for the population mean.
+
+### A More Compact Excel Formula
+
+Excel also provides a function to calculate the margin of error directly:
+
+```excel
+=CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))
+```
+
+This returns the margin of error for a two-sided confidence interval using the t-distribution.
+
+You can then calculate the limits:
+
+```excel
+=AVERAGE(B2:B31)-CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))
+```
+
+```excel
+=AVERAGE(B2:B31)+CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))
+```
+
+Both approaches produce the same confidence interval, subject to rounding.
+
+## Important Considerations for Appraisers
+
+Confidence intervals are useful, but they should not be treated as a substitute for sound appraisal judgment.
+
+Keep the following considerations in mind:
+
+**1. A larger sample is not automatically a better sample.**
+
+The sales must represent the market being studied. Adding unrelated properties can make an estimate less meaningful, even if the sample size increases.
+
+**2. The observations should be reasonably independent.**
+
+The standard formulas assume that observations are independent or that any dependence is appropriately accounted for. Repeated sales of the same property, related transactions, or clusters of similar observations can complicate this assumption.
+
+**3. The population must be clearly defined.**
+
+A confidence interval for the mean sale price of all residential properties in a county answers a different question than an interval for the mean sale price of homes in one neighborhood or property type.
+
+**4. A narrow interval does not prove that the estimate is accurate.**
+
+A confidence interval reflects sampling uncertainty under the assumptions of the method. It does not account for every possible source of error, including biased samples, inaccurate records, or inconsistent data collection.
+
+**5. Consider the distribution and the market context.**
+
+Highly skewed data, extreme observations, and distinct market segments can affect how appropriate a mean-based confidence interval is. Examine the data before relying on the result.
+
+## Final Thought
+
+Every estimate carries some uncertainty. The goal of statistical analysis is not to eliminate uncertainty, but to understand and communicate it.
+
+The sample mean gives us an estimate. Standard error tells us how much that estimate would tend to vary across samples. A confidence interval gives us a practical way to express the uncertainty surrounding the estimate.
+
+For appraisers, this is an important shift in thinking. We are not simply calculating an average from the sales we have. We are using those sales to make an informed statement about a broader market.
+
+The quality of that statement depends on more than the formula. It depends on the quality of the data, the way the sample was selected, and whether the assumptions behind the analysis are reasonable.
+
+## Terms in This Section
+
+| Term | Definition |
+|:--|:--|
+| Inferential statistics | Methods that use sample data to draw conclusions about a larger population. |
+| Population | The entire group we want to understand. |
+| Sample | A subset of the population for which we have observations. |
+| Parameter | A numerical characteristic of a population, such as its mean or standard deviation. |
+| Statistic | A numerical characteristic calculated from a sample. |
+| Sampling variability | The natural variation in a statistic from one sample to another. |
+| Law of Large Numbers | The principle that a sample mean tends toward the population mean as the sample size increases, under appropriate conditions. |
+| Central Limit Theorem | The principle that the sampling distribution of the sample mean tends toward a normal distribution as sample size increases, under appropriate conditions. |
+| Sampling distribution | The distribution of a statistic, such as the sample mean, across repeated samples. |
+| Standard deviation | A measure of the spread of individual observations around their mean. |
+| Standard error | The estimated standard deviation of a sampling distribution. |
+| Confidence interval | A range of values calculated from sample data to estimate a population parameter at a chosen confidence level. |
+| Confidence level | The long-run proportion of intervals that would contain the true population parameter if the sampling process were repeated. |
+| Margin of error | The amount added to and subtracted from a point estimate to form a confidence interval. |
+| t-distribution | A probability distribution used when estimating a population mean with an estimated population standard deviation. |
+| Degrees of freedom | The number of independent pieces of information available for estimating a statistical quantity; for a one-sample t-interval, it is \(n-1\). |
+| Prediction interval | An interval used to describe a range of plausible values for an individual future observation. |
