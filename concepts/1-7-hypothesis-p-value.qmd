@@ -1,0 +1,293 @@
+
+---
+title: "1.6 Hypothesis Testing and P-values"
+---
+
+## From Estimation to Hypothesis Testing
+
+In the previous sections, we discussed how to estimate a market characteristic, measure uncertainty, and construct confidence intervals. But sometimes we want to answer a more specific question:
+
+**Is the relationship we observe in our data likely to reflect a real relationship in the market, or could it reasonably be explained by random variation?**
+
+For example, suppose we analyze residential sales and find that homes with garages sell for more than homes without garages. Does that mean garages contribute value? Or could the difference simply be the result of the particular properties included in our sample?
+
+Hypothesis testing gives us a framework for evaluating these questions.
+
+It does not prove that a relationship exists. Instead, it helps us determine whether the evidence in our sample is strong enough to reject a particular assumption.
+
+## The Null Hypothesis
+
+Every hypothesis test begins with a **null hypothesis**, commonly written as $H_0$.
+
+The null hypothesis represents the assumption we are testing. It generally states that there is no effect, no difference, or no relationship.
+
+The alternative hypothesis, written as $H_1$ or $H_a$, represents what we are looking for evidence to support.
+
+Consider a question about garage premiums:
+
+- **Null hypothesis ($H_0$):** The average garage premium is zero.
+- **Alternative hypothesis ($H_a$):** The average garage premium is not zero.
+
+In statistical notation:
+
+$$
+H_0: \beta_{\text{garage}} = 0
+$$
+
+$$
+H_a: \beta_{\text{garage}} \neq 0
+$$
+
+Here, $\beta_{\text{garage}}$ represents the estimated contribution associated with having a garage.
+
+Notice that the alternative hypothesis does not say the garage premium must be positive. It simply says the premium is different from zero. This is called a **two-tailed test**.
+
+If our question were specifically whether garages increase value, we could instead use a one-tailed test:
+
+$$
+H_a: \beta_{\text{garage}} > 0
+$$
+
+The direction of the test should be determined before examining the results, not selected afterward to produce a more favorable conclusion.
+
+## Understanding the P-value
+
+The p-value helps us evaluate how compatible our observed results are with the null hypothesis.
+
+More specifically, it measures the probability of obtaining a result at least as extreme as the one observed, assuming the null hypothesis is true and the assumptions of the test are satisfied.
+
+This is an important distinction:
+
+**A p-value is not the probability that the null hypothesis is true.**
+
+It also does not tell us the probability that our result occurred purely by chance in the everyday sense of that phrase.
+
+Instead, it asks:
+
+*If the true garage premium were zero, how surprising would our observed result be?*
+
+### A small p-value
+
+A small p-value means the observed result would be relatively unusual if the null hypothesis were true.
+
+For example, a p-value of 0.003 means that, assuming the true garage premium is zero, a result at least as extreme as the one observed would occur about 0.3% of the time under the statistical model.
+
+This provides evidence against the null hypothesis.
+
+### A large p-value
+
+A large p-value means the observed result is not particularly unusual under the null hypothesis.
+
+It does not prove that the null hypothesis is correct. It simply means we do not have sufficient evidence to reject it.
+
+A large p-value might occur because:
+
+- The effect is genuinely small or nonexistent.
+- The sample contains too few observations.
+- The data are highly variable.
+- The estimate is too imprecise to distinguish the effect from zero.
+
+A failure to reject the null hypothesis is not the same as proving that no effect exists.
+
+## Significance Level (Alpha)
+
+Before conducting a hypothesis test, we typically establish a threshold called the **significance level**, represented by $\alpha$.
+
+The significance level determines how small a p-value must be before we reject the null hypothesis.
+
+A common choice is:
+
+$$
+\alpha = 0.05
+$$
+
+This gives us the following decision rule:
+
+| P-value | Decision |
+|:--|:--|
+| $p < 0.05$ | Reject the null hypothesis |
+| $p \geq 0.05$ | Fail to reject the null hypothesis |
+
+If we use a significance level of 0.05, we are accepting a 5% risk of rejecting a true null hypothesis, assuming the test's conditions are met. This is known as a **Type I error**, or false positive.
+
+Other significance levels are possible. A researcher might choose 0.01 when stronger evidence is desired or 0.10 in certain exploratory settings.
+
+The important point is that alpha is a threshold we establish before evaluating the results. It is not a measure of how important an effect is.
+
+## A Worked Example: Does a Garage Contribute Value?
+
+Suppose we collect residential sales and use a statistical test to evaluate whether homes with garages sell for more than homes without garages, after accounting for other relevant property characteristics.
+
+Our hypotheses are:
+
+$$
+H_0: \beta_{\text{garage}} = 0
+$$
+
+$$
+H_a: \beta_{\text{garage}} \neq 0
+$$
+
+The regression produces the following result:
+
+| Measure | Result |
+|:--|--:|
+| Estimated garage coefficient | $12,500 |
+| Standard error | $4,000 |
+| P-value | 0.004 |
+
+We establish a significance level of 0.05.
+
+Because the p-value is 0.004, which is smaller than 0.05, we reject the null hypothesis.
+
+**What can we conclude?**
+
+The data provide statistically significant evidence that the garage coefficient is different from zero, assuming the regression model and its statistical assumptions are appropriate.
+
+The estimated coefficient is $12,500, suggesting that the presence of a garage is associated with an estimated $12,500 increase in sale price, holding the other included variables constant.
+
+However, the p-value does not tell us whether $12,500 is the correct adjustment, whether the adjustment is appropriate for every market segment, or whether the regression has accounted for all relevant property characteristics.
+
+Statistical significance is evidence about a relationship. It is not proof that the model is correct.
+
+## What Hypothesis Testing Cannot Tell Us
+
+A hypothesis test is useful, but it has important limitations.
+
+It cannot tell us:
+
+- Whether an estimated effect is large enough to matter in the market.
+- Whether the model includes all relevant variables.
+- Whether the data are representative of the population we want to understand.
+- Whether a relationship is causal.
+- Whether an adjustment is appropriate for every property or neighborhood.
+- Whether the estimate is accurate simply because its p-value is small.
+
+A statistically significant result can still be misleading if the data are biased, the model is poorly specified, or important variables have been omitted.
+
+Likewise, a statistically insignificant result does not establish that an effect is zero.
+
+Hypothesis testing evaluates evidence within the assumptions of a statistical model. It does not validate the entire analysis.
+
+## Statistical Significance vs. Practical Significance
+
+One of the most important distinctions in regression analysis is the difference between **statistical significance** and **practical significance**.
+
+Statistical significance asks whether an estimated effect is distinguishable from zero.
+
+Practical significance asks whether the estimated effect is meaningful in the real world.
+
+These are not the same question.
+
+Consider two regression results:
+
+| Measure | Regression A | Regression B |
+|:--|--:|--:|
+| Estimated garage coefficient | $1,000 | $15,000 |
+| Standard error | $250 | $9,000 |
+| P-value | 0.001 | 0.096 |
+| 95% confidence interval | $510 to $1,490 | -$2,640 to $32,640 |
+
+*Illustrative results. The confidence intervals and p-values are rounded.*
+
+At first glance, Regression A might appear to provide stronger evidence because its p-value is much smaller.
+
+However, look at what the estimates actually tell us.
+
+### Regression A: Small effect, strong evidence
+
+The estimated garage coefficient is $1,000.
+
+Its p-value is 0.001, meaning the result would be very unusual if the true coefficient were zero, under the assumptions of the model.
+
+The confidence interval is relatively narrow, suggesting that the estimate is fairly precise.
+
+We have strong statistical evidence that the coefficient differs from zero. However, the estimated effect is only $1,000.
+
+Whether that amount is meaningful depends on the market and the purpose of the analysis.
+
+### Regression B: Larger effect, weaker evidence
+
+The estimated garage coefficient is $15,000.
+
+This is a substantially larger estimated effect than Regression A. However, the p-value is 0.096, which exceeds our significance threshold of 0.05.
+
+We therefore fail to reject the null hypothesis.
+
+The confidence interval is also much wider. It includes zero, as well as values that would represent a substantial positive premium.
+
+This tells us that the estimate is uncertain. The data do not allow us to confidently distinguish the estimated garage premium from zero at the 5% significance level.
+
+It would be incorrect to conclude that garages have no value. The analysis simply does not provide sufficiently precise evidence to establish a nonzero effect.
+
+## How to Read Regression Results
+
+When reviewing regression output, three measures answer three different questions:
+
+| Measure | Question it answers |
+|:--|:--|
+| Coefficient | How large is the estimated effect? |
+| Confidence interval | How precise is the estimate, and what values are reasonably compatible with the data? |
+| P-value | How much evidence do we have against the null hypothesis that the effect is zero? |
+
+These measures should be considered together.
+
+A small p-value does not mean the estimated effect is large. A large coefficient does not mean the estimate is reliable. And a narrow confidence interval does not automatically mean the model is free from bias.
+
+The following is a useful way to approach regression results:
+
+1. **Look at the coefficient.** Determine the estimated size and direction of the relationship.
+2. **Look at the confidence interval.** Evaluate the range of values supported by the estimate and its precision.
+3. **Look at the p-value.** Determine whether the coefficient is statistically distinguishable from zero at your chosen significance level.
+4. **Consider the market context.** Decide whether the estimated effect is meaningful and whether the model provides a credible explanation.
+
+## A Note About P-values and Confidence Intervals
+
+For a two-tailed test of a coefficient against zero, the p-value and confidence interval are closely related.
+
+At a 5% significance level:
+
+- If the 95% confidence interval does not include zero, the coefficient is statistically significant at the 0.05 level.
+- If the 95% confidence interval includes zero, the coefficient is not statistically significant at the 0.05 level.
+
+This relationship assumes the confidence interval and hypothesis test use the same model, standard error, and statistical method.
+
+The confidence interval provides more information than the significance decision alone because it shows the range of plausible coefficient values.
+
+For example, knowing that a garage coefficient has a p-value of 0.004 tells us there is evidence against a zero coefficient. Knowing that its 95% confidence interval is $4,500 to $20,500 also tells us something about the size and uncertainty of the estimated effect.
+
+## Important Considerations for Appraisers
+
+When using hypothesis tests in mass appraisal, keep the following considerations in mind:
+
+- **Statistical significance is not market significance.** A $100 effect may be statistically significant in a very large dataset but have little practical value.
+- **Sample size matters.** Larger samples can make smaller effects statistically significant. This does not necessarily make those effects more important.
+- **A high p-value does not prove no effect exists.** It may reflect limited data or substantial variability.
+- **Model specification matters.** An omitted variable or an inappropriate functional form can produce misleading results.
+- **Statistical significance does not establish causation.** A coefficient may reflect an association rather than an isolated contribution to value.
+- **Do not select variables solely by p-value.** A variable can be important to the market or necessary for a sound model even when its individual coefficient is not statistically significant.
+
+The goal is not to produce a regression with as many small p-values as possible. The goal is to develop a model that reasonably explains market behavior and supports credible valuation conclusions.
+
+## Final Thought
+
+Hypothesis testing helps us evaluate whether a pattern in our data is distinguishable from random variation under a statistical model.
+
+But it is only one part of the analysis.
+
+A p-value can tell us whether an estimated effect is statistically distinguishable from zero. It cannot tell us whether that effect is large, meaningful, accurate, or appropriate for an appraisal adjustment.
+
+**Do not confuse evidence that an effect exists with evidence that the effect matters.**
+
+## Terms in This Section
+
+| Term | Definition |
+|:--|:--|
+| Null hypothesis ($H_0$) | The assumption that there is no effect, difference, or relationship being tested. |
+| Alternative hypothesis ($H_a$) | The hypothesis that an effect, difference, or relationship exists. |
+| P-value | The probability of observing a result at least as extreme as the one obtained, assuming the null hypothesis is true and the test assumptions hold. |
+| Significance level ($\alpha$) | The threshold used to determine whether a result is statistically significant. |
+| Statistical significance | Evidence that an observed effect is distinguishable from the null value under a specified statistical test. |
+| Type I error | Rejecting a true null hypothesis. |
+| Two-tailed test | A test that evaluates whether an effect is different from a specified value in either direction. |
+| Practical significance | The real-world importance or usefulness of an estimated effect. |
