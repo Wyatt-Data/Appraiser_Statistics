@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-a14099ced6e44f410ca43af757115374.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b6afc5ad380646081dd9fc7d147f6fd8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -259,24 +259,24 @@ window.Quarto = {
 <p>There are two common ways to identify potential outliers: the interquartile range and z-scores.</p>
 <section id="interquartile-range-iqr" class="level3">
 <h3 class="anchored" data-anchor-id="interquartile-range-iqr">Interquartile Range (IQR)</h3>
-<p>The <strong>interquartile range</strong> measures the spread of the middle 50% of observations, which we have from the 5 number summary. It is calculated by subtracting the first quartile from the third quartile:</p>
+<p>The <strong>interquartile range</strong> measures the spread of the middle 50% of observations, which we have from the 5 number summary (1.2 Measures of Variability). It is calculated by subtracting the first quartile from the third quartile:</p>
 <p><span class="math display">\[
 IQR = Q3-Q1
 \]</span></p>
 <p>Unlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/Gemini_boxplots.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
-</figure>
-</div>
 <p>We can use the IQR to identify potential outliers using the following rule:</p>
 <p><span class="math display">\[
-\text{Minimum Fence} = Q1-1.5(IQR)
+\text{Minimum Boundary} = Q1-1.5(IQR)
 \]</span></p>
 <p><span class="math display">\[
-\text{Maximum Fence} = Q3+1.5(IQR)
+\text{Maximum Boundary} = Q3+1.5(IQR)
 \]</span></p>
-<p>Any observation below the lower fence or above the upper fence is considered a potential outlier.</p>
+<p>Any observation below the lower boundary or above the upper boundary is considered a potential outlier.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/Gemini_boxplots.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
+</figure>
+</div>
 <p>For example, suppose residential sale prices have the following quartiles:</p>
 <ul>
 <li>Q1 = $300,000</li>
@@ -286,11 +286,11 @@ IQR = Q3-Q1
 <ul>
 <li>IQR = $500,000 - $300,000 = $200,000</li>
 </ul>
-<p>Our Minimum Fence would be calculated as:</p>
+<p>Our Minimum Boundary would be calculated as:</p>
 <p><span class="math display">\[
 300,000-1.5(200,000) = 0
 \]</span></p>
-<p>Our Maximum Fence would be calculated as:</p>
+<p>Our Maximum Boundary would be calculated as:</p>
 <p><span class="math display">\[
 500,000+1.5(200,000) = 800,000
 \]</span></p>
@@ -308,7 +308,12 @@ z = \frac{x-\mu}{\sigma}
 <p><span class="math display">\[
 z = \frac{x-\bar{x}}{s}
 \]</span></p>
-<p>Where: - <span class="math inline">\(z\)</span> = Number of standard deviations from the mean - <span class="math inline">\(\mu\)</span> = Population Mean (use <span class="math inline">\(\bar{x}\)</span> when using the sample mean) - <span class="math inline">\(\sigma\)</span> = Population Standard Deviation (use <span class="math inline">\(s\)</span> when using the sample standard devition)</p>
+<p>Where:</p>
+<ul>
+<li><span class="math inline">\(z\)</span> = Number of standard deviations from the mean</li>
+<li><span class="math inline">\(\mu\)</span> = Population mean (use <span class="math inline">\(\bar{x}\)</span> when using the sample mean)</li>
+<li><span class="math inline">\(\sigma\)</span> = Population standard deviation (use <span class="math inline">\(s\)</span> when using the sample standard deviation)</li>
+</ul>
 </section>
 </section>
 <section id="z-scores-in-excel" class="level2">
@@ -324,7 +329,9 @@ z = \frac{x-\bar{x}}{s}
 <p><span class="math display">\[
 z = \frac{500,000-400,000}{50,000}=2
 \]</span></p>
-<p>The property’s z-score is 2, which means this subject property sold for 2 standard deviations more than the average property in this neighborhood. As a general rule, observations with z-scores below -3 or above +3 are often investigated as potential outliers. However, <strong>this rule only applies when the data is normally distributed</strong>.</p>
+<p>The property’s z-score is 2, which means this subject property sold for 2 standard deviations more than the average property in this neighborhood.</p>
+<p>As a general rule, <strong>observations with z-scores below -3 or above +3</strong> are often investigated as potential outliers.</p>
+<p>However, <strong>this rule only applies when the data is normally distributed</strong>.</p>
 </section>
 </section>
 <section id="finding-upper-and-lower-boundaries" class="level2">
@@ -332,10 +339,10 @@ z = \frac{500,000-400,000}{50,000}=2
 <p>We can also work backward. Instead of calculating how many standard deviations a property is from the mean, we can choose a number of standard deviations and calculate the corresponding sale price to find bounardies that identify outliers.</p>
 <p>To do this, we rearrange the z-score formula (Use <span class="math inline">\(\bar{x}\)</span> and <span class="math inline">\(s\)</span> when working with sample):</p>
 <p><span class="math display">\[
-\boxed{Minimum Boundary = \mu - z * \sigma}
+Minimum Boundary = \mu - z * \sigma
 \]</span></p>
 <p><span class="math display">\[
-\boxed{Maximum Boundary = \mu + z * \sigma}
+Maximum Boundary = \mu + z * \sigma
 \]</span></p>
 <p>This gives us a formula for finding a value at any specified z-score.</p>
 <p>For example, if we want to find the boundaries two standard deviations above and below the mean, we use <span class="math inline">\(z=2\)</span> for the upper boundary and <span class="math inline">\(z=-2\)</span> for the lower boundary.</p>
@@ -352,11 +359,29 @@ Lower\ Boundary = 400,000 - 2(50,000) = 300,000
 <p><span class="math display">\[
 Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 \]</span></p>
-<p>We now know that the boundaries two standard deviations away from the mean are $300,000 and $500,000. We can repeat this process to find the cut offs at both 1 and 3 standard deviations</p>
+<p>We now know that the boundaries two standard deviations away from the mean are $300,000 and $500,000. We can repeat this process to find the cutoffs at both 1 and 3 standard deviations.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Range</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">$350,000 to $450,000 (±1 SD)</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">$300,000 to $500,000 (±2 SD)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">$250,000 to $550,000 (±3 SD)</td>
+</tr>
+</tbody>
+</table>
 <section id="the-empirical-rule" class="level3">
 <h3 class="anchored" data-anchor-id="the-empirical-rule">The Empirical Rule</h3>
 <p>Now that we know how to calculate these boundaries, we can use them to understand how observations are distributed.</p>
-<p>The <strong>Empirical Rule</strong>, sometimes called the <strong>68-95-99.7 Rule</strong>, describes the approximate distribution of observations when data follows a normal, bell-shaped distribution.</p>
+<p>The <strong>Empirical Rule</strong>, sometimes called the <strong>68-95-99.7 Rule</strong>, describes the approximate distribution of observations <strong>when data follows a normal distribution</strong>.</p>
 <p>It tells us that:</p>
 <ul>
 <li>Approximately 68% of observations fall within one standard deviation of the mean (Z-score between -1 and 1).</li>
@@ -365,7 +390,7 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../images/Gemini_zscore.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
+<p><img src="../images/Gemini_zscore.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
 </figure>
 </div>
 <p>Let’s return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000.</p>
@@ -391,9 +416,6 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 </tr>
 </tbody>
 </table>
-<p>This means that if sale prices follow an approximately normal distribution, we would expect about 95% of sales to fall between $300,000 and $500,000.</p>
-<p>The Empirical Rule gives us a useful way to interpret standard deviations without calculating the z-score of every observation.</p>
-<p>This gives us a useful way to interpret standard deviations without calculating the z-score of every observation.</p>
 <p>However, there is an important catch: <strong>the Empirical Rule only works when the distribution is approximately normal.</strong> This is particularly important when working with real estate data.</p>
 </section>
 <section id="when-the-empirical-rule-does-not-work" class="level3">
