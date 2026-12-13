@@ -10,7 +10,7 @@ There are two common ways to identify potential outliers: the interquartile rang
 
 ### Interquartile Range (IQR)
 
-The **interquartile range** measures the spread of the middle 50% of observations, which we have from the 5 number summary. It is calculated by subtracting the first quartile from the third quartile:
+The **interquartile range** measures the spread of the middle 50% of observations, which we have from the 5 number summary (1.2 Measures of Variability). It is calculated by subtracting the first quartile from the third quartile:
 
 $$
 IQR = Q3-Q1
@@ -18,19 +18,19 @@ $$
 
 Unlike the range, the IQR is not influenced by the minimum or maximum observation. This makes it particularly useful when working with data that contains extreme values.
 
-![](/images/Gemini_boxplots.jpeg){fig-align="center" width="65%"}
-
 We can use the IQR to identify potential outliers using the following rule:
 
 $$
-\text{Minimum Fence} = Q1-1.5(IQR)
+\text{Minimum Boundary} = Q1-1.5(IQR)
 $$
 
 $$
-\text{Maximum Fence} = Q3+1.5(IQR)
+\text{Maximum Boundary} = Q3+1.5(IQR)
 $$
 
-Any observation below the lower fence or above the upper fence is considered a potential outlier.
+Any observation below the lower boundary or above the upper boundary is considered a potential outlier.
+
+![](/images/Gemini_boxplots.jpeg){fig-align="center" width="90%"}
 
 For example, suppose residential sale prices have the following quartiles:
 
@@ -41,13 +41,13 @@ Then our IQR would be calculated as
 
 - IQR = $500,000 - $300,000 = $200,000
 
-Our Minimum Fence would be calculated as:
+Our Minimum Boundary would be calculated as:
 
 $$
 300,000-1.5(200,000) = 0
 $$
 
-Our Maximum Fence would be calculated as:
+Our Maximum Boundary would be calculated as:
 
 $$
 500,000+1.5(200,000) = 800,000
@@ -56,14 +56,6 @@ $$
 Any sale below $0 or above $800,000 would be flagged as a potential outlier.
 
 Notice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.
-
-
-
-
-
-
-
-
 
 ### Z-Score: Measuring How Unusual an Observation Is
 
@@ -82,9 +74,10 @@ z = \frac{x-\bar{x}}{s}
 $$
 
 Where:
+
 - $z$ = Number of standard deviations from the mean
-- $\mu$ = Population Mean (use $\bar{x}$ when using the sample mean)
-- $\sigma$ = Population Standard Deviation (use $s$ when using the sample standard devition)
+- $\mu$ = Population mean (use $\bar{x}$ when using the sample mean)
+- $\sigma$ = Population standard deviation (use $s$ when using the sample standard deviation)
 
 ## Z-scores in Excel
  
@@ -107,7 +100,11 @@ $$
 z = \frac{500,000-400,000}{50,000}=2
 $$
 
-The property's z-score is 2, which means this subject property sold for 2 standard deviations more than the average property in this neighborhood. As a general rule, observations with z-scores below -3 or above +3 are often investigated as potential outliers. However, **this rule only applies when the data is normally distributed**.
+The property's z-score is 2, which means this subject property sold for 2 standard deviations more than the average property in this neighborhood. 
+
+As a general rule, **observations with z-scores below -3 or above +3** are often investigated as potential outliers. 
+
+However, **this rule only applies when the data is normally distributed**.
 
 ## Finding Upper and Lower Boundaries
 
@@ -116,11 +113,11 @@ We can also work backward. Instead of calculating how many standard deviations a
 To do this, we rearrange the z-score formula (Use $\bar{x}$ and $s$ when working with sample):
 
 $$
-\boxed{Minimum Boundary = \mu - z * \sigma}
+Minimum Boundary = \mu - z * \sigma
 $$
 
 $$
-\boxed{Maximum Boundary = \mu + z * \sigma}
+Maximum Boundary = \mu + z * \sigma
 $$
 
 This gives us a formula for finding a value at any specified z-score.
@@ -147,13 +144,19 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 $$
 
 We now know that the boundaries two standard deviations away from the mean are $300,000 and $500,000.
-We can repeat this process to find the cut offs at both 1 and 3 standard deviations
+We can repeat this process to find the cutoffs at both 1 and 3 standard deviations.
+
+| Range                          |
+|:------------------------------:|
+| $350,000 to $450,000 (±1 SD)   |
+| $300,000 to $500,000 (±2 SD)   |
+| $250,000 to $550,000 (±3 SD)   |
 
 ### The Empirical Rule
 
 Now that we know how to calculate these boundaries, we can use them to understand how observations are distributed.
 
-The **Empirical Rule**, sometimes called the **68-95-99.7 Rule**, describes the approximate distribution of observations when data follows a normal, bell-shaped distribution.
+The **Empirical Rule**, sometimes called the **68-95-99.7 Rule**, describes the approximate distribution of observations **when data follows a normal distribution**.
 
 It tells us that:
 
@@ -161,9 +164,9 @@ It tells us that:
 - Approximately 95% fall within two standard deviations (Z-score between -2 and 2).
 - Approximately 99.7% fall within three standard deviations (Z-score between -3 and 3).
 
-![](/images/Gemini_zscore.jpeg){fig-align="center" width="65%"}
+![](/images/Gemini_zscore.jpeg){fig-align="center" width="90%"}
 
-Let's return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000.
+Let's return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000. 
 
 | Range                         | Approximate percentage |
 |:------------------------------|------------------------:|
@@ -171,11 +174,6 @@ Let's return to our neighborhood, where the average sale price is $400,000 and t
 | $300,000 to $500,000 (±2 SD)  | 95%                     |
 | $250,000 to $550,000 (±3 SD)  | 99.7%                   |
 
-This means that if sale prices follow an approximately normal distribution, we would expect about 95% of sales to fall between $300,000 and $500,000.
-
-The Empirical Rule gives us a useful way to interpret standard deviations without calculating the z-score of every observation.
-
-This gives us a useful way to interpret standard deviations without calculating the z-score of every observation.
 
 However, there is an important catch: **the Empirical Rule only works when the distribution is approximately normal.** This is particularly important when working with real estate data.
 
