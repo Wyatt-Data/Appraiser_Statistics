@@ -1,13 +1,11 @@
 
 ---
-title: "1.4 Visualizing Data and Exploratory Analysis (B, Excel)"
+title: "1.4 Visualizing Data and Exploratory Analysis"
 ---
 
 ## Why Visualize Data?
 
-Before performing statistical analysis, we should first understand the data we are working with. This process is called **exploratory data analysis (EDA)**.
-
-EDA involves examining data to identify patterns, relationships, unusual observations, and potential problems before drawing conclusions or building statistical models.
+**Exploratory data analysis** (EDA) involves examining data to identify patterns, relationships, unusual observations, and potential problems before drawing conclusions or building statistical models.
 
 We have already learned several ways to summarize data:
 
@@ -15,15 +13,23 @@ We have already learned several ways to summarize data:
 - **Variability:** Range, interquartile range, and standard deviation.
 - **Outliers:** IQR fences and z-scores.
 
-These statistics tell us a great deal, but they do not tell us everything. Two datasets can have identical averages and standard deviations while having very different distributions.
+These descriptive statistics tell us a great deal, but they do not tell us everything. Two datasets can have identical averages and standard deviations while having very different distributions.
 
-Visualizations help us see what summary statistics might miss.
+Take the chart below for an example. In Market A, the prices have a mean value of $450,000 and a standard deviation of $120,000. In Market B, we also see a mean value of $450,000 and a standard deviation of $120,000. However, Market B has seen some gentrification resulting in some homes being remodeled. The result is two diverging markets that bring in seperate buyers with different needs.
 
-For mass appraisers, this is particularly important. Before developing adjustments, examining market trends, or building valuation models, we should understand how our sales data behaves.
+![](/images/Gemini_EDA.jpeg){fig-align="center" width="65%"}
+
+## Storytelling with Data
+Storytelling with data means deciding what you want your reader to know or do, then building a chart that delivers that message and nothing else.
+
+Cole Nussbaumer Knaflic
+- [Storytelling with Data](https://www.storytellingwithdata.com/chart-guide){target="_blank"}
 
 ## Choosing the Right Chart
 
 You do not need dozens of different chart types. Three will handle most of the visual analysis you will encounter in mass appraisal.
+
+![](/images/Gemini_charts.jpeg){fig-align="center" width="65%"}
 
 ### Line Charts
 
