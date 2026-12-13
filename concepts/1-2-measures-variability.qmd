@@ -11,7 +11,8 @@ The following video from StatQuest provides a helpful introduction to variance a
 
 <div style="display: flex; justify-content: center;">
   <iframe 
-    style="width: 100%; max-width: 700px; aspect-ratio: 16 / 9;" 
+    width="700"
+    height="394"
     src="https://www.youtube.com/embed/SzZ6GpcfoQY?si=7Wj-j0i1qxcU_PAr"
     title="Calculating the Mean, Variance and Standard Deviation, Clearly Explained!!!"
     allowfullscreen>
@@ -136,7 +137,8 @@ We will cover standard error in 1.6 Standard Errors and Confidence Intervals.
 
 <div style="display: flex; justify-content: center;">
   <iframe 
-    style="width: 100%; max-width: 700px; aspect-ratio: 16 / 9;"
+    width="700"
+    height="394"
     src="https://www.youtube.com/embed/R4yfNi_8Kqw?si=m_zuLiB1gHpSBQSc"
     title="Measures of Spread: Crash Course Statistics #4"
     allowfullscreen>
