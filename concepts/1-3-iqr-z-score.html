@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b6afc5ad380646081dd9fc7d147f6fd8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a14099ced6e44f410ca43af757115374.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -271,32 +271,36 @@ IQR = Q3-Q1
 </div>
 <p>We can use the IQR to identify potential outliers using the following rule:</p>
 <p><span class="math display">\[
-\text{Lower Fence} = Q1-1.5(IQR)
+\text{Minimum Fence} = Q1-1.5(IQR)
 \]</span></p>
 <p><span class="math display">\[
-\text{Upper Fence} = Q3+1.5(IQR)
+\text{Maximum Fence} = Q3+1.5(IQR)
 \]</span></p>
 <p>Any observation below the lower fence or above the upper fence is considered a potential outlier.</p>
 <p>For example, suppose residential sale prices have the following quartiles:</p>
 <ul>
 <li>Q1 = $300,000</li>
 <li>Q3 = $500,000</li>
-<li>IQR = $200,000</li>
 </ul>
-<p>Our fences would be:</p>
+<p>Then our IQR would be calculated as</p>
+<ul>
+<li>IQR = $500,000 - $300,000 = $200,000</li>
+</ul>
+<p>Our Minimum Fence would be calculated as:</p>
 <p><span class="math display">\[
 300,000-1.5(200,000) = 0
 \]</span></p>
+<p>Our Maximum Fence would be calculated as:</p>
 <p><span class="math display">\[
 500,000+1.5(200,000) = 800,000
 \]</span></p>
 <p>Any sale below $0 or above $800,000 would be flagged as a potential outlier.</p>
 <p>Notice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.</p>
 </section>
-<section id="z-scores" class="level3">
-<h3 class="anchored" data-anchor-id="z-scores">Z-Scores</h3>
-<p>Another way to identify unusual observations is with a <strong>z-score</strong>. A z-score tells us how many standard deviations an observation is above or below the mean.</p>
-<p>For a population we use the <strong>population mean</strong> and <strong>population standard deviation</strong>:</p>
+<section id="z-score-measuring-how-unusual-an-observation-is" class="level3">
+<h3 class="anchored" data-anchor-id="z-score-measuring-how-unusual-an-observation-is">Z-Score: Measuring How Unusual an Observation Is</h3>
+<p>Another way to identify unusual observations is with a <strong>z-score</strong>. A <strong>z-score</strong> tells us how many standard deviations an observation is above or below the mean. It gives us a way to compare an individual observation to the rest of the distribution.</p>
+<p>For a population, we calculate a z-score using the <strong>population mean</strong> and <strong>population standard deviation</strong>:</p>
 <p><span class="math display">\[
 z = \frac{x-\mu}{\sigma}
 \]</span></p>
@@ -304,33 +308,67 @@ z = \frac{x-\mu}{\sigma}
 <p><span class="math display">\[
 z = \frac{x-\bar{x}}{s}
 \]</span></p>
-<p>For example, suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A property sells for $500,000.</p>
+<p>Where: - <span class="math inline">\(z\)</span> = Number of standard deviations from the mean - <span class="math inline">\(\mu\)</span> = Population Mean (use <span class="math inline">\(\bar{x}\)</span> when using the sample mean) - <span class="math inline">\(\sigma\)</span> = Population Standard Deviation (use <span class="math inline">\(s\)</span> when using the sample standard devition)</p>
+</section>
+</section>
+<section id="z-scores-in-excel" class="level2">
+<h2 class="anchored" data-anchor-id="z-scores-in-excel">Z-scores in Excel</h2>
+<p>You do not need to calculate z-scores by hand. Excel has a built-in function:</p>
+<p><code>=STANDARDIZE(value, mean, standard_deviation)</code></p>
+<p>You can also calculate one using the formula directly:</p>
+<p><code>=(value-mean)/standard_deviation</code></p>
+<section id="z-score-for-one-property" class="level3">
+<h3 class="anchored" data-anchor-id="z-score-for-one-property">Z-Score for One Property</h3>
+<p>Suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A subject property sells for $500,000.</p>
+<p>Using the sample mean and standard deviation, we calculate:</p>
 <p><span class="math display">\[
 z = \frac{500,000-400,000}{50,000}=2
 \]</span></p>
-<p>The property’s z-score is 2. This means its sale price is two standard deviations above the mean.</p>
-<p>A negative z-score indicates an observation below the mean, while a positive z-score indicates an observation above the mean.</p>
-<p>As a general rule, observations with z-scores below -2 or above +2 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.</p>
+<p>The property’s z-score is 2, which means this subject property sold for 2 standard deviations more than the average property in this neighborhood. As a general rule, observations with z-scores below -3 or above +3 are often investigated as potential outliers. However, <strong>this rule only applies when the data is normally distributed</strong>.</p>
+</section>
+</section>
+<section id="finding-upper-and-lower-boundaries" class="level2">
+<h2 class="anchored" data-anchor-id="finding-upper-and-lower-boundaries">Finding Upper and Lower Boundaries</h2>
+<p>We can also work backward. Instead of calculating how many standard deviations a property is from the mean, we can choose a number of standard deviations and calculate the corresponding sale price to find bounardies that identify outliers.</p>
+<p>To do this, we rearrange the z-score formula (Use <span class="math inline">\(\bar{x}\)</span> and <span class="math inline">\(s\)</span> when working with sample):</p>
+<p><span class="math display">\[
+\boxed{Minimum Boundary = \mu - z * \sigma}
+\]</span></p>
+<p><span class="math display">\[
+\boxed{Maximum Boundary = \mu + z * \sigma}
+\]</span></p>
+<p>This gives us a formula for finding a value at any specified z-score.</p>
+<p>For example, if we want to find the boundaries two standard deviations above and below the mean, we use <span class="math inline">\(z=2\)</span> for the upper boundary and <span class="math inline">\(z=-2\)</span> for the lower boundary.</p>
+<p><span class="math display">\[
+Lower\ Boundary = \mu - 2\sigma
+\]</span></p>
+<p><span class="math display">\[
+Upper\ Boundary = \mu + 2\sigma
+\]</span></p>
+<p>Using our neighborhood example with an average sale price of $400,000 and a standard deviation of $50,000.</p>
+<p><span class="math display">\[
+Lower\ Boundary = 400,000 - 2(50,000) = 300,000
+\]</span></p>
+<p><span class="math display">\[
+Upper\ Boundary = 400,000 + 2(50,000) = 500,000
+\]</span></p>
+<p>We now know that the boundaries two standard deviations away from the mean are $300,000 and $500,000. We can repeat this process to find the cut offs at both 1 and 3 standard deviations</p>
+<section id="the-empirical-rule" class="level3">
+<h3 class="anchored" data-anchor-id="the-empirical-rule">The Empirical Rule</h3>
+<p>Now that we know how to calculate these boundaries, we can use them to understand how observations are distributed.</p>
+<p>The <strong>Empirical Rule</strong>, sometimes called the <strong>68-95-99.7 Rule</strong>, describes the approximate distribution of observations when data follows a normal, bell-shaped distribution.</p>
+<p>It tells us that:</p>
+<ul>
+<li>Approximately 68% of observations fall within one standard deviation of the mean (Z-score between -1 and 1).</li>
+<li>Approximately 95% fall within two standard deviations (Z-score between -2 and 2).</li>
+<li>Approximately 99.7% fall within three standard deviations (Z-score between -3 and 3).</li>
+</ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/Gemini_zscore.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
 </figure>
 </div>
-</section>
-</section>
-<section id="z-scores-in-excel" class="level2">
-<h2 class="anchored" data-anchor-id="z-scores-in-excel">Z-scores in Excel</h2>
-<p>You will not calculate one by hand. In Excel, <code>=STANDARDIZE(value, mean, sd)</code> does it, as does <code>=(value-mean)/sd</code>.</p>
-<section id="the-empirical-rule" class="level3">
-<h3 class="anchored" data-anchor-id="the-empirical-rule">The Empirical Rule</h3>
-<p>There is a useful statistical concept called the <strong>Empirical Rule</strong>, sometimes called the 68-95-99.7 Rule. It describes how data is distributed when the distribution is approximately normal (bell-shaped).</p>
-<p>It tells us that:</p>
-<ul>
-<li>Approximately 68% of observations fall within one standard deviation of the mean.</li>
-<li>Approximately 95% fall within two standard deviations.</li>
-<li>Approximately 99.7% fall within three standard deviations.</li>
-</ul>
-<p>For example, suppose residential sale prices from our sample are approximately normally distributed, with a mean of $400,000 and a standard deviation of $50,000.</p>
+<p>Let’s return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -353,6 +391,8 @@ z = \frac{500,000-400,000}{50,000}=2
 </tr>
 </tbody>
 </table>
+<p>This means that if sale prices follow an approximately normal distribution, we would expect about 95% of sales to fall between $300,000 and $500,000.</p>
+<p>The Empirical Rule gives us a useful way to interpret standard deviations without calculating the z-score of every observation.</p>
 <p>This gives us a useful way to interpret standard deviations without calculating the z-score of every observation.</p>
 <p>However, there is an important catch: <strong>the Empirical Rule only works when the distribution is approximately normal.</strong> This is particularly important when working with real estate data.</p>
 </section>
