@@ -267,7 +267,7 @@ window.Quarto = {
 <p>There are several ways to measure the spread of data. We will cover the <strong>5 number summary</strong> and <strong>standard deviation</strong>. These will be used in the following chapter to calculate the <strong>interquartile range (IQR)</strong> and <strong>z-scores</strong>, which help us identify outliers.</p>
 <section id="the-five-number-summary" class="level3">
 <h3 class="anchored" data-anchor-id="the-five-number-summary">The Five-Number Summary</h3>
-<p>One of the simplest ways to understand a dataset is to create a <strong>five-number summary</strong>. It consists of:</p>
+<p>One of the simplest ways to understand the spread of a dataset is to create a <strong>five-number summary</strong>. It consists of:</p>
 <ol type="1">
 <li>Minimum: The smallest observation.</li>
 <li>First Quartile (Q1): The value at the 25th percentile.</li>
@@ -309,7 +309,7 @@ s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
 \]</span></p>
 <p>Notice that the formulas are nearly identical. The differences are:</p>
 <ul>
-<li>The population formula calculates <span class="math inline">\(\sigma\)</span> while the sample formula calculates s. (Spread of entire population or a sample.)</li>
+<li>The population formula calculates <span class="math inline">\(\sigma\)</span> while the sample formula calculates <span class="math inline">\(s\)</span>.</li>
 <li>The population formula uses the population mean (<span class="math inline">\(\mu\)</span>), while the sample formula uses the sample mean (<span class="math inline">\(\bar{x}\)</span>).</li>
 <li>The population formula divides by the total number of observations (<span class="math inline">\(N\)</span>), while the sample formula divides by one less than the sample size (<span class="math inline">\(n-1\)</span>). (We use uppercase N for a population and lowercase n for a sample.)</li>
 </ul>
@@ -319,7 +319,7 @@ s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
 <p>The two formulas are:</p>
 <ul>
 <li><code>STDEV.P(data)</code> Use this when your data includes every observation in the population.</li>
-<li><code>STDEV.S(data)</code> Use this when your data represents a sample of a larger population.</li>
+<li><code>STDEV.S(data)</code> Use this when your data represents a sample.</li>
 </ul>
 <p><strong>Remember:</strong> The choice between these two formulas depends on whether you are working with an entire population or a sample.</p>
 </section>
@@ -358,7 +358,7 @@ s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
 <p>In Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.</p>
 <p>One nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret.</p>
 <p><strong>Why does this matter in mass appraisal?</strong></p>
-<p>Standard deviation helps us understand how consistent a market is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.</p>
+<p>Standard deviation helps us understand how consistent a population or sample is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.</p>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -375,14 +375,14 @@ Warning
 <li><strong>Standard deviation</strong> Tells us how spread out the numbers in a group are from their average.</li>
 <li><strong>Standard error</strong> Tells us how much the average of a sample might change if we took a different sample from the same population.</li>
 </ul>
-<p>We will cover standard error in a later chapter.</p>
+<p>We will cover standard error in 1.6 Standard Errors and Confidence Intervals.</p>
 </div>
 </div>
 </section>
 <section id="additional-resources" class="level2">
 <h2 class="anchored" data-anchor-id="additional-resources">Additional Resources</h2>
 <div style="display: flex; justify-content: center;">
-<p><iframe width="700" height="394" src="https://www.youtube.com/embed/R4yfNi_8Kqw?si=m_zuLiB1gHpSBQSc" title="Measures of Spread: Crash Course Statistics #4" allowfullscreen=""> </iframe></p>
+<p><iframe width="65%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/R4yfNi_8Kqw?si=m_zuLiB1gHpSBQSc" title="Measures of Spread: Crash Course Statistics #4" allowfullscreen=""> </iframe></p>
 </div>
 </section>
 <section id="terms-in-this-section" class="level2">
