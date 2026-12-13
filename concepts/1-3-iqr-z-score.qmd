@@ -23,11 +23,11 @@ Unlike the range, the IQR is not influenced by the minimum or maximum observatio
 We can use the IQR to identify potential outliers using the following rule:
 
 $$
-\text{Lower Fence} = Q1-1.5(IQR)
+\text{Minimum Fence} = Q1-1.5(IQR)
 $$
 
 $$
-\text{Upper Fence} = Q3+1.5(IQR)
+\text{Maximum Fence} = Q3+1.5(IQR)
 $$
 
 Any observation below the lower fence or above the upper fence is considered a potential outlier.
@@ -36,13 +36,18 @@ For example, suppose residential sale prices have the following quartiles:
 
 - Q1 = $300,000
 - Q3 = $500,000
-- IQR = $200,000
 
-Our fences would be:
+Then our IQR would be calculated as
+
+- IQR = $500,000 - $300,000 = $200,000
+
+Our Minimum Fence would be calculated as:
 
 $$
 300,000-1.5(200,000) = 0
 $$
+
+Our Maximum Fence would be calculated as:
 
 $$
 500,000+1.5(200,000) = 800,000
@@ -52,11 +57,19 @@ Any sale below $0 or above $800,000 would be flagged as a potential outlier.
 
 Notice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.
 
-### Z-Scores
 
-Another way to identify unusual observations is with a **z-score**. A z-score tells us how many standard deviations an observation is above or below the mean.
 
-For a population we use the **population mean** and **population standard deviation**:
+
+
+
+
+
+
+### Z-Score: Measuring How Unusual an Observation Is
+
+Another way to identify unusual observations is with a **z-score**. A **z-score** tells us how many standard deviations an observation is above or below the mean. It gives us a way to compare an individual observation to the rest of the distribution.
+
+For a population, we calculate a z-score using the **population mean** and **population standard deviation**:
 
 $$
 z = \frac{x-\mu}{\sigma}
@@ -68,41 +81,99 @@ $$
 z = \frac{x-\bar{x}}{s}
 $$
 
-For example, suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A property sells for $500,000.
+Where:
+- $z$ = Number of standard deviations from the mean
+- $\mu$ = Population Mean (use $\bar{x}$ when using the sample mean)
+- $\sigma$ = Population Standard Deviation (use $s$ when using the sample standard devition)
+
+## Z-scores in Excel
+ 
+You do not need to calculate z-scores by hand. Excel has a built-in function:
+
+`=STANDARDIZE(value, mean, standard_deviation)`
+
+You can also calculate one using the formula directly:
+
+`=(value-mean)/standard_deviation`
+
+
+### Z-Score for One Property
+
+Suppose a neighborhood has an average sale price of $400,000 and a standard deviation of $50,000. A subject property sells for $500,000.
+
+Using the sample mean and standard deviation, we calculate:
 
 $$
 z = \frac{500,000-400,000}{50,000}=2
 $$
 
-The property's z-score is 2. This means its sale price is two standard deviations above the mean.
+The property's z-score is 2, which means this subject property sold for 2 standard deviations more than the average property in this neighborhood. As a general rule, observations with z-scores below -3 or above +3 are often investigated as potential outliers. However, **this rule only applies when the data is normally distributed**.
 
-A negative z-score indicates an observation below the mean, while a positive z-score indicates an observation above the mean.
+## Finding Upper and Lower Boundaries
 
-As a general rule, observations with z-scores below -2 or above +2 are often investigated as potential outliers. However, this rule is most useful when the distribution is approximately normal.
+We can also work backward. Instead of calculating how many standard deviations a property is from the mean, we can choose a number of standard deviations and calculate the corresponding sale price to find bounardies that identify outliers.
 
-![](/images/Gemini_zscore.jpeg){fig-align="center" width="65%"}
+To do this, we rearrange the z-score formula (Use $\bar{x}$ and $s$ when working with sample):
 
-## Z-scores in Excel
- 
-You will not calculate one by hand. In Excel, `=STANDARDIZE(value, mean, sd)` does it, as does `=(value-mean)/sd`.
+$$
+\boxed{Minimum Boundary = \mu - z * \sigma}
+$$
+
+$$
+\boxed{Maximum Boundary = \mu + z * \sigma}
+$$
+
+This gives us a formula for finding a value at any specified z-score.
+
+For example, if we want to find the boundaries two standard deviations above and below the mean, we use $z=2$ for the upper boundary and $z=-2$ for the lower boundary.
+
+
+$$
+Lower\ Boundary = \mu - 2\sigma
+$$
+
+$$
+Upper\ Boundary = \mu + 2\sigma
+$$
+
+Using our neighborhood example with an average sale price of $400,000 and a standard deviation of $50,000. 
+
+$$
+Lower\ Boundary = 400,000 - 2(50,000) = 300,000
+$$
+
+$$
+Upper\ Boundary = 400,000 + 2(50,000) = 500,000
+$$
+
+We now know that the boundaries two standard deviations away from the mean are $300,000 and $500,000.
+We can repeat this process to find the cut offs at both 1 and 3 standard deviations
 
 ### The Empirical Rule
 
-There is a useful statistical concept called the **Empirical Rule**, sometimes called the 68-95-99.7 Rule. It describes how data is distributed when the distribution is approximately normal (bell-shaped).
+Now that we know how to calculate these boundaries, we can use them to understand how observations are distributed.
+
+The **Empirical Rule**, sometimes called the **68-95-99.7 Rule**, describes the approximate distribution of observations when data follows a normal, bell-shaped distribution.
 
 It tells us that:
 
-- Approximately 68% of observations fall within one standard deviation of the mean.
-- Approximately 95% fall within two standard deviations.
-- Approximately 99.7% fall within three standard deviations.
+- Approximately 68% of observations fall within one standard deviation of the mean (Z-score between -1 and 1).
+- Approximately 95% fall within two standard deviations (Z-score between -2 and 2).
+- Approximately 99.7% fall within three standard deviations (Z-score between -3 and 3).
 
-For example, suppose residential sale prices from our sample are approximately normally distributed, with a mean of $400,000 and a standard deviation of $50,000.
+![](/images/Gemini_zscore.jpeg){fig-align="center" width="65%"}
+
+Let's return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000.
 
 | Range                         | Approximate percentage |
 |:------------------------------|------------------------:|
 | $350,000 to $450,000 (±1 SD)  | 68%                     |
 | $300,000 to $500,000 (±2 SD)  | 95%                     |
 | $250,000 to $550,000 (±3 SD)  | 99.7%                   |
+
+This means that if sale prices follow an approximately normal distribution, we would expect about 95% of sales to fall between $300,000 and $500,000.
+
+The Empirical Rule gives us a useful way to interpret standard deviations without calculating the z-score of every observation.
 
 This gives us a useful way to interpret standard deviations without calculating the z-score of every observation.
 
