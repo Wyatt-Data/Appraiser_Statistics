@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b6afc5ad380646081dd9fc7d147f6fd8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8cd6640574168adb2f61740dc8366075.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -257,6 +257,11 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="from-describing-sales-to-understanding-a-market">From Describing Sales to Understanding a Market</h2>
 <p>In the previous sections, we focused on <strong>describing</strong> the data we have by calculating averages, measuring spread, spotting outliers, and creating charts. Now we are pivoting to a different branch of statistics called <strong>inferential statistics</strong>.</p>
 <p><strong>Inferential statistics</strong> starts with a hypothesis: a claim or assumption about the market that we want to evaluate. For example, we might hypothesize that homes with finished basements sell for more than otherwise comparable homes. We can use statistical tests to evaluate whether a finished basement contributes a measurable difference in market value or whether the observed difference is simply random variation in our sample.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/Gemini_Infer.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
+</figure>
+</div>
 <p>We make assumptions about the market we <em>haven’t</em> seen yet by taking a sample of sales to test those hypotheses, estimate relationships, and make predictions across an entire market or property class. In mass appraisal, that shift powers tools like <strong>sales ratio analysis</strong> and <strong>regression models</strong>. We are using predictions from what we understand about the sample and applying that to help us make predictions or generalizations about the overall market.</p>
 <p>We use samples of sales to test hypotheses, determine how property characteristics relate to sale prices, and develop models that estimate property values based on those characteristics. This allows us to use what we learn from a sample to make informed conclusions that help us make generalizations about the broader market. In mass appraisal, these methods form the foundation of tools like <strong>sales ratio analysis</strong> and <strong>regression models</strong>.</p>
 <p>These problems require more than descriptive statistics. They require methods that account for sampling variability and uncertainty. A relationship observed in one sample may look different in another, and inferential statistics help us understand how much confidence to place in our results.</p>
@@ -334,6 +339,9 @@ Note
 <p><img src="../images/Gemini_Large_Nums.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
 </figure>
 </div>
+<div style="display: flex; justify-content: center;">
+<p><iframe width="700" height="394" src="https://www.youtube.com/embed/Xz0x-8-cgaQ?si=dsWQZTnGbaSw8OX_" title="Bootstrapping Main Ideas!!!" allowfullscreen=""> </iframe></p>
+</div>
 </section>
 <section id="the-central-limit-theorem" class="level2">
 <h2 class="anchored" data-anchor-id="the-central-limit-theorem">The Central Limit Theorem</h2>
@@ -349,6 +357,12 @@ Note
 <p>These are not the same distribution.</p>
 <p>For example, individual sale prices in a market may be right-skewed because a relatively small number of expensive properties sell for much more than the typical home. The distribution of sample means can still become approximately normal as sample size increases, provided the sampling conditions are appropriate.</p>
 <p>The Central Limit Theorem is one of the reasons we can estimate the uncertainty around a sample mean and use that estimate in confidence intervals and hypothesis tests.</p>
+<div style="display: flex; justify-content: center;">
+<p><iframe width="700" height="394" src="https://www.youtube.com/embed/YAlJCEDH2uY?si=sLyeWSVD-21rnfO6" title="The Central Limit Theorem, Clearly Explained!!!" allowfullscreen=""> </iframe></p>
+</div>
+<div style="display: flex; justify-content: center;">
+<p><iframe width="700" height="394" src="https://www.youtube.com/embed/rBjft49MAO8?si=3iJ5SZTxSZsM_rh3" title="The Normal Distribution: Crash Course Statistics #19" allowfullscreen=""> </iframe></p>
+</div>
 <section id="how-large-does-the-sample-need-to-be" class="level3">
 <h3 class="anchored" data-anchor-id="how-large-does-the-sample-need-to-be">How Large Does the Sample Need to Be?</h3>
 <p>You may hear that a sample of 30 is large enough for the Central Limit Theorem to apply. This is a common guideline, not a universal rule.</p>
@@ -450,6 +464,9 @@ SE = \frac{s}{\sqrt{n}}
 </tbody>
 </table>
 <p>This is an important practical consideration. Collecting more data improves precision, but each additional observation generally contributes less improvement than the one before it.</p>
+<div style="display: flex; justify-content: center;">
+<p><iframe width="700" height="394" src="https://www.youtube.com/embed/XNgt7F6FqDU?si=p1aQasAcoTn4CR_F" title="The standard error, Clearly Explained!!!" allowfullscreen=""> </iframe></p>
+</div>
 </section>
 </section>
 <section id="confidence-intervals" class="level2">
@@ -478,6 +495,9 @@ ME = t^* \times SE
 <p><span class="math display">\[
 \text{Upper limit} = \bar{x} + ME
 \]</span></p>
+<div style="display: flex; justify-content: center;">
+<p><iframe width="700" height="394" src="https://www.youtube.com/embed/yDEvXB6ApWc?si=D6kbz2tfzIouDP4w" title="Confidence Intervals: Crash Course Statistics #20" allowfullscreen=""> </iframe></p>
+</div>
 <section id="why-use-the-t-distribution" class="level3">
 <h3 class="anchored" data-anchor-id="why-use-the-t-distribution">Why Use the t-Distribution?</h3>
 <p>In most appraisal analyses, we do not know the population standard deviation. We estimate it using the sample standard deviation.</p>
