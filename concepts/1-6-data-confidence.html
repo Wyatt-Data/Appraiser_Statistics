@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-a14099ced6e44f410ca43af757115374.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b6afc5ad380646081dd9fc7d147f6fd8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -255,18 +255,30 @@ window.Quarto = {
 
 <section id="from-describing-sales-to-understanding-a-market" class="level2">
 <h2 class="anchored" data-anchor-id="from-describing-sales-to-understanding-a-market">From Describing Sales to Understanding a Market</h2>
-<p>In the previous sections, we focused on describing the sales we have. We calculated averages, measured variation, identified unusual observations, and used charts to look for patterns.</p>
-<p>But appraisers are often interested in something larger than the sales in front of them. We want to understand the broader market those sales represent.</p>
-<p>For example, suppose a neighborhood has 40 qualifying residential sales during the year. We can calculate the average sale price of those 40 properties. But what if we want to use those sales to understand the market more generally, rather than simply describe those particular transactions?</p>
-<p>This introduces a new branch of statistics called <strong>inferential statistics</strong>.</p>
+<p>In the previous sections, we focused on <strong>describing</strong> the data we have by calculating averages, measuring spread, spotting outliers, and creating charts. Now we are pivoting to a different branch of statistics called <strong>inferential statistics</strong>.</p>
+<p><strong>Inferential statistics</strong> starts with a hypothesis: a claim or assumption about the market that we want to evaluate. For example, we might hypothesize that homes with finished basements sell for more than otherwise comparable homes. We can use statistical tests to evaluate whether a finished basement contributes a measurable difference in market value or whether the observed difference is simply random variation in our sample.</p>
+<p>We make assumptions about the market we <em>haven’t</em> seen yet by taking a sample of sales to test those hypotheses, estimate relationships, and make predictions across an entire market or property class. In mass appraisal, that shift powers tools like <strong>sales ratio analysis</strong> and <strong>regression models</strong>. We are using predictions from what we understand about the sample and applying that to help us make predictions or generalizations about the overall market.</p>
+<p>We use samples of sales to test hypotheses, determine how property characteristics relate to sale prices, and develop models that estimate property values based on those characteristics. This allows us to use what we learn from a sample to make informed conclusions that help us make generalizations about the broader market. In mass appraisal, these methods form the foundation of tools like <strong>sales ratio analysis</strong> and <strong>regression models</strong>.</p>
+<p>These problems require more than descriptive statistics. They require methods that account for sampling variability and uncertainty. A relationship observed in one sample may look different in another, and inferential statistics help us understand how much confidence to place in our results.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
 <p>Descriptive statistics summarize the data we observe. Inferential statistics use a sample to draw conclusions about a larger population.</p>
-<p>This chapter introduces the ideas behind that process. We will look at why sample size matters, how sample means behave, and how to communicate the uncertainty surrounding an estimate.</p>
+</div>
+</div>
+<p>This chapter introduces several tools for doing that, including sampling distributions, standard errors, confidence intervals, and hypothesis testing. The goal is to understand how these methods work, when they are useful, and how to interpret their results in an appraisal context.</p>
 </section>
 <section id="population-and-sample" class="level2">
 <h2 class="anchored" data-anchor-id="population-and-sample">Population and Sample</h2>
-<p>Before discussing standard error and confidence intervals, it is important to distinguish between a population and a sample.</p>
+<p>Before discussing standard error and confidence intervals, it is important that you understand the difference between a population and a sample. (Please review 1.1, 1.2, and 1.3 for more information about the table below.)</p>
 <p>A <strong>population</strong> is the entire group we want to understand. A <strong>sample</strong> is the subset of that population for which we have observations.</p>
-<p>In mass appraisal, the population might be all qualifying residential sales in a market area over a defined period. Our sample might be the sales available to us after applying reasonable criteria.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -281,7 +293,7 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">Population</td>
-<td style="text-align: left;">All qualifying residential sales in a market during the year</td>
+<td style="text-align: left;">All residentaly improved parcels within a neighborhood</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Sample</td>
@@ -316,8 +328,12 @@ window.Quarto = {
 <p>Imagine that we want to estimate the average sale price in a market. We begin with a small sample of sales and calculate the mean. Then we add more sales and calculate the mean again.</p>
 <p>The estimate will move as new observations are added. With a sufficiently large, representative sample, it will generally become more stable and tend toward the population mean.</p>
 <p>This does not mean that every additional sale will move the average closer to the population mean. An individual observation can move the estimate in either direction. The principle describes what happens over the long run as the number of observations grows.</p>
-<p><strong>For appraisers:</strong> A mean calculated from a handful of sales may be heavily influenced by the particular properties that happened to sell. More relevant sales can make the estimate more stable, but only if they represent the market we are trying to understand.</p>
 <p>A large sample does not fix a biased sample. If the sales systematically exclude an important segment of the market, collecting more of the same kind of sales may simply give us a more precise estimate of the wrong population.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/Gemini_Large_Nums.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
+</figure>
+</div>
 </section>
 <section id="the-central-limit-theorem" class="level2">
 <h2 class="anchored" data-anchor-id="the-central-limit-theorem">The Central Limit Theorem</h2>
