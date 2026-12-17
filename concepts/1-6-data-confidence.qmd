@@ -9,6 +9,8 @@ In the previous sections, we focused on **describing** the data we have by calcu
 
 **Inferential statistics** starts with a hypothesis: a claim or assumption about the market that we want to evaluate. For example, we might hypothesize that homes with finished basements sell for more than otherwise comparable homes. We can use statistical tests to evaluate whether a finished basement contributes a measurable difference in market value or whether the observed difference is simply random variation in our sample.
 
+![](/images/Gemini_Infer.jpeg){fig-align="center" width="65%"}
+
 We make assumptions about the market we *haven't* seen yet by taking a sample of sales to test those hypotheses, estimate relationships, and make predictions across an entire market or property class. In mass appraisal, that shift powers tools like **sales ratio analysis** and **regression models**. We are using predictions from what we understand about the sample and applying that to help us make predictions or generalizations about the overall market. 
 
 We use samples of sales to test hypotheses, determine how property characteristics relate to sale prices, and develop models that estimate property values based on those characteristics. This allows us to use what we learn from a sample to make informed conclusions that help us make generalizations about the broader market. In mass appraisal, these methods form the foundation of tools like **sales ratio analysis** and **regression models**.
@@ -60,6 +62,18 @@ A large sample does not fix a biased sample. If the sales systematically exclude
 
 ![](/images/Gemini_Large_Nums.jpeg){fig-align="center" width="65%"}
 
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700"
+    height="394"
+    src="https://www.youtube.com/embed/Xz0x-8-cgaQ?si=dsWQZTnGbaSw8OX_"
+    title="Bootstrapping Main Ideas!!!"
+    allowfullscreen>
+  </iframe>
+</div>
+
+
+
 ## The Central Limit Theorem
 
 The Central Limit Theorem explains why we can use probability distributions to make inferences about a population mean.
@@ -80,6 +94,26 @@ These are not the same distribution.
 For example, individual sale prices in a market may be right-skewed because a relatively small number of expensive properties sell for much more than the typical home. The distribution of sample means can still become approximately normal as sample size increases, provided the sampling conditions are appropriate.
 
 The Central Limit Theorem is one of the reasons we can estimate the uncertainty around a sample mean and use that estimate in confidence intervals and hypothesis tests.
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700"
+    height="394"
+    src="https://www.youtube.com/embed/YAlJCEDH2uY?si=sLyeWSVD-21rnfO6"
+    title="The Central Limit Theorem, Clearly Explained!!!"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700"
+    height="394"
+    src="https://www.youtube.com/embed/rBjft49MAO8?si=3iJ5SZTxSZsM_rh3"
+    title="The Normal Distribution: Crash Course Statistics #19"
+    allowfullscreen>
+  </iframe>
+</div>
 
 ### How Large Does the Sample Need to Be?
 
@@ -163,6 +197,17 @@ However, the improvement is not proportional to the increase in sample size. Bec
 
 This is an important practical consideration. Collecting more data improves precision, but each additional observation generally contributes less improvement than the one before it.
 
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700"
+    height="394"
+    src="https://www.youtube.com/embed/XNgt7F6FqDU?si=p1aQasAcoTn4CR_F"
+    title="The standard error, Clearly Explained!!!"
+    allowfullscreen>
+  </iframe>
+</div>
+
 ## Confidence Intervals
 
 A sample mean gives us a single estimate of the population mean. A **confidence interval** gives us a range of plausible values for that population mean, based on the sample and a chosen confidence level.
@@ -196,6 +241,16 @@ $$
 $$
 \text{Upper limit} = \bar{x} + ME
 $$
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="700"
+    height="394"
+    src="https://www.youtube.com/embed/yDEvXB6ApWc?si=D6kbz2tfzIouDP4w"
+    title="Confidence Intervals: Crash Course Statistics #20"
+    allowfullscreen>
+  </iframe>
+</div>
 
 ### Why Use the t-Distribution?
 
