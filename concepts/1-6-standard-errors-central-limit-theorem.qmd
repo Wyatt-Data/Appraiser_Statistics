@@ -1,6 +1,6 @@
 
 ---
-title: "1.6 Standard Error and Confidence Intervals"
+title: "1.6 Standard Error and The Central Limit Theorem"
 ---
 
 ## From Describing Sales to Understanding a Market
