@@ -27,7 +27,7 @@ A sample does not automatically represent its population. For example, if most o
 
 The consistency of our opinion of value depends on how well our sample represents the population we are trying to understand.
 
-![](/images/Gemini_Generated_Image_h2eo5h2eo5h2eo5h.jpeg){fig-align="center" width="65%"}
+![](/images/Gemini_Generated_Image_h2eo5h2eo5h2eo5h.jpeg){fig-align="center" width="100%"}
 
 ## Understanding Distributions
 
@@ -49,7 +49,7 @@ There are 3 types of distributions that we frequently see in mass appraisal.
 
 **Right-skewed distribution** (positive skew): Has a longer tail extending toward higher values.
 
-![](/images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){fig-align="center" width="65%"}
+![](/images/Gemini_Generated_Image_tjwm4htjwm4htjwm.jpeg){fig-align="center" width="100%"}
 
 Distribution shape matters because it influences how we interpret statistical measures. In a roughly symmetrical distribution, the mean and median tend to be fairly close together. In a skewed distribution, they can be quite different. The mode will always be found at the peak.
 
@@ -155,8 +155,8 @@ We will cover how to identify outliers and when to remove them in 1.3 Outliers a
 
 <div style="display: flex; justify-content: center;">
   <iframe 
-    width="700"
-    height="394"
+    width="560" 
+    height="315"
     src="https://www.youtube.com/embed/kn83BA7cRNM?si=ncQ4pYLI5_KtwRsj"
     title="Mean, Median, and Mode: Measures of Central Tendency: Crash Course Statistics #3"
     allowfullscreen>
@@ -165,8 +165,8 @@ We will cover how to identify outliers and when to remove them in 1.3 Outliers a
 
 <div style="display: flex; justify-content: center;">
   <iframe 
-    width="700"
-    height="394"
+    width="560" 
+    height="315"
     src="https://www.youtube.com/embed/bPFNxD3Yg6U?si=rhEheM0nF5GLnLdF"
     title="The Shape of Data: Distributions: Crash Course Statistics #7"
     allowfullscreen>
