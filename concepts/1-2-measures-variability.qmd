@@ -11,8 +11,8 @@ The following video from StatQuest provides a helpful introduction to variance a
 
 <div style="display: flex; justify-content: center;">
   <iframe 
-    width="700"
-    height="394"
+    width="560" 
+    height="315"
     src="https://www.youtube.com/embed/SzZ6GpcfoQY?si=7Wj-j0i1qxcU_PAr"
     title="Calculating the Mean, Variance and Standard Deviation, Clearly Explained!!!"
     allowfullscreen>
@@ -103,7 +103,7 @@ The two formulas are:
 
 Standard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.
 
-![](/images/Gemini_Generated_Image_fhn3rofhn3rofhn3.jpeg){fig-align="center" width="65%"}
+![](/images/Gemini_Generated_Image_fhn3rofhn3rofhn3.jpeg){fig-align="center" width="100%"}
 
 For example, imagine two neighborhoods with the following statistics:
 
@@ -137,8 +137,8 @@ We will cover standard error in 1.6 Standard Errors and Confidence Intervals.
 
 <div style="display: flex; justify-content: center;">
   <iframe 
-    width="700"
-    height="394"
+    width="560" 
+    height="315"
     src="https://www.youtube.com/embed/R4yfNi_8Kqw?si=m_zuLiB1gHpSBQSc"
     title="Measures of Spread: Crash Course Statistics #4"
     allowfullscreen>
