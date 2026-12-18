@@ -1595,7 +1595,19 @@
     "href": "concepts/1-2-measures-variability.html",
     "title": "1.2 Spread: Range, Standard Deviation",
     "section": "",
-    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
+    "text": "By the end of this section, you should be able to answer the following questions:",
+    "crumbs": [
+      "Core Concepts",
+      "Core Concepts: Descriptive",
+      "1.2 Measures of Variability"
+    ]
+  },
+  {
+    "objectID": "concepts/1-2-measures-variability.html#questions",
+    "href": "concepts/1-2-measures-variability.html#questions",
+    "title": "1.2 Spread: Range, Standard Deviation",
+    "section": "",
+    "text": "By the end of this section, you should be able to answer the following questions:",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1606,8 +1618,8 @@
     "objectID": "concepts/1-2-measures-variability.html#spread-of-data",
     "href": "concepts/1-2-measures-variability.html#spread-of-data",
     "title": "1.2 Spread: Range, Standard Deviation",
-    "section": "",
-    "text": "One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
+    "section": "Spread of Data",
+    "text": "Spread of Data\nOne of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.\nThis is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.\nThe following video from StatQuest provides a helpful introduction to variance and standard deviation.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1631,7 +1643,7 @@
     "href": "concepts/1-2-measures-variability.html#what-does-standard-deviation-tell-you",
     "title": "1.2 Spread: Range, Standard Deviation",
     "section": "What Does Standard Deviation Tell You?",
-    "text": "What Does Standard Deviation Tell You?\nStandard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.\n\n\n\n\n\nFor example, imagine two neighborhoods with the following statistics:\n\n\n\n\nNeighborhood A\nNeighborhood B\n\n\n\n\nMean sale price\n$400,000\n$400,000\n\n\nStandard deviation\n$25,000\n$100,000\n\n\n\nBoth neighborhoods have the same average sale price, but their distributions are very different.\nIn Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.\nOne nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret.\nWhy does this matter in mass appraisal?\nStandard deviation helps us understand how consistent a population or sample is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.\n\n\n\n\n\n\nWarning\n\n\n\nStandard Deviation Is Not Standard Error\nThese two terms are related, but they measure different things.\n\nStandard deviation Tells us how spread out the numbers in a group are from their average.\nStandard error Tells us how much the average of a sample might change if we took a different sample from the same population.\n\nWe will cover standard error in 1.6 Standard Errors and Confidence Intervals.",
+    "text": "What Does Standard Deviation Tell You?\nStandard deviation measures how spread out observations are around the mean. A smaller standard deviation means observations tend to be closer to the mean. A larger standard deviation means observations tend to be more dispersed.\n\n\n\n\n\nFor example, imagine two neighborhoods with the following statistics:\n\n\n\n\nNeighborhood A\nNeighborhood B\n\n\n\n\nMean sale price\n$400,000\n$400,000\n\n\nStandard deviation\n$25,000\n$100,000\n\n\n\nBoth neighborhoods have the same average sale price, but their distributions are very different.\nIn Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.\nOne nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret.\nWhy does this matter in mass appraisal?\nStandard deviation helps us understand how consistent a population or sample is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.\n\n\n\n\n\n\nWarning\n\n\n\nStandard Deviation Is Not Standard Error\nThese two terms are related, but they measure different things.\n\nStandard deviation Tells us how spread out the numbers in a group are from their average.\nStandard error Tells us how much the average of a sample might change if we took a different sample from the same population.\n\nWe will cover standard error in 1.6 Standard Errors and .",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
