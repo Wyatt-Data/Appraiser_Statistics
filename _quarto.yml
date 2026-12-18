@@ -39,11 +39,13 @@ website:
             - text: "1.5 Statistical Bias"
               href: concepts/1-5-statistical-bias.qmd
             - text: "1.6 Standard Error and Confidence Intervals"
-              href: concepts/1-6-data-confidence.qmd
-            - text: "1.7 Hypothesis Testing and P-Values"
-              href: concepts/1-7-hypothesis-p-value.qmd
-            - text: "1.8 Comparing Groups"
-              href: concepts/1-8-statistical-testing.qmd
+              href: concepts/1-6-standard-errors-central-limit-theorem.qmd
+            - text: "1.7 Confidence Intervals"
+              href: concepts/1-7-confidence-intervals.qmd
+            - text: "1.8 Hypothesis Testing and P-Values"
+              href: concepts/1-8-hypothesis-p-value.qmd
+            - text: "1.9 Comparing Groups"
+              href: concepts/1-9-statistical-testing.qmd
     - id: unit1
       title: "Unit 1: Paired Sales"
       style: docked
