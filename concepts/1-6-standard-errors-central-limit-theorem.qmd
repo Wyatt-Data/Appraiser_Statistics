@@ -5,7 +5,7 @@ title: "1.6 Standard Error and The Central Limit Theorem"
 
 ## From Describing Sales to Understanding a Market
 
-In the previous sections, we focused on **describing** the data we have by calculating averages, measuring spread, spotting outliers, and creating charts. Now we are pivoting to a different branch of statistics called **inferential statistics**. This chapter is largely theoretical. We will cover sampling variance, the law of large numbers, the central limit theorem, and standard errors. These are not concepts you will likely calculate or use directly in your appraisal work. Instead, they explain the statistical principles that make inferential statistics possible. While you may never need to revisit these concepts in practice, understanding them will make the methods we cover in subsequent chapters much easier to interpret.
+In the previous sections, we focused on **describing** the data we have by calculating averages, measuring spread, spotting outliers, and creating charts. Now we are pivoting to a different branch of statistics called **inferential statistics**. This chapter is largely theoretical. These are not concepts you will likely calculate or use directly in your appraisal work. Instead, they explain the statistical principles that make inferential statistics possible. While you may never need to revisit these concepts in practice, understanding them will make the methods we cover in subsequent chapters much easier to interpret.
 
 ::: {.callout-note}
 Descriptive statistics summarize the data we observe. 
