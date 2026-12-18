@@ -3,61 +3,57 @@
 title: "1.6 Standard Error and The Central Limit Theorem"
 ---
 
-## From Describing Sales to Understanding a Market
+## Descriptive vs Inferential Statistics
 
 In the previous sections, we focused on **describing** the data we have by calculating averages, measuring spread, spotting outliers, and creating charts. Now we are pivoting to a different branch of statistics called **inferential statistics**. This chapter is largely theoretical. These are not concepts you will likely calculate or use directly in your appraisal work. Instead, they explain the statistical principles that make inferential statistics possible. While you may never need to revisit these concepts in practice, understanding them will make the methods we cover in subsequent chapters much easier to interpret.
 
 ::: {.callout-note}
-Descriptive statistics summarize the data we observe. 
-Inferential statistics use a sample to draw conclusions about a larger population.
+- Descriptive statistics summarize the data we observe. 
+
+- Inferential statistics use a sample to draw conclusions about a larger population.
 :::
 
-**Inferential statistics** starts with a hypothesis: a claim or assumption about the population that we believe is true that we want to evaluate. For example, we might hypothesize that homes with finished basements sell for more than otherwise comparable homes. We can use statistical tests to evaluate whether a finished basement contributes a measurable difference in market value or whether the observed difference is simply random variation in our sample.
+**Inferential statistics** often starts with a hypothesis: a claim or assumption about the population that we believe is true that we want to evaluate. For example, we might hypothesize that homes with finished basements sell for more than comparable homes without a basement. We can use the sales we have to estimate these type of market conditions. Statistical tests tell us whether that difference is meaningful, or just random noise in our sample.
 
-Mass appraisal runs on inference. You never observe every property in a market selling on the same day. You observe the ones that happened to sell, and then you make statements about the whole market. Sales ratio analysis and regression models both work this way.
+The challange is that different samples can produce different results. This natural variation is an unavoidable part of working with samples, and understanding it is fundamental to inferential statistics.
 
-That creates one problem, and this section solves it: **a different set of sales would have given you a different answer.** Inferential statistics measures how much the answer would move, so you know how much confidence to place in it.
-
-![](/images/Gemini_Infer.jpeg){fig-align="center" width="65%"}
-
-This chapter introduces several tools for doing that, including sampling distributions, standard errors, confidence intervals, and hypothesis testing. The goal is to understand how these methods work, when they are useful, and how to interpret their results in an appraisal context.
+![](/images/Gemini_Infer.jpeg){fig-align="center" width="100%"}
 
 ### Sampling Variability
 
-Before discussing standard error and confidence intervals, it is important that you understand the difference between a population and a sample. (Please review 1.1, 1.2, and 1.3 for more information about the table below.)
+It is important that you understand the difference between a population and a sample. (Please review 1.1, 1.2, and 1.3 for more information about the table below.)
 
-A **population** is the entire group we want to understand. A **sample** is the subset of that population for which we have observations.
+A **population** is the entire group we want to understand. A **sample** is the subset of that population for which we have observations. 
 
-| Concept | Example |
+A metric that describes a population is a **parameter**. A metric calculated from a sample is a **statistic**. The key difference is that population values, such as the true average and standard deviation, are usually unknown. Since we don't have information on every property, we have to use sample statistics to estimate these unknown population values. 
+
+| Population (Unknown Parameters)| Sample (Known Statistics) |
 |:--|:--|
-| Population | All residentaly improved parcels within a neighborhood |
-| Sample | The 40 qualifying sales available for analysis |
-| Population mean ($\mu$) | The true average sale price of all sales in the population |
-| Sample mean ($\bar{x}$) | The average sale price of the 40 sales in our sample |
-| Population standard deviation ($\sigma$) | The spread of all sale prices in the population |
-| Sample standard deviation ($s$) | The spread of sale prices in our sample |
+| Population mean ($\mu$) | Sample mean ($\bar{x}$)  |
+| Population standard deviation ($\sigma$)| Sample standard deviation ($s$) |
 
-A number that describes a population is a **parameter**. A number calculated from a sample is a **statistic**. We almost never know the parameter. We calculate the statistic and use it to estimate the parameter.
+Imagine you want to know the average sale price of every home in a neighborhood, so you calculate the average using the 20 homes that did sell.
 
-The sample mean (a statistic), for example, is an estimate of the population mean (a parameter). The sample mean is useful, and it is almost certainly wrong by some amount. A different set of 30 sales would produce a different mean. That natural variation from sample to sample is **sampling variability**. Standard error and confidence intervals exist to measure it.
+That average gives you a good estimate of the neighborhood's typical sale price, but it probably isn't the exact average you would get if you somehow had information on every home. If you picked a different 20 sales, you would probably get a slightly different answer.
+
+This is called sampling variability. It's simply the fact that different groups of sales can give us different results, even when we're studying the same market.
 
 ## The Law of Large Numbers
 
-**What it says:** As a sample grows, the sample mean tends to move closer to the population mean.
+As a sample grows in size, the sample mean tends to move closer to the population mean.
 
-Start with 5 sales and calculate the mean. Add more sales and recalculate. The estimate bounces around early, then settles.
+Start with 5 sales and calculate the mean. Then collect add a few more sales and calculate the mean again. As the sample grows, the estimate generally becomes more stable and tends to get closer to the true population mean ($\mu$).
 
 A large sample does **not** fix a biased sample. If your sales systematically exclude part of the market, more of the same sales gives you a more precise estimate of the wrong population.
+
+![](/images/Gemini_Large_Nums.jpeg){fig-align="center" width="100%"}
 
 ::: {.callout-warning}
 Limits to the Law of Large Numbers:
 
 - **Individual sales can still pull the mean the wrong way.** The law describes the long run, not each new sale.
-- **A large sample does not fix a biased sample.** If your sales systematically exclude a segment of the market, more of the same sales gives you a more precise estimate of the wrong population.
+- **A large sample does not fix a biased sample.** 
 :::
-----
-
-![](/images/Gemini_Large_Nums.jpeg){fig-align="center" width="65%"}
 
 ## The Central Limit Theorem
 
@@ -67,14 +63,9 @@ Imagine repeatedly taking random samples of the same size from a population and 
 
 Each sample will produce a slightly different sample mean. If we collect all those sample means and plot them, we create a **sampling distribution of the sample mean**.
 
-| Distribution | What it describes | Typical shape for sale prices |
-|:--|:--|:--|
-| Individual sale prices | How sales vary from one property to the next | Often right-skewed |
-| Sampling distribution of the mean | How sample averages vary from one sample to the next | Approximately normal as $n$ grows |
-
 The figure below shows both a histogram of individual sale prices and a histogram of the sampling distributions. The top panel is a simulated market of 20,000 sales with a long right tail. The bottom panel takes 1,000 random samples of 30 sales from that market and plots each sample's mean. Same market, same horizontal scale. The individual prices are spread wide and skewed. The sample means are tight and symmetrical.
 
-![](/images/Sample_size.png){fig-align="center" width="65%"}
+![](/images/Sample_size.png){fig-align="center" width="100%"}
 
 The Central Limit Theorem tells us that, under appropriate conditions, this sampling distribution becomes approximately normal as the sample size increases, even if the original population of individual observations is not normally distributed.
 
@@ -86,6 +77,11 @@ This distinction is important:
 These are not the same distribution.
 
 For example, individual sale prices in a market may be right-skewed because a relatively small number of expensive properties sell for much more than the typical home. The distribution of sample means can still become approximately normal as sample size increases, provided the sampling conditions are appropriate.
+
+| Distribution | What it describes | Typical shape for sale prices |
+|:--|:--|:--|
+| Individual sale prices | How sales vary from one property to the next | Often right-skewed |
+| Sampling distribution of the mean | How sample averages vary from one sample to the next | Approximately normal as $n$ grows |
 
 The Central Limit Theorem is one of the reasons we can estimate the uncertainty around a sample mean and use that estimate in confidence intervals and hypothesis tests.
 
