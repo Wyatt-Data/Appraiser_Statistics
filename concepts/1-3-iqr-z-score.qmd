@@ -215,8 +215,8 @@ We will revisit transformations when we get to regression analysis.
 
 <div style="display: flex; justify-content: center;">
   <iframe 
-    width="700" 
-    height="394" 
+    width="560" 
+    height="315"
     src="https://www.youtube.com/embed/uAxyI_XfqXk?si=Zl47zeCeUPrOW-Rs"
     title="Z-Scores and Percentiles: Crash Course Statistics #18"
     allowfullscreen>
