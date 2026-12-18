@@ -1,5 +1,5 @@
 
-# 1.8 Comparing Groups: T-Tests and ANOVA
+# 1.9 Comparing Groups: T-Tests and ANOVA
 
 ## Choosing the Right Test
 
