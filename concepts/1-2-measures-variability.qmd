@@ -10,7 +10,7 @@ By the end of this section, you should be able to answer the following questions
 
 One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.
 
-This is why understanding the spread, or variability, of data is so important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.
+This is why understanding the spread, or variability, of data is important. When studying a distribution, we want to understand both its center and how widely the observations are dispersed around it.
 
 The following video from StatQuest provides a helpful introduction to variance and standard deviation.
 
@@ -26,11 +26,11 @@ The following video from StatQuest provides a helpful introduction to variance a
 
 ## Measures of Variability
 
-There are several ways to measure the spread of data. We will cover the **5 number summary** and **standard deviation**. These will be used in the following chapter to calculate the **interquartile range (IQR)** and **z-scores**, which help us identify outliers.
+There are several ways to measure the spread of data. We will cover the **5-number summary** and **standard deviation**. These will be used in the following chapter to calculate the **interquartile range (IQR)** and **z-scores**, which help us identify outliers.
 
 ### The Five-Number Summary
 
-One of the simplest ways to understand the spread of a dataset is to create a **five-number summary**. It consists of:
+One of the simplest ways to understand the spread of a dataset is to create a **5--number summary**. It consists of:
 
 1. Minimum: The smallest observation.
 2. First Quartile (Q1): The value at the 25th percentile.
@@ -119,7 +119,7 @@ For example, imagine two neighborhoods with the following statistics:
 
 Both neighborhoods have the same average sale price, but their distributions are very different.
 
-In Neighborhood A, sale prices tend to cluster relatively close to $400,000 indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.
+In Neighborhood A, sale prices tend to cluster relatively close to $400,000, indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.
 
 One nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret. 
 
@@ -132,7 +132,7 @@ Standard deviation helps us understand how consistent a population or sample is.
 
 These two terms are related, but they measure different things.
 
-- **Standard deviation** Tells us how spread out the numbers in a group are from their average.
+- **Standard deviation** tells us how spread out the numbers in a group are from their average.
 - **Standard error** Tells us how much the average of a sample might change if we took a different sample from the same population.
 
 We will cover standard error in 1.6 Standard Errors and .
