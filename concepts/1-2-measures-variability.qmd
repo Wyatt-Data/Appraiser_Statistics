@@ -5,6 +5,11 @@ title: "1.2 Spread: Range, Standard Deviation"
 
 By the end of this section, you should be able to answer the following questions:
 
+1. What does the spread of a dataset tell us about a population or sample?
+2. What does standard deviation measure?
+3. How do you interpret a large or small standard deviation?
+4. When should you use STDEV.P versus STDEV.S in Excel?
+
 
 ## Spread of Data
 
