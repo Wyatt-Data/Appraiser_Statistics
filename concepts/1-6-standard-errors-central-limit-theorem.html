@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>1.6 Standard Error and Confidence Intervals – Statistics for Mass Appraisers</title>
+<title>1.6 Standard Error and The Central Limit Theorem – Statistics for Mass Appraisers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b6afc5ad380646081dd9fc7d147f6fd8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-06fba5e48947581f33e8b681d72797ce.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -242,7 +242,7 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../concepts/1-1-measures-central-tendency.html">Core Concepts</a></li><li class="breadcrumb-item"><a href="../concepts/1-6-standard-errors-central-limit-theorem.html">1.6 Standard Error and Confidence Intervals</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">1.6 Standard Error and Confidence Intervals</h1>
+<h1 class="title">1.6 Standard Error and The Central Limit Theorem</h1>
 </div>
 
 
@@ -516,252 +516,6 @@ SE = \frac{s}{\sqrt{n}}
 <p><iframe width="700" height="394" src="https://www.youtube.com/embed/XNgt7F6FqDU?si=p1aQasAcoTn4CR_F" title="The standard error, Clearly Explained!!!" allowfullscreen=""> </iframe></p>
 </div>
 </section>
-</section>
-<section id="confidence-intervals" class="level2">
-<h2 class="anchored" data-anchor-id="confidence-intervals">Confidence Intervals</h2>
-<p>A sample mean gives us a single estimate of the population mean. A <strong>confidence interval</strong> gives us a range of plausible values for that population mean, based on the sample and a chosen confidence level.</p>
-<p>A confidence interval for a population mean, when the population standard deviation is unknown, is calculated as:</p>
-<p><span class="math display">\[
-\bar{x} \pm t^* \left(\frac{s}{\sqrt{n}}\right)
-\]</span></p>
-<p>Where:</p>
-<ul>
-<li><span class="math inline">\(\bar{x}\)</span> is the sample mean.</li>
-<li><span class="math inline">\(t^*\)</span> is the critical value from the t-distribution.</li>
-<li><span class="math inline">\(s\)</span> is the sample standard deviation.</li>
-<li><span class="math inline">\(n\)</span> is the sample size.</li>
-<li><span class="math inline">\(\frac{s}{\sqrt{n}}\)</span> is the standard error.</li>
-</ul>
-<p>The amount added to and subtracted from the sample mean is called the <strong>margin of error</strong>.</p>
-<p><span class="math display">\[
-ME = t^* \times SE
-\]</span></p>
-<p>The lower and upper confidence limits are:</p>
-<p><span class="math display">\[
-\text{Lower limit} = \bar{x} - ME
-\]</span></p>
-<p><span class="math display">\[
-\text{Upper limit} = \bar{x} + ME
-\]</span></p>
-<div style="display: flex; justify-content: center;">
-<p><iframe width="700" height="394" src="https://www.youtube.com/embed/yDEvXB6ApWc?si=D6kbz2tfzIouDP4w" title="Confidence Intervals: Crash Course Statistics #20" allowfullscreen=""> </iframe></p>
-</div>
-<section id="why-use-the-t-distribution" class="level3">
-<h3 class="anchored" data-anchor-id="why-use-the-t-distribution">Why Use the t-Distribution?</h3>
-<p>In most appraisal analyses, we do not know the population standard deviation. We estimate it using the sample standard deviation.</p>
-<p>When estimating a population mean this way, we use the <strong>t-distribution</strong> to calculate the confidence interval.</p>
-<p>The t-distribution is similar to the normal distribution, but it has heavier tails. This accounts for the additional uncertainty that comes from estimating the population standard deviation using a sample.</p>
-<p>As the sample size increases, the t-distribution becomes increasingly similar to the standard normal distribution.</p>
-<p>The critical t-value depends on the confidence level and the degrees of freedom. For a one-sample confidence interval:</p>
-<p><span class="math display">\[
-df = n - 1
-\]</span></p>
-<p>For example, a sample of 30 observations has 29 degrees of freedom.</p>
-<p>You do not need to memorize critical t-values. Excel can calculate them for you.</p>
-</section>
-<section id="what-does-a-95-confidence-interval-mean" class="level3">
-<h3 class="anchored" data-anchor-id="what-does-a-95-confidence-interval-mean">What Does a 95% Confidence Interval Mean?</h3>
-<p>Suppose we calculate a 95% confidence interval for the average sale price in a market:</p>
-<p><span class="math display">\[
-\$335,000 \text{ to } \$365,000
-\]</span></p>
-<p>A practical interpretation is:</p>
-<p>“We are 95% confident that the population’s average sale price falls between $335,000 and $365,000.”</p>
-<p>The confidence level describes how reliable the method is over repeated samples. If we repeatedly drew samples in the same way and constructed a 95% confidence interval each time, approximately 95% of those intervals would contain the true population mean.</p>
-<p>For interpreting an individual interval, the important point is that the interval communicates uncertainty around the estimate. It does not guarantee that the population mean is inside the interval.</p>
-<p>A confidence interval also depends on the assumptions behind the method. It does not correct for biased sampling, inaccurate measurements, or an incorrectly defined population.</p>
-</section>
-<section id="a-confidence-interval-is-not-a-range-of-individual-sale-prices" class="level3">
-<h3 class="anchored" data-anchor-id="a-confidence-interval-is-not-a-range-of-individual-sale-prices">A Confidence Interval Is Not a Range of Individual Sale Prices</h3>
-<p>This distinction is especially important.</p>
-<p>A confidence interval around the mean describes uncertainty about the <strong>population mean</strong>. It does not describe where individual sale prices are expected to fall.</p>
-<p>Suppose a market has:</p>
-<ul>
-<li>Mean sale price: $350,000</li>
-<li>Standard deviation: $45,000</li>
-<li>95% confidence interval for the mean: approximately $333,000 to $367,000</li>
-</ul>
-<p>The confidence interval is relatively narrow because it describes the uncertainty around the average.</p>
-<p>Individual sale prices may vary much more widely. Many sales could fall outside that interval without contradicting the confidence interval.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Measure</th>
-<th style="text-align: left;">Question it answers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Standard deviation</td>
-<td style="text-align: left;">How much do individual sale prices vary?</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Confidence interval for the mean</td>
-<td style="text-align: left;">How precisely have we estimated the market’s average sale price?</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Prediction interval</td>
-<td style="text-align: left;">What range might contain an individual future observation?</td>
-</tr>
-</tbody>
-</table>
-<p>A confidence interval should not be presented as the expected range of property values in a market. It is an interval for a population parameter, such as the mean.</p>
-</section>
-</section>
-<section id="how-sample-size-affects-confidence-intervals" class="level2">
-<h2 class="anchored" data-anchor-id="how-sample-size-affects-confidence-intervals">How Sample Size Affects Confidence Intervals</h2>
-<p>Let’s look at how sample size changes the precision of an estimate.</p>
-<p>Assume we are analyzing a market with:</p>
-<ul>
-<li>Sample mean: $350,000</li>
-<li>Sample standard deviation: $45,000</li>
-</ul>
-<p>For this exercise, we will hold the mean and standard deviation constant and calculate a 95% confidence interval using three different sample sizes.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 26%">
-<col style="width: 26%">
-<col style="width: 26%">
-<col style="width: 20%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: right;">Sample size</th>
-<th style="text-align: right;">Standard error</th>
-<th style="text-align: right;">Approx. margin of error</th>
-<th style="text-align: left;">Approx. 95% confidence interval</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: right;">12</td>
-<td style="text-align: right;">$12,990</td>
-<td style="text-align: right;">$28,600</td>
-<td style="text-align: left;">$321,400 to $378,600</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">30</td>
-<td style="text-align: right;">$8,216</td>
-<td style="text-align: right;">$16,800</td>
-<td style="text-align: left;">$333,200 to $366,800</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">120</td>
-<td style="text-align: right;">$4,107</td>
-<td style="text-align: right;">$8,100</td>
-<td style="text-align: left;">$341,900 to $358,100</td>
-</tr>
-</tbody>
-</table>
-<p>The exact results may vary slightly due to rounding.</p>
-<p>Notice how the interval becomes narrower as the sample size increases. The sample mean remains the same, but our estimate becomes more precise.</p>
-<p>Going from 12 sales to 120 sales gives us ten times as many observations, but it does not make the estimate ten times more precise. The margin of error falls to roughly 28% of its original size.</p>
-<p>This is the square root relationship at work.</p>
-<section id="what-does-collecting-more-data-buy-us" class="level3">
-<h3 class="anchored" data-anchor-id="what-does-collecting-more-data-buy-us">What Does Collecting More Data Buy Us?</h3>
-<p>A larger sample generally buys us:</p>
-<ul>
-<li>A smaller standard error.</li>
-<li>A narrower confidence interval.</li>
-<li>A more stable estimate of the population mean.</li>
-<li>Less sensitivity to the particular observations included in the sample.</li>
-</ul>
-<p>But collecting more data also has costs.</p>
-<ul>
-<li>More time may be required to collect and verify observations.</li>
-<li>Additional sales may come from less comparable properties or different market segments.</li>
-<li>Expanding the sample too broadly can mix populations that should be analyzed separately.</li>
-<li>A larger sample does not eliminate measurement error or selection bias.</li>
-</ul>
-<p>The objective is not simply to collect as many sales as possible. It is to collect enough relevant, reliable sales to support the question being asked.</p>
-<p><strong>More data is valuable when it provides more information about the population we intend to study.</strong></p>
-</section>
-</section>
-<section id="calculating-a-confidence-interval-in-excel" class="level2">
-<h2 class="anchored" data-anchor-id="calculating-a-confidence-interval-in-excel">Calculating a Confidence Interval in Excel</h2>
-<p>Let’s calculate a 95% confidence interval for a sample of residential sales.</p>
-<p>Assume the sale prices are listed in cells <code>B2:B31</code>.</p>
-<p>We will calculate the sample mean, sample standard deviation, standard error, critical t-value, margin of error, and confidence limits.</p>
-<section id="step-1-calculate-the-sample-mean" class="level3">
-<h3 class="anchored" data-anchor-id="step-1-calculate-the-sample-mean">Step 1: Calculate the Sample Mean</h3>
-<p>Use:</p>
-<pre class="excel"><code>=AVERAGE(B2:B31)</code></pre>
-<p>This calculates the average sale price in the sample.</p>
-</section>
-<section id="step-2-calculate-the-sample-standard-deviation" class="level3">
-<h3 class="anchored" data-anchor-id="step-2-calculate-the-sample-standard-deviation">Step 2: Calculate the Sample Standard Deviation</h3>
-<p>Use:</p>
-<pre class="excel"><code>=STDEV.S(B2:B31)</code></pre>
-<p>We use <code>STDEV.S</code> because our sales are being treated as a sample of a larger population.</p>
-</section>
-<section id="step-3-calculate-the-sample-size" class="level3">
-<h3 class="anchored" data-anchor-id="step-3-calculate-the-sample-size">Step 3: Calculate the Sample Size</h3>
-<p>Use:</p>
-<pre class="excel"><code>=COUNT(B2:B31)</code></pre>
-<p>This counts the numerical observations in the range.</p>
-</section>
-<section id="step-4-calculate-the-standard-error" class="level3">
-<h3 class="anchored" data-anchor-id="step-4-calculate-the-standard-error">Step 4: Calculate the Standard Error</h3>
-<p>Use:</p>
-<pre class="excel"><code>=STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))</code></pre>
-<p>This divides the sample standard deviation by the square root of the sample size.</p>
-</section>
-<section id="step-5-calculate-the-critical-t-value" class="level3">
-<h3 class="anchored" data-anchor-id="step-5-calculate-the-critical-t-value">Step 5: Calculate the Critical t-Value</h3>
-<p>For a 95% confidence interval, use:</p>
-<pre class="excel"><code>=T.INV.2T(0.05,COUNT(B2:B31)-1)</code></pre>
-<p>The first argument, <code>0.05</code>, represents the total area outside the middle 95% of the t-distribution. The second argument is the degrees of freedom, calculated as sample size minus one.</p>
-</section>
-<section id="step-6-calculate-the-margin-of-error" class="level3">
-<h3 class="anchored" data-anchor-id="step-6-calculate-the-margin-of-error">Step 6: Calculate the Margin of Error</h3>
-<p>Use:</p>
-<pre class="excel"><code>=T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))</code></pre>
-<p>This multiplies the critical t-value by the standard error.</p>
-</section>
-<section id="step-7-calculate-the-confidence-limits" class="level3">
-<h3 class="anchored" data-anchor-id="step-7-calculate-the-confidence-limits">Step 7: Calculate the Confidence Limits</h3>
-<p>Lower confidence limit:</p>
-<pre class="excel"><code>=AVERAGE(B2:B31)-T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))</code></pre>
-<p>Upper confidence limit:</p>
-<pre class="excel"><code>=AVERAGE(B2:B31)+T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))</code></pre>
-<p>You now have the lower and upper limits of a 95% confidence interval for the population mean.</p>
-</section>
-<section id="a-more-compact-excel-formula" class="level3">
-<h3 class="anchored" data-anchor-id="a-more-compact-excel-formula">A More Compact Excel Formula</h3>
-<p>Excel also provides a function to calculate the margin of error directly:</p>
-<pre class="excel"><code>=CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))</code></pre>
-<p>This returns the margin of error for a two-sided confidence interval using the t-distribution.</p>
-<p>You can then calculate the limits:</p>
-<pre class="excel"><code>=AVERAGE(B2:B31)-CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))</code></pre>
-<pre class="excel"><code>=AVERAGE(B2:B31)+CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))</code></pre>
-<p>Both approaches produce the same confidence interval, subject to rounding.</p>
-</section>
-</section>
-<section id="important-considerations-for-appraisers" class="level2">
-<h2 class="anchored" data-anchor-id="important-considerations-for-appraisers">Important Considerations for Appraisers</h2>
-<p>Confidence intervals are useful, but they should not be treated as a substitute for sound appraisal judgment.</p>
-<p>Keep the following considerations in mind:</p>
-<p><strong>1. A larger sample is not automatically a better sample.</strong></p>
-<p>The sales must represent the market being studied. Adding unrelated properties can make an estimate less meaningful, even if the sample size increases.</p>
-<p><strong>2. The observations should be reasonably independent.</strong></p>
-<p>The standard formulas assume that observations are independent or that any dependence is appropriately accounted for. Repeated sales of the same property, related transactions, or clusters of similar observations can complicate this assumption.</p>
-<p><strong>3. The population must be clearly defined.</strong></p>
-<p>A confidence interval for the mean sale price of all residential properties in a county answers a different question than an interval for the mean sale price of homes in one neighborhood or property type.</p>
-<p><strong>4. A narrow interval does not prove that the estimate is accurate.</strong></p>
-<p>A confidence interval reflects sampling uncertainty under the assumptions of the method. It does not account for every possible source of error, including biased samples, inaccurate records, or inconsistent data collection.</p>
-<p><strong>5. Consider the distribution and the market context.</strong></p>
-<p>Highly skewed data, extreme observations, and distinct market segments can affect how appropriate a mean-based confidence interval is. Examine the data before relying on the result.</p>
-</section>
-<section id="final-thought" class="level2">
-<h2 class="anchored" data-anchor-id="final-thought">Final Thought</h2>
-<p>Every estimate carries some uncertainty. The goal of statistical analysis is not to eliminate uncertainty, but to understand and communicate it.</p>
-<p>The sample mean gives us an estimate. Standard error tells us how much that estimate would tend to vary across samples. A confidence interval gives us a practical way to express the uncertainty surrounding the estimate.</p>
-<p>For appraisers, this is an important shift in thinking. We are not simply calculating an average from the sales we have. We are using those sales to make an informed statement about a broader market.</p>
-<p>The quality of that statement depends on more than the formula. It depends on the quality of the data, the way the sample was selected, and whether the assumptions behind the analysis are reasonable.</p>
 </section>
 <section id="terms-in-this-section" class="level2">
 <h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in This Section</h2>
