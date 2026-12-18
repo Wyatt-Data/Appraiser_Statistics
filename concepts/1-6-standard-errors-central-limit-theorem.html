@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b6afc5ad380646081dd9fc7d147f6fd8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8cd6640574168adb2f61740dc8366075.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -259,8 +259,8 @@ window.Quarto = {
 </header>
 
 
-<section id="from-describing-sales-to-understanding-a-market" class="level2">
-<h2 class="anchored" data-anchor-id="from-describing-sales-to-understanding-a-market">From Describing Sales to Understanding a Market</h2>
+<section id="descriptive-vs-inferential-statistics" class="level2">
+<h2 class="anchored" data-anchor-id="descriptive-vs-inferential-statistics">Descriptive vs Inferential Statistics</h2>
 <p>In the previous sections, we focused on <strong>describing</strong> the data we have by calculating averages, measuring spread, spotting outliers, and creating charts. Now we are pivoting to a different branch of statistics called <strong>inferential statistics</strong>. This chapter is largely theoretical. These are not concepts you will likely calculate or use directly in your appraisal work. Instead, they explain the statistical principles that make inferential statistics possible. While you may never need to revisit these concepts in practice, understanding them will make the methods we cover in subsequent chapters much easier to interpret.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -272,22 +272,24 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Descriptive statistics summarize the data we observe. Inferential statistics use a sample to draw conclusions about a larger population.</p>
+<ul>
+<li><p>Descriptive statistics summarize the data we observe.</p></li>
+<li><p>Inferential statistics use a sample to draw conclusions about a larger population.</p></li>
+</ul>
 </div>
 </div>
-<p><strong>Inferential statistics</strong> starts with a hypothesis: a claim or assumption about the population that we believe is true that we want to evaluate. For example, we might hypothesize that homes with finished basements sell for more than otherwise comparable homes. We can use statistical tests to evaluate whether a finished basement contributes a measurable difference in market value or whether the observed difference is simply random variation in our sample.</p>
-<p>Mass appraisal runs on inference. You never observe every property in a market selling on the same day. You observe the ones that happened to sell, and then you make statements about the whole market. Sales ratio analysis and regression models both work this way.</p>
-<p>That creates one problem, and this section solves it: <strong>a different set of sales would have given you a different answer.</strong> Inferential statistics measures how much the answer would move, so you know how much confidence to place in it.</p>
+<p><strong>Inferential statistics</strong> often starts with a hypothesis: a claim or assumption about the population that we believe is true that we want to evaluate. For example, we might hypothesize that homes with finished basements sell for more than comparable homes without a basement. We can use the sales we have to estimate these type of market conditions. Statistical tests tell us whether that difference is meaningful, or just random noise in our sample.</p>
+<p>The challange is that different samples can produce different results. This natural variation is an unavoidable part of working with samples, and understanding it is fundamental to inferential statistics.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../images/Gemini_Infer.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
+<p><img src="../images/Gemini_Infer.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
 </figure>
 </div>
-<p>This chapter introduces several tools for doing that, including sampling distributions, standard errors, confidence intervals, and hypothesis testing. The goal is to understand how these methods work, when they are useful, and how to interpret their results in an appraisal context.</p>
 <section id="sampling-variability" class="level3">
 <h3 class="anchored" data-anchor-id="sampling-variability">Sampling Variability</h3>
-<p>Before discussing standard error and confidence intervals, it is important that you understand the difference between a population and a sample. (Please review 1.1, 1.2, and 1.3 for more information about the table below.)</p>
+<p>It is important that you understand the difference between a population and a sample. (Please review 1.1, 1.2, and 1.3 for more information about the table below.)</p>
 <p>A <strong>population</strong> is the entire group we want to understand. A <strong>sample</strong> is the subset of that population for which we have observations.</p>
+<p>A metric that describes a population is a <strong>parameter</strong>. A metric calculated from a sample is a <strong>statistic</strong>. The key difference is that population values, such as the true average and standard deviation, are usually unknown. Since we don’t have information on every property, we have to use sample statistics to estimate these unknown population values.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -295,46 +297,36 @@ Note
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Concept</th>
-<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Population (Unknown Parameters)</th>
+<th style="text-align: left;">Sample (Known Statistics)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Population</td>
-<td style="text-align: left;">All residentaly improved parcels within a neighborhood</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Sample</td>
-<td style="text-align: left;">The 40 qualifying sales available for analysis</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">Population mean (<span class="math inline">\(\mu\)</span>)</td>
-<td style="text-align: left;">The true average sale price of all sales in the population</td>
-</tr>
-<tr class="even">
 <td style="text-align: left;">Sample mean (<span class="math inline">\(\bar{x}\)</span>)</td>
-<td style="text-align: left;">The average sale price of the 40 sales in our sample</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Population standard deviation (<span class="math inline">\(\sigma\)</span>)</td>
-<td style="text-align: left;">The spread of all sale prices in the population</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;">Population standard deviation (<span class="math inline">\(\sigma\)</span>)</td>
 <td style="text-align: left;">Sample standard deviation (<span class="math inline">\(s\)</span>)</td>
-<td style="text-align: left;">The spread of sale prices in our sample</td>
 </tr>
 </tbody>
 </table>
-<p>A number that describes a population is a <strong>parameter</strong>. A number calculated from a sample is a <strong>statistic</strong>. We almost never know the parameter. We calculate the statistic and use it to estimate the parameter.</p>
-<p>The sample mean (a statistic), for example, is an estimate of the population mean (a parameter). The sample mean is useful, and it is almost certainly wrong by some amount. A different set of 30 sales would produce a different mean. That natural variation from sample to sample is <strong>sampling variability</strong>. Standard error and confidence intervals exist to measure it.</p>
+<p>Imagine you want to know the average sale price of every home in a neighborhood, so you calculate the average using the 20 homes that did sell.</p>
+<p>That average gives you a good estimate of the neighborhood’s typical sale price, but it probably isn’t the exact average you would get if you somehow had information on every home. If you picked a different 20 sales, you would probably get a slightly different answer.</p>
+<p>This is called sampling variability. It’s simply the fact that different groups of sales can give us different results, even when we’re studying the same market.</p>
 </section>
 </section>
 <section id="the-law-of-large-numbers" class="level2">
 <h2 class="anchored" data-anchor-id="the-law-of-large-numbers">The Law of Large Numbers</h2>
-<p><strong>What it says:</strong> As a sample grows, the sample mean tends to move closer to the population mean.</p>
-<p>Start with 5 sales and calculate the mean. Add more sales and recalculate. The estimate bounces around early, then settles.</p>
+<p>As a sample grows in size, the sample mean tends to move closer to the population mean.</p>
+<p>Start with 5 sales and calculate the mean. Then collect add a few more sales and calculate the mean again. As the sample grows, the estimate generally becomes more stable and tends to get closer to the true population mean (<span class="math inline">\(\mu\)</span>).</p>
 <p>A large sample does <strong>not</strong> fix a biased sample. If your sales systematically exclude part of the market, more of the same sales gives you a more precise estimate of the wrong population.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/Gemini_Large_Nums.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -348,15 +340,9 @@ Warning
 <p>Limits to the Law of Large Numbers:</p>
 <ul>
 <li><strong>Individual sales can still pull the mean the wrong way.</strong> The law describes the long run, not each new sale.</li>
-<li><strong>A large sample does not fix a biased sample.</strong> If your sales systematically exclude a segment of the market, more of the same sales gives you a more precise estimate of the wrong population.</li>
+<li><strong>A large sample does not fix a biased sample.</strong></li>
 </ul>
 </div>
-</div>
-<hr>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/Gemini_Large_Nums.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
-</figure>
 </div>
 </section>
 <section id="the-central-limit-theorem" class="level2">
@@ -364,6 +350,20 @@ Warning
 <p>The Central Limit Theorem explains why we can use probability distributions to make inferences about a population mean.</p>
 <p>Imagine repeatedly taking random samples of the same size from a population and calculating the mean of each sample.</p>
 <p>Each sample will produce a slightly different sample mean. If we collect all those sample means and plot them, we create a <strong>sampling distribution of the sample mean</strong>.</p>
+<p>The figure below shows both a histogram of individual sale prices and a histogram of the sampling distributions. The top panel is a simulated market of 20,000 sales with a long right tail. The bottom panel takes 1,000 random samples of 30 sales from that market and plots each sample’s mean. Same market, same horizontal scale. The individual prices are spread wide and skewed. The sample means are tight and symmetrical.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/Sample_size.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+<p>The Central Limit Theorem tells us that, under appropriate conditions, this sampling distribution becomes approximately normal as the sample size increases, even if the original population of individual observations is not normally distributed.</p>
+<p>This distinction is important:</p>
+<ul>
+<li>The distribution of individual sale prices describes how sale prices vary.</li>
+<li>The sampling distribution of the mean describes how sample averages vary from sample to sample.</li>
+</ul>
+<p>These are not the same distribution.</p>
+<p>For example, individual sale prices in a market may be right-skewed because a relatively small number of expensive properties sell for much more than the typical home. The distribution of sample means can still become approximately normal as sample size increases, provided the sampling conditions are appropriate.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -390,20 +390,6 @@ Warning
 </tr>
 </tbody>
 </table>
-<p>The figure below shows both a histogram of individual sale prices and a histogram of the sampling distributions. The top panel is a simulated market of 20,000 sales with a long right tail. The bottom panel takes 1,000 random samples of 30 sales from that market and plots each sample’s mean. Same market, same horizontal scale. The individual prices are spread wide and skewed. The sample means are tight and symmetrical.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/Sample_size.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
-</figure>
-</div>
-<p>The Central Limit Theorem tells us that, under appropriate conditions, this sampling distribution becomes approximately normal as the sample size increases, even if the original population of individual observations is not normally distributed.</p>
-<p>This distinction is important:</p>
-<ul>
-<li>The distribution of individual sale prices describes how sale prices vary.</li>
-<li>The sampling distribution of the mean describes how sample averages vary from sample to sample.</li>
-</ul>
-<p>These are not the same distribution.</p>
-<p>For example, individual sale prices in a market may be right-skewed because a relatively small number of expensive properties sell for much more than the typical home. The distribution of sample means can still become approximately normal as sample size increases, provided the sampling conditions are appropriate.</p>
 <p>The Central Limit Theorem is one of the reasons we can estimate the uncertainty around a sample mean and use that estimate in confidence intervals and hypothesis tests.</p>
 <div style="display: flex; justify-content: center;">
 <p><iframe width="700" height="394" src="https://www.youtube.com/embed/YAlJCEDH2uY?si=sLyeWSVD-21rnfO6" title="The Central Limit Theorem, Clearly Explained!!!" allowfullscreen=""> </iframe></p>
