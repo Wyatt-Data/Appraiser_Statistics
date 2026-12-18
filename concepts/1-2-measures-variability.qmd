@@ -1,6 +1,11 @@
 ---
 title: "1.2 Spread: Range, Standard Deviation"
 ---
+## Questions
+
+By the end of this section, you should be able to answer the following questions:
+
+
 ## Spread of Data
 
 One of the most important concepts in statistics is understanding how much data varies. Two neighborhoods might have the same median sale price, but that does not necessarily mean their housing markets are alike. One neighborhood might have homes selling within a narrow price range, while another has a much wider variety of properties and sale prices.
@@ -130,7 +135,7 @@ These two terms are related, but they measure different things.
 - **Standard deviation** Tells us how spread out the numbers in a group are from their average.
 - **Standard error** Tells us how much the average of a sample might change if we took a different sample from the same population.
 
-We will cover standard error in 1.6 Standard Errors and Confidence Intervals.
+We will cover standard error in 1.6 Standard Errors and .
 :::
 
 ## Additional Resources
