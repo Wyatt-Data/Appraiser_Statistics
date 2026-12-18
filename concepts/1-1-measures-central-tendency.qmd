@@ -6,15 +6,15 @@ title: "1.1 Measures of Central Tendency"
 By the end of this section, you should be able to answer the following questions:
 
 1. What is the difference between a population and a sample?
-2. How can the shape of a distribution influence our interpretation of an average?
+2. How can the shape of a distribution influence how we interpret an average?
 3. Why might the median provide a better representation of a real estate market than the mean?
 4. How can we calculate measures of central tendency using Excel?
 
 ## Population and Sample
 
-In statistics, we distinguish between a **population**, which is the entire group we want to understand, and a **sample**, which is a subset of observations selected for analysis that help us understand the population. 
+In statistics, we distinguish between a **population**, the entire group we want to understand, and a **sample**, a subset of observations selected for analysis that help us understand the population. 
 
-Numberic summaries such as an average from the population are known as a **parameter** and an average from the sample are known as a **statistic**. 
+Numeric summaries such as an average from the population are known as **parameters** and an average from the sample is known as a **statistic**. 
 
 | Concept | Definition | Appraisal Example |
 |:---|:---|:---|
@@ -69,7 +69,7 @@ Sample mean ($\bar{x}$): The average of observations in the sample.
 
 The calculation is the same in both cases. The only difference is whether we are averaging the entire population or just a sample of it.
 
-For example, using five sale prices to get the sample mean we would take:
+For example, using five sale prices to get the sample mean, we would take:
 
 $$
 \bar{x} = \frac{200,000+210,000+215,000+225,000+500,000}{5}
@@ -86,7 +86,7 @@ In this example, the mean of $270,000 is considerably higher than four of the fi
 ::: {.callout-note}
 ## Sample Mean and Population Mean
 - **Population mean $\mu$** (pronounced as mu/myu): The average of every observation in an entire population.
-- **Sample mean $\bar{x}$** (pronounced as x-bar): The average of every observations in a sample, used to estimate the population mean.
+- **Sample mean $\bar{x}$** (pronounced as x-bar): The average of every observation in a sample, used to estimate the population mean.
 :::
 
 ### Median
@@ -111,7 +111,7 @@ The **mode** is the value or category that appears most frequently in a dataset.
 
 The mode is useful when working with information that describes a property rather than measures it. For example, you cannot meaningfully average home styles, quality ratings, or garage types. Instead, the mode tells us which category appears most often.
 
-A dataset can have one mode, multiple modes, or no mode at all. In this example there is no mode since every value appears only once.
+A dataset can have one mode, multiple modes, or no mode at all. In this example, there is no mode since every value appears only once.
 
 ## Calculating in Excel
 
@@ -139,7 +139,7 @@ An **outlier** is an observation that differs substantially from the other value
 
 In real estate, an unusually high sale price might result from a luxury property, an atypical transaction, or circumstances that make the sale less representative of the broader market.
 
-In our examples above, the $500,000 sale pulls the average considerably higher than most of the other sales - up to $270,000! The median, however, remains $215,000. **When the data is not normally distributed it is often much more reliable to focus on the median than the mean**. 
+In our examples above, the $500,000 sale pulls the average considerably higher than most of the other sales - up to $270,000! The median, however, remains $215,000. **When the data is not normally distributed, it is often much more reliable to focus on the median than the mean**. 
 
 ::: {.callout-caution}
 An outlier isn't automatically a bad observation.
