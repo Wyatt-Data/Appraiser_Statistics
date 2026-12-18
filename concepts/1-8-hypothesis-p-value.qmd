@@ -1,6 +1,6 @@
 
 ---
-title: "1.6 Hypothesis Testing and P-values"
+title: "1.8 Hypothesis Testing and P-values"
 ---
 
 ## From Estimation to Hypothesis Testing
