@@ -40,7 +40,7 @@ website:
               href: concepts/1-5-statistical-bias.qmd
         - section: "Core Concepts: Inferential"
           contents:
-            - text: "1.6 Standard Error and Confidence Intervals"
+            - text: "1.6 Standard Error and Central Limit Theorem"
               href: concepts/1-6-standard-errors-central-limit-theorem.qmd
             - text: "1.7 Confidence Intervals"
               href: concepts/1-7-confidence-intervals.qmd
