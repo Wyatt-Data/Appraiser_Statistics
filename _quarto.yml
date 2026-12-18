@@ -26,7 +26,7 @@ website:
       style: docked
       collapse-level: 1
       contents:
-        - section: "Core Concepts"
+        - section: "Core Concepts: Descriptive"
           contents:
             - text: "1.1 Measures of Central Tendency"
               href: concepts/1-1-measures-central-tendency.qmd
@@ -38,6 +38,8 @@ website:
               href: concepts/1-4-eda-charts.qmd
             - text: "1.5 Statistical Bias"
               href: concepts/1-5-statistical-bias.qmd
+        - section: "Core Concepts: Inferential"
+          contents:
             - text: "1.6 Standard Error and Confidence Intervals"
               href: concepts/1-6-standard-errors-central-limit-theorem.qmd
             - text: "1.7 Confidence Intervals"
