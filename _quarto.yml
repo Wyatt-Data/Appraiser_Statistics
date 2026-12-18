@@ -24,7 +24,7 @@ website:
     - id: core
       title: "Core Concepts"
       style: docked
-      collapse-level: 1
+      collapse-level: 2
       contents:
         - section: "Core Concepts: Descriptive"
           contents:
