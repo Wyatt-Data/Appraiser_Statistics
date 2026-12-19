@@ -160,6 +160,8 @@ We can repeat this process to find the cutoffs at both 1 and 3 standard deviatio
 | $300,000 to $500,000 (±2 SD)   |
 | $250,000 to $550,000 (±3 SD)   |
 
+: {tbl-colwidths="[35]"}
+
 ### The Empirical Rule
 
 Now that we know how to calculate these boundaries, we can use them to understand how observations are distributed.
