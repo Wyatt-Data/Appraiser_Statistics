@@ -2,7 +2,13 @@
 title: "1.3 Outliers and Standardization"
 ---
 ## Questions
+By the end of this section, you should be able to answer the following questions:
 
+1. Why should you investigate outliers instead of automatically deleting them?
+2. How do you use the interquartile range (IQR) to flag potential outliers?
+3. How do you interpret positive, negative, and near-zero z-scores?
+4. What does the Empirical Rule tell us about sales within one, two, and three standard deviations of the mean?
+5. How does a logarithmic transformation reshape right-skewed sale prices into a more symmetrical distribution?
 
 ## Identifying Outliers
 
