@@ -1595,7 +1595,7 @@
     "href": "concepts/1-2-measures-variability.html",
     "title": "1.2 Spread: Range, Standard Deviation",
     "section": "",
-    "text": "By the end of this section, you should be able to answer the following questions:",
+    "text": "By the end of this section, you should be able to answer the following questions:\n\nWhat does the spread of a dataset tell us about a population or sample?\nWhat does standard deviation measure?\nHow do you interpret a large or small standard deviation?\nWhen should you use STDEV.P versus STDEV.S in Excel?",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1607,7 +1607,7 @@
     "href": "concepts/1-2-measures-variability.html#questions",
     "title": "1.2 Spread: Range, Standard Deviation",
     "section": "",
-    "text": "By the end of this section, you should be able to answer the following questions:",
+    "text": "By the end of this section, you should be able to answer the following questions:\n\nWhat does the spread of a dataset tell us about a population or sample?\nWhat does standard deviation measure?\nHow do you interpret a large or small standard deviation?\nWhen should you use STDEV.P versus STDEV.S in Excel?",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
