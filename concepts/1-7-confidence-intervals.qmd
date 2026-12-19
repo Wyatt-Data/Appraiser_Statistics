@@ -290,3 +290,10 @@ The sample mean gives us an estimate. Standard error tells us how much that esti
 For appraisers, this is an important shift in thinking. We are not simply calculating an average from the sales we have. We are using those sales to make an informed statement about a broader market.
 
 The quality of that statement depends on more than the formula. It depends on the quality of the data, the way the sample was selected, and whether the assumptions behind the analysis are reasonable.
+
+| Confidence interval | A range of values calculated from sample data to estimate a population parameter at a chosen confidence level. |
+| Confidence level | The long-run proportion of intervals that would contain the true population parameter if the sampling process were repeated. |
+| Margin of error | The amount added to and subtracted from a point estimate to form a confidence interval. |
+| t-distribution | A probability distribution used when estimating a population mean with an estimated population standard deviation. |
+| Degrees of freedom | The number of independent pieces of information available for estimating a statistical quantity; for a one-sample t-interval, it is \(n-1\). |
+| Prediction interval | An interval used to describe a range of plausible values for an individual future observation. |
