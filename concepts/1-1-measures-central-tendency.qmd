@@ -117,19 +117,23 @@ A dataset can have one mode, multiple modes, or no mode at all. In this example,
 
 Excel makes it easy to calculate measures of central tendency without performing the calculations manually.
 
+::: {style="max-width: 550px;"}
 | Measure | Excel Formula |
 |:---|:---|
 | Mean | `=AVERAGE(range)` |
 | Median | `=MEDIAN(range)` |
 | Mode | `=MODE.SNGL(range)` |
+:::
 
 For the five sale prices in our example, the results would be:
 
+::: {style="max-width: 550px;"}
 | Measure | Result |
 |:---|---:|
 | Mean | $270,000 |
 | Median | $215,000 |
 | Mode | No mode |
+:::
 
 **Note:** Excel's `MODE.SNGL()` function identifies the most frequently occurring numerical value. For categorical information such as home styles or garage types, a PivotTable or frequency count is more appropriate.
 
