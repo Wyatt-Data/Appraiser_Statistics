@@ -1,5 +1,5 @@
 ---
-title: "1.2 Spread: Range, Standard Deviation"
+title: "1.2 Measures of Variability"
 ---
 ## Questions
 
@@ -93,10 +93,11 @@ Notice that the formulas are nearly identical. The differences are:
 
 - The population formula calculates $\sigma$ while the sample formula calculates $s$.
 - The population formula uses the population mean ($\mu$), while the sample formula uses the sample mean ($\bar{x}$).
-- The population formula divides by the total number of observations ($N$), while the sample formula divides by one less than the sample size ($n-1$).
+- The population formula divides by the total number of observations ($N$), while the sample formula divides by ($n-1$).
 (We use uppercase N for a population and lowercase n for a sample.)
 
-Why do we divide by $n-1$ for a sample? Because the sample mean is calculated from the same observations we are measuring. Dividing by $n$ would tend to underestimate the true population variability. Dividing by $n-1$ corrects for this tendency and produces an unbiased estimate of population variance.
+Why do we divide by $n-1$ instead of $n$ when calculating sample standard deviation? 
+Because a sample is a subset of sales and not data on every property in the neighborhood, we use $n - 1$ to correct for the fact that a sample tends to understate spread. This gives a slightly more conservative (larger) spread than dividing by $n$ alone. This will make more sense after reading 1.6 Standard Errors and The Central Limit Theorem.
 
 **Calculating Standard Deviation in Excel**
 
@@ -117,10 +118,12 @@ Standard deviation measures how spread out observations are around the mean. A s
 
 For example, imagine two neighborhoods with the following statistics:
 
+::: {style="max-width: 550px;"}
 |                    | Neighborhood A | Neighborhood B |
 |:-------------------|---------------:|---------------:|
 | Mean sale price    |       $400,000 |       $400,000 |
 | Standard deviation |        $25,000 |       $100,000 |
+:::
 
 Both neighborhoods have the same average sale price, but their distributions are very different.
 
@@ -131,17 +134,6 @@ One nice thing about standard deviation is that it is expressed in the same unit
 **Why does this matter in mass appraisal?**
 
 Standard deviation helps us understand how consistent a population or sample is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.
-
-::: {.callout-warning}
-**Standard Deviation Is Not Standard Error**
-
-These two terms are related, but they measure different things.
-
-- **Standard deviation** tells us how spread out the numbers in a group are from their average.
-- **Standard error** Tells us how much the average of a sample might change if we took a different sample from the same population.
-
-We will cover standard error in 1.6 Standard Errors and .
-:::
 
 ## Additional Resources
 
