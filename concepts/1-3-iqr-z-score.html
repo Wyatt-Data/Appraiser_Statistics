@@ -297,7 +297,11 @@ IQR = Q3-Q1
 \text{Maximum Boundary} = Q3+1.5(IQR)
 \]</span></p>
 <p>Any observation below the lower boundary or above the upper boundary is considered a potential outlier.</p>
-<p><strong>Example:</strong> Suppose residential sale prices have the following quartiles a Q1 = $300,000 and Q3 = $500,000.</p>
+</section>
+</section>
+<section id="iqr-example" class="level2">
+<h2 class="anchored" data-anchor-id="iqr-example">IQR Example</h2>
+<p>Suppose residential sale prices have the following quartiles a Q1 = $300,000 and Q3 = $500,000.</p>
 <p>Then our IQR would be calculated as</p>
 <p><span class="math display">\[
 IQR = $500,000 - $300,000 = $200,000
@@ -318,12 +322,17 @@ IQR = $500,000 - $300,000 = $200,000
 <p><img src="../images/Gemini_boxplots.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
 </figure>
 </div>
-</section>
 <section id="z-score" class="level3">
-<h3 class="anchored" data-anchor-id="z-score">Z-Score</h3>
+<h3 class="anchored">Z-Score</h3>
 <p>Another way to identify unusual observations is with a <strong>z-score</strong>. A <strong>z-score</strong> tells us how many standard deviations an observation is above or below the mean. It gives us a way to compare an individual observation to the rest of the distribution.</p>
 <div class="columns">
 <div class="column" style="width:50%;">
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
 <p>For a population, we calculate a z-score using the <strong>population mean</strong> and <strong>population standard deviation</strong>:</p>
 <p><span class="math display">\[
 z = \frac{x-\mu}{\sigma}
@@ -335,7 +344,16 @@ z = \frac{x-\mu}{\sigma}
 <li><span class="math inline">\(\mu\)</span> = Population mean</li>
 <li><span class="math inline">\(\sigma\)</span> = Population standard deviation</li>
 </ul>
-</div><div class="column" style="width:50%;">
+</div>
+</div>
+</div>
+<div class="column" style="width:50%;">
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
 <p>For a sample, we use the <strong>sample mean</strong> and <strong>sample standard deviation</strong> instead:</p>
 <p><span class="math display">\[
 z = \frac{x-\bar{x}}{s}
@@ -349,8 +367,8 @@ z = \frac{x-\bar{x}}{s}
 </ul>
 </div>
 </div>
-</section>
-</section>
+</div>
+</div>
 <section id="z-scores-in-excel" class="level2">
 <h2 class="anchored" data-anchor-id="z-scores-in-excel">Z-scores in Excel</h2>
 <p>You do not need to calculate z-scores by hand. Excel has a built-in function:</p>
@@ -371,23 +389,19 @@ z = \frac{500,000-400,000}{50,000}=2
 </section>
 <section id="finding-upper-and-lower-boundaries" class="level2">
 <h2 class="anchored" data-anchor-id="finding-upper-and-lower-boundaries">Finding Upper and Lower Boundaries</h2>
-<p>We can also work backward. Instead of calculating how many standard deviations a property is from the mean, we can choose a number of standard deviations and calculate the corresponding sale price to find bounardies that identify outliers.</p>
+<p>You can also run the z-score formula in reverse: pick a cutoff boundary for <span class="math inline">\(z\)</span> (such as 2 or 3 standard deviations away) and solve for the corresponding sale prices to find the max and min boundaries.</p>
 <p>To do this, we rearrange the z-score formula (Use <span class="math inline">\(\bar{x}\)</span> and <span class="math inline">\(s\)</span> when working with sample):</p>
 <p><span class="math display">\[
-Lower Boundary = \mu - z * \sigma
+Lower\ Boundary = \mu - z * \sigma
 \]</span></p>
 <p><span class="math display">\[
-Upper Boundary = \mu + z * \sigma
+Upper\ Boundary = \mu + z * \sigma
 \]</span></p>
-<p>This gives us a formula for finding a value at any specified z-score.</p>
-<p>For example, if we want to find the boundaries two standard deviations above and below the mean, we use <span class="math inline">\(z=2\)</span> for the upper boundary and <span class="math inline">\(z=-2\)</span> for the lower boundary.</p>
-<p><span class="math display">\[
-Lower\ Boundary = \mu - 2\sigma
-\]</span></p>
-<p><span class="math display">\[
-Upper\ Boundary = \mu + 2\sigma
-\]</span></p>
-<p>Using our neighborhood example with an average sale price of $400,000 and a standard deviation of $50,000.</p>
+<p>This gives us a formula says that the upper boundary is equal to the mean plus your cutoff (<span class="math inline">\(z\)</span>) times the standard deviation. In other words, how many standard deviations away from the mean should your cut-off be.</p>
+</section>
+<section id="example" class="level2">
+<h2 class="anchored" data-anchor-id="example">Example</h2>
+<p>Using our neighborhood example with an average sale price of $400,000 and a standard deviation of $50,000, we can find the boundaries 2 standard deviations above and below the mean. We will use <span class="math inline">\(z=2\)</span> for the upper boundary and <span class="math inline">\(z=-2\)</span> for the lower boundary.</p>
 <p><span class="math display">\[
 Lower\ Boundary = 400,000 - 2(50,000) = 300,000
 \]</span></p>
@@ -425,35 +439,41 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 <p>The <strong>Empirical Rule</strong>, sometimes called the <strong>68-95-99.7 Rule</strong>, describes the approximate distribution of observations <strong>when data follows a normal distribution</strong>.</p>
 <p>It tells us that:</p>
 <ul>
-<li>Approximately 68% of observations fall within one standard deviation of the mean (Z-score between -1 and 1).</li>
-<li>Approximately 95% fall within two standard deviations (Z-score between -2 and 2).</li>
-<li>Approximately 99.7% fall within three standard deviations (Z-score between -3 and 3).</li>
+<li>Approximately 68% of observations fall within one standard deviation of the mean (z-score between -1 and 1).</li>
+<li>Approximately 95% fall within two standard deviations (z-score between -2 and 2).</li>
+<li>Approximately 99.7% fall within three standard deviations (z-score between -3 and 3).</li>
 </ul>
+<div style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/Gemini_zscore.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
 </figure>
 </div>
-<p>Let’s return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000. This tells us that approximately 68% of homes in this neighborhood have sold between $350,000 and $450,000. However, there is an important catch: <strong>the Empirical Rule only works when the distribution is approximately normal.</strong></p>
+</div>
+<p>Let’s apply this to the neighborhood example, where the average sale price is $400,000 and the standard deviation is $50,000. This tells us that approximately 68% of homes in this neighborhood have sold between $350,000 and $450,000. However, there is an important catch: <strong>the Empirical Rule only works when the distribution is approximately normal.</strong></p>
 <div style="max-width: 550px;">
 <table class="caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: left;">Range</th>
-<th style="text-align: right;">Approximate percentage</th>
+<th style="text-align: left;">Sale price range</th>
+<th style="text-align: right;">Approx. % of sales</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">$350,000 to $450,000 (±1 SD)</td>
+<td style="text-align: left;">±1 SD</td>
+<td style="text-align: left;">$350,000 – $450,000</td>
 <td style="text-align: right;">68%</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">$300,000 to $500,000 (±2 SD)</td>
+<td style="text-align: left;">±2 SD</td>
+<td style="text-align: left;">$300,000 – $500,000</td>
 <td style="text-align: right;">95%</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">$250,000 to $550,000 (±3 SD)</td>
+<td style="text-align: left;">±3 SD</td>
+<td style="text-align: left;">$250,000 – $550,000</td>
 <td style="text-align: right;">99.7%</td>
 </tr>
 </tbody>
@@ -462,34 +482,23 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 </section>
 <section id="when-the-empirical-rule-does-not-work" class="level3">
 <h3 class="anchored" data-anchor-id="when-the-empirical-rule-does-not-work">When the Empirical Rule Does Not Work</h3>
-<p>Real estate prices are often <strong>right-skewed</strong>. This means that most properties sell within a relatively concentrated price range, but a smaller number of expensive properties create a long tail extending to the right.</p>
-<p>Consider a market that includes starter homes, typical residential properties, and multimillion-dollar estates. The majority of sales might fall between $200,000 and $500,000, while a handful of expensive properties sell for considerably more.</p>
-<p>This creates an uneven distribution. The mean gets pulled toward the expensive end of the market, and the standard deviation increases.</p>
-<p>Let’s assume we have a sample of 200 sales across a diverse neighborhood, ranging from entry-level starter homes to luxury estates. Because those high-end properties pull the average upward, the mean sale price ($340,595) sits noticeably higher than the median ($304,000), with a wide standard deviation of $192,833.</p>
+<p>In a different neighborhood, we have a sample of 200 sales including starter homes, typical residential properties, and multimillion-dollar estates. The majority of sales might fall between $200,000 and $400,000, while a handful of expensive properties sell for considerably more. Because those high-end properties pull the average upward, the mean sale price ($340,595) sits noticeably higher than the median ($304,000), with a wide standard deviation of $192,833.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/Gemini_RightSkew.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
 </figure>
 </div>
-<p>If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations extend below $0, which is impossible for a sale price.</p>
+<p>If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations extends below $0, which is impossible for a sale price.</p>
 <p>This is why we should always examine the distribution before applying the 68-95-99.7 Rule.</p>
 </section>
 </section>
 <section id="logarithmic-transformations" class="level2">
 <h2 class="anchored" data-anchor-id="logarithmic-transformations">Logarithmic Transformations</h2>
 <p>A right-skewed distribution often contains legitimate high-value properties. In mass appraisal, these high-value sales are usually legitimate arm’s-length transactions - not bad data or clerical errors. If you delete them from your sales file just because they look far above the average, you erase an entire tier of your market and risk undervaluing high-end properties.</p>
-<p>When you run standard statistics on raw dollar prices, a few expensive homes pull the mean (average) upward. Because the mean gets dragged toward the high end:</p>
-<ul>
-<li><p>The average no longer represents a “typical” home in the neighborhood.</p></li>
-<li><p>The standard deviation (our measure of typical spread around the average) gets artificially inflated.</p></li>
-<li><p>Standard bell-curve shortcuts—like the Empirical Rule (which expects about 68% of sales within 1 standard deviation of the mean, and 95% within 2 standard deviations)—stop working properly. You might end up flagging normal starter homes as statistical outliers while missing genuine anomalies.</p></li>
-</ul>
 <p>To keep those high-end sales in your analysis without letting them distort your averages, statisticians and use a logarithmic transformation (specifically, taking the <span class="math inline">\(natural log\)</span>, or <span class="math inline">\(ln\)</span>). Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing tests that require normality to become appropriate.</p>
-<p>Think of a log transformation as changing your ruler from dollars to percentages:</p>
-<ul>
-<li><p>On a raw dollar scale: Moving from $200,000 to $300,000 is a $100,000 jump (a 50% increase), while moving from $800,000 to $900,000 is the exact same $100,000 jump (only a 12.5% increase). Treating both jumps as equal ignores how buyers and sellers actually behave across price tiers.</p></li>
-<li><p>On a log scale: Every equal step to the right represents the same percentage increase. Notice how the x-axis starts at $50,000 and doubles every two bars—moving from $50k → $100k → $200k → … $1.6M. This transformation treats a 10% market shift of a $100,000 starter home by $10,000, while the same 10% shift changes an $800,000 estate by $80,000.</p></li>
-</ul>
+<p>Think of a log transformation as changing your ruler from dollars to percentages.</p>
+<p><strong>On a raw dollar scale</strong>: Moving from $200,000 to $300,000 is a $100,000 jump (a 50% increase), while moving from $800,000 to $900,000 is the exact same $100,000 jump (only a 12.5% increase). Treating both jumps as equal ignores how buyers and sellers actually behave across price tiers.</p>
+<p><strong>On a log scale</strong>: Every equal step to the right represents the same percentage increase. Notice on the chart below how the x-axis starts at $50,000 and doubles every two bars—moving from $50k → $100k → $200k → … $1.6M. This transformation treats a 10% market shift of a $100,000 starter home by $10,000, while the same 10% shift changes an $800,000 estate by $80,000.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/Gemini_LogTran.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
@@ -497,9 +506,9 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 </div>
 <p>Consider what happens when we apply this workflow to our 200 sales:</p>
 <ul>
-<li><p>The middle of the market: The logged mean translates back to $294,726.</p></li>
-<li><p>The 95% normal range <span class="math inline">\(\pm 2\)</span> standard deviations: Subtracting and adding 2 logged standard deviations from the logged mean and converting both endpoints back with <code>=EXP(...)</code> gives a dollar range of $99,089 to $876,622.</p></li>
-<li><p>Checking the Empirical Rule: Out of 200 sales, 189 homes (94.5%) fall inside that range. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.</p></li>
+<li><p>The logged mean shifts back to $294,726 instead of $340,595.</p></li>
+<li><p>Our minimum boundary at 2 standard deviations is updated from -$45,071 to $99,089 and maximimum boundaries shifts from $726,261 to $876,622.</p></li>
+<li><p>With these updated boundaries 189 homes (94.5%) fall within 2 standard deviations. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split almost evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.</p></li>
 </ul>
 </section>
 <section id="step-by-step-walkthrough-in-excel" class="level2">
@@ -648,6 +657,10 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 <p>Normal distribution, z-score, skew, outlier, standard deviation, and log. See the <a href="../../glossary.qmd">Glossary</a>.</p>
 
 
+</section>
+</div>
+</div>
+</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
