@@ -23,6 +23,8 @@ Our work deserves to be understood, our conclusions deserve to be supported, and
 **The data is public or fabricated.** No data from any employer or government office appears on this site.
 
 **Errors are possible.** I have worked to make this accurate, but you use it at your own risk. If you find a mistake, please tell me through the [feedback form](https://forms.gle/PUz34xzQecN6UPFAA){target="_blank"}.
+
+**Use of AI:** AI was used as a supporting tool throughout the development of this website. I determined the topics covered, the order in which they are presented, the depth of each subject, and the overall direction of the material. AI assisted with refining and simplifying my writing, improving clarity, and creating some of the images and infographics. All content was reviewed and edited by me and reflect my own work and judgment.
 :::
 
 ## About the Author
