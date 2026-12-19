@@ -187,6 +187,16 @@ However, the improvement is not proportional to the increase in sample size. Bec
 
 This is an important practical consideration. Collecting more data improves precision, but each additional observation generally contributes less improvement than the one before it.
 
+::: {.callout-warning}
+**Standard Deviation Is Not Standard Error**
+
+These two terms are related, but they measure different things.
+
+- **Standard deviation** tells us how spread out the numbers in a group are from their average.
+- **Standard error** Tells us how much the average of a sample might change if we took a different sample from the same population.
+
+We will cover standard error in 1.6 Standard Errors and .
+:::
 
 <div style="display: flex; justify-content: center;">
   <iframe 
