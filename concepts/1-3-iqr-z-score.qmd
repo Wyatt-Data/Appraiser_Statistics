@@ -72,8 +72,8 @@ We can also use these boundaries and information from the 5-number summary to cr
 Another way to identify unusual observations is with a **z-score**. A **z-score** tells us how many standard deviations an observation is above or below the mean. It gives us a way to compare an individual observation to the rest of the distribution.
 
 ::: {.columns}
-::: {.column width="45%"}
-::: {.callout-note appearance="simple" icon=false}
+::: {.column width="50%"}
+::: {.callout-note appearance="simple" icon="false"}
 For a population, we calculate a z-score using the **population mean** and **population standard deviation**:
 
 $$
@@ -88,9 +88,10 @@ Where:
 - $\sigma$ = Population standard deviation 
 
 :::
+:::
 
-::: {.column width="45%"}
-::: {.callout-note appearance="simple" icon=false}
+::: {.column width="50%"}
+::: {.callout-note appearance="simple" icon="false"}
 For a sample, we use the **sample mean** and **sample standard deviation** instead:
 
 $$
@@ -103,6 +104,7 @@ Where:
 - $x$ = The subject we are interested in
 - $\bar{x}$ = Sample Mean
 - $s$ = Sample Standard Deviation
+:::
 :::
 :::
 
