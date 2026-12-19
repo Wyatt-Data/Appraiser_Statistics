@@ -36,18 +36,15 @@ $$
 \text{Maximum Boundary} = Q3+1.5(IQR)
 $$
 
-Any observation below the lower boundary or above the upper boundary is considered a potential outlier.
+Any observation below the lower boundary or above the upper boundary is considered a potential outlier. 
 
-![](/images/Gemini_boxplots.jpeg){fig-align="center" width="90%"}
-
-For example, suppose residential sale prices have the following quartiles:
-
-- Q1 = $300,000
-- Q3 = $500,000
+**Example:** Suppose residential sale prices have the following quartiles a Q1 = $300,000 and Q3 = $500,000.
 
 Then our IQR would be calculated as
 
-- IQR = $500,000 - $300,000 = $200,000
+ $$
+ IQR = $500,000 - $300,000 = $200,000
+ $$
 
 Our Minimum Boundary would be calculated as:
 
@@ -63,12 +60,18 @@ $$
 
 Any sale below $0 or above $800,000 would be flagged as a potential outlier.
 
-Notice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.
+Notice that being flagged does not automatically mean a sale is incorrect or should be removed. Doing so could lead to bias and misrepresentation of the true market. 
+
+We can also use these boundaries and information from the 5-number summary to create a boxplot. 
+
+![](/images/Gemini_boxplots.jpeg){fig-align="center" width="90%"}
 
 ### Z-Score
 
 Another way to identify unusual observations is with a **z-score**. A **z-score** tells us how many standard deviations an observation is above or below the mean. It gives us a way to compare an individual observation to the rest of the distribution.
 
+::: {.columns}
+::: {.column width="50%"}
 For a population, we calculate a z-score using the **population mean** and **population standard deviation**:
 
 $$
@@ -78,9 +81,13 @@ $$
 Where:
 
 - $z$ = Number of standard deviations from the mean
+- $x$ = The subject we are interested in
 - $\mu$ = Population mean 
 - $\sigma$ = Population standard deviation 
 
+:::
+
+::: {.column width="50%"}
 For a sample, we use the **sample mean** and **sample standard deviation** instead:
 
 $$
@@ -90,8 +97,11 @@ $$
 Where:
 
 - $z$ = Number of standard deviations from the mean
+- $x$ = The subject we are interested in
 - $\bar{x}$ = Sample Mean
 - $s$ = Sample Standard Deviation
+:::
+:::
 
 ## Z-scores in Excel
  
@@ -160,11 +170,13 @@ $$
 We now know that the boundaries two standard deviations away from the mean are $300,000 and $500,000.
 We can repeat this process to find the cutoffs at both 1 and 3 standard deviations.
 
+::: {style="max-width: 550px;"}
 | Interval | Price Range          |
 |:--------:|:--------------------:|
 | ±1 SD    | $350,000 to $450,000 |
 | ±2 SD    | $300,000 to $500,000 |
 | ±3 SD    | $250,000 to $550,000 |
+:::
 
 ### The Empirical Rule
 
@@ -182,11 +194,13 @@ It tells us that:
 
 Let's return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000. This tells us that approximately 68% of homes in this neighborhood have sold between $350,000 and $450,000. However, there is an important catch: **the Empirical Rule only works when the distribution is approximately normal.** 
 
+::: {style="max-width: 550px;"}
 | Range                         | Approximate percentage |
 |:------------------------------|------------------------:|
 | $350,000 to $450,000 (±1 SD)  | 68%                     |
 | $300,000 to $500,000 (±2 SD)  | 95%                     |
 | $250,000 to $550,000 (±3 SD)  | 99.7%                   |
+:::
 
 ### When the Empirical Rule Does Not Work
 
