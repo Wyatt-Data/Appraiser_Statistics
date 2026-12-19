@@ -38,7 +38,8 @@ $$
 
 Any observation below the lower boundary or above the upper boundary is considered a potential outlier. 
 
-**Example:** Suppose residential sale prices have the following quartiles a Q1 = $300,000 and Q3 = $500,000.
+## IQR Example
+Suppose residential sale prices have the following quartiles a Q1 = $300,000 and Q3 = $500,000.
 
 Then our IQR would be calculated as
 
@@ -72,6 +73,7 @@ Another way to identify unusual observations is with a **z-score**. A **z-score*
 
 ::: {.columns}
 ::: {.column width="50%"}
+::: {.callout-note appearance="simple" icon=false}
 For a population, we calculate a z-score using the **population mean** and **population standard deviation**:
 
 $$
@@ -88,6 +90,7 @@ Where:
 :::
 
 ::: {.column width="50%"}
+::: {.callout-note appearance="simple" icon=false}
 For a sample, we use the **sample mean** and **sample standard deviation** instead:
 
 $$
@@ -132,32 +135,22 @@ However, **this rule only applies when the data is normally distributed**.
 
 ## Finding Upper and Lower Boundaries
 
-We can also work backward. Instead of calculating how many standard deviations a property is from the mean, we can choose a number of standard deviations and calculate the corresponding sale price to find bounardies that identify outliers.
+You can also run the z-score formula in reverse: pick a cutoff boundary for $z$ (such as 2 or 3 standard deviations away) and solve for the corresponding sale prices to find the max and min boundaries.
 
 To do this, we rearrange the z-score formula (Use $\bar{x}$ and $s$ when working with sample):
 
 $$
-Lower Boundary = \mu - z * \sigma
+Lower\ Boundary = \mu - z * \sigma
 $$
 
 $$
-Upper Boundary = \mu + z * \sigma
+Upper\ Boundary = \mu + z * \sigma
 $$
 
-This gives us a formula for finding a value at any specified z-score.
+This gives us a formula says that the upper boundary is equal to the mean plus your cutoff ($z$) times the standard deviation. In other words, how many standard deviations away from the mean should your cut-off be. 
 
-For example, if we want to find the boundaries two standard deviations above and below the mean, we use $z=2$ for the upper boundary and $z=-2$ for the lower boundary.
-
-
-$$
-Lower\ Boundary = \mu - 2\sigma
-$$
-
-$$
-Upper\ Boundary = \mu + 2\sigma
-$$
-
-Using our neighborhood example with an average sale price of $400,000 and a standard deviation of $50,000. 
+## Example
+Using our neighborhood example with an average sale price of $400,000 and a standard deviation of $50,000, we can find the boundaries 2 standard deviations above and below the mean. We will use $z=2$ for the upper boundary and $z=-2$ for the lower boundary. 
 
 $$
 Lower\ Boundary = 400,000 - 2(50,000) = 300,000
@@ -186,35 +179,30 @@ The **Empirical Rule**, sometimes called the **68-95-99.7 Rule**, describes the 
 
 It tells us that:
 
-- Approximately 68% of observations fall within one standard deviation of the mean (Z-score between -1 and 1).
-- Approximately 95% fall within two standard deviations (Z-score between -2 and 2).
-- Approximately 99.7% fall within three standard deviations (Z-score between -3 and 3).
+- Approximately 68% of observations fall within one standard deviation of the mean (z-score between -1 and 1).
+- Approximately 95% fall within two standard deviations (z-score between -2 and 2).
+- Approximately 99.7% fall within three standard deviations (z-score between -3 and 3).
 
+::: {style="margin-top: 1.5rem; margin-bottom: 1.5rem;"}
 ![](/images/Gemini_zscore.jpeg){fig-align="center" width="90%"}
-
-Let's return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000. This tells us that approximately 68% of homes in this neighborhood have sold between $350,000 and $450,000. However, there is an important catch: **the Empirical Rule only works when the distribution is approximately normal.** 
+:::
+Let's apply this to the neighborhood example, where the average sale price is $400,000 and the standard deviation is $50,000. This tells us that approximately 68% of homes in this neighborhood have sold between $350,000 and $450,000. However, there is an important catch: **the Empirical Rule only works when the distribution is approximately normal.** 
 
 ::: {style="max-width: 550px;"}
-| Range                         | Approximate percentage |
-|:------------------------------|------------------------:|
-| $350,000 to $450,000 (±1 SD)  | 68%                     |
-| $300,000 to $500,000 (±2 SD)  | 95%                     |
-| $250,000 to $550,000 (±3 SD)  | 99.7%                   |
+| Range | Sale price range | Approx. % of sales |
+|:------|:-----------------|-----------------------:|
+| ±1 SD | $350,000 – $450,000 | 68% |
+| ±2 SD | $300,000 – $500,000 | 95% |
+| ±3 SD | $250,000 – $550,000 | 99.7% |
 :::
 
 ### When the Empirical Rule Does Not Work
 
-Real estate prices are often **right-skewed**. This means that most properties sell within a relatively concentrated price range, but a smaller number of expensive properties create a long tail extending to the right.
-
-Consider a market that includes starter homes, typical residential properties, and multimillion-dollar estates. The majority of sales might fall between $200,000 and $500,000, while a handful of expensive properties sell for considerably more.
-
-This creates an uneven distribution. The mean gets pulled toward the expensive end of the market, and the standard deviation increases.
-
-Let's assume we have a sample of 200 sales across a diverse neighborhood, ranging from entry-level starter homes to luxury estates. Because those high-end properties pull the average upward, the mean sale price ($340,595) sits noticeably higher than the median ($304,000), with a wide standard deviation of $192,833.
+In a different neighborhood, we have a sample of 200 sales including starter homes, typical residential properties, and multimillion-dollar estates. The majority of sales might fall between $200,000 and $400,000, while a handful of expensive properties sell for considerably more. Because those high-end properties pull the average upward, the mean sale price ($340,595) sits noticeably higher than the median ($304,000), with a wide standard deviation of $192,833.
 
 ![](/images/Gemini_RightSkew.jpeg){fig-align="center" width="90%"}
 
-If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations extend below $0, which is impossible for a sale price.
+If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations extends below $0, which is impossible for a sale price.
 
 This is why we should always examine the distribution before applying the 68-95-99.7 Rule.
 
@@ -222,31 +210,23 @@ This is why we should always examine the distribution before applying the 68-95-
 
 A right-skewed distribution often contains legitimate high-value properties. In mass appraisal, these high-value sales are usually legitimate arm's-length transactions - not bad data or clerical errors. If you delete them from your sales file just because they look far above the average, you erase an entire tier of your market and risk undervaluing high-end properties.
 
-When you run standard statistics on raw dollar prices, a few expensive homes pull the mean (average) upward. Because the mean gets dragged toward the high end:
-    
-- The average no longer represents a "typical" home in the neighborhood.
-     
-- The standard deviation (our measure of typical spread around the average) gets artificially inflated.
-     
-- Standard bell-curve shortcuts—like the Empirical Rule (which expects about 68% of sales within 1 standard deviation of the mean, and 95% within 2 standard deviations)—stop working properly. You might end up flagging normal starter homes as statistical outliers while missing genuine anomalies.
-
 To keep those high-end sales in your analysis without letting them distort your averages, statisticians and use a logarithmic transformation (specifically, taking the $natural log$, or $ln$). Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing tests that require normality to become appropriate.
 
-Think of a log transformation as changing your ruler from dollars to percentages:
+Think of a log transformation as changing your ruler from dollars to percentages.
       
-- On a raw dollar scale: Moving from $200,000 to $300,000 is a $100,000 jump (a 50% increase), while moving from $800,000 to $900,000 is the exact same $100,000 jump (only a 12.5% increase). Treating both jumps as equal ignores how buyers and sellers actually behave across price tiers.
+**On a raw dollar scale**: Moving from $200,000 to $300,000 is a $100,000 jump (a 50% increase), while moving from $800,000 to $900,000 is the exact same $100,000 jump (only a 12.5% increase). Treating both jumps as equal ignores how buyers and sellers actually behave across price tiers.
      
-- On a log scale: Every equal step to the right represents the same percentage increase. Notice how the x-axis starts at \$50,000 and doubles every two bars—moving from \$50k → \$100k → \$200k → ... \$1.6M. This transformation treats a 10% market shift of a $100,000 starter home by $10,000, while the same 10% shift changes an $800,000 estate by $80,000.
+**On a log scale**: Every equal step to the right represents the same percentage increase. Notice on the chart below how the x-axis starts at \$50,000 and doubles every two bars—moving from \$50k → \$100k → \$200k → ... \$1.6M. This transformation treats a 10% market shift of a $100,000 starter home by $10,000, while the same 10% shift changes an $800,000 estate by $80,000.
 
 ![](/images/Gemini_LogTran.jpeg){fig-align="center" width="90%"}
 
 Consider what happens when we apply this workflow to our 200 sales:
 
-- The middle of the market: The logged mean translates back to $294,726.
+- The logged mean shifts back to $294,726 instead of $340,595.
    
-- The 95% normal range $\pm 2$ standard deviations: Subtracting and adding 2 logged standard deviations from the logged mean and converting both endpoints back with `=EXP(...)` gives a dollar range of $99,089 to $876,622.
+- Our minimum boundary at 2 standard deviations is updated from -$45,071 to $99,089 and maximimum boundaries shifts from $726,261 to $876,622. 
    
-- Checking the Empirical Rule: Out of 200 sales, 189 homes (94.5%) fall inside that range. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.
+- With these updated boundaries 189 homes (94.5%) fall within 2 standard deviations. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split almost evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.
 
 ## Step-by-Step Walkthrough in Excel
 
