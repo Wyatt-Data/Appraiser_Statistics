@@ -73,6 +73,10 @@ Another way to measure spread is through **standard deviation (SD)**. Standard d
 
 In the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.
 
+::: {.columns}
+::: {.column width="50%"}
+::: {.callout-note appearance="simple" icon="false"}
+
 **Population standard deviation**
 
 When we have every observation in the population, we use the population mean ($\mu$):
@@ -81,6 +85,11 @@ $$
 \sigma = \sqrt{\frac{\sum (x-\mu)^2}{N}}
 $$
 
+:::
+:::
+
+::: {.column width="50%"}
+::: {.callout-note appearance="simple" icon="false"}
 **Sample standard deviation**
 
 When we are working with a sample, we use the sample mean ($\bar{x}$):
@@ -88,6 +97,10 @@ When we are working with a sample, we use the sample mean ($\bar{x}$):
 $$
 s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
 $$
+
+:::
+:::
+:::
 
 Notice that the formulas are nearly identical. The differences are:
 
