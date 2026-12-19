@@ -267,6 +267,9 @@ window.Quarto = {
 </header>
 
 
+<section id="questions" class="level2">
+<h2 class="anchored" data-anchor-id="questions">Questions</h2>
+</section>
 <section id="identifying-outliers" class="level2">
 <h2 class="anchored" data-anchor-id="identifying-outliers">Identifying Outliers</h2>
 <p>An outlier is an observation that is unusually far away from the rest of the data. Outliers are important in mass appraisal because unusual sales can influence statistical summaries, market analyses, and regression models.</p>
@@ -311,13 +314,19 @@ IQR = Q3-Q1
 <p>Any sale below $0 or above $800,000 would be flagged as a potential outlier.</p>
 <p>Notice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.</p>
 </section>
-<section id="z-score-measuring-how-unusual-an-observation-is" class="level3">
-<h3 class="anchored" data-anchor-id="z-score-measuring-how-unusual-an-observation-is">Z-Score: Measuring How Unusual an Observation Is</h3>
+<section id="z-score" class="level3">
+<h3 class="anchored" data-anchor-id="z-score">Z-Score</h3>
 <p>Another way to identify unusual observations is with a <strong>z-score</strong>. A <strong>z-score</strong> tells us how many standard deviations an observation is above or below the mean. It gives us a way to compare an individual observation to the rest of the distribution.</p>
 <p>For a population, we calculate a z-score using the <strong>population mean</strong> and <strong>population standard deviation</strong>:</p>
 <p><span class="math display">\[
 z = \frac{x-\mu}{\sigma}
 \]</span></p>
+<p>Where:</p>
+<ul>
+<li><span class="math inline">\(z\)</span> = Number of standard deviations from the mean</li>
+<li><span class="math inline">\(\mu\)</span> = Population mean</li>
+<li><span class="math inline">\(\sigma\)</span> = Population standard deviation</li>
+</ul>
 <p>For a sample, we use the <strong>sample mean</strong> and <strong>sample standard deviation</strong> instead:</p>
 <p><span class="math display">\[
 z = \frac{x-\bar{x}}{s}
@@ -325,8 +334,8 @@ z = \frac{x-\bar{x}}{s}
 <p>Where:</p>
 <ul>
 <li><span class="math inline">\(z\)</span> = Number of standard deviations from the mean</li>
-<li><span class="math inline">\(\mu\)</span> = Population mean (use <span class="math inline">\(\bar{x}\)</span> when using the sample mean)</li>
-<li><span class="math inline">\(\sigma\)</span> = Population standard deviation (use <span class="math inline">\(s\)</span> when using the sample standard deviation)</li>
+<li><span class="math inline">\(\bar{x}\)</span> = Sample Mean</li>
+<li><span class="math inline">\(s\)</span> = Sample Standard Deviation</li>
 </ul>
 </section>
 </section>
@@ -353,10 +362,10 @@ z = \frac{500,000-400,000}{50,000}=2
 <p>We can also work backward. Instead of calculating how many standard deviations a property is from the mean, we can choose a number of standard deviations and calculate the corresponding sale price to find bounardies that identify outliers.</p>
 <p>To do this, we rearrange the z-score formula (Use <span class="math inline">\(\bar{x}\)</span> and <span class="math inline">\(s\)</span> when working with sample):</p>
 <p><span class="math display">\[
-Minimum Boundary = \mu - z * \sigma
+Lower Boundary = \mu - z * \sigma
 \]</span></p>
 <p><span class="math display">\[
-Maximum Boundary = \mu + z * \sigma
+Upper Boundary = \mu + z * \sigma
 \]</span></p>
 <p>This gives us a formula for finding a value at any specified z-score.</p>
 <p>For example, if we want to find the boundaries two standard deviations above and below the mean, we use <span class="math inline">\(z=2\)</span> for the upper boundary and <span class="math inline">\(z=-2\)</span> for the lower boundary.</p>
@@ -407,7 +416,7 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 <p><img src="../images/Gemini_zscore.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
 </figure>
 </div>
-<p>Let’s return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000.</p>
+<p>Let’s return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000. This tells us that approximately 68% of homes in this neighborhood have sold between $350,000 and $450,000. However, there is an important catch: <strong>the Empirical Rule only works when the distribution is approximately normal.</strong></p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -430,7 +439,6 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 </tr>
 </tbody>
 </table>
-<p>However, there is an important catch: <strong>the Empirical Rule only works when the distribution is approximately normal.</strong> This is particularly important when working with real estate data.</p>
 </section>
 <section id="when-the-empirical-rule-does-not-work" class="level3">
 <h3 class="anchored" data-anchor-id="when-the-empirical-rule-does-not-work">When the Empirical Rule Does Not Work</h3>
@@ -445,21 +453,154 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 </div>
 <p>If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations might even extend below $0, which is impossible for a sale price.</p>
 <p>This is why we should always examine the distribution before applying the 68-95-99.7 Rule.</p>
-<p><strong>Skewness is not the same as an outlier.</strong></p>
-<p>A skewed market can contain many legitimate high-value properties. These sales are not necessarily errors or observations that should be removed. Removing them simply because they are far above the mean can erase an important segment of the market.</p>
-<p>One way statisticians address right-skewed data is through a <strong>logarithmic transformation</strong>. Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing methods that assume normality to become more appropriate.</p>
 </section>
 </section>
-<section id="logs-make-prices-behave" class="level2">
-<h2 class="anchored" data-anchor-id="logs-make-prices-behave">Logs make prices behave</h2>
-<p>A log turns dollar gaps into percent gaps. On a log scale, each step to the right is the same percentage increase, about 40% in the chart below.</p>
+<section id="logarithmic-transformations" class="level2">
+<h2 class="anchored" data-anchor-id="logarithmic-transformations">Logarithmic Transformations</h2>
+<p>A right-skewed distribution often contains legitimate high-value properties. In mass appraisal, these high-value sales are usually legitimate arm’s-length transactions - not bad data or clerical errors. If you delete them from your sales file just because they look far above the average, you erase an entire tier of your market and risk undervaluing high-end properties.</p>
+<p>When you run standard statistics on raw dollar prices, a few expensive homes pull the mean (average) upward. Because the mean gets dragged toward the high end: • The average no longer represents a “typical” home in the neighborhood. • The standard deviation (our measure of typical spread around the average) gets artificially inflated. • Standard bell-curve shortcuts—like the Empirical Rule (which expects about 68% of sales within 1 standard deviation of the mean, and 95% within 2 standard deviations)—stop working properly. You might end up flagging normal starter homes as statistical outliers while missing genuine anomalies.</p>
+<p>To keep those high-end sales in your analysis without letting them distort your averages, statisticians and use a logarithmic transformation (specifically, taking the natural <span class="math inline">\(log\)</span>, or <span class="math inline">\(LN\)</span>). Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing tests that require normality to become appropriate.</p>
+<p>Think of a log transformation as changing your ruler from dollars to percentages: • On a raw dollar scale: Moving from $200,000 to $300,000 is a $100,000 jump (a 50% increase), while moving from $800,000 to $900,000 is the exact same $100,000 jump (only a 12.5% increase). Treating both jumps as equal ignores how buyers and sellers actually behave across price tiers. • On a log scale: Every equal step to the right represents the same percentage increase (about 40% per tick mark in the chart below).</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/Gemini_LogTran.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
 </figure>
 </div>
-<p>The lopsided pile becomes roughly symmetric. Now the 2-SD yardstick means something. In Excel, add a column with <code>=LN(value)</code>, take the average and SD of that column, then convert back with <code>=EXP(...)</code>.</p>
-<p>On these 200 sales, the middle price on the log scale is $294,726, and 2 SDs on either side convert back to <strong>$99,089 to $876,622</strong>. About 94.5% of the sales fall inside, with misses on both ends (5 above, 6 below). The range is lopsided in dollars, the way the market is. Section 0.6 refreshes logs, and section 7.6 uses them for regression.</p>
+</section>
+<section id="step-by-step-walkthrough-in-excel" class="level2">
+<h2 class="anchored" data-anchor-id="step-by-step-walkthrough-in-excel">Step-by-Step Walkthrough in Excel</h2>
+<p>Let’s walk through how to transform a sample of 6 home prices in Excel:</p>
+<ol type="1">
+<li><strong>Convert raw prices to logged prices</strong>. Create a new column using <code>=LN(Raw Price)</code> for each home.</li>
+<li><strong>Find the mean and standard deviation</strong>. Calculate the sample mean (=AVERAGE(…)) and sample standard deviation (<code>=STDEV.S(...)</code>) of the logged prices.</li>
+<li><strong>Calculate the logged z-scores</strong>. Subtract the logged mean from each logged price and divide by the logged standard deviation: <code>=(Logged Price - Mean) / Standard Deviation</code>.</li>
+</ol>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 36%">
+<col style="width: 16%">
+<col style="width: 23%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Raw Price</th>
+<th style="text-align: right;">Logged Price (<span class="math inline">\(\ln(\text{raw\_price})\)</span>)</th>
+<th style="text-align: right;">Mean (<span class="math inline">\(\bar{x}\)</span>)</th>
+<th style="text-align: right;">Standard Deviation (<span class="math inline">\(s\)</span>)</th>
+<th style="text-align: right;">Z-Score (<span class="math inline">\(z\)</span>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">$250,000</td>
+<td style="text-align: right;">12.4292</td>
+<td style="text-align: right;">12.9034</td>
+<td style="text-align: right;">0.4127</td>
+<td style="text-align: right;">-1.1490</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$300,000</td>
+<td style="text-align: right;">12.6115</td>
+<td style="text-align: right;">12.9034</td>
+<td style="text-align: right;">0.4127</td>
+<td style="text-align: right;">-0.7072</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">$350,000</td>
+<td style="text-align: right;">12.7657</td>
+<td style="text-align: right;">12.9034</td>
+<td style="text-align: right;">0.4127</td>
+<td style="text-align: right;">-0.3337</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$400,000</td>
+<td style="text-align: right;">12.8992</td>
+<td style="text-align: right;">12.9034</td>
+<td style="text-align: right;">0.4127</td>
+<td style="text-align: right;">-0.0101</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">$500,000</td>
+<td style="text-align: right;">13.1224</td>
+<td style="text-align: right;">12.9034</td>
+<td style="text-align: right;">0.4127</td>
+<td style="text-align: right;">0.5306</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$800,000</td>
+<td style="text-align: right;">13.5924</td>
+<td style="text-align: right;">12.9034</td>
+<td style="text-align: right;">0.4127</td>
+<td style="text-align: right;">1.6694</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="comparing-raw-vs-logged-z-scores" class="level2">
+<h2 class="anchored" data-anchor-id="comparing-raw-vs-logged-z-scores">Comparing Raw vs Logged Z-Scores</h2>
+<p>Lets compare the z-scores between the raw scores and the transformed.</p>
+<p>The Empirical Rule works. Under a normal bell curve, roughly 68% of sales should fall between (z = -1.0) and (z = +1.0). In our logged table, 4 of the 6 homes (66.7%)—every sale from $300,000 to $500,000—fall inside that () window, nearly matching the 68% rule.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 26%">
+<col style="width: 34%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Raw Price</th>
+<th style="text-align: right;">Raw Z-Score (<span class="math inline">\(z_{\text{raw}}\)</span>)</th>
+<th style="text-align: right;">Logged Price (<span class="math inline">\(\ln(\text{raw\_price})\)</span>)</th>
+<th style="text-align: right;">Logged Z-Score (<span class="math inline">\(z_{\text{log}}\)</span>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">$250,000</td>
+<td style="text-align: right;">-0.9205</td>
+<td style="text-align: right;">12.4292</td>
+<td style="text-align: right;">-1.1490</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$300,000</td>
+<td style="text-align: right;">-0.6695</td>
+<td style="text-align: right;">12.6115</td>
+<td style="text-align: right;">-0.7072</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">$350,000</td>
+<td style="text-align: right;">-0.4184</td>
+<td style="text-align: right;">12.7657</td>
+<td style="text-align: right;">-0.3337</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$400,000</td>
+<td style="text-align: right;">-0.1674</td>
+<td style="text-align: right;">12.8992</td>
+<td style="text-align: right;">-0.0101</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">$500,000</td>
+<td style="text-align: right;">0.3347</td>
+<td style="text-align: right;">13.1224</td>
+<td style="text-align: right;">0.5306</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$800,000</td>
+<td style="text-align: right;">1.8410</td>
+<td style="text-align: right;">13.5924</td>
+<td style="text-align: right;">1.6694</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="translating-log-results-back" class="level2">
+<h2 class="anchored" data-anchor-id="translating-log-results-back">Translating Log Results Back</h2>
+<p>Nobody wants an assessed value reported in log units like 12.5938. Once you finish calculating your averages, standard deviations, or outlier cutoffs on the log scale, you translate them back into real dollars in Excel using the exponential function: <code>=EXP(Logged Value)</code>.</p>
+<p>Consider what happens when we apply this workflow to a full neighborhood dataset of 200 home sales: • The middle of the market: The logged mean translates back to $294,726. • The 95% normal range (() standard deviations): Subtracting and adding 2 logged standard deviations from the logged mean—and converting both endpoints back with =EXP(…)—gives a dollar range of $99,089 to $876,622. • Checking the Empirical Rule: Out of 200 sales, 189 homes (94.5%) fall inside that range. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.</p>
 <p>We will revisit transformations when we get to regression analysis.</p>
 </section>
 <section id="additional-resources" class="level2">
