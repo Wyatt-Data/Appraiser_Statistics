@@ -321,16 +321,39 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="standard-deviation">Standard Deviation</h3>
 <p>Another way to measure spread is through <strong>standard deviation (SD)</strong>. Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.</p>
 <p>In the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.</p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
 <p><strong>Population standard deviation</strong></p>
 <p>When we have every observation in the population, we use the population mean (<span class="math inline">\(\mu\)</span>):</p>
 <p><span class="math display">\[
 \sigma = \sqrt{\frac{\sum (x-\mu)^2}{N}}
 \]</span></p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:50%;">
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
 <p><strong>Sample standard deviation</strong></p>
 <p>When we are working with a sample, we use the sample mean (<span class="math inline">\(\bar{x}\)</span>):</p>
 <p><span class="math display">\[
 s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
 \]</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
 <p>Notice that the formulas are nearly identical. The differences are:</p>
 <ul>
 <li>The population formula calculates <span class="math inline">\(\sigma\)</span> while the sample formula calculates <span class="math inline">\(s\)</span>.</li>
