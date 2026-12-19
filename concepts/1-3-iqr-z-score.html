@@ -297,20 +297,11 @@ IQR = Q3-Q1
 \text{Maximum Boundary} = Q3+1.5(IQR)
 \]</span></p>
 <p>Any observation below the lower boundary or above the upper boundary is considered a potential outlier.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/Gemini_boxplots.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
-</figure>
-</div>
-<p>For example, suppose residential sale prices have the following quartiles:</p>
-<ul>
-<li>Q1 = $300,000</li>
-<li>Q3 = $500,000</li>
-</ul>
+<p><strong>Example:</strong> Suppose residential sale prices have the following quartiles a Q1 = $300,000 and Q3 = $500,000.</p>
 <p>Then our IQR would be calculated as</p>
-<ul>
-<li>IQR = $500,000 - $300,000 = $200,000</li>
-</ul>
+<p><span class="math display">\[
+IQR = $500,000 - $300,000 = $200,000
+\]</span></p>
 <p>Our Minimum Boundary would be calculated as:</p>
 <p><span class="math display">\[
 300,000-1.5(200,000) = 0
@@ -320,11 +311,19 @@ IQR = Q3-Q1
 500,000+1.5(200,000) = 800,000
 \]</span></p>
 <p>Any sale below $0 or above $800,000 would be flagged as a potential outlier.</p>
-<p>Notice that being flagged does not automatically mean a sale is incorrect or should be removed. An unusually expensive property might simply have unique characteristics. Always investigate the observation before deciding how to handle it.</p>
+<p>Notice that being flagged does not automatically mean a sale is incorrect or should be removed. Doing so could lead to bias and misrepresentation of the true market.</p>
+<p>We can also use these boundaries and information from the 5-number summary to create a boxplot.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/Gemini_boxplots.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
+</figure>
+</div>
 </section>
 <section id="z-score" class="level3">
 <h3 class="anchored" data-anchor-id="z-score">Z-Score</h3>
 <p>Another way to identify unusual observations is with a <strong>z-score</strong>. A <strong>z-score</strong> tells us how many standard deviations an observation is above or below the mean. It gives us a way to compare an individual observation to the rest of the distribution.</p>
+<div class="columns">
+<div class="column" style="width:50%;">
 <p>For a population, we calculate a z-score using the <strong>population mean</strong> and <strong>population standard deviation</strong>:</p>
 <p><span class="math display">\[
 z = \frac{x-\mu}{\sigma}
@@ -332,9 +331,11 @@ z = \frac{x-\mu}{\sigma}
 <p>Where:</p>
 <ul>
 <li><span class="math inline">\(z\)</span> = Number of standard deviations from the mean</li>
+<li><span class="math inline">\(x\)</span> = The subject we are interested in</li>
 <li><span class="math inline">\(\mu\)</span> = Population mean</li>
 <li><span class="math inline">\(\sigma\)</span> = Population standard deviation</li>
 </ul>
+</div><div class="column" style="width:50%;">
 <p>For a sample, we use the <strong>sample mean</strong> and <strong>sample standard deviation</strong> instead:</p>
 <p><span class="math display">\[
 z = \frac{x-\bar{x}}{s}
@@ -342,9 +343,12 @@ z = \frac{x-\bar{x}}{s}
 <p>Where:</p>
 <ul>
 <li><span class="math inline">\(z\)</span> = Number of standard deviations from the mean</li>
+<li><span class="math inline">\(x\)</span> = The subject we are interested in</li>
 <li><span class="math inline">\(\bar{x}\)</span> = Sample Mean</li>
 <li><span class="math inline">\(s\)</span> = Sample Standard Deviation</li>
 </ul>
+</div>
+</div>
 </section>
 </section>
 <section id="z-scores-in-excel" class="level2">
@@ -391,6 +395,7 @@ Lower\ Boundary = 400,000 - 2(50,000) = 300,000
 Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 \]</span></p>
 <p>We now know that the boundaries two standard deviations away from the mean are $300,000 and $500,000. We can repeat this process to find the cutoffs at both 1 and 3 standard deviations.</p>
+<div style="max-width: 550px;">
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -413,6 +418,7 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 </tr>
 </tbody>
 </table>
+</div>
 <section id="the-empirical-rule" class="level3">
 <h3 class="anchored" data-anchor-id="the-empirical-rule">The Empirical Rule</h3>
 <p>Now that we know how to calculate these boundaries, we can use them to understand how observations are distributed.</p>
@@ -429,6 +435,7 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 </figure>
 </div>
 <p>Let’s return to our neighborhood, where the average sale price is $400,000 and the standard deviation is $50,000. This tells us that approximately 68% of homes in this neighborhood have sold between $350,000 and $450,000. However, there is an important catch: <strong>the Empirical Rule only works when the distribution is approximately normal.</strong></p>
+<div style="max-width: 550px;">
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -451,6 +458,7 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 </tr>
 </tbody>
 </table>
+</div>
 </section>
 <section id="when-the-empirical-rule-does-not-work" class="level3">
 <h3 class="anchored" data-anchor-id="when-the-empirical-rule-does-not-work">When the Empirical Rule Does Not Work</h3>
