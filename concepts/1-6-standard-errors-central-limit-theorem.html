@@ -355,23 +355,16 @@ Warning
 </section>
 <section id="the-central-limit-theorem" class="level2">
 <h2 class="anchored" data-anchor-id="the-central-limit-theorem">The Central Limit Theorem</h2>
-<p>The Central Limit Theorem explains why we can use probability distributions to make inferences about a population mean.</p>
+<p>The Central Limit Theorem is the backbone that makes inferential statistics possible.</p>
 <p>Imagine repeatedly taking random samples of the same size from a population and calculating the mean of each sample.</p>
 <p>Each sample will produce a slightly different sample mean. If we collect all those sample means and plot them, we create a <strong>sampling distribution of the sample mean</strong>.</p>
-<p>The figure below shows both a histogram of individual sale prices and a histogram of the sampling distributions. The top panel is a simulated market of 20,000 sales with a long right tail. The bottom panel takes 1,000 random samples of 30 sales from that market and plots each sample’s mean. Same market, same horizontal scale. The individual prices are spread wide and skewed. The sample means are tight and symmetrical.</p>
+<p>The Central Limit Theorem tells us that, under appropriate conditions, this sampling distribution becomes approximately normal as the sample size increases, even if the original population of individual observations is not normally distributed.</p>
+<p>The figure below shows both a histogram of individual sale prices and a histogram of the sampling distributions take from the data in the chart above.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/Sample_size.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
 </figure>
 </div>
-<p>The Central Limit Theorem tells us that, under appropriate conditions, this sampling distribution becomes approximately normal as the sample size increases, even if the original population of individual observations is not normally distributed.</p>
-<p>This distinction is important:</p>
-<ul>
-<li>The distribution of individual sale prices describes how sale prices vary.</li>
-<li>The sampling distribution of the mean describes how sample averages vary from sample to sample.</li>
-</ul>
-<p>These are not the same distribution.</p>
-<p>For example, individual sale prices in a market may be right-skewed because a relatively small number of expensive properties sell for much more than the typical home. The distribution of sample means can still become approximately normal as sample size increases, provided the sampling conditions are appropriate.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -408,68 +401,63 @@ Warning
 <section id="how-large-does-the-sample-need-to-be" class="level3">
 <h3 class="anchored" data-anchor-id="how-large-does-the-sample-need-to-be">How Large Does the Sample Need to Be?</h3>
 <p>You may hear that a sample of 30 is large enough for the Central Limit Theorem to apply. This is a common guideline, not a universal rule.</p>
-<p>The sample size needed depends on the shape of the population distribution and the sampling process. If the population is fairly symmetrical, the sampling distribution may become approximately normal with a smaller sample. If the population is highly skewed or contains extreme values, a larger sample may be needed.</p>
-<p>For property sales, this matters because sale prices can be skewed and markets can contain distinct property types or submarkets.</p>
-<p>A sample of 30 sales is not automatically sufficient simply because it contains 30 observations. The sales must also be relevant to the population being studied, and the data should be examined for unusual observations and meaningful differences between groups.</p>
-<p><strong>For appraisers:</strong> Treat 30 as a useful starting point for discussion, not a rule that guarantees a reliable estimate.</p>
+<p>The sample size needed depends on the shape of the original population distribution and the sampling process. If the population is fairly symmetrical, the sampling distribution may become approximately normal with a smaller sample. If the population is highly skewed a larger sample may be needed.</p>
 </section>
 </section>
 <section id="standard-deviation-vs.-standard-error" class="level2">
 <h2 class="anchored" data-anchor-id="standard-deviation-vs.-standard-error">Standard Deviation vs.&nbsp;Standard Error</h2>
-<p>Standard deviation and standard error sound similar, but they describe different things.</p>
-<p><strong>Standard deviation (SD)</strong> describes how spread out individual observations are around their mean.</p>
-<p><strong>Standard error (SE)</strong> describes how much the sample mean would tend to vary from sample to sample.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Standard Deviation Is Not Standard Error</strong></p>
+<p>These two terms are related, but they measure different things.</p>
+<ul>
+<li><strong>Standard deviation (SD)</strong> describes how spread out individual observations are around their mean.</li>
+<li><strong>Standard error (SE)</strong> Tells us how much the sample mean might change if we took a different sample from the same population.</li>
+</ul>
+</div>
+</div>
+<p>How do we calculate Standard Errors?</p>
+<div class="columns">
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
 <p>The standard error of a sample mean is estimated using:</p>
 <p><span class="math display">\[
 SE = \frac{s}{\sqrt{n}}
 \]</span></p>
 <p>Where:</p>
 <ul>
-<li>(s) is the sample standard deviation.</li>
-<li>(n) is the sample size.</li>
-<li>() is the square root of the sample size.</li>
+<li><span class="math inline">\(s\)</span> is the sample standard deviation.</li>
+<li><span class="math inline">\(\sqrt{n}\)</span> is the square root of the sample size.</li>
 </ul>
+</div>
+</div>
+</div>
+</div>
 <p>Consider a sample of 30 residential sales:</p>
 <ul>
 <li>Sample Mean sale price: $350,000</li>
 <li>Sample standard deviation: $45,000</li>
 <li>Sample size: 30</li>
 </ul>
-<p>The standard deviation of $45,000 describes the variation among the individual sale prices.</p>
 <p>The standard error is:</p>
 <p><span class="math display">\[
 SE = \frac{45,000}{\sqrt{30}} \approx \$8,216
 \]</span></p>
-<p>The standard error of approximately $8,216 describes the estimated variability of the sample mean across repeated samples of this size.</p>
-<p>It does <strong>not</strong> mean that individual property values are typically off by $8,216. It is not a measure of the spread of sale prices, nor is it an estimate of the error in an individual appraisal.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Measure</th>
-<th style="text-align: left;">What it describes</th>
-<th style="text-align: left;">Appraisal example</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Standard deviation</td>
-<td style="text-align: left;">Variation among individual observations</td>
-<td style="text-align: left;">How much sale prices vary within a market</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Standard error</td>
-<td style="text-align: left;">Variation in an estimate across samples</td>
-<td style="text-align: left;">How much the sample mean would vary across repeated samples</td>
-</tr>
-</tbody>
-</table>
-<p>A useful way to remember the distinction:</p>
-<p><strong>Standard deviation describes the sales. Standard error describes the precision of the estimate.</strong></p>
+<p>The standard error of approximately $8,216 tells us how much we would expect the sample mean to vary if we repeatedly collected new samples of 30 residential sales from the same market.</p>
+<p>For example, one sample might produce an average sale price of $350,000, while another might produce $342,000 or $358,000. The standard error helps describe how much variation we would expect in these sample averages.</p>
+<p>It does not mean individual property values are typically off by $8,216. That variation is described by the standard deviation. <strong>The standard error instead tells us how precisely our sample mean estimates the true average sale price of the broader market.</strong></p>
 <section id="why-does-standard-error-decrease-as-sample-size-increases" class="level3">
 <h3 class="anchored" data-anchor-id="why-does-standard-error-decrease-as-sample-size-increases">Why Does Standard Error Decrease as Sample Size Increases?</h3>
 <p>Look again at the standard error formula:</p>
@@ -478,53 +466,6 @@ SE = \frac{s}{\sqrt{n}}
 \]</span></p>
 <p>If the standard deviation stays the same, increasing the sample size reduces the standard error.</p>
 <p>This means that larger samples generally produce more precise estimates of the population mean.</p>
-<p>However, the improvement is not proportional to the increase in sample size. Because sample size is under a square root, we need four times as many observations to cut the standard error in half.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Change in sample size</th>
-<th style="text-align: left;">Effect on standard error</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">2 times as many observations</td>
-<td style="text-align: left;">SE becomes about 71% as large</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">4 times as many observations</td>
-<td style="text-align: left;">SE becomes half as large</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">9 times as many observations</td>
-<td style="text-align: left;">SE becomes one-third as large</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">16 times as many observations</td>
-<td style="text-align: left;">SE becomes one-quarter as large</td>
-</tr>
-</tbody>
-</table>
-<p>This is an important practical consideration. Collecting more data improves precision, but each additional observation generally contributes less improvement than the one before it.</p>
-<div class="callout callout-style-default callout-warning callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Warning
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><strong>Standard Deviation Is Not Standard Error</strong></p>
-<p>These two terms are related, but they measure different things.</p>
-<ul>
-<li><strong>Standard deviation</strong> tells us how spread out the numbers in a group are from their average.</li>
-<li><strong>Standard error</strong> Tells us how much the average of a sample might change if we took a different sample from the same population.</li>
-</ul>
-<p>We will cover standard error in 1.6 Standard Errors and .</p>
-</div>
-</div>
 <div style="display: flex; justify-content: center;">
 <p><iframe width="560" height="315" src="https://www.youtube.com/embed/XNgt7F6FqDU?si=p1aQasAcoTn4CR_F" title="The standard error, Clearly Explained!!!" allowfullscreen=""> </iframe></p>
 </div>
@@ -587,30 +528,6 @@ Warning
 <tr class="odd">
 <td style="text-align: left;">Standard error</td>
 <td style="text-align: left;">The estimated standard deviation of a sampling distribution.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Confidence interval</td>
-<td style="text-align: left;">A range of values calculated from sample data to estimate a population parameter at a chosen confidence level.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Confidence level</td>
-<td style="text-align: left;">The long-run proportion of intervals that would contain the true population parameter if the sampling process were repeated.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Margin of error</td>
-<td style="text-align: left;">The amount added to and subtracted from a point estimate to form a confidence interval.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">t-distribution</td>
-<td style="text-align: left;">A probability distribution used when estimating a population mean with an estimated population standard deviation.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Degrees of freedom</td>
-<td style="text-align: left;">The number of independent pieces of information available for estimating a statistical quantity; for a one-sample t-interval, it is (n-1).</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Prediction interval</td>
-<td style="text-align: left;">An interval used to describe a range of plausible values for an individual future observation.</td>
 </tr>
 </tbody>
 </table>
