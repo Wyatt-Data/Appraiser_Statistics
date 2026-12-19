@@ -57,26 +57,17 @@ Limits to the Law of Large Numbers:
 
 ## The Central Limit Theorem
 
-The Central Limit Theorem explains why we can use probability distributions to make inferences about a population mean.
+The Central Limit Theorem is the backbone that makes inferential statistics possible. 
 
 Imagine repeatedly taking random samples of the same size from a population and calculating the mean of each sample.
 
 Each sample will produce a slightly different sample mean. If we collect all those sample means and plot them, we create a **sampling distribution of the sample mean**.
 
-The figure below shows both a histogram of individual sale prices and a histogram of the sampling distributions. The top panel is a simulated market of 20,000 sales with a long right tail. The bottom panel takes 1,000 random samples of 30 sales from that market and plots each sample's mean. Same market, same horizontal scale. The individual prices are spread wide and skewed. The sample means are tight and symmetrical.
-
-![](/images/Sample_size.png){fig-align="center" width="100%"}
-
 The Central Limit Theorem tells us that, under appropriate conditions, this sampling distribution becomes approximately normal as the sample size increases, even if the original population of individual observations is not normally distributed.
 
-This distinction is important:
+The figure below shows both a histogram of individual sale prices and a histogram of the sampling distributions take from the data in the chart above.
 
-- The distribution of individual sale prices describes how sale prices vary.
-- The sampling distribution of the mean describes how sample averages vary from sample to sample.
-
-These are not the same distribution.
-
-For example, individual sale prices in a market may be right-skewed because a relatively small number of expensive properties sell for much more than the typical home. The distribution of sample means can still become approximately normal as sample size increases, provided the sampling conditions are appropriate.
+![](/images/Sample_size.png){fig-align="center" width="100%"}
 
 | Distribution | What it describes | Typical shape for sale prices |
 |:--|:--|:--|
@@ -109,21 +100,23 @@ The Central Limit Theorem is one of the reasons we can estimate the uncertainty 
 
 You may hear that a sample of 30 is large enough for the Central Limit Theorem to apply. This is a common guideline, not a universal rule.
 
-The sample size needed depends on the shape of the population distribution and the sampling process. If the population is fairly symmetrical, the sampling distribution may become approximately normal with a smaller sample. If the population is highly skewed or contains extreme values, a larger sample may be needed.
-
-For property sales, this matters because sale prices can be skewed and markets can contain distinct property types or submarkets.
-
-A sample of 30 sales is not automatically sufficient simply because it contains 30 observations. The sales must also be relevant to the population being studied, and the data should be examined for unusual observations and meaningful differences between groups.
-
-**For appraisers:** Treat 30 as a useful starting point for discussion, not a rule that guarantees a reliable estimate.
+The sample size needed depends on the shape of the original population distribution and the sampling process. If the population is fairly symmetrical, the sampling distribution may become approximately normal with a smaller sample. If the population is highly skewed a larger sample may be needed.
 
 ## Standard Deviation vs. Standard Error
+::: {.callout-important}
+**Standard Deviation Is Not Standard Error**
 
-Standard deviation and standard error sound similar, but they describe different things.
+These two terms are related, but they measure different things.
 
-**Standard deviation (SD)** describes how spread out individual observations are around their mean.
+- **Standard deviation (SD)** describes how spread out individual observations are around their mean.
+- **Standard error (SE)** Tells us how much the sample mean might change if we took a different sample from the same population.
+:::
 
-**Standard error (SE)** describes how much the sample mean would tend to vary from sample to sample.
+
+How do we calculate Standard Errors?
+
+::: {.columns}
+::: {.callout-note appearance="simple" icon="false"}
 
 The standard error of a sample mean is estimated using:
 
@@ -133,9 +126,11 @@ $$
 
 Where:
 
-- \(s\) is the sample standard deviation.
-- \(n\) is the sample size.
-- \(\sqrt{n}\) is the square root of the sample size.
+- $s$ is the sample standard deviation.
+- $\sqrt{n}$ is the square root of the sample size.
+
+:::
+:::
 
 Consider a sample of 30 residential sales:
 
@@ -143,26 +138,17 @@ Consider a sample of 30 residential sales:
 - Sample standard deviation: $45,000
 - Sample size: 30
 
-The standard deviation of $45,000 describes the variation among the individual sale prices.
-
 The standard error is:
 
 $$
 SE = \frac{45,000}{\sqrt{30}} \approx \$8,216
 $$
 
-The standard error of approximately $8,216 describes the estimated variability of the sample mean across repeated samples of this size.
+The standard error of approximately $8,216 tells us how much we would expect the sample mean to vary if we repeatedly collected new samples of 30 residential sales from the same market.
 
-It does **not** mean that individual property values are typically off by $8,216. It is not a measure of the spread of sale prices, nor is it an estimate of the error in an individual appraisal.
+For example, one sample might produce an average sale price of $350,000, while another might produce $342,000 or $358,000. The standard error helps describe how much variation we would expect in these sample averages.
 
-| Measure | What it describes | Appraisal example |
-|:--|:--|:--|
-| Standard deviation | Variation among individual observations | How much sale prices vary within a market |
-| Standard error | Variation in an estimate across samples | How much the sample mean would vary across repeated samples |
-
-A useful way to remember the distinction:
-
-**Standard deviation describes the sales. Standard error describes the precision of the estimate.**
+It does not mean individual property values are typically off by $8,216. That variation is described by the standard deviation. **The standard error instead tells us how precisely our sample mean estimates the true average sale price of the broader market.**
 
 ### Why Does Standard Error Decrease as Sample Size Increases?
 
@@ -175,28 +161,6 @@ $$
 If the standard deviation stays the same, increasing the sample size reduces the standard error.
 
 This means that larger samples generally produce more precise estimates of the population mean.
-
-However, the improvement is not proportional to the increase in sample size. Because sample size is under a square root, we need four times as many observations to cut the standard error in half.
-
-| Change in sample size | Effect on standard error |
-|:--|:--|
-| 2 times as many observations | SE becomes about 71% as large |
-| 4 times as many observations | SE becomes half as large |
-| 9 times as many observations | SE becomes one-third as large |
-| 16 times as many observations | SE becomes one-quarter as large |
-
-This is an important practical consideration. Collecting more data improves precision, but each additional observation generally contributes less improvement than the one before it.
-
-::: {.callout-warning}
-**Standard Deviation Is Not Standard Error**
-
-These two terms are related, but they measure different things.
-
-- **Standard deviation** tells us how spread out the numbers in a group are from their average.
-- **Standard error** Tells us how much the average of a sample might change if we took a different sample from the same population.
-
-We will cover standard error in 1.6 Standard Errors and .
-:::
 
 <div style="display: flex; justify-content: center;">
   <iframe 
@@ -225,9 +189,3 @@ We will cover standard error in 1.6 Standard Errors and .
 | Sampling distribution | The distribution of a statistic, such as the sample mean, across repeated samples. |
 | Standard deviation | A measure of the spread of individual observations around their mean. |
 | Standard error | The estimated standard deviation of a sampling distribution. |
-| Confidence interval | A range of values calculated from sample data to estimate a population parameter at a chosen confidence level. |
-| Confidence level | The long-run proportion of intervals that would contain the true population parameter if the sampling process were repeated. |
-| Margin of error | The amount added to and subtracted from a point estimate to form a confidence interval. |
-| t-distribution | A probability distribution used when estimating a population mean with an estimated population standard deviation. |
-| Degrees of freedom | The number of independent pieces of information available for estimating a statistical quantity; for a one-sample t-interval, it is \(n-1\). |
-| Prediction interval | An interval used to describe a range of plausible values for an individual future observation. |
