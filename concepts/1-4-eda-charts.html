@@ -242,13 +242,14 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="questions">Questions</h2>
 <p>By the end of this section, you should be able to answer the following questions:</p>
 <ol type="1">
-<li></li>
-<li></li>
+<li>What is EDA and why is it important?</li>
+<li>What charts are best at communicating ideas?</li>
+<li>Why are pie charts are terrible?</li>
 </ol>
 </section>
 <section id="exploratory-data-analysis" class="level2">
 <h2 class="anchored" data-anchor-id="exploratory-data-analysis">Exploratory Data Analysis</h2>
-<p><strong>Exploratory data analysis</strong> (EDA) involves examining data to identify patterns, relationships, unusual observations, and potential problems before drawing conclusions or building statistical models.</p>
+<p><strong>Exploratory data analysis</strong> (EDA) involves examining data to identify patterns, relationships, and potential problems before drawing conclusions or building statistical models.</p>
 <p>We have already learned several ways to summarize data:</p>
 <ul>
 <li><strong>Central tendency:</strong> Mean, median, and mode.</li>
@@ -269,8 +270,7 @@ ul.task-list li input[type="checkbox"] {
 <ol type="1">
 <li>Good analysis starts with good questions. I once taught a workshop at Utah State University’s annual multi-university Hackathon, and I chose to spend the entire hour discussing the importance of asking better questions. Why? Because asking the wrong question can lead to misleading conclusions, even when the math is perfectly correct.</li>
 </ol>
-<p>I have a sign in my home office that reads:</p>
-<p>“Carrots Kill! 100% mortality rate among carrot consumers.”</p>
+<p>I have a sign in my home office that says: “Carrots Kill! 100% mortality rate among carrot consumers.”</p>
 <p>It’s a joke about correlation and causation, but it serves as a reminder that finding a relationship between two things doesn’t necessarily mean one causes the other.</p>
 <p>When I begin an analysis, I sit down with a notepad and write out as many questions as I can think of. I consider different perspectives, challenge my assumptions, and narrow the list down to the questions that matter most.</p>
 <p>For example: Do certain neighborhoods behave differently? Are prices increasing consistently? Does living area appear related to sale price? Are there patterns that suggest the market should be divided into different segments?</p>
@@ -289,7 +289,7 @@ ul.task-list li input[type="checkbox"] {
 </ol>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../images/Gemini_Cycle.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+<p><img src="../images/Gemini_Cycle.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
 </figure>
 </div>
 </section>
@@ -300,7 +300,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="choosing-the-right-chart" class="level2">
 <h2 class="anchored" data-anchor-id="choosing-the-right-chart">Choosing the Right Chart</h2>
-<p>One of the biggest mistakes I see in chart development is chosing the wrong chart. If you do a search for types of charts you can make you will find dozens of chart types. I have found that 5 charts can do about 90% of the work. I would become expert at building the following charts</p>
+<p>One of the biggest mistakes I see in data visualization is choosing the wrong chart. Search for chart types, and you’ll find dozens of options. However, I’ve found that just five chart types can handle about 90% of the work. Rather than trying to learn every chart available, I recommend becoming proficient at building these five:</p>
 <ol type="1">
 <li>Bar Charts/ Column charts and all their variations</li>
 <li>Line Charts</li>
@@ -311,13 +311,10 @@ ul.task-list li input[type="checkbox"] {
 <p>I have included a chart made with AI that I made showing how I rank different chart types.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../images/Gemini_charts.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
+<p><img src="../images/Gemini_charts.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
 </figure>
 </div>
-</section>
-<section id="charts-that-often-do-more-harm-than-good" class="level2">
-<h2 class="anchored" data-anchor-id="charts-that-often-do-more-harm-than-good">Charts That Often Do More Harm Than Good</h2>
-<p>Not every chart is useful. Some visualizations make comparisons unnecessarily difficult or can create misleading impressions.</p>
+<p>Not every chart is useful. Some visualizations make comparisons unnecessarily difficult or can create misleading impressions. Here are some charts that often do more harm than good.</p>
 <section id="pie-charts-and-doughnut-charts" class="level3">
 <h3 class="anchored" data-anchor-id="pie-charts-and-doughnut-charts">Pie Charts and Doughnut Charts</h3>
 <p>I once got in trouble while teaching a data visualization workshop to a group of executive leaders at a technical college. I made the rather controversial comment that I would never trust the results of someone who used a pie chart because it showed they didn’t know what they were doing. I was being intentionally provocative, but there is a reason I feel so strongly about pie charts.</p>
@@ -348,20 +345,20 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="tools-for-creating-visualizations" class="level2">
 <h2 class="anchored" data-anchor-id="tools-for-creating-visualizations">Tools for Creating Visualizations</h2>
-<p><strong>Excel</strong></p>
-<p>Excel is more than sufficient for most basic exploratory data analysis. It provides line charts, bar and column charts, scatter plots, trendlines, and many other tools.</p>
+<p><strong>Excel</strong>/<strong>Google Sheets</strong></p>
+<p>Excel and Google Sheets are more than sufficient for most basic exploratory data analysis. They provides line charts, bar and column charts, scatter plots, trendlines, and many other tools.</p>
 <p>For most appraisers, this is the best place to start.</p>
-<p><strong>Power BI</strong></p>
+<p><strong>Power BI</strong> (For Microsoft Users)</p>
 <p>Microsoft Power BI allows you to connect multiple data sources and create interactive reports and dashboards.</p>
 <p>For example, an assessor could create a dashboard showing sale prices, sales volume, and assessment-to-sale ratios across different neighborhoods. Users could filter by property class, year, or market area and immediately see the results.</p>
-<p><strong>Looker Studio</strong></p>
+<p><strong>Looker Studio</strong> (For Google Users)</p>
 <p>Google Looker Studio provides similar reporting and visualization capabilities through a browser-based platform.</p>
 <p>Both Power BI and Looker Studio are useful when you want to move beyond individual spreadsheets and create repeatable reports that others can interact with.</p>
 <p>You do not need to learn all three. Start with Excel and explore other tools as your reporting needs become more complex.</p>
 </section>
 <section id="terms-in-this-section" class="level2">
 <h2 class="anchored" data-anchor-id="terms-in-this-section">Terms in This Section</h2>
-<p>Exploratory data analysis (EDA), line chart, bar chart, column chart, scatter plot, correlation, trendline, truncated axis, percentage change, percentage points, and data visualization.</p>
+<p>Exploratory data analysis (EDA)</p>
 
 
 </section>
