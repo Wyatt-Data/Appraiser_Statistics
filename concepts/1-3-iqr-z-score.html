@@ -384,23 +384,24 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 \]</span></p>
 <p>We now know that the boundaries two standard deviations away from the mean are $300,000 and $500,000. We can repeat this process to find the cutoffs at both 1 and 3 standard deviations.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 35%">
-</colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Range</th>
+<th style="text-align: center;">Interval</th>
+<th style="text-align: center;">Price Range</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">$350,000 to $450,000 (±1 SD)</td>
+<td style="text-align: center;">±1 SD</td>
+<td style="text-align: center;">$350,000 to $450,000</td>
 </tr>
 <tr class="even">
-<td style="text-align: center;">$300,000 to $500,000 (±2 SD)</td>
+<td style="text-align: center;">±2 SD</td>
+<td style="text-align: center;">$300,000 to $500,000</td>
 </tr>
 <tr class="odd">
-<td style="text-align: center;">$250,000 to $550,000 (±3 SD)</td>
+<td style="text-align: center;">±3 SD</td>
+<td style="text-align: center;">$250,000 to $550,000</td>
 </tr>
 </tbody>
 </table>
@@ -448,35 +449,48 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 <p>Real estate prices are often <strong>right-skewed</strong>. This means that most properties sell within a relatively concentrated price range, but a smaller number of expensive properties create a long tail extending to the right.</p>
 <p>Consider a market that includes starter homes, typical residential properties, and multimillion-dollar estates. The majority of sales might fall between $200,000 and $500,000, while a handful of expensive properties sell for considerably more.</p>
 <p>This creates an uneven distribution. The mean gets pulled toward the expensive end of the market, and the standard deviation increases.</p>
-<p>Now take 200 simulated sales from a wide market, from small starter homes to large estates. The mean is $340,595, the median is $304,000, and the SD is $192,833.</p>
+<p>Let’s assume we have a sample of 200 sales across a diverse neighborhood, ranging from entry-level starter homes to luxury estates. Because those high-end properties pull the average upward, the mean sale price ($340,595) sits noticeably higher than the median ($304,000), with a wide standard deviation of $192,833.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/Gemini_RightSkew.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
 </figure>
 </div>
-<p>If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations might even extend below $0, which is impossible for a sale price.</p>
+<p>If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations extend below $0, which is impossible for a sale price.</p>
 <p>This is why we should always examine the distribution before applying the 68-95-99.7 Rule.</p>
 </section>
 </section>
 <section id="logarithmic-transformations" class="level2">
 <h2 class="anchored" data-anchor-id="logarithmic-transformations">Logarithmic Transformations</h2>
 <p>A right-skewed distribution often contains legitimate high-value properties. In mass appraisal, these high-value sales are usually legitimate arm’s-length transactions - not bad data or clerical errors. If you delete them from your sales file just because they look far above the average, you erase an entire tier of your market and risk undervaluing high-end properties.</p>
-<p>When you run standard statistics on raw dollar prices, a few expensive homes pull the mean (average) upward. Because the mean gets dragged toward the high end: • The average no longer represents a “typical” home in the neighborhood. • The standard deviation (our measure of typical spread around the average) gets artificially inflated. • Standard bell-curve shortcuts—like the Empirical Rule (which expects about 68% of sales within 1 standard deviation of the mean, and 95% within 2 standard deviations)—stop working properly. You might end up flagging normal starter homes as statistical outliers while missing genuine anomalies.</p>
-<p>To keep those high-end sales in your analysis without letting them distort your averages, statisticians and use a logarithmic transformation (specifically, taking the natural <span class="math inline">\(log\)</span>, or <span class="math inline">\(LN\)</span>). Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing tests that require normality to become appropriate.</p>
-<p>Think of a log transformation as changing your ruler from dollars to percentages: • On a raw dollar scale: Moving from $200,000 to $300,000 is a $100,000 jump (a 50% increase), while moving from $800,000 to $900,000 is the exact same $100,000 jump (only a 12.5% increase). Treating both jumps as equal ignores how buyers and sellers actually behave across price tiers. • On a log scale: Every equal step to the right represents the same percentage increase (about 40% per tick mark in the chart below).</p>
+<p>When you run standard statistics on raw dollar prices, a few expensive homes pull the mean (average) upward. Because the mean gets dragged toward the high end:</p>
+<ul>
+<li><p>The average no longer represents a “typical” home in the neighborhood.</p></li>
+<li><p>The standard deviation (our measure of typical spread around the average) gets artificially inflated.</p></li>
+<li><p>Standard bell-curve shortcuts—like the Empirical Rule (which expects about 68% of sales within 1 standard deviation of the mean, and 95% within 2 standard deviations)—stop working properly. You might end up flagging normal starter homes as statistical outliers while missing genuine anomalies.</p></li>
+</ul>
+<p>To keep those high-end sales in your analysis without letting them distort your averages, statisticians and use a logarithmic transformation (specifically, taking the <span class="math inline">\(natural log\)</span>, or <span class="math inline">\(ln\)</span>). Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing tests that require normality to become appropriate.</p>
+<p>Think of a log transformation as changing your ruler from dollars to percentages:</p>
+<ul>
+<li><p>On a raw dollar scale: Moving from $200,000 to $300,000 is a $100,000 jump (a 50% increase), while moving from $800,000 to $900,000 is the exact same $100,000 jump (only a 12.5% increase). Treating both jumps as equal ignores how buyers and sellers actually behave across price tiers.</p></li>
+<li><p>On a log scale: Every equal step to the right represents the same percentage increase. Notice how the x-axis starts at $50,000 and doubles every two bars—moving from $50k → $100k → $200k → … $1.6M. This transformation treats a 10% market shift of a $100,000 starter home by $10,000, while the same 10% shift changes an $800,000 estate by $80,000.</p></li>
+</ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/Gemini_LogTran.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
 </figure>
 </div>
+<p>Consider what happens when we apply this workflow to our 200 sales:</p>
+<p>• The middle of the market: The logged mean translates back to $294,726.</p>
+<p>• The 95% normal range <span class="math inline">\(\pm 2\)</span> standard deviations: Subtracting and adding 2 logged standard deviations from the logged mean—and converting both endpoints back with <code>=EXP(...)</code> gives a dollar range of $99,089 to $876,622.</p>
+<p>• Checking the Empirical Rule: Out of 200 sales, 189 homes (94.5%) fall inside that range. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.</p>
 </section>
 <section id="step-by-step-walkthrough-in-excel" class="level2">
 <h2 class="anchored" data-anchor-id="step-by-step-walkthrough-in-excel">Step-by-Step Walkthrough in Excel</h2>
 <p>Let’s walk through how to transform a sample of 6 home prices in Excel:</p>
 <ol type="1">
-<li><strong>Convert raw prices to logged prices</strong>. Create a new column using <code>=LN(Raw Price)</code> for each home.</li>
-<li><strong>Find the mean and standard deviation</strong>. Calculate the sample mean (=AVERAGE(…)) and sample standard deviation (<code>=STDEV.S(...)</code>) of the logged prices.</li>
-<li><strong>Calculate the logged z-scores</strong>. Subtract the logged mean from each logged price and divide by the logged standard deviation: <code>=(Logged Price - Mean) / Standard Deviation</code>.</li>
+<li><p><strong>Convert raw prices to logged prices</strong>. Create a new column using <code>=LN(Raw Price)</code> for each home.</p></li>
+<li><p><strong>Find the mean and standard deviation</strong>. Calculate the sample mean (=AVERAGE(…)) and sample standard deviation (<code>=STDEV.S(...)</code>) of the logged prices.</p></li>
+<li><p><strong>Calculate the logged z-scores</strong>. Subtract the logged mean from each logged price and divide by the logged standard deviation: <code>=(Logged Price - Mean) / Standard Deviation</code>.</p></li>
 </ol>
 <table class="caption-top table">
 <colgroup>
@@ -489,7 +503,7 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 <thead>
 <tr class="header">
 <th style="text-align: left;">Raw Price</th>
-<th style="text-align: right;">Logged Price (<span class="math inline">\(\ln(\text{raw\_price})\)</span>)</th>
+<th style="text-align: right;">Logged Price (<span class="math inline">\(\ln\)</span>)</th>
 <th style="text-align: right;">Mean (<span class="math inline">\(\bar{x}\)</span>)</th>
 <th style="text-align: right;">Standard Deviation (<span class="math inline">\(s\)</span>)</th>
 <th style="text-align: right;">Z-Score (<span class="math inline">\(z\)</span>)</th>
@@ -544,7 +558,7 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 <section id="comparing-raw-vs-logged-z-scores" class="level2">
 <h2 class="anchored" data-anchor-id="comparing-raw-vs-logged-z-scores">Comparing Raw vs Logged Z-Scores</h2>
 <p>Lets compare the z-scores between the raw scores and the transformed.</p>
-<p>The Empirical Rule works. Under a normal bell curve, roughly 68% of sales should fall between (z = -1.0) and (z = +1.0). In our logged table, 4 of the 6 homes (66.7%)—every sale from $300,000 to $500,000—fall inside that () window, nearly matching the 68% rule.</p>
+<p>The Empirical Rule works. Under a normal bell curve, roughly 68% of sales should fall between z = -1.0 and z = +1.0. In our logged table, 4 of the 6 homes (66.7%)—every sale from $300,000 to $500,000—fall inside that () window, nearly matching the 68% rule.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 9%">
@@ -603,7 +617,6 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 <section id="translating-log-results-back" class="level2">
 <h2 class="anchored" data-anchor-id="translating-log-results-back">Translating Log Results Back</h2>
 <p>Nobody wants an assessed value reported in log units like 12.5938. Once you finish calculating your averages, standard deviations, or outlier cutoffs on the log scale, you translate them back into real dollars in Excel using the exponential function: <code>=EXP(Logged Value)</code>.</p>
-<p>Consider what happens when we apply this workflow to a full neighborhood dataset of 200 home sales: • The middle of the market: The logged mean translates back to $294,726. • The 95% normal range (() standard deviations): Subtracting and adding 2 logged standard deviations from the logged mean—and converting both endpoints back with =EXP(…)—gives a dollar range of $99,089 to $876,622. • Checking the Empirical Rule: Out of 200 sales, 189 homes (94.5%) fall inside that range. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.</p>
 <p>We will revisit transformations when we get to regression analysis.</p>
 </section>
 <section id="additional-resources" class="level2">
