@@ -77,9 +77,9 @@ In the previous chapter, we introduced the difference between a population mean 
 ::: {.column width="50%"}
 ::: {.callout-note appearance="simple" icon="false"}
 
-**Population standard deviation**
+**Population Standard Deviation**
 
-When we have every observation in the population, we use the population mean ($\mu$):
+When we are working with a population, we use the population mean ($\mu$):
 
 $$
 \sigma = \sqrt{\frac{\sum (x-\mu)^2}{N}}
@@ -90,7 +90,7 @@ $$
 
 ::: {.column width="50%"}
 ::: {.callout-note appearance="simple" icon="false"}
-**Sample standard deviation**
+**Sample Standard Deviation**
 
 When we are working with a sample, we use the sample mean ($\bar{x}$):
 
