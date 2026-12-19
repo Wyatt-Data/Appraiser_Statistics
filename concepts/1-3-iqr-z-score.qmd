@@ -228,11 +228,11 @@ Think of a log transformation as changing your ruler from dollars to percentages
 
 Consider what happens when we apply this workflow to our 200 sales:
 
-• The middle of the market: The logged mean translates back to $294,726.
+- The middle of the market: The logged mean translates back to $294,726.
    
-• The 95% normal range $\pm 2$ standard deviations: Subtracting and adding 2 logged standard deviations from the logged mean—and converting both endpoints back with `=EXP(...)` gives a dollar range of $99,089 to $876,622.
+- The 95% normal range $\pm 2$ standard deviations: Subtracting and adding 2 logged standard deviations from the logged mean and converting both endpoints back with `=EXP(...)` gives a dollar range of $99,089 to $876,622.
    
-• Checking the Empirical Rule: Out of 200 sales, 189 homes (94.5%) fall inside that range. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.
+- Checking the Empirical Rule: Out of 200 sales, 189 homes (94.5%) fall inside that range. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.
 
 ## Step-by-Step Walkthrough in Excel
 
@@ -240,7 +240,7 @@ Let's walk through how to transform a sample of 6 home prices in Excel:
 
 1. **Convert raw prices to logged prices**. Create a new column using `=LN(Raw Price)` for each home.
    
-2. **Find the mean and standard deviation**. Calculate the sample mean (=AVERAGE(...)) and sample standard deviation (`=STDEV.S(...)`) of the logged prices.
+2. **Find the mean and standard deviation**. Calculate the sample mean `=AVERAGE(...)` and sample standard deviation `=STDEV.S(...)` of the logged prices.
    
 3. **Calculate the logged z-scores**. Subtract the logged mean from each logged price and divide by the logged standard deviation: `=(Logged Price - Mean) / Standard Deviation`.
 
