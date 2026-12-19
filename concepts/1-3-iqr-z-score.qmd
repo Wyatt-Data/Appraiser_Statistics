@@ -154,13 +154,11 @@ $$
 We now know that the boundaries two standard deviations away from the mean are $300,000 and $500,000.
 We can repeat this process to find the cutoffs at both 1 and 3 standard deviations.
 
-| Range                          |
-|:------------------------------:|
-| $350,000 to $450,000 (±1 SD)   |
-| $300,000 to $500,000 (±2 SD)   |
-| $250,000 to $550,000 (±3 SD)   |
-
-: {tbl-colwidths="[35]"}
+| Interval | Price Range          |
+|:--------:|:--------------------:|
+| ±1 SD    | $350,000 to $450,000 |
+| ±2 SD    | $300,000 to $500,000 |
+| ±3 SD    | $250,000 to $550,000 |
 
 ### The Empirical Rule
 
@@ -192,11 +190,11 @@ Consider a market that includes starter homes, typical residential properties, a
 
 This creates an uneven distribution. The mean gets pulled toward the expensive end of the market, and the standard deviation increases.
 
-Now take 200 simulated sales from a wide market, from small starter homes to large estates. The mean is $340,595, the median is $304,000, and the SD is $192,833.
+Let's assume we have a sample of 200 sales across a diverse neighborhood, ranging from entry-level starter homes to luxury estates. Because those high-end properties pull the average upward, the mean sale price ($340,595) sits noticeably higher than the median ($304,000), with a wide standard deviation of $192,833.
 
 ![](/images/Gemini_RightSkew.jpeg){fig-align="center" width="90%"}
 
-If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations might even extend below $0, which is impossible for a sale price.
+If we apply the Empirical Rule to this type of distribution, we can get misleading results. For example, the calculated range of two standard deviations extend below $0, which is impossible for a sale price.
 
 This is why we should always examine the distribution before applying the 68-95-99.7 Rule.
 
@@ -205,27 +203,42 @@ This is why we should always examine the distribution before applying the 68-95-
 A right-skewed distribution often contains legitimate high-value properties. In mass appraisal, these high-value sales are usually legitimate arm's-length transactions - not bad data or clerical errors. If you delete them from your sales file just because they look far above the average, you erase an entire tier of your market and risk undervaluing high-end properties.
 
 When you run standard statistics on raw dollar prices, a few expensive homes pull the mean (average) upward. Because the mean gets dragged toward the high end:
-• The average no longer represents a "typical" home in the neighborhood.
-• The standard deviation (our measure of typical spread around the average) gets artificially inflated.
-• Standard bell-curve shortcuts—like the Empirical Rule (which expects about 68% of sales within 1 standard deviation of the mean, and 95% within 2 standard deviations)—stop working properly. You might end up flagging normal starter homes as statistical outliers while missing genuine anomalies.
+    
+- The average no longer represents a "typical" home in the neighborhood.
+     
+- The standard deviation (our measure of typical spread around the average) gets artificially inflated.
+     
+- Standard bell-curve shortcuts—like the Empirical Rule (which expects about 68% of sales within 1 standard deviation of the mean, and 95% within 2 standard deviations)—stop working properly. You might end up flagging normal starter homes as statistical outliers while missing genuine anomalies.
 
-To keep those high-end sales in your analysis without letting them distort your averages, statisticians and use a logarithmic transformation (specifically, taking the natural $log$, or $LN$). Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing tests that require normality to become appropriate.
+To keep those high-end sales in your analysis without letting them distort your averages, statisticians and use a logarithmic transformation (specifically, taking the $natural log$, or $ln$). Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing tests that require normality to become appropriate.
 
 Think of a log transformation as changing your ruler from dollars to percentages:
-• On a raw dollar scale: Moving from $200,000 to $300,000 is a $100,000 jump (a 50% increase), while moving from $800,000 to $900,000 is the exact same $100,000 jump (only a 12.5% increase). Treating both jumps as equal ignores how buyers and sellers actually behave across price tiers.
-• On a log scale: Every equal step to the right represents the same percentage increase (about 40% per tick mark in the chart below).
+      
+- On a raw dollar scale: Moving from $200,000 to $300,000 is a $100,000 jump (a 50% increase), while moving from $800,000 to $900,000 is the exact same $100,000 jump (only a 12.5% increase). Treating both jumps as equal ignores how buyers and sellers actually behave across price tiers.
+     
+- On a log scale: Every equal step to the right represents the same percentage increase. Notice how the x-axis starts at \$50,000 and doubles every two bars—moving from \$50k → \$100k → \$200k → ... \$1.6M. This transformation treats a 10% market shift of a $100,000 starter home by $10,000, while the same 10% shift changes an $800,000 estate by $80,000.
 
 ![](/images/Gemini_LogTran.jpeg){fig-align="center" width="90%"}
+
+Consider what happens when we apply this workflow to our 200 sales:
+
+• The middle of the market: The logged mean translates back to $294,726.
+   
+• The 95% normal range $\pm 2$ standard deviations: Subtracting and adding 2 logged standard deviations from the logged mean—and converting both endpoints back with `=EXP(...)` gives a dollar range of $99,089 to $876,622.
+   
+• Checking the Empirical Rule: Out of 200 sales, 189 homes (94.5%) fall inside that range. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.
 
 ## Step-by-Step Walkthrough in Excel
 
 Let's walk through how to transform a sample of 6 home prices in Excel:
 
 1. **Convert raw prices to logged prices**. Create a new column using `=LN(Raw Price)` for each home.
+   
 2. **Find the mean and standard deviation**. Calculate the sample mean (=AVERAGE(...)) and sample standard deviation (`=STDEV.S(...)`) of the logged prices.
+   
 3. **Calculate the logged z-scores**. Subtract the logged mean from each logged price and divide by the logged standard deviation: `=(Logged Price - Mean) / Standard Deviation`.
 
-| Raw Price | Logged Price ($\ln(\text{raw\_price})$) | Mean ($\bar{x}$) | Standard Deviation ($s$) | Z-Score ($z$) |
+| Raw Price | Logged Price ($\ln$) | Mean ($\bar{x}$) | Standard Deviation ($s$) | Z-Score ($z$) |
 |:----------|----------------------------------------:|-----------------:|-------------------------:|--------------:|
 | $250,000  |                                 12.4292 |          12.9034 |                   0.4127 |       -1.1490 |
 | $300,000  |                                 12.6115 |          12.9034 |                   0.4127 |       -0.7072 |
@@ -238,7 +251,7 @@ Let's walk through how to transform a sample of 6 home prices in Excel:
 
 Lets compare the z-scores between the raw scores and the transformed. 
 
-The Empirical Rule works. Under a normal bell curve, roughly 68% of sales should fall between \(z = -1.0\) and \(z = +1.0\). In our logged table, 4 of the 6 homes (66.7%)—every sale from $300,000 to $500,000—fall inside that \(\pm 1\) window, nearly matching the 68% rule.
+The Empirical Rule works. Under a normal bell curve, roughly 68% of sales should fall between z = -1.0 and z = +1.0. In our logged table, 4 of the 6 homes (66.7%)—every sale from $300,000 to $500,000—fall inside that \(\pm 1\) window, nearly matching the 68% rule.
 
 | Raw Price | Raw Z-Score ($z_{\text{raw}}$) | Logged Price ($\ln(\text{raw\_price})$) | Logged Z-Score ($z_{\text{log}}$) |
 |:----------|-------------------------------:|----------------------------------------:|----------------------------------:|
@@ -252,11 +265,6 @@ The Empirical Rule works. Under a normal bell curve, roughly 68% of sales should
 ## Translating Log Results Back
 
 Nobody wants an assessed value reported in log units like 12.5938. Once you finish calculating your averages, standard deviations, or outlier cutoffs on the log scale, you translate them back into real dollars in Excel using the exponential function: `=EXP(Logged Value)`.
-
-Consider what happens when we apply this workflow to a full neighborhood dataset of 200 home sales:
-• The middle of the market: The logged mean translates back to $294,726.
-• The 95% normal range (\(\pm 2\) standard deviations): Subtracting and adding 2 logged standard deviations from the logged mean—and converting both endpoints back with =EXP(...)—gives a dollar range of $99,089 to $876,622.
-• Checking the Empirical Rule: Out of 200 sales, 189 homes (94.5%) fall inside that range. Just as a symmetrical bell curve predicts, the remaining 5.5% of extreme sales are split evenly on both sides: 5 sales above $876,622 and 6 sales below $99,089.
 
 We will revisit transformations when we get to regression analysis.
 
