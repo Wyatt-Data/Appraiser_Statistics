@@ -76,26 +76,6 @@ The figure below shows both a histogram of individual sale prices and a histogra
 
 The Central Limit Theorem is one of the reasons we can estimate the uncertainty around a sample mean and use that estimate in confidence intervals and hypothesis tests.
 
-<div style="display: flex; justify-content: center;">
-  <iframe 
-    width="560" 
-    height="315"
-    src="https://www.youtube.com/embed/YAlJCEDH2uY?si=sLyeWSVD-21rnfO6"
-    title="The Central Limit Theorem, Clearly Explained!!!"
-    allowfullscreen>
-  </iframe>
-</div>
-
-<div style="display: flex; justify-content: center;">
-  <iframe 
-    width="560" 
-    height="315"
-    src="https://www.youtube.com/embed/rBjft49MAO8?si=3iJ5SZTxSZsM_rh3"
-    title="The Normal Distribution: Crash Course Statistics #19"
-    allowfullscreen>
-  </iframe>
-</div>
-
 ### How Large Does the Sample Need to Be?
 
 You may hear that a sample of 30 is large enough for the Central Limit Theorem to apply. This is a common guideline, not a universal rule.
@@ -162,6 +142,29 @@ If the standard deviation stays the same, increasing the sample size reduces the
 
 This means that larger samples generally produce more precise estimates of the population mean.
 
+##Additional Resources
+
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="560" 
+    height="315"
+    src="https://www.youtube.com/embed/YAlJCEDH2uY?si=sLyeWSVD-21rnfO6"
+    title="The Central Limit Theorem, Clearly Explained!!!"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<div style="display: flex; justify-content: center;">
+  <iframe 
+    width="560" 
+    height="315"
+    src="https://www.youtube.com/embed/rBjft49MAO8?si=3iJ5SZTxSZsM_rh3"
+    title="The Normal Distribution: Crash Course Statistics #19"
+    allowfullscreen>
+  </iframe>
+</div>
+
 <div style="display: flex; justify-content: center;">
   <iframe 
     width="560" 
@@ -171,7 +174,6 @@ This means that larger samples generally produce more precise estimates of the p
     allowfullscreen>
   </iframe>
 </div>
-
 
 
 ## Terms in This Section
