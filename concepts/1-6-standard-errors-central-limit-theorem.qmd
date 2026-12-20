@@ -90,12 +90,10 @@ These two terms are related, but they measure different things.
 - **Standard error (SE)** Tells us how much the sample mean might change if we took a different sample from the same population.
 :::
 
-How do we calculate Standard Errors?
-
 ::: {.columns}
 ::: {.callout-note appearance="simple" icon="false"}
-
-**The standard error of a sample mean is estimated using:**
+**How do we calculate Standard Errors?**
+The standard error of a sample mean is estimated using:
 
 $$
 SE = \frac{s}{\sqrt{n}}
