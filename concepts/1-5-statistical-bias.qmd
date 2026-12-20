@@ -10,9 +10,14 @@ A calculation may be performed perfectly, a regression model may fit the data, a
 
 This is the problem of **statistical bias**.
 
-Bias occurs when something systematically influences our data, analysis, or interpretation in a way that distorts the conclusions we draw. Sometimes it happens during data collection. Other times, it happens when we interpret the results.
+Bias occurs when something systematically influences or distorts the conclusions we draw. Sometimes it happens during data collection. Other times, it happens when we interpret the results.
 
 Understanding bias is important because statistical analysis is only as reliable as the reasoning behind it. The following are some of the most common forms of bias and statistical mistakes to watch for.
+
+::: {.callout-tip}
+Thorough EDA helps identify many sources of bias, especially when we ask good questions, challenge our assumptions, and examine the data from different perspectives.
+:::
+
 
 ## 1. Selection Bias
 
