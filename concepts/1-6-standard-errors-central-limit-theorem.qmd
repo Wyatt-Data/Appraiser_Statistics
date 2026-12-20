@@ -78,7 +78,7 @@ The figure below shows both a histogram of individual sale prices and a histogra
 | Individual sale prices (Top chart)| Individual sales | Often right-skewed |
 | Sampling distribution of the mean (Bottom Chart)| Sample means pulled from top chart| Approximately normal as $n$ grows |
 
-## Standard Deviation vs. Standard Error
+## Standard Error
 The standard error describes how much sample averages are expected to vary across repeated samples of the same size. 
 
 ::: {.callout-important}
@@ -95,7 +95,7 @@ How do we calculate Standard Errors?
 ::: {.columns}
 ::: {.callout-note appearance="simple" icon="false"}
 
-The standard error of a sample mean is estimated using:
+**The standard error of a sample mean is estimated using:**
 
 $$
 SE = \frac{s}{\sqrt{n}}
@@ -129,7 +129,7 @@ For example, one sample might produce an average sale price of $350,000, while a
 
 It does not mean individual property values are typically off by $8,216. That variation is described by the standard deviation. **The standard error instead tells us how precisely our sample mean estimates the true average sale price of the broader market.**
 
-### Why Does Standard Error Decrease as Sample Size Increases?
+## Why Does Standard Error Decrease as Sample Size Increases?
 
 Look again at the standard error formula:
 
@@ -143,13 +143,13 @@ This means that larger samples generally produce more precise estimates of the p
 
 ## Why this Matters in Appraisal
 
-Throughout this chapter, we've introduced several concepts that explain an important limitation of working with sales data: the statistics we calculate are estimates, and those estimates contain uncertainty.
+Throughout this chapter, we've introduced several concepts that explain an important limitation of working with sales data. If you take away nothing else, just remember the statistics we calculate are estimates, and those estimates contain uncertainty.
 
-In the next chapters, we will begin putting these ideas into practice. We will learn how to estimate uncertainty using confidence intervals, evaluate market differences through hypothesis testing, and eventually use regression to estimate the relationships between property characteristics and sale prices.
+In the next chapters, we will begin putting these ideas into practice. We will learn how to estimate this uncertainty using confidence intervals, evaluate market differences through hypothesis testing, and eventually use regression to estimate the relationships between property characteristics and sale prices.
 
-The objective isn't to eliminate uncertainty from valuation. It's to understand it well enough that our conclusions are supported by the evidence, rather than simply by the numbers we calculate.
+The objective isn't to eliminate uncertainty from valuation. It's to understand it well enough that our conclusions are supported by the evidence we do have.
 
-##Additional Resources
+## Additional Resources
 
 <div style="display: flex; justify-content: center;">
   <iframe 
