@@ -76,7 +76,7 @@ The figure below shows both a histogram of individual sale prices and a histogra
 | Distribution | What it Shows | Typical Shape |
 |:--|:--|:--|
 | Individual sale prices (Top chart)| Individual sales | Often right-skewed |
-| Sampling distribution of the mean (Bottom Chart)| Sample means pulled from top chart| Approximately normal as $n$ grows |
+| Sampling distribution of the sample mean (Bottom Chart)| Sample means pulled from top chart| Approximately normal as $n$ grows |
 
 ## Standard Error
 The standard error describes how much sample averages are expected to vary across repeated samples of the same size. 
