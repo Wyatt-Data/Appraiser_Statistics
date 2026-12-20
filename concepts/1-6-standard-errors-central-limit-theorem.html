@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-06fba5e48947581f33e8b681d72797ce.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8cd6640574168adb2f61740dc8366075.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -381,8 +381,8 @@ Warning
 </tbody>
 </table>
 </section>
-<section id="standard-deviation-vs.-standard-error" class="level2">
-<h2 class="anchored" data-anchor-id="standard-deviation-vs.-standard-error">Standard Deviation vs.&nbsp;Standard Error</h2>
+<section id="standard-error" class="level2">
+<h2 class="anchored" data-anchor-id="standard-error">Standard Error</h2>
 <p>The standard error describes how much sample averages are expected to vary across repeated samples of the same size.</p>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -410,7 +410,7 @@ Important
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<p>The standard error of a sample mean is estimated using:</p>
+<p><strong>The standard error of a sample mean is estimated using:</strong></p>
 <p><span class="math display">\[
 SE = \frac{s}{\sqrt{n}}
 \]</span></p>
@@ -437,8 +437,9 @@ SE = \frac{45,000}{\sqrt{30}} \approx \$8,216
 <p>The standard error of approximately $8,216 tells us how much we would expect the sample mean to vary if we repeatedly collected new samples of 30 residential sales from the same market.</p>
 <p>For example, one sample might produce an average sale price of $350,000, while another might produce $342,000 or $358,000. The standard error helps describe how much variation we would expect in these sample averages.</p>
 <p>It does not mean individual property values are typically off by $8,216. That variation is described by the standard deviation. <strong>The standard error instead tells us how precisely our sample mean estimates the true average sale price of the broader market.</strong></p>
-<section id="why-does-standard-error-decrease-as-sample-size-increases" class="level3">
-<h3 class="anchored" data-anchor-id="why-does-standard-error-decrease-as-sample-size-increases">Why Does Standard Error Decrease as Sample Size Increases?</h3>
+</section>
+<section id="why-does-standard-error-decrease-as-sample-size-increases" class="level2">
+<h2 class="anchored" data-anchor-id="why-does-standard-error-decrease-as-sample-size-increases">Why Does Standard Error Decrease as Sample Size Increases?</h2>
 <p>Look again at the standard error formula:</p>
 <p><span class="math display">\[
 SE = \frac{s}{\sqrt{n}}
@@ -446,13 +447,14 @@ SE = \frac{s}{\sqrt{n}}
 <p>If the standard deviation stays the same, increasing the sample size reduces the standard error.</p>
 <p>This means that larger samples generally produce more precise estimates of the population mean.</p>
 </section>
-</section>
 <section id="why-this-matters-in-appraisal" class="level2">
 <h2 class="anchored" data-anchor-id="why-this-matters-in-appraisal">Why this Matters in Appraisal</h2>
-<p>Throughout this chapter, we’ve introduced several concepts that explain an important limitation of working with sales data: the statistics we calculate are estimates, and those estimates contain uncertainty.</p>
-<p>In the next chapters, we will begin putting these ideas into practice. We will learn how to estimate uncertainty using confidence intervals, evaluate market differences through hypothesis testing, and eventually use regression to estimate the relationships between property characteristics and sale prices.</p>
-<p>The objective isn’t to eliminate uncertainty from valuation. It’s to understand it well enough that our conclusions are supported by the evidence, rather than simply by the numbers we calculate.</p>
-<p>##Additional Resources</p>
+<p>Throughout this chapter, we’ve introduced several concepts that explain an important limitation of working with sales data. If you take away nothing else, just remember the statistics we calculate are estimates, and those estimates contain uncertainty.</p>
+<p>In the next chapters, we will begin putting these ideas into practice. We will learn how to estimate this uncertainty using confidence intervals, evaluate market differences through hypothesis testing, and eventually use regression to estimate the relationships between property characteristics and sale prices.</p>
+<p>The objective isn’t to eliminate uncertainty from valuation. It’s to understand it well enough that our conclusions are supported by the evidence we do have.</p>
+</section>
+<section id="additional-resources" class="level2">
+<h2 class="anchored" data-anchor-id="additional-resources">Additional Resources</h2>
 <div style="display: flex; justify-content: center;">
 <p><iframe width="560" height="315" src="https://www.youtube.com/embed/YAlJCEDH2uY?si=sLyeWSVD-21rnfO6" title="The Central Limit Theorem, Clearly Explained!!!" allowfullscreen=""> </iframe></p>
 </div>
