@@ -2,13 +2,20 @@
 title: "1.7 Confidence Intervals"
 ---
 
-<div id="html-test" style="padding: 15px; background: #e5f3ed;">
-  If you can see this with a green background, raw HTML is rendering.
+<div id="t-explorer-test" style="border: 1px solid #ccc; padding: 20px; border-radius: 8px;">
+  <h3>t-Distribution Explorer</h3>
+  <p id="t-test-message">Waiting for JavaScript...</p>
+  <input id="t-test-slider" type="range" min="2" max="200" value="30">
 </div>
 
 <script>
-document.getElementById("html-test").textContent =
-  "If you can see this message, JavaScript is running.";
+document.getElementById("t-test-slider").addEventListener("input", function() {
+  document.getElementById("t-test-message").textContent =
+    "Sample size: " + this.value;
+});
+
+document.getElementById("t-test-message").textContent =
+  "JavaScript initialized successfully.";
 </script>
 
 
