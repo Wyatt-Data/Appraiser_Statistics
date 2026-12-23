@@ -369,35 +369,40 @@ df = n - 1
 <p>A confidence interval is <strong>sample mean ± critical value × standard error</strong>. Move the sliders and watch how the critical value changes the width of the interval.</p>
 <div id="tx">
 <style>
-#tx{border:1px solid var(--bs-border-color,#ddd);border-radius:8px;padding:18px;margin:20px 0}
-#tx .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-#tx label{display:block;font-weight:600}
-#tx input[type=range],#tx input[type=number],#tx select{width:100%;accent-color:#1f7a6b}
-#tx input[type=number],#tx select{padding:5px;border:1px solid #999;border-radius:4px;background:transparent;color:inherit}
+#tx{border:1px solid var(--bs-border-color,#ddd);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:.85rem}
+#tx .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px 18px}
+#tx label{display:block;font-weight:600;margin:0}
+#tx input,#tx select{width:100%;accent-color:#1f7a6b}
+#tx input[type=number],#tx select{padding:2px 5px;border:1px solid #999;border-radius:4px;background:transparent;color:inherit}
 #tx option{color:#000}
-#tx svg{width:100%;height:auto;display:block;margin-top:10px}
-#tx .out{margin:8px 0;line-height:1.6;font-variant-numeric:tabular-nums}
+#tx .ticks{display:flex;justify-content:space-between;font-size:.68rem;opacity:.7;line-height:1}
+#tx .ticks span{width:14px;display:flex;justify-content:center}
+#tx svg{width:100%;height:auto;max-height:46vh;display:block;margin-top:6px}
+#tx .out{line-height:1.45;font-variant-numeric:tabular-nums}
 </style>
 
 <div class="grid">
   <label>Sample size (n): <span data-v="n"></span>
-    <input data-i="n" type="range" min="2" max="120" value="8"></label>
-  <label>Confidence level: <span data-v="c"></span>
-    <input data-i="c" type="range" min="50" max="99" value="95"></label>
-  <label>Tails
+    <input data-i="n" type="range" min="0" max="8" step="1" value="2">
+    <div class="ticks" data-ticks="n"></div></label>
+  <label>Confidence level (1 − α): <span data-v="c"></span>
+    <input data-i="c" type="range" min="0" max="5" step="1" value="3">
+    <div class="ticks" data-ticks="c"></div></label>
+  <label>Question being tested (H<sub>a</sub>)
     <select data-i="tails">
-      <option value="2">Two-sided interval</option>
-      <option value="L">One-sided lower bound</option>
-      <option value="U">One-sided upper bound</option>
+      <option value="2">Is it different from μ₀? (two tails)</option>
+      <option value="L">Is it greater than μ₀? (right tail)</option>
+      <option value="U">Is it less than μ₀? (left tail)</option>
     </select></label>
-  <label>Sample mean
-    <input data-i="m" type="number" value="12500" step="100"></label>
-  <label>Sample standard deviation
-    <input data-i="s" type="number" value="3000" min="0" step="100"></label>
-  <label><input data-i="z" type="checkbox" checked=""> Show normal curve (dashed)</label>
+  <label>Sample mean (x̄)
+    <input data-i="m" type="number" value="12500" step="500"></label>
+  <label>Sample standard deviation (s)
+    <input data-i="s" type="number" value="3000" min="0" step="500"></label>
+  <label>Hypothesized mean (μ₀)
+    <input data-i="h" type="number" value="10000" step="500"></label>
 </div>
 
-<svg viewbox="0 0 720 390" role="img" aria-label="t-distribution with shaded confidence area and resulting interval"></svg>
+<svg viewbox="0 0 720 295" role="img" aria-label="t and normal distributions with shaded confidence area and resulting interval"></svg>
 <div class="out" aria-live="polite"></div>
 </div>
 
@@ -443,8 +448,13 @@ df = n - 1
     return (lo + hi) / 2;
   }
 
+  const steps = { n: [2, 3, 5, 8, 10, 15, 30, 60, 120], c: [50, 80, 90, 95, 98, 99] };
+  for (const k in steps)
+    root.querySelector('[data-ticks="' + k + '"]').innerHTML =
+      steps[k].map(v => "<span>" + v + "</span>").join("");
+
   const X = v => 360 + v * 66;          // shows -5 to +5
-  const Y = d => 250 - d * 550;
+  const Y = d => 190 - d * 400;
   const clamp = v => Math.max(-5, Math.min(5, v));
 
   function curve(f, a, b) {
@@ -463,60 +473,68 @@ df = n - 1
   const fmt = v => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
 
   function update() {
-    const n = +el("n").value, df = n - 1, c = +el("c").value / 100;
-    const tails = el("tails").value;
-    const m = +el("m").value, s = Math.abs(+el("s").value);
-    const two = tails === "2";
-    const p = two ? (1 + c) / 2 : c;
+    const n = steps.n[+el("n").value], df = n - 1, c = steps.c[+el("c").value] / 100;
+    const tails = el("tails").value, two = tails === "2";
+    const m = +el("m").value, s = Math.abs(+el("s").value), mu = +el("h").value;
     const f = x => tpdf(x, df);
+    const p = two ? (1 + c) / 2 : c;
     const t = critical(f, p), z = critical(zpdf, p);
     const se = s / Math.sqrt(n), moe = t * se;
+    const pct = Math.round(c * 100) + "%";
 
     show("n", n + " (df = " + df + ")");
-    show("c", Math.round(c * 100) + "%");
+    show("c", pct + " (α = " + (1 - c).toFixed(2) + ")");
 
-    const a = tails === "U" || two ? (two ? -t : -5) : -t;
-    const b = tails === "L" ? 5 : t;
-    const left = clamp(tails === "U" ? -5 : a), right = clamp(b);
+    // "Greater than" pairs with a lower bound; "less than" with an upper bound
+    const noLow = tails === "U", noHigh = tails === "L";
+    const left = noHigh || two ? clamp(-t) : -5;
+    const right = noHigh ? 5 : clamp(t);
+    // Rejection region sits on the side named by the alternative hypothesis
+    const marks = two ? [-t, t] : noHigh ? [t] : [-t];
+    const sh0 = tails === "U" ? clamp(-t) : tails === "L" ? -5 : left;
+    const sh1 = tails === "U" ? 5 : tails === "L" ? clamp(t) : right;
 
-    let g = `<path d="${curve(f, left, right)}L${X(right)} 250L${X(left)} 250Z" fill="#1f7a6b" opacity=".28"/>`;
-    g += line(30, 250, 690, 250);
-    for (let i = -5; i <= 5; i++) g += line(X(i), 250, X(i), 255) + text(X(i), 270, i);
-    if (el("z").checked)
-      g += `<path d="${curve(zpdf, -5, 5)}" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="7 5"/>`;
+    let g = `<path d="${curve(f, sh0, sh1)}L${X(sh1)} 190L${X(sh0)} 190Z" fill="#1f7a6b" opacity=".28"/>`;
+    g += line(30, 190, 690, 190);
+    for (let i = -5; i <= 5; i++) g += line(X(i), 190, X(i), 194) + text(X(i), 207, i);
+    g += `<path d="${curve(zpdf, -5, 5)}" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="7 5"/>`;
     g += `<path d="${curve(f, -5, 5)}" fill="none" stroke="#1f7a6b" stroke-width="3"/>`;
 
-    const marks = two ? [-t, t] : tails === "L" ? [-t] : [t];
+    // Curve labels
+    g += line(30, 14, 58, 14, 'style="stroke:#1f7a6b;stroke-width:3"') + text(64, 18, "t (df = " + df + ")", "start");
+    g += line(30, 32, 58, 32, 'style="stroke:#888;stroke-width:2" stroke-dasharray="7 5"') + text(64, 36, "Normal (z)", "start");
+    g += text(690, 18, pct + " shaded (1 − α)", "end");
+
     marks.forEach(v => {
-      const label = "t = " + v.toFixed(3);
+      const label = "t* = " + v.toFixed(3);
       if (Math.abs(v) <= 5) {
-        g += line(X(v), 90, X(v), 250, 'stroke-dasharray="4 3"') + text(X(v), 82, label);
+        g += line(X(v), 60, X(v), 190, 'stroke-dasharray="4 3"') + text(X(v), 54, label);
       } else {
-        g += text(v < 0 ? 30 : 690, 82, label + " (off chart)", v < 0 ? "start" : "end");
+        g += text(v < 0 ? 30 : 690, 54, label + " (off chart)", v < 0 ? "start" : "end");
       }
     });
-    g += text(360, 20, Math.round(c * 100) + "% shaded");
 
-    // Interval drawn on the data scale, sized relative to the standard error
-    g += text(360, 310, "Resulting interval (bar length measured in standard errors)");
-    g += line(30, 340, 690, 340, 'opacity=".3"');
-    g += line(X(left), 340, X(right), 340, 'stroke-width="7" opacity=".8"');
-    g += `<circle cx="360" cy="340" r="7" fill="#1f7a6b"/>`;
-    g += text(360, 368, "mean " + fmt(m));
-    if (tails !== "U") g += text(X(left), 328, fmt(m - moe));
-    else g += text(30, 328, "no lower limit", "start");
-    if (tails !== "L") g += text(X(right), 328, fmt(m + moe));
-    else g += text(690, 328, "no upper limit", "end");
+    g += text(360, 228, pct + " confidence interval (length in standard errors)");
+    g += line(30, 262, 690, 262, 'opacity=".3"');
+    g += line(X(left), 262, X(right), 262, 'style="stroke-width:7" opacity=".8"');
+    g += `<circle cx="360" cy="262" r="7" fill="#1f7a6b"/>`;
+    g += text(360, 286, "x̄ = " + fmt(m));
+    g += noLow ? text(30, 250, "no lower limit", "start") : text(X(left), 250, fmt(m - moe));
+    g += noHigh ? text(690, 250, "no upper limit", "end") : text(X(right), 250, fmt(m + moe));
     svg.innerHTML = g;
 
-    const result = two ? `${fmt(m - moe)} to ${fmt(m + moe)}`
-      : tails === "L" ? `at least ${fmt(m - moe)}` : `at most ${fmt(m + moe)}`;
+    const interval = two ? `${fmt(m - moe)} to ${fmt(m + moe)}`
+      : noHigh ? `at least ${fmt(m - moe)}` : `at most ${fmt(m + moe)}`;
+    const ts = (m - mu) / se;
+    const reject = two ? Math.abs(ts) > t : noHigh ? ts > t : ts < -t;
+    const op = two ? "≠" : noHigh ? "&gt;" : "&lt;";
+    const h0 = two ? "=" : noHigh ? "≤" : "≥";
 
     out.innerHTML =
-      `Standard error = ${fmt(s)} / √${n} = <b>${fmt(se)}</b><br>` +
-      `Critical value: t = <b>${t.toFixed(3)}</b> (normal z = ${z.toFixed(3)})<br>` +
-      `Margin of error = ${t.toFixed(3)} × ${fmt(se)} = <b>${fmt(moe)}</b><br>` +
-      `${Math.round(c * 100)}% confidence interval for the population mean: <b>${result}</b>`;
+      `SE = s / √n = <b>${fmt(se)}</b> &nbsp; t* = <b>${t.toFixed(3)}</b> (z* = ${z.toFixed(3)}) &nbsp; E = t* × SE = <b>${fmt(moe)}</b><br>` +
+      `Interval for the population mean (μ): <b>${interval}</b><br>` +
+      `H₀: μ ${h0} ${fmt(mu)} &nbsp; H<sub>a</sub>: μ ${op} ${fmt(mu)} &nbsp; ` +
+      (se ? `t = (x̄ − μ₀) / SE = ${ts.toFixed(3)}. <b>${reject ? "Reject" : "Fail to reject"} H₀.</b>` : "Enter s above 0 to run the test.");
   }
 
   root.querySelectorAll("[data-i]").forEach(e => e.addEventListener("input", update));
