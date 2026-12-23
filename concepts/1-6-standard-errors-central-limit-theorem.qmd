@@ -74,7 +74,7 @@ The figure below shows both a histogram of individual sale prices and a histogra
 ![](/images/Sample_size.png){fig-align="center" width="100%"}
 
 ## Standard Error
-The standard error describes how much sample averages are expected to vary across repeated samples of the same size. 
+Just as standard deviation measures the spread of individual observations, standard error measures the spread of sample means. It tells us how much we would expect the average to change if we repeatedly drew samples of the same size. You can think of it as the standard deviation of the sampling distribution we created above.
 
 ::: {.callout-important}
 **Standard Deviation Is Not Standard Error**
