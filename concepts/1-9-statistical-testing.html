@@ -223,8 +223,15 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="comparing-groups-t-tests-and-anova" class="level1">
 <h1>1.9 Comparing Groups: T-Tests and ANOVA</h1>
+<section id="inferential-crash-course" class="level2">
+<h2 class="anchored" data-anchor-id="inferential-crash-course">Inferential Crash Course</h2>
+<p>Now that you have made it to this chapter, you are now ready to run pretty much any inferential statistics tests. All of the tests follow a basic structure where you create a hypothesis test, compare sample means, check model assumptions and then interpret the p-value and confidence intervals. It is sort of a rinse and repeat method and translates very easily from one test to another.</p>
+</section>
 <section id="choosing-the-right-test" class="level2">
 <h2 class="anchored" data-anchor-id="choosing-the-right-test">Choosing the Right Test</h2>
+<p>Just like with charts, it is crucial that you choose the right test. The wrong test will give you wrong results. Honestly, AI has gotten really good at helping me decide which test to do. I find the easiest way is to talk about fruit. I am pretty sure the bot thinks I am obsessed with produce, but it is a great way to simplify what I am trying to do. I know that if I can explain it with fruit then I don’t have to worry about leaking secure information. For example, “I have a problem where I have 2 numeric columns and 1 categorical column. I need to know if the categorical column (there are 3 different colors of fruit) has any impact on the other 2 columns, circumference and weight. Which statistics test should I use to find out if one color is statistically different?”</p>
+<p>Here was it’s response: To determine whether the color of the fruit has a statistically significant impact on circumference and weight, you should use two separate One-Way ANOVA (Analysis of Variance) tests—one comparing fruit color against circumference, and a second comparing fruit color against weight.</p>
+<p>It then gave me step by step instructions on how to run this. Of course I won’t be using fruit columns. Maybe I want to know if a certain land district (color) needs to be treated differently based on acreage (circumference) and GLA (weight).</p>
 <p>Appraisers frequently need to determine whether two or more groups differ in some meaningful way. For example:</p>
 <ul>
 <li>Do homes with finished basements sell for more than homes without them?</li>
