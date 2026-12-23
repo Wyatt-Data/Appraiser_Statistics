@@ -267,6 +267,13 @@ window.Quarto = {
 </header>
 
 
+<div id="html-test" style="padding: 15px; background: #e5f3ed;">
+<p>If you can see this with a green background, raw HTML is rendering.</p>
+</div>
+<script>
+document.getElementById("html-test").textContent =
+  "If you can see this message, JavaScript is running.";
+</script>
 <section id="questions" class="level2">
 <h2 class="anchored" data-anchor-id="questions">Questions</h2>
 <p>By the end of this section, you should be able to answer the following questions:</p>
@@ -739,6 +746,47 @@ uses n − 1 degrees of freedom. The normal curve is shown as a fixed reference.
 </section>
 <section id="calculating-a-confidence-interval-in-excel" class="level2">
 <h2 class="anchored" data-anchor-id="calculating-a-confidence-interval-in-excel">Calculating a Confidence Interval in Excel</h2>
+<section id="a-more-compact-excel-formula" class="level3">
+<h3 class="anchored" data-anchor-id="a-more-compact-excel-formula">A More Compact Excel Formula</h3>
+<p>Excel also provides a function to calculate the margin of error directly:</p>
+<pre class="excel"><code>=CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))</code></pre>
+<p>This returns the margin of error for a two-sided confidence interval using the t-distribution.</p>
+<p>You can then calculate the limits:</p>
+<pre class="excel"><code>=AVERAGE(B2:B31)-CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))</code></pre>
+<pre class="excel"><code>=AVERAGE(B2:B31)+CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))</code></pre>
+<p>Both approaches produce the same confidence interval, subject to rounding.</p>
+</section>
+</section>
+<section id="important-considerations-for-appraisers" class="level2">
+<h2 class="anchored" data-anchor-id="important-considerations-for-appraisers">Important Considerations for Appraisers</h2>
+<p>Confidence intervals are useful, but they should not be treated as a substitute for sound appraisal judgment.</p>
+<p>Keep the following considerations in mind:</p>
+<p><strong>1. A larger sample is not automatically a better sample.</strong></p>
+<p>The sales must represent the market being studied. Adding unrelated properties can make an estimate less meaningful, even if the sample size increases.</p>
+<p><strong>2. The observations should be reasonably independent.</strong></p>
+<p>The standard formulas assume that observations are independent or that any dependence is appropriately accounted for. Repeated sales of the same property, related transactions, or clusters of similar observations can complicate this assumption.</p>
+<p><strong>3. The population must be clearly defined.</strong></p>
+<p>A confidence interval for the mean sale price of all residential properties in a county answers a different question than an interval for the mean sale price of homes in one neighborhood or property type.</p>
+<p><strong>4. A narrow interval does not prove that the estimate is accurate.</strong></p>
+<p>A confidence interval reflects sampling uncertainty under the assumptions of the method. It does not account for every possible source of error, including biased samples, inaccurate records, or inconsistent data collection.</p>
+<p><strong>5. Consider the distribution and the market context.</strong></p>
+<p>Highly skewed data, extreme observations, and distinct market segments can affect how appropriate a mean-based confidence interval is. Examine the data before relying on the result.</p>
+</section>
+<section id="final-thought" class="level2">
+<h2 class="anchored" data-anchor-id="final-thought">Final Thought</h2>
+<p>Every estimate carries some uncertainty. The goal of statistical analysis is not to eliminate uncertainty, but to understand and communicate it.</p>
+<p>The sample mean gives us an estimate. Standard error tells us how much that estimate would tend to vary across samples. A confidence interval gives us a practical way to express the uncertainty surrounding the estimate.</p>
+<p>For appraisers, this is an important shift in thinking. We are not simply calculating an average from the sales we have. We are using those sales to make an informed statement about a broader market.</p>
+<p>The quality of that statement depends on more than the formula. It depends on the quality of the data, the way the sample was selected, and whether the assumptions behind the analysis are reasonable.</p>
+<div class="line-block">Confidence interval | A range of values calculated from sample data to estimate a population parameter at a chosen confidence level. |<br>
+Confidence level | The long-run proportion of intervals that would contain the true population parameter if the sampling process were repeated. |<br>
+Margin of error | The amount added to and subtracted from a point estimate to form a confidence interval. |<br>
+t-distribution | A probability distribution used when estimating a population mean with an estimated population standard deviation. |<br>
+Degrees of freedom | The number of independent pieces of information available for estimating a statistical quantity; for a one-sample t-interval, it is (n-1). |<br>
+Prediction interval | An interval used to describe a range of plausible values for an individual future observation. |</div>
+</section>
+<section id="in-depth-confidence-interval-calculatio-in-excel" class="level2">
+<h2 class="anchored" data-anchor-id="in-depth-confidence-interval-calculatio-in-excel">In-Depth Confidence Interval Calculatio in Excel</h2>
 <p>Let’s calculate a 95% confidence interval for a sample of residential sales.</p>
 <p>Assume the sale prices are listed in cells <code>B2:B31</code>.</p>
 <p>We will calculate the sample mean, sample standard deviation, standard error, critical t-value, margin of error, and confidence limits.</p>
@@ -785,47 +833,9 @@ uses n − 1 degrees of freedom. The normal curve is shown as a fixed reference.
 <p>Upper confidence limit:</p>
 <pre class="excel"><code>=AVERAGE(B2:B31)+T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))</code></pre>
 <p>You now have the lower and upper limits of a 95% confidence interval for the population mean.</p>
-</section>
-<section id="a-more-compact-excel-formula" class="level3">
-<h3 class="anchored" data-anchor-id="a-more-compact-excel-formula">A More Compact Excel Formula</h3>
-<p>Excel also provides a function to calculate the margin of error directly:</p>
-<pre class="excel"><code>=CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))</code></pre>
-<p>This returns the margin of error for a two-sided confidence interval using the t-distribution.</p>
-<p>You can then calculate the limits:</p>
-<pre class="excel"><code>=AVERAGE(B2:B31)-CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))</code></pre>
-<pre class="excel"><code>=AVERAGE(B2:B31)+CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))</code></pre>
-<p>Both approaches produce the same confidence interval, subject to rounding.</p>
-</section>
-</section>
-<section id="important-considerations-for-appraisers" class="level2">
-<h2 class="anchored" data-anchor-id="important-considerations-for-appraisers">Important Considerations for Appraisers</h2>
-<p>Confidence intervals are useful, but they should not be treated as a substitute for sound appraisal judgment.</p>
-<p>Keep the following considerations in mind:</p>
-<p><strong>1. A larger sample is not automatically a better sample.</strong></p>
-<p>The sales must represent the market being studied. Adding unrelated properties can make an estimate less meaningful, even if the sample size increases.</p>
-<p><strong>2. The observations should be reasonably independent.</strong></p>
-<p>The standard formulas assume that observations are independent or that any dependence is appropriately accounted for. Repeated sales of the same property, related transactions, or clusters of similar observations can complicate this assumption.</p>
-<p><strong>3. The population must be clearly defined.</strong></p>
-<p>A confidence interval for the mean sale price of all residential properties in a county answers a different question than an interval for the mean sale price of homes in one neighborhood or property type.</p>
-<p><strong>4. A narrow interval does not prove that the estimate is accurate.</strong></p>
-<p>A confidence interval reflects sampling uncertainty under the assumptions of the method. It does not account for every possible source of error, including biased samples, inaccurate records, or inconsistent data collection.</p>
-<p><strong>5. Consider the distribution and the market context.</strong></p>
-<p>Highly skewed data, extreme observations, and distinct market segments can affect how appropriate a mean-based confidence interval is. Examine the data before relying on the result.</p>
-</section>
-<section id="final-thought" class="level2">
-<h2 class="anchored" data-anchor-id="final-thought">Final Thought</h2>
-<p>Every estimate carries some uncertainty. The goal of statistical analysis is not to eliminate uncertainty, but to understand and communicate it.</p>
-<p>The sample mean gives us an estimate. Standard error tells us how much that estimate would tend to vary across samples. A confidence interval gives us a practical way to express the uncertainty surrounding the estimate.</p>
-<p>For appraisers, this is an important shift in thinking. We are not simply calculating an average from the sales we have. We are using those sales to make an informed statement about a broader market.</p>
-<p>The quality of that statement depends on more than the formula. It depends on the quality of the data, the way the sample was selected, and whether the assumptions behind the analysis are reasonable.</p>
-<div class="line-block">Confidence interval | A range of values calculated from sample data to estimate a population parameter at a chosen confidence level. |<br>
-Confidence level | The long-run proportion of intervals that would contain the true population parameter if the sampling process were repeated. |<br>
-Margin of error | The amount added to and subtracted from a point estimate to form a confidence interval. |<br>
-t-distribution | A probability distribution used when estimating a population mean with an estimated population standard deviation. |<br>
-Degrees of freedom | The number of independent pieces of information available for estimating a statistical quantity; for a one-sample t-interval, it is (n-1). |<br>
-Prediction interval | An interval used to describe a range of plausible values for an individual future observation. |</div>
 
 
+</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->

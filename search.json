@@ -1583,7 +1583,7 @@
     "href": "concepts/1-7-confidence-intervals.html",
     "title": "1.7 Confidence Intervals",
     "section": "",
-    "text": "By the end of this section, you should be able to answer the following questions:",
+    "text": "If you can see this with a green background, raw HTML is rendering.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Inferential",
@@ -1594,8 +1594,8 @@
     "objectID": "concepts/1-7-confidence-intervals.html#questions",
     "href": "concepts/1-7-confidence-intervals.html#questions",
     "title": "1.7 Confidence Intervals",
-    "section": "",
-    "text": "By the end of this section, you should be able to answer the following questions:",
+    "section": "Questions",
+    "text": "Questions\nBy the end of this section, you should be able to answer the following questions:",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Inferential",
@@ -1655,7 +1655,7 @@
     "href": "concepts/1-7-confidence-intervals.html#calculating-a-confidence-interval-in-excel",
     "title": "1.7 Confidence Intervals",
     "section": "Calculating a Confidence Interval in Excel",
-    "text": "Calculating a Confidence Interval in Excel\nLet’s calculate a 95% confidence interval for a sample of residential sales.\nAssume the sale prices are listed in cells B2:B31.\nWe will calculate the sample mean, sample standard deviation, standard error, critical t-value, margin of error, and confidence limits.\n\nStep 1: Calculate the Sample Mean\nUse:\n=AVERAGE(B2:B31)\nThis calculates the average sale price in the sample.\n\n\nStep 2: Calculate the Sample Standard Deviation\nUse:\n=STDEV.S(B2:B31)\nWe use STDEV.S because our sales are being treated as a sample of a larger population.\n\n\nStep 3: Calculate the Sample Size\nUse:\n=COUNT(B2:B31)\nThis counts the numerical observations in the range.\n\n\nStep 4: Calculate the Standard Error\nUse:\n=STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))\nThis divides the sample standard deviation by the square root of the sample size.\n\n\nStep 5: Calculate the Critical t-Value\nFor a 95% confidence interval, use:\n=T.INV.2T(0.05,COUNT(B2:B31)-1)\nThe first argument, 0.05, represents the total area outside the middle 95% of the t-distribution. The second argument is the degrees of freedom, calculated as sample size minus one.\n\n\nStep 6: Calculate the Margin of Error\nUse:\n=T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))\nThis multiplies the critical t-value by the standard error.\n\n\nStep 7: Calculate the Confidence Limits\nLower confidence limit:\n=AVERAGE(B2:B31)-T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))\nUpper confidence limit:\n=AVERAGE(B2:B31)+T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))\nYou now have the lower and upper limits of a 95% confidence interval for the population mean.\n\n\nA More Compact Excel Formula\nExcel also provides a function to calculate the margin of error directly:\n=CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))\nThis returns the margin of error for a two-sided confidence interval using the t-distribution.\nYou can then calculate the limits:\n=AVERAGE(B2:B31)-CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))\n=AVERAGE(B2:B31)+CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))\nBoth approaches produce the same confidence interval, subject to rounding.",
+    "text": "Calculating a Confidence Interval in Excel\n\nA More Compact Excel Formula\nExcel also provides a function to calculate the margin of error directly:\n=CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))\nThis returns the margin of error for a two-sided confidence interval using the t-distribution.\nYou can then calculate the limits:\n=AVERAGE(B2:B31)-CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))\n=AVERAGE(B2:B31)+CONFIDENCE.T(0.05,STDEV.S(B2:B31),COUNT(B2:B31))\nBoth approaches produce the same confidence interval, subject to rounding.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Inferential",
@@ -1680,6 +1680,18 @@
     "title": "1.7 Confidence Intervals",
     "section": "Final Thought",
     "text": "Final Thought\nEvery estimate carries some uncertainty. The goal of statistical analysis is not to eliminate uncertainty, but to understand and communicate it.\nThe sample mean gives us an estimate. Standard error tells us how much that estimate would tend to vary across samples. A confidence interval gives us a practical way to express the uncertainty surrounding the estimate.\nFor appraisers, this is an important shift in thinking. We are not simply calculating an average from the sales we have. We are using those sales to make an informed statement about a broader market.\nThe quality of that statement depends on more than the formula. It depends on the quality of the data, the way the sample was selected, and whether the assumptions behind the analysis are reasonable.\nConfidence interval | A range of values calculated from sample data to estimate a population parameter at a chosen confidence level. |\nConfidence level | The long-run proportion of intervals that would contain the true population parameter if the sampling process were repeated. |\nMargin of error | The amount added to and subtracted from a point estimate to form a confidence interval. |\nt-distribution | A probability distribution used when estimating a population mean with an estimated population standard deviation. |\nDegrees of freedom | The number of independent pieces of information available for estimating a statistical quantity; for a one-sample t-interval, it is (n-1). |\nPrediction interval | An interval used to describe a range of plausible values for an individual future observation. |",
+    "crumbs": [
+      "Core Concepts",
+      "Core Concepts: Inferential",
+      "1.7 Confidence Intervals"
+    ]
+  },
+  {
+    "objectID": "concepts/1-7-confidence-intervals.html#in-depth-confidence-interval-calculatio-in-excel",
+    "href": "concepts/1-7-confidence-intervals.html#in-depth-confidence-interval-calculatio-in-excel",
+    "title": "1.7 Confidence Intervals",
+    "section": "In-Depth Confidence Interval Calculatio in Excel",
+    "text": "In-Depth Confidence Interval Calculatio in Excel\nLet’s calculate a 95% confidence interval for a sample of residential sales.\nAssume the sale prices are listed in cells B2:B31.\nWe will calculate the sample mean, sample standard deviation, standard error, critical t-value, margin of error, and confidence limits.\n\nStep 1: Calculate the Sample Mean\nUse:\n=AVERAGE(B2:B31)\nThis calculates the average sale price in the sample.\n\n\nStep 2: Calculate the Sample Standard Deviation\nUse:\n=STDEV.S(B2:B31)\nWe use STDEV.S because our sales are being treated as a sample of a larger population.\n\n\nStep 3: Calculate the Sample Size\nUse:\n=COUNT(B2:B31)\nThis counts the numerical observations in the range.\n\n\nStep 4: Calculate the Standard Error\nUse:\n=STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))\nThis divides the sample standard deviation by the square root of the sample size.\n\n\nStep 5: Calculate the Critical t-Value\nFor a 95% confidence interval, use:\n=T.INV.2T(0.05,COUNT(B2:B31)-1)\nThe first argument, 0.05, represents the total area outside the middle 95% of the t-distribution. The second argument is the degrees of freedom, calculated as sample size minus one.\n\n\nStep 6: Calculate the Margin of Error\nUse:\n=T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))\nThis multiplies the critical t-value by the standard error.\n\n\nStep 7: Calculate the Confidence Limits\nLower confidence limit:\n=AVERAGE(B2:B31)-T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))\nUpper confidence limit:\n=AVERAGE(B2:B31)+T.INV.2T(0.05,COUNT(B2:B31)-1)*STDEV.S(B2:B31)/SQRT(COUNT(B2:B31))\nYou now have the lower and upper limits of a 95% confidence interval for the population mean.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Inferential",
