@@ -38,7 +38,6 @@ Where:
 - $t^*$ (pronounced t-star) is the critical value from the t-distribution.
 - $s$ is the sample standard deviation.
 - $n$ is the sample size.
-- $\frac{s}{\sqrt{n}}$ is the standard error.
 
 :::
 :::
@@ -56,6 +55,8 @@ Where:
 - $\bar{x}$ is the sample mean.
 - $t^*$ is the critical value from the t-distribution.
 - $SE = \frac{s}{\sqrt{n}}$ is the standard error.
+
+
 :::
 :::
 :::
