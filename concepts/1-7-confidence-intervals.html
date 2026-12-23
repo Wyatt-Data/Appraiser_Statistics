@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>confidence-intervals – Statistics for Mass Appraisers</title>
+<title>1.7 Confidence Intervals – Statistics for Mass Appraisers</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -246,14 +246,45 @@ window.Quarto = {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../concepts/1-6-standard-errors-central-limit-theorem.html">Core Concepts: Inferential</a></li><li class="breadcrumb-item"><a href="../concepts/1-7-confidence-intervals.html">1.7 Confidence Intervals</a></li></ol></nav></header>
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../concepts/1-6-standard-errors-central-limit-theorem.html">Core Concepts: Inferential</a></li><li class="breadcrumb-item"><a href="../concepts/1-7-confidence-intervals.html">1.7 Confidence Intervals</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">1.7 Confidence Intervals</h1>
+</div>
 
 
 
+<div class="quarto-title-meta">
 
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="questions" class="level2">
+<h2 class="anchored" data-anchor-id="questions">Questions</h2>
+<p>By the end of this section, you should be able to answer the following questions:</p>
+<ol type="1">
+<li></li>
+</ol>
+</section>
 <section id="confidence-intervals" class="level2">
 <h2 class="anchored" data-anchor-id="confidence-intervals">Confidence Intervals</h2>
 <p>A sample mean gives us a single estimate of the population mean. A <strong>confidence interval</strong> gives us a range of plausible values for that population mean, based on the sample and a chosen confidence level.</p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
 <p>A confidence interval for a population mean, when the population standard deviation is unknown, is calculated as:</p>
 <p><span class="math display">\[
 \bar{x} \pm t^* \left(\frac{s}{\sqrt{n}}\right)
@@ -261,11 +292,51 @@ window.Quarto = {
 <p>Where:</p>
 <ul>
 <li><span class="math inline">\(\bar{x}\)</span> is the sample mean.</li>
-<li><span class="math inline">\(t^*\)</span> is the critical value from the t-distribution.</li>
+<li><span class="math inline">\(t^*\)</span> (pronounced t-star) is the critical value from the t-distribution.</li>
 <li><span class="math inline">\(s\)</span> is the sample standard deviation.</li>
 <li><span class="math inline">\(n\)</span> is the sample size.</li>
 <li><span class="math inline">\(\frac{s}{\sqrt{n}}\)</span> is the standard error.</li>
 </ul>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:50%;">
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>We learned in 1.6 that the standard error is equal to <span class="math inline">\(\frac{s}{\sqrt{n}}\)</span>. We can substitute it in this formula:</p>
+<p><span class="math display">\[
+\bar{x} \pm t^* SE
+\]</span></p>
+<p>Where:</p>
+<ul>
+<li><span class="math inline">\(\bar{x}\)</span> is the sample mean.</li>
+<li><span class="math inline">\(t^*\)</span> is the critical value from the t-distribution.</li>
+<li><span class="math inline">\(SE = \frac{s}{\sqrt{n}}\)</span> is the standard error.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="where-does-the-critical-value-come-from" class="level2">
+<h2 class="anchored" data-anchor-id="where-does-the-critical-value-come-from">Where Does the Critical Value Come From?</h2>
+<p>In 1.3, we introduced the empirical rule, which uses the normal distribution to estimate how much of the data falls within a certain number of standard deviations from the mean. For example, approximately 95% of observations fall within 1.96 standard deviations of the mean.</p>
+<p>Confidence intervals use a similar idea, but instead of relying on the normal distribution, we use the <strong>t-distribution</strong>.</p>
+<p>[ t = ]</p>
+<p>The shape of the t-distribution depends on the sample size, specifically its degrees of freedom, which for a confidence interval for a mean is:</p>
+<p><span class="math display">\[
+df = n - 1
+\]</span></p>
+<p>Smaller samples produce heavier tails, reflecting greater uncertainty in our estimate. As the sample size increases, the t-distribution becomes increasingly similar to the standard normal distribution.</p>
+<p>To find the critical value, we identify the area under the t-distribution that corresponds to our chosen confidence level. For a 95% confidence interval, we want the middle 95% of the distribution, leaving 2.5% in each tail.</p>
+<p>The value that marks the boundary of this central area is called the <strong>critical t-value</strong>, or (t^*).</p>
+<p>For example, with a sample size of 30, we have 29 degrees of freedom. The critical t-value for a 95% confidence interval is approximately 2.045. This means the central 95% of the t-distribution falls between -2.045 and +2.045.</p>
+<p>We use this value to determine how far to extend our confidence interval above and below the sample mean.</p>
 <p>The amount added to and subtracted from the sample mean is called the <strong>margin of error</strong>.</p>
 <p><span class="math display">\[
 ME = t^* \times SE
@@ -293,6 +364,257 @@ df = n - 1
 <p>For example, a sample of 30 observations has 29 degrees of freedom.</p>
 <p>You do not need to memorize critical t-values. Excel can calculate them for you.</p>
 </section>
+</section>
+<section id="exploring-the-t-distribution" class="level2">
+<h2 class="anchored" data-anchor-id="exploring-the-t-distribution">Exploring the t-Distribution</h2>
+<p>Change the sample size and confidence level to see how the t-distribution and its critical value change. The normal distribution is shown for comparison.</p>
+<div id="t-explorer" class="t-explorer">
+<p><style> #t-explorer { border: 1px solid var(–quarto-border-color, #ddd); border-radius: 9px; padding: 20px; margin: 20px 0; color: var(–bs-body-color, inherit); background: var(–bs-body-bg, white); font-size: 0.95rem; } #t-explorer .controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-bottom: 20px; } #t-explorer label { display: block; font-weight: 600; margin-bottom: 7px; } #t-explorer input, #t-explorer select { width: 100%; accent-color: #278575; } #t-explorer select { padding: 7px; border: 1px solid #aaa; border-radius: 5px; background: var(–bs-body-bg, white); color: inherit; } #t-explorer .slider-value { font-weight: 400; float: right; } #t-explorer .chart { width: 100%; overflow: hidden; } #t-explorer svg { width: 100%; height: auto; display: block; } #t-explorer .results { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; } #t-explorer .result { background: var(–bs-tertiary-bg, #f5f5f5); padding: 12px; border-radius: 6px; text-align: center; } #t-explorer .result strong { display: block; font-size: 1.35rem; margin-top: 4px; font-variant-numeric: tabular-nums; } #t-explorer .legend { display: flex; flex-wrap: wrap; gap: 18px; margin: 10px 0; font-size: 0.85rem; } #t-explorer .legend span { display: inline-flex; align-items: center; gap: 6px; } #t-explorer .swatch { width: 22px; height: 3px; display: inline-block; background: #278575; } #t-explorer .normal-swatch { background: #888; height: 0; border-top: 2px dashed #888; } #t-explorer .shade-swatch { height: 12px; background: #278575; opacity: .3; } #t-explorer .explanation { margin-top: 16px; line-height: 1.5; } #t-explorer .note { font-size: .85rem; opacity: .75; margin-top: 12px; } <span class="citation" data-cites="media">@media</span> (max-width: 600px) { #t-explorer .controls { grid-template-columns: 1fr; gap: 12px; } #t-explorer .results { grid-template-columns: 1fr; } } </style></p>
+<div class="controls">
+<pre><code>&lt;div&gt;
+  &lt;label for="t-n"&gt;Sample size
+    &lt;span class="slider-value" id="t-n-value"&gt;30&lt;/span&gt;
+  &lt;/label&gt;
+  &lt;input id="t-n" type="range" min="2" max="200" value="30"&gt;
+  &lt;div class="note"&gt;Degrees of freedom: &lt;strong id="t-df"&gt;29&lt;/strong&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div&gt;
+  &lt;label for="t-confidence"&gt;Confidence level&lt;/label&gt;
+  &lt;select id="t-confidence"&gt;
+    &lt;option value="0.90"&gt;90%&lt;/option&gt;
+    &lt;option value="0.95" selected&gt;95%&lt;/option&gt;
+    &lt;option value="0.99"&gt;99%&lt;/option&gt;
+  &lt;/select&gt;
+&lt;/div&gt;
+
+&lt;div&gt;
+  &lt;label for="t-tails"&gt;Tail selection&lt;/label&gt;
+  &lt;select id="t-tails"&gt;
+    &lt;option value="two"&gt;Two-sided&lt;/option&gt;
+    &lt;option value="one"&gt;One-sided&lt;/option&gt;
+  &lt;/select&gt;
+&lt;/div&gt;</code></pre>
+</div>
+<div class="legend">
+<pre><code>&lt;span&gt;&lt;i class="swatch"&gt;&lt;/i&gt; t-distribution&lt;/span&gt;
+&lt;span&gt;&lt;i class="swatch normal-swatch"&gt;&lt;/i&gt; Standard normal&lt;/span&gt;
+&lt;span&gt;&lt;i class="swatch shade-swatch"&gt;&lt;/i&gt; Selected probability area&lt;/span&gt;</code></pre>
+</div>
+<div class="chart">
+<pre><code>&lt;svg id="t-plot" viewBox="0 0 720 330"
+     role="img" aria-label="Comparison of t-distribution and standard normal distribution"&gt;
+&lt;/svg&gt;</code></pre>
+</div>
+<div class="results">
+<pre><code>&lt;div class="result"&gt;
+  &lt;span&gt;Degrees of freedom&lt;/span&gt;
+  &lt;strong id="t-df-result"&gt;29&lt;/strong&gt;
+&lt;/div&gt;
+&lt;div class="result"&gt;
+  &lt;span&gt;Critical t-value (t*)&lt;/span&gt;
+  &lt;strong id="t-critical"&gt;2.045&lt;/strong&gt;
+&lt;/div&gt;
+&lt;div class="result"&gt;
+  &lt;span&gt;Normal critical value (z*)&lt;/span&gt;
+  &lt;strong id="t-normal-critical"&gt;1.960&lt;/strong&gt;
+&lt;/div&gt;</code></pre>
+</div>
+<div id="t-explanation" class="explanation" aria-live="polite">
+
+</div>
+<div class="note">
+<pre><code>The shaded area represents the selected confidence level. The t-distribution
+uses n − 1 degrees of freedom. The normal curve is shown as a fixed reference.</code></pre>
+</div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("t-explorer");
+  if (root.dataset.initialized) return;
+  root.dataset.initialized = "true";
+
+  const $ = id => root.querySelector("#" + id);
+
+  const nInput = $("t-n");
+  const confidenceInput = $("t-confidence");
+  const tailsInput = $("t-tails");
+  const svg = $("t-plot");
+
+  // Log gamma function using the Lanczos approximation
+  function logGamma(z) {
+    const p = [
+      676.5203681218851, -1259.1392167224028,
+      771.3234287776531, -176.6150291621406,
+      12.507343278686905, -0.13857109526572012,
+      9.984369578019572e-6, 1.5056327351493116e-7
+    ];
+    if (z < 0.5) {
+      return Math.log(Math.PI) -
+        Math.log(Math.sin(Math.PI * z)) - logGamma(1-z);
+    }
+    z -= 1;
+    let x = 0.99999999999980993;
+    p.forEach((v, i) => x += v / (z + i + 1));
+    const t = z + p.length - 0.5;
+    return 0.5 * Math.log(2 * Math.PI) +
+      (z + 0.5) * Math.log(t) - t + Math.log(x);
+  }
+
+  function tPDF(x, df) {
+    const a = (df + 1) / 2;
+    const b = df / 2;
+    const constant = logGamma(a) - logGamma(b) -
+      0.5 * Math.log(df * Math.PI);
+    return Math.exp(constant -
+      a * Math.log1p(x * x / df));
+  }
+
+  function normalPDF(x) {
+    return Math.exp(-x*x/2) / Math.sqrt(2*Math.PI);
+  }
+
+  // Simpson's rule for numerical integration
+  function integrate(fn, a, b, steps=400) {
+    if (a === b) return 0;
+    const h = (b-a)/steps;
+    let sum = fn(a) + fn(b);
+    for (let i=1; i<steps; i++) {
+      sum += (i % 2 ? 4 : 2) * fn(a+i*h);
+    }
+    return sum*h/3;
+  }
+
+  function tCDF(x, df) {
+    if (x === 0) return 0.5;
+    if (x < 0) return 1-tCDF(-x, df);
+    return 0.5 + integrate(v => tPDF(v, df), 0, x);
+  }
+
+  function normalCDF(x) {
+    if (x < 0) return 1-normalCDF(-x);
+    return 0.5 + integrate(normalPDF, 0, x);
+  }
+
+  // Find the quantile corresponding to a cumulative probability
+  function quantile(cdf, probability) {
+    let lo = -10, hi = 10;
+    for (let i=0; i<65; i++) {
+      const mid = (lo+hi)/2;
+      if (cdf(mid) < probability) lo = mid;
+      else hi = mid;
+    }
+    return (lo+hi)/2;
+  }
+
+  function pathFor(fn, xStart, xEnd, X, Y, baseline) {
+    const steps = 240;
+    let d = `M ${X(xStart)} ${baseline}`;
+    for (let i=0; i<=steps; i++) {
+      const x = xStart + (xEnd-xStart)*i/steps;
+      d += ` L ${X(x)} ${Y(fn(x))}`;
+    }
+    d += ` L ${X(xEnd)} ${baseline} Z`;
+    return d;
+  }
+
+  function lineFor(fn, X, Y) {
+    let d = "";
+    for (let i=0; i<=300; i++) {
+      const x = -4 + 8*i/300;
+      d += (i===0 ? "M" : "L") + X(x) + " " + Y(fn(x)) + " ";
+    }
+    return d;
+  }
+
+  function update() {
+    const n = Number(nInput.value);
+    const df = n-1;
+    const confidence = Number(confidenceInput.value);
+    const twoSided = tailsInput.value === "two";
+
+    const probability = twoSided
+      ? (1+confidence)/2
+      : confidence;
+
+    const critical = quantile(x => tCDF(x, df), probability);
+    const normalCritical = quantile(normalCDF, probability);
+
+    $("t-n-value").textContent = n;
+    $("t-df").textContent = df;
+    $("t-df-result").textContent = df;
+    $("t-critical").textContent = critical.toFixed(3);
+    $("t-normal-critical").textContent = normalCritical.toFixed(3);
+
+    // Chart dimensions
+    const left=48, right=690, top=20, bottom=270;
+    const X = x => left + (x+4)/8*(right-left);
+    const Y = y => bottom - y/0.45*(bottom-top);
+
+    const t = x => tPDF(x, df);
+    const normal = normalPDF;
+    const baseline = bottom;
+
+    let shadedPath;
+    if (twoSided) {
+      shadedPath = pathFor(t, -critical, critical, X, Y, baseline);
+    } else {
+      shadedPath = pathFor(t, -4, critical, X, Y, baseline);
+    }
+
+    let markup = "";
+
+    // Shaded probability area
+    markup += `<path d="${shadedPath}" fill="#278575" opacity=".24"/>`;
+
+    // Axes and grid
+    [0.1,0.2,0.3,0.4].forEach(v => {
+      markup += `<line x1="${left}" x2="${right}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".12"/>`;
+    });
+
+    markup += `<line x1="${left}" x2="${right}" y1="${bottom}" y2="${bottom}" stroke="currentColor"/>`;
+
+    for (let x=-4; x<=4; x++) {
+      markup += `<line x1="${X(x)}" x2="${X(x)}" y1="${bottom}" y2="${bottom+5}" stroke="currentColor"/>`;
+      markup += `<text x="${X(x)}" y="${bottom+21}" font-size="11" text-anchor="middle" fill="currentColor">${x}</text>`;
+    }
+
+    // Distribution curves
+    markup += `<path d="${lineFor(normal,X,Y)}" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="7 5"/>`;
+    markup += `<path d="${lineFor(t,X,Y)}" fill="none" stroke="#278575" stroke-width="3"/>`;
+
+    // Critical value markers
+    const markers = twoSided ? [-critical, critical] : [critical];
+
+    markers.forEach(v => {
+      markup += `<line x1="${X(v)}" x2="${X(v)}" y1="${Y(t(v))}" y2="${bottom}" stroke="#278575" stroke-width="1.5" stroke-dasharray="4 3"/>`;
+      markup += `<circle cx="${X(v)}" cy="${Y(t(v))}" r="4" fill="#278575"/>`;
+    });
+
+    // Labels
+    markup += `<text x="${X(0)}" y="${bottom+42}" text-anchor="middle" font-size="12" fill="currentColor">0</text>`;
+    markup += `<text x="${left}" y="12" font-size="11" fill="currentColor">Probability density</text>`;
+
+    svg.innerHTML = markup;
+
+    const percentage = (confidence*100).toFixed(0);
+    const sideText = twoSided
+      ? `The middle ${percentage}% of the t-distribution falls between −${critical.toFixed(3)} and +${critical.toFixed(3)}. The remaining ${(100-confidence*100).toFixed(1)}% is split equally between the two tails.`
+      : `${percentage}% of the t-distribution falls to the left of ${critical.toFixed(3)}. The remaining ${(100-confidence*100).toFixed(1)}% is in the right tail.`;
+
+    $("t-explanation").textContent =
+      `With a sample size of ${n}, there are ${df} degrees of freedom. ` +
+      `The critical t-value is ${critical.toFixed(3)}. ` + sideText +
+      ` The corresponding normal critical value is ${normalCritical.toFixed(3)}.`;
+  }
+
+  [nInput, confidenceInput, tailsInput].forEach(el =>
+    el.addEventListener("input", update)
+  );
+
+  update();
+})();
+</script>
 <section id="what-does-a-95-confidence-interval-mean" class="level3">
 <h3 class="anchored" data-anchor-id="what-does-a-95-confidence-interval-mean">What Does a 95% Confidence Interval Mean?</h3>
 <p>Suppose we calculate a 95% confidence interval for the average sale price in a market:</p>
