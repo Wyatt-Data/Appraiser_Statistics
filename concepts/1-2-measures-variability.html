@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8cd6640574168adb2f61740dc8366075.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-06fba5e48947581f33e8b681d72797ce.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -322,7 +322,7 @@ window.Quarto = {
 <p>Another way to measure spread is through <strong>standard deviation (SD)</strong>. Standard deviation measures how dispersed observations are around the mean. Although not technically correct, standard deviation can be thought of as the average distance from the average.</p>
 <p>In the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.</p>
 <div class="columns">
-<div class="column" style="width:50%;">
+<div class="column" style="width:55%;">
 <div class="callout callout-style-simple callout-note no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
@@ -337,7 +337,7 @@ window.Quarto = {
 </div>
 </div>
 </div>
-</div><div class="column" style="width:50%;">
+</div><div class="column" style="width:45%;">
 <div class="callout callout-style-simple callout-note no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
@@ -360,7 +360,7 @@ s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
 <li>The population formula uses the population mean (<span class="math inline">\(\mu\)</span>), while the sample formula uses the sample mean (<span class="math inline">\(\bar{x}\)</span>).</li>
 <li>The population formula divides by the total number of observations (<span class="math inline">\(N\)</span>), while the sample formula divides by (<span class="math inline">\(n-1\)</span>). (We use uppercase N for a population and lowercase n for a sample.)</li>
 </ul>
-<p>Why do we divide by <span class="math inline">\(n-1\)</span> instead of <span class="math inline">\(n\)</span> when calculating sample standard deviation? Because a sample is a subset of sales and not data on every property in the neighborhood, we use <span class="math inline">\(n - 1\)</span> to correct for the fact that a sample tends to understate spread. This gives a slightly more conservative (larger) spread than dividing by <span class="math inline">\(n\)</span> alone. This will make more sense after reading 1.6 Standard Errors and The Central Limit Theorem.</p>
+<p><strong>Why do we divide by <span class="math inline">\(n-1\)</span> instead of <span class="math inline">\(n\)</span> when calculating sample standard deviation?</strong> We use <span class="math inline">\(n - 1\)</span> to correct for the fact that a sample tends to understate spread. This gives a slightly more conservative (larger) spread that accounts for that uncertainty better than dividing by <span class="math inline">\(n\)</span> alone. This will make more sense after reading 1.6 Standard Errors and The Central Limit Theorem.</p>
 <p><strong>Calculating Standard Deviation in Excel</strong></p>
 <p>Excel makes calculating standard deviation much easier. You don’t need to calculate each step manually. You just need to know which formula to use.</p>
 <p>The two formulas are:</p>
@@ -404,8 +404,7 @@ s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
 </table>
 </div>
 <p>Both neighborhoods have the same average sale price, but their distributions are very different.</p>
-<p>In Neighborhood A, sale prices tend to cluster relatively close to $400,000, indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.</p>
-<p>One nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret.</p>
+<p>In Neighborhood A, sale prices tend to cluster relatively close to $400,000, indicating that homes are fairly uniform and act as close substitutes for buyers. In Neighborhood B, sale prices are much more dispersed.</p>
 <p><strong>Why does this matter in mass appraisal?</strong></p>
 <p>Standard deviation helps us understand how consistent a population or sample is. It is also used in many statistical methods we will encounter later, including z-scores, confidence intervals, hypothesis testing, and regression analysis.</p>
 </section>
