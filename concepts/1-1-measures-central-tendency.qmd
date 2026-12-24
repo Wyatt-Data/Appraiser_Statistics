@@ -141,7 +141,7 @@ For the five sale prices in our example, the results would be:
 | Mode | No mode |
 :::
 
-**Note:** Excel's `MODE.SNGL()` function identifies the most frequently occurring numerical value. For categorical information such as home styles or garage types, a PivotTable or frequency count is more appropriate.
+**Note:** Excel's `MODE.SNGL(range)` function identifies the most frequently occurring numerical value. For categorical information such as home styles or garage types, a PivotTable or frequency count is more appropriate.
 
 ### Outliers
 
