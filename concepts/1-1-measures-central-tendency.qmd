@@ -14,7 +14,7 @@ By the end of this section, you should be able to answer the following questions
 
 In statistics, we distinguish between a **population**, the entire group we want to understand, and a **sample**, a subset of observations selected for analysis that help us understand the population. 
 
-Numeric summaries (such as an average) from the population are known as **parameters** and numeric summary from the sample are known as a **statistic**. 
+A numeric summary (such as an average) from the population is known as a **parameter** and a numeric summary from the sample is known as a **statistic**. 
 
 | Concept | Definition | Appraisal Example |
 |:---|:---|:---|
