@@ -28,6 +28,8 @@ Take the chart below for an example. In Market A, the prices have a mean value o
 
 ## How to Think Like a Data Analyst
 
+Because I come at valuation differently than most traditional appraisers, I wanted to share a quick look at my personal workflow. If you are curious how a data analyst frames questions, avoids common bias traps, and turns raw property data into a clear story, here is my personal playbook.
+
 1. Good analysis starts with good questions. I once taught a workshop at Utah State University's annual multi-university Hackathon, and I chose to spend the entire hour discussing the importance of asking better questions. Why? Because asking the wrong question can lead to misleading conclusions, even when the math is perfectly correct.
 
     I have a sign in my home office that says: "Carrots Kill! 100% mortality rate among carrot consumers."
