@@ -74,7 +74,7 @@ Another way to measure spread is through **standard deviation (SD)**. Standard d
 In the previous chapter, we introduced the difference between a population mean and a sample mean. This distinction becomes important when calculating standard deviation because we use a slightly different formula depending on whether we are working with a population or a sample.
 
 ::: {.columns}
-::: {.column width="50%"}
+::: {.column width="55%"}
 ::: {.callout-note appearance="simple" icon="false"}
 
 **Population Standard Deviation**
@@ -88,7 +88,7 @@ $$
 :::
 :::
 
-::: {.column width="50%"}
+::: {.column width="45%"}
 ::: {.callout-note appearance="simple" icon="false"}
 **Sample Standard Deviation**
 
@@ -109,8 +109,8 @@ Notice that the formulas are nearly identical. The differences are:
 - The population formula divides by the total number of observations ($N$), while the sample formula divides by ($n-1$).
 (We use uppercase N for a population and lowercase n for a sample.)
 
-Why do we divide by $n-1$ instead of $n$ when calculating sample standard deviation? 
-Because a sample is a subset of sales and not data on every property in the neighborhood, we use $n - 1$ to correct for the fact that a sample tends to understate spread. This gives a slightly more conservative (larger) spread than dividing by $n$ alone. This will make more sense after reading 1.6 Standard Errors and The Central Limit Theorem.
+**Why do we divide by $n-1$ instead of $n$ when calculating sample standard deviation?**
+We use $n - 1$ to correct for the fact that a sample tends to understate spread. This gives a slightly more conservative (larger) spread that accounts for that uncertainty better than dividing by $n$ alone. This will make more sense after reading 1.6 Standard Errors and The Central Limit Theorem.
 
 **Calculating Standard Deviation in Excel**
 
@@ -140,9 +140,7 @@ For example, imagine two neighborhoods with the following statistics:
 
 Both neighborhoods have the same average sale price, but their distributions are very different.
 
-In Neighborhood A, sale prices tend to cluster relatively close to $400,000, indicating that homes are fairly uniform in style and value. In Neighborhood B, sale prices are much more dispersed.
-
-One nice thing about standard deviation is that it is expressed in the same units as the original data. In this example, the standard deviations are measured in dollars, making it easy to interpret. 
+In Neighborhood A, sale prices tend to cluster relatively close to $400,000, indicating that homes are fairly uniform and act as close substitutes for buyers. In Neighborhood B, sale prices are much more dispersed.
 
 **Why does this matter in mass appraisal?**
 
