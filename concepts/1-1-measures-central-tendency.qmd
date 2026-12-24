@@ -54,6 +54,11 @@ There are 3 types of distributions that we frequently see in mass appraisal.
 
 Distribution shape matters because it influences how we interpret statistical measures. In a roughly symmetrical distribution, the mean and median tend to be fairly close together. In a skewed distribution, they can be quite different. The mode will always be found at the peak.
 
+::: {.callout-tip}
+Because the mean is always pulled toward outliers and extreme values, it will always follow the long, narrow tail of a distribution. That is why it sits furthest toward the outer edge in both left-skewed and right-skewed data, while the median is less affected and stays closer to the center.
+:::
+
+
 ## Measures of Central Tendency
 
 The **mean**, **median**, and **mode** are known as **measures of central tendency**. They describe different ways of identifying a central or typical value within a dataset. These values can vary greatly depending on outliers.
