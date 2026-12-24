@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-06fba5e48947581f33e8b681d72797ce.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8cd6640574168adb2f61740dc8366075.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -280,7 +280,7 @@ window.Quarto = {
 </section>
 <section id="identifying-outliers" class="level2">
 <h2 class="anchored" data-anchor-id="identifying-outliers">Identifying Outliers</h2>
-<p>An outlier is an observation that is unusually far away from the rest of the data. Outliers are important in mass appraisal because unusual sales can influence statistical summaries, market analyses, and regression models.</p>
+<p>An outlier is an extreme observation that strongly deviates from other values. Outliers are important in mass appraisal because unusual sales can influence statistical summaries, market analyses, and regression models.</p>
 <p>There are two common ways to identify potential outliers: the interquartile range and z-scores.</p>
 <section id="interquartile-range-iqr" class="level3">
 <h3 class="anchored" data-anchor-id="interquartile-range-iqr">Interquartile Range (IQR)</h3>
@@ -324,7 +324,7 @@ IQR = $500,000 - $300,000 = $200,000
 </div>
 <section id="z-score" class="level3">
 <h3 class="anchored" data-anchor-id="z-score">Z-Score</h3>
-<p>Another way to identify unusual observations is with a <strong>z-score</strong>. A <strong>z-score</strong> tells us how many standard deviations an observation is above or below the mean. It gives us a way to compare an individual observation to the rest of the distribution.</p>
+<p>A <strong>z-score</strong> tells us how many standard deviations an observation is above or below the mean. It gives us a way to compare an individual observation to the rest of the distribution.</p>
 <div class="columns">
 <div class="column" style="width:50%;">
 <div class="callout callout-style-simple callout-note no-icon">
@@ -400,7 +400,7 @@ Lower\ Boundary = \mu - z * \sigma
 <p><span class="math display">\[
 Upper\ Boundary = \mu + z * \sigma
 \]</span></p>
-<p>This gives us a formula says that the upper boundary is equal to the mean plus your cutoff (<span class="math inline">\(z\)</span>) times the standard deviation. In other words, how many standard deviations away from the mean should your cut-off be.</p>
+<p>In plain English, the upper boundary is the mean plus a set number of standard deviations away.</p>
 </section>
 <section id="example" class="level2">
 <h2 class="anchored" data-anchor-id="example">Example</h2>
@@ -498,10 +498,10 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 <section id="logarithmic-transformations" class="level2">
 <h2 class="anchored" data-anchor-id="logarithmic-transformations">Logarithmic Transformations</h2>
 <p>A right-skewed distribution often contains legitimate high-value properties. In mass appraisal, these high-value sales are usually legitimate arm’s-length transactions - not bad data or clerical errors. If you delete them from your sales file just because they look far above the average, you erase an entire tier of your market and risk undervaluing high-end properties.</p>
-<p>To keep those high-end sales in your analysis without letting them distort your averages, statisticians and use a logarithmic transformation (specifically, taking the <span class="math inline">\(natural log\)</span>, or <span class="math inline">\(ln\)</span>). Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing tests that require normality to become appropriate.</p>
+<p>To keep those high-end sales in your analysis without letting them distort your averages, statisticians use a logarithmic transformation (specifically, taking the <span class="math inline">\(natural\)</span> <span class="math inline">\(log\)</span>, or <span class="math inline">\(ln\)</span>). Taking the natural logarithm of sale prices can make a heavily skewed distribution more symmetrical, allowing tests that require normality to become appropriate.</p>
 <p>Think of a log transformation as changing your ruler from dollars to percentages.</p>
 <p><strong>On a raw dollar scale</strong>: Moving from $200,000 to $300,000 is a $100,000 jump (a 50% increase), while moving from $800,000 to $900,000 is the exact same $100,000 jump (only a 12.5% increase). Treating both jumps as equal ignores how buyers and sellers actually behave across price tiers.</p>
-<p><strong>On a log scale</strong>: Every equal step to the right represents the same percentage increase. Notice on the chart below how the x-axis starts at $50,000 and doubles every two bars—moving from $50k → $100k → $200k → … $1.6M. This transformation treats a 10% market shift of a $100,000 starter home by $10,000, while the same 10% shift changes an $800,000 estate by $80,000.</p>
+<p><strong>On a log scale</strong>: Every equal step to the right represents the same percentage increase. Notice on the chart below how the x-axis starts at $50,000 and doubles every two bars—moving from $50k → $100k → $200k → … $1.6M. Transformations evaluate price changes in relative terms rather than raw dollars. As a result, a 10% market shift changes a $100,000 starter home by $10,000 and an $800,000 estate by $80,000, giving both the same proportional weight.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/Gemini_LogTran.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%"></p>
@@ -518,9 +518,9 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 <h2 class="anchored" data-anchor-id="step-by-step-walkthrough-in-excel">Step-by-Step Walkthrough in Excel</h2>
 <p>Let’s walk through how to transform a sample of 6 home prices in Excel:</p>
 <ol type="1">
-<li><p><strong>Convert raw prices to logged prices</strong>. Create a new column using <code>=LN(Raw Price)</code> for each home.</p></li>
-<li><p><strong>Find the mean and standard deviation</strong>. Calculate the sample mean <code>=AVERAGE(...)</code> and sample standard deviation <code>=STDEV.S(...)</code> of the logged prices.</p></li>
-<li><p><strong>Calculate the logged z-scores</strong>. Subtract the logged mean from each logged price and divide by the logged standard deviation: <code>=(Logged Price - Mean) / Standard Deviation</code>.</p></li>
+<li><p><strong>Convert raw prices to logged prices.</strong> Create a new column next to your data. In the first row, type <code>=LN(</code>, click that observation’s raw price cell, and close the parentheses. Fill the formula down the column so each row converts its own price. Every calculation from this point forward uses these new logged prices, not the original dollar amounts.</p></li>
+<li><p><strong>Find the logged mean and logged standard deviation from the logged prices.</strong> In two separate cells, find the sample mean of your logged prices using <code>=AVERAGE(all logged prices)</code> and the sample standard deviation of your logged prices using <code>=STDEV.S(all logged prices)</code>.</p></li>
+<li><p><strong>Calculate the z score for each home.</strong> Create one more column and use <code>=STANDARDIZE(Logged Price, Logged Mean, Logged Standard Deviation)</code> for each home. This tells you how many standard deviations each logged price sits from the logged average.</p></li>
 </ol>
 <table class="caption-top table">
 <colgroup>
@@ -585,68 +585,9 @@ Upper\ Boundary = 400,000 + 2(50,000) = 500,000
 </tbody>
 </table>
 </section>
-<section id="comparing-raw-vs-logged-z-scores" class="level2">
-<h2 class="anchored" data-anchor-id="comparing-raw-vs-logged-z-scores">Comparing Raw vs Logged Z-Scores</h2>
-<p>Lets compare the z-scores between the raw scores and the transformed.</p>
-<p>The Empirical Rule works. Under a normal bell curve, roughly 68% of sales should fall between z = -1.0 and z = +1.0. In our logged table, 4 of the 6 homes (66.7%)—every sale from $300,000 to $500,000—fall inside that () window, nearly matching the 68% rule.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 9%">
-<col style="width: 26%">
-<col style="width: 34%">
-<col style="width: 29%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Raw Price</th>
-<th style="text-align: right;">Raw Z-Score (<span class="math inline">\(z_{\text{raw}}\)</span>)</th>
-<th style="text-align: right;">Logged Price (<span class="math inline">\(\ln(\text{raw\_price})\)</span>)</th>
-<th style="text-align: right;">Logged Z-Score (<span class="math inline">\(z_{\text{log}}\)</span>)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">$250,000</td>
-<td style="text-align: right;">-0.9205</td>
-<td style="text-align: right;">12.4292</td>
-<td style="text-align: right;">-1.1490</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">$300,000</td>
-<td style="text-align: right;">-0.6695</td>
-<td style="text-align: right;">12.6115</td>
-<td style="text-align: right;">-0.7072</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">$350,000</td>
-<td style="text-align: right;">-0.4184</td>
-<td style="text-align: right;">12.7657</td>
-<td style="text-align: right;">-0.3337</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">$400,000</td>
-<td style="text-align: right;">-0.1674</td>
-<td style="text-align: right;">12.8992</td>
-<td style="text-align: right;">-0.0101</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">$500,000</td>
-<td style="text-align: right;">0.3347</td>
-<td style="text-align: right;">13.1224</td>
-<td style="text-align: right;">0.5306</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">$800,000</td>
-<td style="text-align: right;">1.8410</td>
-<td style="text-align: right;">13.5924</td>
-<td style="text-align: right;">1.6694</td>
-</tr>
-</tbody>
-</table>
-</section>
 <section id="translating-log-results-back" class="level2">
 <h2 class="anchored" data-anchor-id="translating-log-results-back">Translating Log Results Back</h2>
-<p>Nobody wants an assessed value reported in log units like 12.5938. Once you finish calculating your averages, standard deviations, or outlier cutoffs on the log scale, you translate them back into real dollars in Excel using the exponential function: <code>=EXP(Logged Value)</code>.</p>
+<p>Nobody wants an assessed value reported in log units like 12.5938. Once you finish calculating your averages, standard deviations, or outlier cutoffs on the log scale, you translate them back into real dollars in Excel using the exponential function: <code>=EXP(Logged Price)</code>.</p>
 <p>We will revisit transformations when we get to regression analysis.</p>
 </section>
 <section id="additional-resources" class="level2">
