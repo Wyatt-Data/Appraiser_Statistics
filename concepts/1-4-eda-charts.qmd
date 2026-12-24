@@ -26,15 +26,17 @@ Take the chart below for an example. In Market A, the prices have a mean value o
 
 ![](/images/Gemini_EDA.jpeg){fig-align="center" width="65%"}
 
+Hopefully, this chapter will help you build the habit of visually exploring your sales data before jumping into valuation models or ratio studies. Summary numbers like means and standard deviations are useful, but they can easily mask diverging neighborhoods, remodeling trends, or shifting buyer groups. Learning to spot those hidden patterns early will save you from costly modeling mistakes and give you much stronger confidence in your final values.
+
 ## How to Think Like a Data Analyst
 
 Because I come at valuation differently than most traditional appraisers, I wanted to share a quick look at my personal workflow. If you are curious how a data analyst frames questions, avoids common bias traps, and turns raw property data into a clear story, here is my personal playbook.
 
-1. Good analysis starts with good questions. I once taught a workshop at Utah State University's annual multi-university Hackathon, and I chose to spend the entire hour discussing the importance of asking better questions. Why? Because asking the wrong question can lead to misleading conclusions, even when the math is perfectly correct.
+1. Good analysis starts with good questions. I once taught a workshop at Utah State University's annual multi-university Hackathon, and I chose to spend the entire hour discussing the importance of asking better questions. Why? Because asking the wrong question can lead to erroneous conclusions, even when the math is perfectly correct.
 
     I have a sign in my home office that says: "Carrots Kill! 100% mortality rate among carrot consumers."
 
-    It's a joke about correlation and causation, but it serves as a reminder that finding a relationship between two things doesn't necessarily mean one causes the other.
+    It's a joke about correlation and causation, but it serves as a reminder that poorly framed questions can lead to ridiculous conclusions.
 
     When I begin an analysis, I sit down with a notepad and write out as many questions as I can think of. I consider different perspectives, challenge my assumptions, and narrow the list down to the questions that matter most.
 
@@ -54,9 +56,9 @@ Because I come at valuation differently than most traditional appraisers, I want
 
 4. Now it's time to answer the questions. Depending on the problem, this might involve statistical tests, regression models, or other analytical methods. I also check that the methods I'm using are appropriate and that their assumptions are reasonably met.
 
-5. Analysis is only useful if someone can understand the results. I organize my findings into whatever format best communicates them, whether that's a report, dashboard, spreadsheet, or presentation.
+5. Analysis is only useful if someone can understand the results. I compile and organize my findings into whatever format best communicates them, whether that's a report, dashboard, spreadsheet, or presentation.
 
-6. Finally, I explain what the findings mean and how they can inform decisions. The goal isn't just to present numbers. It's to tell a story with the numbers to help someone understand a problem and make a better decisions.
+6. Finally, I present what the findings mean and explain how they can inform decisions. The goal isn't just to present numbers. It's to tell a story with the numbers to help someone understand a problem and make a better decisions.
 
 ![](/images/Gemini_Cycle.jpeg){fig-align="center" width="65%"}
 
@@ -70,21 +72,20 @@ Cole Nussbaumer Knaflic, author and CEO of - [Storytelling with Data](https://ww
 
 One of the biggest mistakes I see in data visualization is choosing the wrong chart. Search for chart types, and you'll find dozens of options. However, I've found that just five chart types can handle about 90% of the work. Rather than trying to learn every chart available, I recommend becoming proficient at building these five:
 
-1. Bar Charts/ Column charts and all their variations
+1. Bar Charts / Column charts and all their variations
 2. Line Charts
 3. Scatterplots
 4. Histograms
 5. Boxplots
 
-I have included a chart made with AI that I made showing how I rank different chart types. 
+I have included an infographic that I made with AI showing how I rank different chart types. Additionally, not every chart is useful! Some visualizations make comparisons unnecessarily difficult or can create misleading impressions. Here are some charts that often do more harm than good.
 
 ![](/images/Gemini_charts.jpeg){fig-align="center" width="100%"}
 
-Not every chart is useful. Some visualizations make comparisons unnecessarily difficult or can create misleading impressions. Here are some charts that often do more harm than good.
 
 ### Pie Charts and Doughnut Charts
 
-I once got in trouble while teaching a data visualization workshop to a group of executive leaders at a technical college. I made the rather controversial comment that I would never trust the results of someone who used a pie chart because it showed they didn't know what they were doing. I was being intentionally provocative, but there is a reason I feel so strongly about pie charts.
+I once got in trouble while teaching a data visualization workshop to a group of executive leaders at a technical college. I made the rather controversial comment that I would never trust the results of someone who used a pie chart because it showed they didn't know what they were doing. I was being intentionally provocative, but there is a reason I feel so strongly about pie charts. (A lot of reputable data scientists feel the same way, just Google it.)
 
 Pie charts attempt to show how individual categories contribute to a whole. The problem is that people generally have a harder time comparing angles and areas than comparing lengths.
 
