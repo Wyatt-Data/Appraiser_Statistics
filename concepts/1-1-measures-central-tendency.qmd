@@ -185,4 +185,4 @@ We will cover how to identify outliers and when to remove them in 1.3 Outliers a
 
 ## Terms in this section
 
-Mean, median, mode, skew, and outlier. See the [Glossary](../../glossary.qmd).
+Mean, median, mode, skew, and outlier. See the [Glossary](/glossary.qmd).
