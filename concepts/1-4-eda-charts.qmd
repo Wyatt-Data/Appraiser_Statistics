@@ -8,7 +8,7 @@ By the end of this section, you should be able to answer the following questions
 
 1. What is EDA and why is it important?
 2. What charts are best at communicating ideas?
-3. Why are pie charts are terrible?
+3. Why are pie charts terrible?
 
 ## Exploratory Data Analysis
 
@@ -16,7 +16,7 @@ By the end of this section, you should be able to answer the following questions
 
 We have already learned several ways to summarize data:
 
-- **Central tendency:** Mean, median, and mode.
+- **Central Tendency:** Mean, median, and mode.
 - **Variability:** Range, interquartile range, and standard deviation.
 - **Outliers:** IQR fences and z-scores.
 
@@ -32,7 +32,7 @@ Hopefully, this chapter will help you build the habit of visually exploring your
 
 Because I come at valuation differently than most traditional appraisers, I wanted to share a quick look at my personal workflow. If you are curious how a data analyst frames questions, avoids common bias traps, and turns raw property data into a clear story, here is my personal playbook.
 
-1. Good analysis starts with good questions. I once taught a workshop at Utah State University's annual multi-university Hackathon, and I chose to spend the entire hour discussing the importance of asking better questions. Why? Because asking the wrong question can lead to erroneous conclusions, even when the math is perfectly correct.
+1. We talk so much about being "data-driven" that we often stop being question-driven and curious. Good analysis starts with good questions. I once taught a workshop at Utah State University's Hackathon, and spent the entire hour on this exact point. Asking the wrong question can lead to erroneous conclusions, even when the math is perfectly correct.
 
     I have a sign in my home office that says: "Carrots Kill! 100% mortality rate among carrot consumers."
 
@@ -46,9 +46,9 @@ Because I come at valuation differently than most traditional appraisers, I want
 
     As Einstein once said, "If I had an hour to solve a problem, I'd spend 55 minutes thinking about the problem and 5 minutes thinking about solutions."
 
-    I think that's good advice. The questions we ask shape everything that follows. I have found that asking lots of questions will help avoid a lot of statistical traps that we will discuss in chapter 1.5 Statistical Bias. 
+    I think that's good advice. Those questions set the boundaries for everything that follows and act as your first defense against the traps we'll cover in Chapter 1.5: Statistical Bias.
 
-2. Once I know what I'm trying to answer, I determine what data I need. I also check that the data is accurate, complete, and suitable for the analysis. 
+2. Only after the questions are clear do I decide what data to pull. I also check that the data is accurate, complete, and can actually answer what I asked instead of forcing me to change the question to match what's convenient.
 
 3. Before running any statistical tests or building models, I perform an exploratory data analysis (EDA). This means examining the data to understand what I'm working with. I basically do everything we covered in 1.1 thru 1.3 such as finding the measures of central tendency, measures of variation, and identify outliers.
 
@@ -56,9 +56,7 @@ Because I come at valuation differently than most traditional appraisers, I want
 
 4. Now it's time to answer the questions. Depending on the problem, this might involve statistical tests, regression models, or other analytical methods. I also check that the methods I'm using are appropriate and that their assumptions are reasonably met.
 
-5. Analysis is only useful if someone can understand the results. I compile and organize my findings into whatever format best communicates them, whether that's a report, dashboard, spreadsheet, or presentation.
-
-6. Finally, I present what the findings mean and explain how they can inform decisions. The goal isn't just to present numbers. It's to tell a story with the numbers to help someone understand a problem and make a better decisions.
+5. Analysis only earns its keep if people can understand it and act on it. Too often we stop at putting numbers on a screen or paper and call that "reporting." The real job is to turn your findings into a story: what changed, why it likely matters, what might still be wrong, and what decision someone should make next. If your analysis doesn't change how someone understands a problem or acts on it, you probably asked the wrong question.
 
 ![](/images/Gemini_Cycle.jpeg){fig-align="center" width="65%"}
 
@@ -72,11 +70,13 @@ Cole Nussbaumer Knaflic, author and CEO of - [Storytelling with Data](https://ww
 
 One of the biggest mistakes I see in data visualization is choosing the wrong chart. Search for chart types, and you'll find dozens of options. However, I've found that just five chart types can handle about 90% of the work. Rather than trying to learn every chart available, I recommend becoming proficient at building these five:
 
-1. Bar Charts / Column charts and all their variations
+1. Bar Charts / Column charts and all their variations (see below)
 2. Line Charts
 3. Scatterplots
 4. Histograms
 5. Boxplots
+
+* Bar charts grow horizontally and best used for text/string data while column charts are grow vertically.
 
 I have included an infographic that I made with AI showing how I rank different chart types. Additionally, not every chart is useful! Some visualizations make comparisons unnecessarily difficult or can create misleading impressions. Here are some charts that often do more harm than good.
 
@@ -95,6 +95,8 @@ Pie charts also become increasingly difficult to interpret as the number of cate
 
 **Recommendation:** Use a bar chart instead. It is generally easier to compare values and identify differences.
 
+![](/images/Gemini_pie.jpeg){fig-align="center" width="100%"}
+
 ### 3D Charts
 
 Three-dimensional charts may look impressive, but they often distort the appearance of the data.
@@ -105,15 +107,7 @@ Perspective, depth, and overlapping elements can make values difficult to compar
 
 ## Too Much Information
 
-A chart with too many categories, colors, labels, or data series can become difficult to interpret.
-
-For example, plotting monthly sale prices for 20 neighborhoods on a single line chart might technically display all the information, but it would be difficult to identify meaningful patterns.
-
-**Recommendation:** Simplify the visualization. Separate groups into individual charts, filter the data, or focus on the comparisons that actually matter.
-
-A good chart should make an important observation easier to recognize, not require the reader to decipher the entire dataset.
-
-Remember, the goal is not to make a chart look impressive. It is to make the information understandable.
+As Cole Nussbaumer Knaflic argues in Storytelling with Data, good design isn't about "dumbing things down"—it's about not making a graph more complicated than it needs to be. Too many categories, colors, labels, or series create clutter that forces the reader to work before they ever see the point. Strip out the non-essential, split groups or filter the data to the comparisons that matter, and use contrast to show where to look. The goal isn't to look impressive; it's to create an immediate "aha" moment.
 
 ![](/images/Gemini_Kondo.jpeg){fig-align="center" width="65%"}
 
@@ -121,7 +115,7 @@ Remember, the goal is not to make a chart look impressive. It is to make the inf
 
 **Excel**/**Google Sheets**
 
-Excel and Google Sheets are more than sufficient for most basic exploratory data analysis. They provides line charts, bar and column charts, scatter plots, trendlines, and many other tools.
+Excel and Google Sheets are more than sufficient for basic exploratory data analysis. They provide line charts, bar and column charts, scatter plots, trendlines, and many other tools.
 
 For most appraisers, this is the best place to start.
 
