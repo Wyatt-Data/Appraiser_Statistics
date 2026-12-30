@@ -1,5 +1,5 @@
 ---
-title: "1.5 Lies, Damned Lies, and Statistics"
+title: "1.5 Statistical Bias: Lies, Damned Lies, and Statistics"
 ---
 ## Questions 
 By the end of this section, you should be able to answer the following questions:
