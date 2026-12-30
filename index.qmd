@@ -50,7 +50,7 @@ Consider this a place to learn, ask questions, challenge assumptions, and perhap
 
 **Here is the offical IAAO sources for Sales Ratio**
 
-- [IAAO Standard on Ratio Studies](https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf){target="_blank"} (PDF). The authority behind Unit 2.
+- [IAAO Standard on Ratio Studies](https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf){target="_blank"} (PDF). 
 - [IAAO website](https://www.iaao.org){target="_blank"}
 
 **StatQuest** is a great silly way to learn statistics. Josh Starmer, the creator of this channel has done a phenomenal job creating videos that I have used throughout this course to help explain confusing topics clearly. 
