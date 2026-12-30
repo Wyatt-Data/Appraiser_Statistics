@@ -95,7 +95,7 @@ Pie charts also become increasingly difficult to interpret as the number of cate
 
 **Recommendation:** Use a bar chart instead. It is generally easier to compare values and identify differences.
 
-![](/images/Gemini_pie.jpeg){fig-align="center" width="100%"}
+![](/images/Gemini_Pie.jpeg){fig-align="center" width="100%"}
 
 ### 3D Charts
 
