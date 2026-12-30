@@ -8,6 +8,8 @@ By the end of this section, you should be able to answer the following questions
 
 ## Introduction
 
+![](/images/Gemini_Damned.jpeg){fig-align="center" width="80%"}
+
 **There are three kinds of lies in the world: lies, damned lies, and statistics**. The quote is often attributed to Mark Twain. Few cases show why it matters more than the story of Sally Clark. 
 
 ## 1 in 73 Million
