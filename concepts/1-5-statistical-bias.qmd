@@ -118,19 +118,7 @@ What would I expect to find if I were wrong?
 
 The holes were telling the truth. They were only telling part of it.
 
-## 4. Publication Bias
 
-Publication bias occurs when certain results are more likely to be reported or published than others.
-
-For example, imagine researchers conduct 100 studies examining whether a particular property feature affects sale prices. Most find no statistically significant relationship, but a handful report a strong relationship.
-
-Those few positive findings may receive more attention and be more likely to appear in published reports.
-
-If we review only the published findings, we may believe the relationship is much more consistent than it actually is.
-
-This problem can also occur in business reporting. A report might highlight a successful valuation model while leaving unsuccessful experiments undocumented.
-
-**The lesson:** The results we see are not necessarily representative of all the results that were produced.
 
 ## 5. Recall Bias
 
@@ -148,19 +136,7 @@ Whenever possible, recorded information is preferable to relying entirely on mem
 
 **The lesson:** A person's recollection of an event is not necessarily an accurate record of that event.
 
-## 6. Nonresponse Bias
 
-Nonresponse bias occurs when people who do not participate in a survey or study differ systematically from those who do.
-
-Imagine a county surveys property owners about their satisfaction with the assessment process.
-
-Owners who are particularly dissatisfied may be more motivated to respond. Owners who are satisfied or indifferent may ignore the survey.
-
-If the county uses the responses to estimate overall satisfaction, the results may be misleading.
-
-The issue is not simply that some people failed to respond. It is that the people who responded may differ from those who did not.
-
-**The lesson:** A survey's results can be biased even when the questions are well written and the responses are accurately recorded.
 
 ## 7. Healthy User Bias
 
@@ -176,22 +152,6 @@ For example, properties that receive extensive maintenance may also be owned by 
 
 **The lesson:** The groups being compared may differ in more ways than the one we are studying.
 
-## 8. Measurement Bias
-
-Measurement bias occurs when data is collected or recorded in a way that systematically distorts the actual value being measured.
-
-For example, imagine that one appraiser consistently records property condition more favorably than another. Even if both appraisers inspect properties carefully, their ratings may not be directly comparable.
-
-Other examples include:
-- Inconsistent definitions of property condition.
-- Incorrectly recorded square footage.
-- Different methods of measuring finished living area.
-- Inconsistent treatment of basement space.
-- Outdated or inaccurate property characteristics.
-
-Measurement bias can be particularly difficult to detect because the dataset may appear complete and consistent.
-
-**The lesson:** Consistent data definitions and collection procedures are essential for reliable analysis.
 
 ## 9. Anchoring Bias
 
@@ -366,27 +326,7 @@ This distinction matters when working with census data, neighborhood statistics,
 
 **The lesson:** Do not automatically apply group-level patterns to individual properties or property owners.
 
-## 20. Misleading Averages
 
-An average can be mathematically correct while still creating a misleading impression.
-
-Consider two neighborhoods with the following sale prices:
-
-| Neighborhood A | Neighborhood B |
-|:--|--:|
-| $250,000 | $200,000 |
-| $260,000 | $220,000 |
-| $270,000 | $240,000 |
-| $280,000 | $260,000 |
-| $500,000 | $800,000 |
-
-Neighborhood B has a higher average sale price, but most of its sales are lower than those in Neighborhood A.
-
-The unusually high sale in Neighborhood B pulls its mean upward.
-
-This is why we introduced the mean, median, and measures of spread in earlier sections. No single summary statistic tells us everything about a dataset.
-
-**The lesson:** Always consider the distribution behind an average. Look for outliers, skewness, and differences in variability.
 
 ## 21. Percentage and Rate Confusion
 
@@ -404,19 +344,6 @@ Rates also require careful interpretation. A change in the number of sales, for 
 
 **The lesson:** Be precise about whether you are describing a percentage, percentage-point change, or rate.
 
-## 22. False Precision
-
-False precision occurs when a result is presented with more detail than the underlying data can reasonably support.
-
-For example, a model may estimate a property's value at $347,286.
-
-The number looks precise, but that does not mean the property's true market value is known to the nearest dollar.
-
-The model is an estimate based on available data, assumptions, and uncertainty.
-
-Presenting excessive decimal places or overly specific estimates can create a false sense of confidence.
-
-**The lesson:** The precision of a calculation is not the same as the accuracy of an estimate.
 
 ## A Practical Checklist
 
@@ -436,9 +363,6 @@ Before accepting a statistical result, take a moment to ask the following questi
 
 ## Final Thought
 
-Statistics are powerful because they allow us to identify patterns, quantify relationships, and draw conclusions from data. But those conclusions are only as reliable as the information and reasoning behind them.
-
-The greatest danger is not always making a mathematical mistake. Sometimes it is producing a mathematically correct answer to the wrong question.
 
 As appraisers, we should be willing to question our data, challenge our assumptions, and recognize the limitations of our analysis. A good statistical analysis does not simply support an opinion. It helps us determine whether that opinion is justified.
 
