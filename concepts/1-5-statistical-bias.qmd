@@ -8,11 +8,11 @@ By the end of this section, you should be able to answer the following questions
 
 ## Introduction
 
-![](/images/Gemini_Damned.jpeg){fig-align="center" width="80%"}
+![](/images/Gemini_Damned.jpeg){fig-align="center" width="65%"}
 
 **There are three kinds of lies in the world: lies, damned lies, and statistics**. The quote is often attributed to Mark Twain. Few cases show why it matters more than the story of Sally Clark. 
 
-## 1 in 73 Million
+## One in 73 Million
 
 Sally Clark's first son died in 1996 at 11 weeks old. Her second died in 1998 at 8 weeks. She was charged with murdering both. Both deaths were sudden. Both happened while Sally was caring for them. 
 
@@ -20,23 +20,15 @@ At her trial in 1999, a respected pediatrician named Sir Roy Meadow testified th
 
 The number was powerful. It sounded precise. It came from an expert. And it was wrong.
 
-Meadow had estimated the chance of one SIDS death at approximately one in 8,543. He then multiplied that probability by itself to calculate the chance of two deaths.
-
-But this assumed the deaths were independent. They were brothers. They shared parents, genetics, and a home. The same unknown conditions that might contribute to one death could contribute to the other.
+Meadow had estimated the chance of one SIDS death at approximately one in 8,543. He then multiplied that probability by itself to calculate the chance of two deaths. But this assumed the deaths were independent. They were brothers. They shared parents, genetics, and a home. The same unknown conditions that might contribute to one death could contribute to the other.
 
 There was another problem. Even if the calculation had been correct, it would not have established that Sally had murdered her children. The probability of two natural deaths was not the probability of murder. The jury was given a number that answered a different question from the one it needed to decide.
 
-Sally was convicted and sentenced to life in prison.
-
-Her new identity was that of a child murderer. Newspapers branded her a killer. When she entered prison, other inmates threatened her and shouted vulgar names at her. She was separated from her husband and her surviving young son. She could no longer be a mother in the ordinary ways.
+Sally was convicted and sentenced to life in prison. Her new identity was that of a child murderer. Newspapers branded her a killer. When she entered prison, other inmates threatened her and shouted vulgar names at her. She was separated from her husband and her surviving young son. She could no longer be a mother in the ordinary ways.
 
 Her husband refused to give up and worked for year to challenge the conviction. Eventually, he discovered that medical test results from the second child's postmortem had never been disclosed to the defense. The results showed the presence of Staphylococcus aureus, a common bacterium that raised the possibility of a natural cause of death.
 
-In January 2003, after spending more than 3 years in prison, the Court of Appeal overturned her convictions. 
-
-She walked free, but she did not get her life back.
-
-The ordeal had taken a terrible toll. She struggled with alcohol dependence and psychiatric problems after her release. Sally Clark died at 42 from acute alcohol intoxication. A coroner ruled her death accidental brought on from the trauma she had endured.
+In January 2003, after spending more than 3 years in prison, the Court of Appeal overturned her convictions. She walked free, but she did not get her life back. She struggled with alcohol dependence and psychiatric problems after her release. Sally Clark died at 42 from acute alcohol intoxication. A coroner ruled her death accidental brought on from the trauma she had endured.
 
 One in 73 million.
 
