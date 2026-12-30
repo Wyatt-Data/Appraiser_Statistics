@@ -608,11 +608,11 @@
     ]
   },
   {
-    "objectID": "concepts/1-5-statistical-bias.html#in-73-million",
-    "href": "concepts/1-5-statistical-bias.html#in-73-million",
+    "objectID": "concepts/1-5-statistical-bias.html#one-in-73-million",
+    "href": "concepts/1-5-statistical-bias.html#one-in-73-million",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "1 in 73 Million",
-    "text": "1 in 73 Million\nSally Clark’s first son died in 1996 at 11 weeks old. Her second died in 1998 at 8 weeks. She was charged with murdering both. Both deaths were sudden. Both happened while Sally was caring for them.\nAt her trial in 1999, a respected pediatrician named Sir Roy Meadow testified that the chance of two babies dying from Sudden Infant Death Syndrome (SIDS) in a family like hers was one in 73 million.\nThe number was powerful. It sounded precise. It came from an expert. And it was wrong.\nMeadow had estimated the chance of one SIDS death at approximately one in 8,543. He then multiplied that probability by itself to calculate the chance of two deaths.\nBut this assumed the deaths were independent. They were brothers. They shared parents, genetics, and a home. The same unknown conditions that might contribute to one death could contribute to the other.\nThere was another problem. Even if the calculation had been correct, it would not have established that Sally had murdered her children. The probability of two natural deaths was not the probability of murder. The jury was given a number that answered a different question from the one it needed to decide.\nSally was convicted and sentenced to life in prison.\nHer new identity was that of a child murderer. Newspapers branded her a killer. When she entered prison, other inmates threatened her and shouted vulgar names at her. She was separated from her husband and her surviving young son. She could no longer be a mother in the ordinary ways.\nHer husband refused to give up and worked for year to challenge the conviction. Eventually, he discovered that medical test results from the second child’s postmortem had never been disclosed to the defense. The results showed the presence of Staphylococcus aureus, a common bacterium that raised the possibility of a natural cause of death.\nIn January 2003, after spending more than 3 years in prison, the Court of Appeal overturned her convictions.\nShe walked free, but she did not get her life back.\nThe ordeal had taken a terrible toll. She struggled with alcohol dependence and psychiatric problems after her release. Sally Clark died at 42 from acute alcohol intoxication. A coroner ruled her death accidental brought on from the trauma she had endured.\nOne in 73 million.\nThat number helped turn a grieving mother into a convicted murderer. The arithmetic was simple. The consequences were not.",
+    "section": "One in 73 Million",
+    "text": "One in 73 Million\nSally Clark’s first son died in 1996 at 11 weeks old. Her second died in 1998 at 8 weeks. She was charged with murdering both. Both deaths were sudden. Both happened while Sally was caring for them.\nAt her trial in 1999, a respected pediatrician named Sir Roy Meadow testified that the chance of two babies dying from Sudden Infant Death Syndrome (SIDS) in a family like hers was one in 73 million.\nThe number was powerful. It sounded precise. It came from an expert. And it was wrong.\nMeadow had estimated the chance of one SIDS death at approximately one in 8,543. He then multiplied that probability by itself to calculate the chance of two deaths. But this assumed the deaths were independent. They were brothers. They shared parents, genetics, and a home. The same unknown conditions that might contribute to one death could contribute to the other.\nThere was another problem. Even if the calculation had been correct, it would not have established that Sally had murdered her children. The probability of two natural deaths was not the probability of murder. The jury was given a number that answered a different question from the one it needed to decide.\nSally was convicted and sentenced to life in prison. Her new identity was that of a child murderer. Newspapers branded her a killer. When she entered prison, other inmates threatened her and shouted vulgar names at her. She was separated from her husband and her surviving young son. She could no longer be a mother in the ordinary ways.\nHer husband refused to give up and worked for year to challenge the conviction. Eventually, he discovered that medical test results from the second child’s postmortem had never been disclosed to the defense. The results showed the presence of Staphylococcus aureus, a common bacterium that raised the possibility of a natural cause of death.\nIn January 2003, after spending more than 3 years in prison, the Court of Appeal overturned her convictions. She walked free, but she did not get her life back. She struggled with alcohol dependence and psychiatric problems after her release. Sally Clark died at 42 from acute alcohol intoxication. A coroner ruled her death accidental brought on from the trauma she had endured.\nOne in 73 million.\nThat number helped turn a grieving mother into a convicted murderer. The arithmetic was simple. The consequences were not.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -656,18 +656,6 @@
     ]
   },
   {
-    "objectID": "concepts/1-5-statistical-bias.html#publication-bias",
-    "href": "concepts/1-5-statistical-bias.html#publication-bias",
-    "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "4. Publication Bias",
-    "text": "4. Publication Bias\nPublication bias occurs when certain results are more likely to be reported or published than others.\nFor example, imagine researchers conduct 100 studies examining whether a particular property feature affects sale prices. Most find no statistically significant relationship, but a handful report a strong relationship.\nThose few positive findings may receive more attention and be more likely to appear in published reports.\nIf we review only the published findings, we may believe the relationship is much more consistent than it actually is.\nThis problem can also occur in business reporting. A report might highlight a successful valuation model while leaving unsuccessful experiments undocumented.\nThe lesson: The results we see are not necessarily representative of all the results that were produced.",
-    "crumbs": [
-      "Core Concepts",
-      "Core Concepts: Descriptive",
-      "1.5 Statistical Bias"
-    ]
-  },
-  {
     "objectID": "concepts/1-5-statistical-bias.html#recall-bias",
     "href": "concepts/1-5-statistical-bias.html#recall-bias",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
@@ -680,35 +668,11 @@
     ]
   },
   {
-    "objectID": "concepts/1-5-statistical-bias.html#nonresponse-bias",
-    "href": "concepts/1-5-statistical-bias.html#nonresponse-bias",
-    "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "6. Nonresponse Bias",
-    "text": "6. Nonresponse Bias\nNonresponse bias occurs when people who do not participate in a survey or study differ systematically from those who do.\nImagine a county surveys property owners about their satisfaction with the assessment process.\nOwners who are particularly dissatisfied may be more motivated to respond. Owners who are satisfied or indifferent may ignore the survey.\nIf the county uses the responses to estimate overall satisfaction, the results may be misleading.\nThe issue is not simply that some people failed to respond. It is that the people who responded may differ from those who did not.\nThe lesson: A survey’s results can be biased even when the questions are well written and the responses are accurately recorded.",
-    "crumbs": [
-      "Core Concepts",
-      "Core Concepts: Descriptive",
-      "1.5 Statistical Bias"
-    ]
-  },
-  {
     "objectID": "concepts/1-5-statistical-bias.html#healthy-user-bias",
     "href": "concepts/1-5-statistical-bias.html#healthy-user-bias",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
     "section": "7. Healthy User Bias",
     "text": "7. Healthy User Bias\nHealthy user bias occurs when people who participate in a particular activity or use a particular product differ from those who do not, often in ways that influence the outcome being studied.\nFor example, imagine comparing the health outcomes of people who regularly exercise with those who do not.\nIt would be tempting to attribute every difference in health outcomes to exercise. However, people who exercise regularly may also have different diets, incomes, medical habits, and lifestyles.\nThe same issue can appear in property analysis.\nFor example, properties that receive extensive maintenance may also be owned by people who have greater financial resources. If those properties sell for more, it may be difficult to separate the effect of maintenance from the other characteristics associated with ownership.\nThe lesson: The groups being compared may differ in more ways than the one we are studying.",
-    "crumbs": [
-      "Core Concepts",
-      "Core Concepts: Descriptive",
-      "1.5 Statistical Bias"
-    ]
-  },
-  {
-    "objectID": "concepts/1-5-statistical-bias.html#measurement-bias",
-    "href": "concepts/1-5-statistical-bias.html#measurement-bias",
-    "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "8. Measurement Bias",
-    "text": "8. Measurement Bias\nMeasurement bias occurs when data is collected or recorded in a way that systematically distorts the actual value being measured.\nFor example, imagine that one appraiser consistently records property condition more favorably than another. Even if both appraisers inspect properties carefully, their ratings may not be directly comparable.\nOther examples include: - Inconsistent definitions of property condition. - Incorrectly recorded square footage. - Different methods of measuring finished living area. - Inconsistent treatment of basement space. - Outdated or inaccurate property characteristics.\nMeasurement bias can be particularly difficult to detect because the dataset may appear complete and consistent.\nThe lesson: Consistent data definitions and collection procedures are essential for reliable analysis.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -848,35 +812,11 @@
     ]
   },
   {
-    "objectID": "concepts/1-5-statistical-bias.html#misleading-averages",
-    "href": "concepts/1-5-statistical-bias.html#misleading-averages",
-    "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "20. Misleading Averages",
-    "text": "20. Misleading Averages\nAn average can be mathematically correct while still creating a misleading impression.\nConsider two neighborhoods with the following sale prices:\n\n\n\nNeighborhood A\nNeighborhood B\n\n\n\n\n$250,000\n$200,000\n\n\n$260,000\n$220,000\n\n\n$270,000\n$240,000\n\n\n$280,000\n$260,000\n\n\n$500,000\n$800,000\n\n\n\nNeighborhood B has a higher average sale price, but most of its sales are lower than those in Neighborhood A.\nThe unusually high sale in Neighborhood B pulls its mean upward.\nThis is why we introduced the mean, median, and measures of spread in earlier sections. No single summary statistic tells us everything about a dataset.\nThe lesson: Always consider the distribution behind an average. Look for outliers, skewness, and differences in variability.",
-    "crumbs": [
-      "Core Concepts",
-      "Core Concepts: Descriptive",
-      "1.5 Statistical Bias"
-    ]
-  },
-  {
     "objectID": "concepts/1-5-statistical-bias.html#percentage-and-rate-confusion",
     "href": "concepts/1-5-statistical-bias.html#percentage-and-rate-confusion",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
     "section": "21. Percentage and Rate Confusion",
     "text": "21. Percentage and Rate Confusion\nPercentages can be presented in ways that make changes appear larger or smaller than they really are.\nConsider an assessment ratio increasing from 90% to 95%.\nThat is an increase of 5 percentage points, not 5 percent.\nThe relative percentage increase is approximately 5.56%.\nThese are different ways of describing the same change, and confusing them can lead to misleading conclusions.\nRates also require careful interpretation. A change in the number of sales, for example, does not necessarily mean the market itself has grown or declined. We need to consider the size of the population or market being measured.\nThe lesson: Be precise about whether you are describing a percentage, percentage-point change, or rate.",
-    "crumbs": [
-      "Core Concepts",
-      "Core Concepts: Descriptive",
-      "1.5 Statistical Bias"
-    ]
-  },
-  {
-    "objectID": "concepts/1-5-statistical-bias.html#false-precision",
-    "href": "concepts/1-5-statistical-bias.html#false-precision",
-    "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "22. False Precision",
-    "text": "22. False Precision\nFalse precision occurs when a result is presented with more detail than the underlying data can reasonably support.\nFor example, a model may estimate a property’s value at $347,286.\nThe number looks precise, but that does not mean the property’s true market value is known to the nearest dollar.\nThe model is an estimate based on available data, assumptions, and uncertainty.\nPresenting excessive decimal places or overly specific estimates can create a false sense of confidence.\nThe lesson: The precision of a calculation is not the same as the accuracy of an estimate.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -900,7 +840,7 @@
     "href": "concepts/1-5-statistical-bias.html#final-thought",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
     "section": "Final Thought",
-    "text": "Final Thought\nStatistics are powerful because they allow us to identify patterns, quantify relationships, and draw conclusions from data. But those conclusions are only as reliable as the information and reasoning behind them.\nThe greatest danger is not always making a mathematical mistake. Sometimes it is producing a mathematically correct answer to the wrong question.\nAs appraisers, we should be willing to question our data, challenge our assumptions, and recognize the limitations of our analysis. A good statistical analysis does not simply support an opinion. It helps us determine whether that opinion is justified.",
+    "text": "Final Thought\nAs appraisers, we should be willing to question our data, challenge our assumptions, and recognize the limitations of our analysis. A good statistical analysis does not simply support an opinion. It helps us determine whether that opinion is justified.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
