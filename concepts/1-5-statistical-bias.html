@@ -385,19 +385,71 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="simpsons-paradox" class="level2">
 <h2 class="anchored" data-anchor-id="simpsons-paradox">14. Simpson’s Paradox</h2>
+<p>This is one of the coolest statistical phenomenons that I have discovered. It’s called <strong>Simpson’s Paradox</strong> and although this situation is rare, it still happens a lot more than you would think. In fact, COVID-19 statistics often created this paradox due to comparing those who had the virus, those who died, the country, peoples age or gender.</p>
+<p>My favorite example comes from Berkeley University. In 1973, there was fear of a lawsuit regarding potential gender bias for acceptance to Graduate School at the University of California, Berkeley. In the official case study, 44% of men (1494 applied / 4321 accepted) and 35% of women (3738 applied /8442 accepted) who applied to the school were accepted.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>We will cover this slightly in inferential statistics, but here is a preview.</p>
+<p>The way to statistically show bias is with a Chi-Square test. Males and Females are admitted Equally H₀: P(Admit ∣ Male) = P(Admit ∣ Female) Males and Females are not admitted Equally H₁: P(Admit ∣ Male) ≠ P(Admit ∣ Female)</p>
+<p>The P-value came out to be 5.217 e^-26 or in other words a really really small number. This means we reject the null hypothesis and this shows the probability that both genders have an equal chance of being admitted are rather low.</p>
+</div>
+</div>
+<p>The numbers at Berkely can get kind of confusing, so I have provided a simplified table to help illustrate what is about to happen.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../images/Simpson.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
+<p><img src="../images/Simpson.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
 </figure>
 </div>
-<p>Simpson’s paradox occurs when a relationship observed within several individual groups reverses or disappears when those groups are combined.</p>
-<p>Imagine comparing sale prices between two neighborhoods.</p>
-<p>Within each neighborhood, newer homes sell for more than older homes. However, when all sales are combined, the overall data might show newer homes selling for less.</p>
-<p>How could this happen?</p>
-<p>The two groups may have very different compositions. For example, most newer homes might be located in a lower-value neighborhood, while most older homes might be located in a higher-value neighborhood.</p>
-<p>When the data is combined, the difference between neighborhoods can overwhelm the relationship between age and price.</p>
-<p>This is why analyzing data at different levels of detail is important.</p>
-<p><strong>The lesson:</strong> An overall average can hide relationships that become apparent when the data is separated into meaningful groups.</p>
+<p>There are 3 things that I want you to notice here.</p>
+<ol type="1">
+<li><p>Level of Detail is important in statistics. We are dealing with both students and department. We should be careful not to mix them up.</p></li>
+<li><p>Be careful when taking the average of groups. I have seen several people calculate this wrong by taking the average of the percents. This gets you very erronesous values. You should always calculate your statistics at the value you are interpreting them at.</p></li>
+<li><p>Look at each department. Notice how females are addmitted at a higher percentage rate in <strong>every</strong> single department compared to males. Now look at the cumulative acceptance rate. Men are accepted at a higher rate than females, but how is that possible if every single department admitted more females.</p></li>
+</ol>
+<p>Let me introduce you to Simpson’s paradox, a phenomenon that occurs when a relationship observed within several individual groups reverses or disappears when those groups are combined.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If you still don’t get it, maybe this will help.</p>
+<p>Imagine a school with two departments: Biology and Business. Biology: 4 Boys Apply : 2 get in, 2 don’t → 50% admitted 2 Girls Apply: 1 gets in, 1 doesn’t → 50% admitted</p>
+<p>Business: 3 Boys Apply: 1 gets in, 2 don’t → 33% admitted 6 Girls Apply: 2 get in, 4 don’t → 33% admitted</p>
+<p>So <strong>within</strong> each department, boys and girls are treated the same.</p>
+<p>But <strong>between</strong> each department, boys are admitted more often</p>
+<p>Boys: 3 accepted out of 7 → 43% Girls: 3 accepted out of 8 → 38%</p>
+</div>
+</div>
+<p>This same dilema could hypothetical happen in a neighborhood you are appraisering. Both charts below plot the exact same home sales: home size (sq. ft.) on the horizontal axis and sale price on the vertical axis.</p>
+<p>Left chart (separated by neighborhood): Each colored group is one neighborhood (A, B, or C). Inside every neighborhood, the arrow points down—bigger homes sell for less.</p>
+<p>Right chart (pooled together): Neighborhood colors are removed and one trendline is drawn through all sales. Now the arrow points up—it looks like bigger homes sell for more.</p>
+<p>What the confounder is: In the left chart, neighborhood is a hidden third factor that drives both size and price at the same time. Neighborhood A mostly has smaller, lower-priced homes; Neighborhood C mostly has larger, higher-priced homes. Merging them makes neighborhood price tiers look like a square-footage bonus.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/Gemini_Simpsons.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:65.0%"></p>
+</figure>
+</div>
+<p>Drop the jargon and just picture stairs:</p>
+<p>Neighborhood A = bottom step (small homes, cheap prices)</p>
+<p>Neighborhood B = middle step (medium homes, medium prices)</p>
+<p>Neighborhood C = top step (big homes, high prices)</p>
+<p>Now look at the two charts:</p>
+<p>Left chart: You’re standing on one step at a time. On each step, the arrow tilts down.</p>
+<p>Right chart: You erase the steps and draw a line from the bottom of the staircase to the top. Of course that line goes up—you just drew a line up a staircase.</p>
+<p>That’s all “confounder” means here: the neighborhoods are on different price levels, and erasing the colors tricks the line into following the staircase instead of the homes.</p>
 </section>
 <section id="data-mining-and-p-hacking" class="level2">
 <h2 class="anchored" data-anchor-id="data-mining-and-p-hacking">15. Data Mining and P-Hacking</h2>
