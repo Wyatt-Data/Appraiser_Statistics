@@ -228,23 +228,84 @@ Statistical analysis can help identify relationships, but establishing causation
 
 ## 14. Simpson's Paradox
 
-![](/images/Simpson.jpeg){fig-align="center" width="65%"}
+This is one of the coolest statistical phenomenons that I have discovered. It's called **Simpson's Paradox** and although this situation is rare, it still happens a lot more than you would think. In fact, COVID-19 statistics often created this paradox due to comparing those who had the virus, those who died, the country, peoples age or gender. 
 
-Simpson's paradox occurs when a relationship observed within several individual groups reverses or disappears when those groups are combined.
+My favorite example comes from Berkeley University. In 1973, there was fear of a lawsuit regarding potential gender bias for acceptance to Graduate School at the University of California, Berkeley. In the official case study, 44% of men (1494 applied / 4321 accepted) and 35% of women (3738 applied /8442 accepted) who applied to the school were accepted.  
 
-Imagine comparing sale prices between two neighborhoods.
+::: {.callout-note}
+We will cover this slightly in inferential statistics, but here is a preview. 
 
-Within each neighborhood, newer homes sell for more than older homes. However, when all sales are combined, the overall data might show newer homes selling for less.
+The way to statistically show bias is with a Chi-Square test. 
+Males and Females are admitted Equally
+H₀: P(Admit ∣ Male) = P(Admit ∣ Female) 
+Males and Females are  not admitted Equally
+H₁: P(Admit ∣ Male) ≠ P(Admit ∣ Female)
 
-How could this happen?
+The P-value came out to be 5.217 e^-26 or in other words a really really small number. This means we reject the null hypothesis and this shows the probability that both genders have an equal chance of being admitted are rather low. 
+:::
 
-The two groups may have very different compositions. For example, most newer homes might be located in a lower-value neighborhood, while most older homes might be located in a higher-value neighborhood.
+The numbers at Berkely can get kind of confusing, so I have provided a simplified table to help illustrate what is about to happen. 
 
-When the data is combined, the difference between neighborhoods can overwhelm the relationship between age and price.
+![](/images/Simpson.png){fig-align="center" width="65%"}
 
-This is why analyzing data at different levels of detail is important.
+There are 3 things that I want you to notice here. 
 
-**The lesson:** An overall average can hide relationships that become apparent when the data is separated into meaningful groups.
+1. Level of Detail is important in statistics. We are dealing with both students and department. We should be careful not to mix them up. 
+
+2. Be careful when taking the average of groups. I have seen several people calculate this wrong by taking the average of the percents. This gets you very erronesous values. You should always calculate your statistics at the value you are interpreting them at. 
+
+3. Look at each department. Notice how females are addmitted at a higher percentage rate in **every** single department compared to males. Now look at the cumulative acceptance rate. Men are accepted at a higher rate than females, but how is that possible if every single department admitted more females. 
+
+Let me introduce you to Simpson's paradox, a phenomenon that occurs when a relationship observed within several individual groups reverses or disappears when those groups are combined.
+
+
+
+::: {.callout-important}
+If you still don't get it, maybe this will help. 
+
+
+Imagine a school with two departments: Biology and Business.
+Biology:
+4 Boys Apply : 2 get in, 2 don’t → 50% admitted 
+2 Girls Apply: 1 gets in, 1 doesn’t → 50% admitted 
+
+Business:
+3 Boys Apply: 1 gets in, 2 don’t → 33% admitted 
+6 Girls Apply: 2 get in, 4 don’t → 33% admitted 
+
+So **within** each department, boys and girls are treated the same.
+
+But **between** each department, boys are admitted more often
+
+Boys: 3 accepted out of 7 → 43% 
+Girls: 3 accepted out of 8 → 38%
+:::
+
+This same dilema could hypothetical happen in a neighborhood you are appraisering. Both charts below plot the exact same home sales: home size (sq. ft.) on the horizontal axis and sale price on the vertical axis.
+
+Left chart (separated by neighborhood): Each colored group is one neighborhood (A, B, or C). Inside every neighborhood, the arrow points down—bigger homes sell for less.
+
+Right chart (pooled together): Neighborhood colors are removed and one trendline is drawn through all sales. Now the arrow points up—it looks like bigger homes sell for more.
+
+What the confounder is: In the left chart, neighborhood is a hidden third factor that drives both size and price at the same time. Neighborhood A mostly has smaller, lower-priced homes; Neighborhood C mostly has larger, higher-priced homes. Merging them makes neighborhood price tiers look like a square-footage bonus.
+
+![](/images/Gemini_Simpsons.jpeg){fig-align="center" width="65%"}
+
+Drop the jargon and just picture stairs:
+
+Neighborhood A = bottom step (small homes, cheap prices)
+
+Neighborhood B = middle step (medium homes, medium prices)
+
+Neighborhood C = top step (big homes, high prices)
+
+Now look at the two charts:
+
+Left chart: You’re standing on one step at a time. On each step, the arrow tilts down.
+
+Right chart: You erase the steps and draw a line from the bottom of the staircase to the top. Of course that line goes up—you just drew a line up a staircase.
+
+That’s all "confounder" means here: the neighborhoods are on different price levels, and erasing the colors tricks the line into following the staircase instead of the homes.
 
 ## 15. Data Mining and P-Hacking
 
