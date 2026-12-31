@@ -272,4 +272,4 @@ We will revisit transformations when we get to regression analysis.
 
 ## Terms in this section
 
-Normal distribution, z-score, skew, outlier, standard deviation, and log. See the [Glossary](/glossary.qmd).
+Normal distribution, z-score, skew, outlier, standard deviation, and log. See the [Glossary](../glossary.qmd).
