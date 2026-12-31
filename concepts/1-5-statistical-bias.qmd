@@ -388,3 +388,5 @@ For a helpful companion to this unit, I recommend [Naked Statistics: Stripping t
 | Base rate neglect | Ignoring the overall frequency of an outcome when interpreting specific information. |
 | Ecological fallacy | Incorrectly applying group-level relationships to individuals within those groups. |
 | False precision | Presenting a result with more numerical detail than the data can reasonably support. |
+
+See the [Glossary](../glossary.qmd).
