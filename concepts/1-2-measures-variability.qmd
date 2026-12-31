@@ -163,4 +163,4 @@ Standard deviation helps us understand how consistent a population or sample is.
 
 Range, five-number summary, quartile, standard deviation (SD), variance
 
-See the [Glossary](/glossary.qmd).
+See the [Glossary](../glossary.qmd).
