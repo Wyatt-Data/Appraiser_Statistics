@@ -190,3 +190,5 @@ The objective isn't to eliminate uncertainty from valuation. It's to understand 
 | Sampling distribution | The distribution of a statistic, such as the sample mean, across repeated samples. |
 | Standard deviation | A measure of the spread of individual observations around their mean. |
 | Standard error | The estimated standard deviation of a sampling distribution. |
+
+See the [Glossary](../../glossary.qmd).
