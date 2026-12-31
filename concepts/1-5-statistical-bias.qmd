@@ -228,6 +228,8 @@ Statistical analysis can help identify relationships, but establishing causation
 
 ## 14. Simpson's Paradox
 
+![](/images/Simpson.jpeg){fig-align="center" width="65%"}
+
 Simpson's paradox occurs when a relationship observed within several individual groups reverses or disappears when those groups are combined.
 
 Imagine comparing sale prices between two neighborhoods.
