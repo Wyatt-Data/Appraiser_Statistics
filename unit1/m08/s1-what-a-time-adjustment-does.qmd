@@ -1,9 +1,0 @@
----
-title: "S1 What a Time Adjustment Does (R, Excel)"
----
-
-**Objective:** State its purpose and the two families of method.
-
-**Key idea:** It is a correction for market movement, not a patch.
-
-**Prevents:** An unexplained adjustment.

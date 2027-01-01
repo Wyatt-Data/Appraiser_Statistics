@@ -1,9 +1,0 @@
----
-title: "S4 Binning and Subsetting Around the Subject (R, Excel)"
----
-
-**Objective:** Bracket the data on size, age, date, and area, and state what the smaller sample costs in precision.
-
-**Key idea:** Staying near the subject avoids extrapolation, but too small a bin makes noise look like signal.
-
-**Prevents:** Over-pooled data and thin samples.

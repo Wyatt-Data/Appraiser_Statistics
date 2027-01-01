@@ -1,9 +1,0 @@
----
-title: "S4 Defending to a Board of Equalization (V, Excel)"
----
-
-**Objective:** Answer the likely questions, including why this number, with a chart and a stated range.
-
-**Key idea:** A plain-language answer plus a chart beats a table of coefficients.
-
-**Prevents:** Freezing, or retreating into jargon.

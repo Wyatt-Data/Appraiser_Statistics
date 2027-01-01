@@ -1,9 +1,0 @@
----
-title: "S2 Reading Regression Output (R, Excel T2)"
----
-
-**Objective:** Locate coefficient, SE, t, p, interval, and R-squared in the output and say which question each answers.
-
-**Key idea:** Each column answers a different question.
-
-**Prevents:** Reading the wrong column.

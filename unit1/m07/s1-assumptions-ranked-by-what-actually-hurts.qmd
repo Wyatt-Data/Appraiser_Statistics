@@ -1,9 +1,0 @@
----
-title: "S1 Assumptions Ranked by What Actually Hurts (V, Excel and browser R)"
----
-
-**Objective:** Rank linearity, influence, constant variance, independence, and residual normality by the damage each does.
-
-**Key idea:** Normality matters least; a curve or one sale matters most.
-
-**Prevents:** Policing normality while a curve wrecks the model.

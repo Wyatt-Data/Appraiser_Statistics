@@ -1,9 +1,0 @@
----
-title: "S1 The Line of Best Fit (B, Excel T2)"
----
-
-**Objective:** Explain slope and intercept in a sentence and how the line is chosen.
-
-**Key idea:** The line minimizes the total squared miss; it is a summary, not a law.
-
-**Prevents:** Eyeballed trend lines.

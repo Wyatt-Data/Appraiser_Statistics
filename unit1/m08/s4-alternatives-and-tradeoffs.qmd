@@ -1,9 +1,0 @@
----
-title: "S4 Alternatives and Tradeoffs (R)"
----
-
-**Objective:** Compare month dummies, segmented trends, and smoothing in a table.
-
-**Key idea:** There is no single method; the tradeoffs are the lesson.
-
-**Prevents:** Believing there is one answer.

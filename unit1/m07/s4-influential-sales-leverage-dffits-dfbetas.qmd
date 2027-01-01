@@ -1,9 +1,0 @@
----
-title: "S4 Influential Sales: Leverage, DFFITS, DFBETAS (R, browser R)"
----
-
-**Objective:** Identify sales that move the model and classify them the same way as outliers.
-
-**Key idea:** Influence is not the same as distance from the line.
-
-**Prevents:** One odd sale driving a coefficient, or deleting by feel.

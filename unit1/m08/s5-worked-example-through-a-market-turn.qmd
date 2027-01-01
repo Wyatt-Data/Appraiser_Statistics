@@ -1,9 +1,0 @@
----
-title: "S5 Worked Example Through a Market Turn (B, Excel T4)"
----
-
-**Objective:** Run all methods on the same sales and measure how much adjusted prices move.
-
-**Key idea:** Method choice can move the answer, so report the range.
-
-**Prevents:** Ignoring how much method choice moves the answer.
