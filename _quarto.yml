@@ -14,7 +14,7 @@ website:
       - text: "Regression"
         href: regression/2-1-ols.qmd
       - text: "Sales Ratio"
-        href: sales_ratio/3-1-level-uniformitu.qmd
+        href: sales_ratio/3-1-level-uniformity.qmd
       - text: "Resources"
         href: index.qmd
       - text: "Feedback"
