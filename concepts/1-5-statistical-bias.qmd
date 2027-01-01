@@ -53,7 +53,7 @@ The purpose of this chapter is to develop the habit of questioning what your dat
 
 You don't have to lie, or even mean to, to mislead someone.
 
-## 1. Selection Bias, Non-Response Bias, and 
+## Selection Bias and Units of Comparison
 
 In the autumn of 1936, the editors of *The Literary Digest* had every reason to feel confident. They had mailed about 10 million ballots. Nearly 2.4 million had returned. And the answer was clear: Alfred Landon, with 54% of the vote, would be the next president.
 
@@ -71,7 +71,7 @@ That illusion comes from a mismatch in units of comparison. Both of my numbers w
 
 ![](/images/Gemini_selection.jpeg){fig-align="center" width="65%"}
 
-## 2. Survivorship Bias and Confirmation Bias
+## Survivorship Bias and Confirmation Bias
 
 During World War II, bombers came back from their missions full of holes. The military wanted to protect them, but armor is heavy. It could only go in a few places.
 
@@ -93,9 +93,42 @@ What am I not seeing, and why is it missing?
 What else could explain this?
 What would I expect to find if I were wrong?
 
-## 9. Framing Bias
+## Framing Bias
 
-Planes
+You are settling into your seat when a flight attendant makes an announcement. "One in every 10,000 of our flights has a malfunction that could result in a crash." You start eyeing the exit and wonder if you still want the complimentary pretzels.
+
+Now rewind. Same plane, same seat. This time the flight attendant says, "99.99% of our flights arrive with no problems."
+
+Nothing about the airplane or the numbers changed. The only thing that changed was which part of it you were asked to picture: the one flight in trouble, or the 9,999 that landed.
+
+This is framing bias. The way a fact is presented changes the decision we make about it.
+
+The psychologists Amos Tversky and Daniel Kahneman tested this. People imagined a disease that impacted 600 people. There is no cure yet, only two programs to choose from.
+
+They seperate the participants randomly into 2 rooms
+
+**Room one hears about lives saved:**
+
+Program A means 200 people will be **saved** for sure. Program B gives a 1/3 chance that all 600 are **saved** and a 2/3 chance that **nobody is saved**.
+
+In this room, 72% choose Program A. 
+
+**Room two hears about lives lost:**
+
+Program A means 400 people will **die** for sure. Program B gives a 1/3 chance that nobody **dies** and a 2/3 chance that **all 600 die**.
+
+In this room, only 22% choose Program A.
+
+Both rooms had the same choice. Only the words changed, and support for Program A fell by 50 points.
+
+Other words have been proven to shift peoples opinions. According to a study published in 2011, only 44% of Republicans said "global warming" was real. Call it "climate change," and that figure jumped to 60%. Other words that change opinions are "Tax Relief" vs "Tax Cut" and "Budget Friendly" vs "Cheap".
+
+Appraisers package information all day. Take a home worth $400,000 and assessed at $380,000. You could tell the owner:
+
+"You're assessed at 95% of market value."
+"You're assessed $20,000 below market value."
+
+The second sounds like a gift. The first sounds like a measurement.
 
 ## Ommited, Confounding, and Causation vs Correlation
 
@@ -119,11 +152,7 @@ For example, homes with pools sell for more. Is it the pool? Or are pool homes m
 
 Adding variables helps only when they are the right ones. A regression can't account for what you never gave it.
 
-
-
-
-
-## 14. Simpson's Paradox
+## Simpson's Paradox
 
 This is one of the coolest statistical phenomenons that I have discovered. It's called **Simpson's Paradox** and although this situation is rare, it still happens a lot more than you would think. In fact, COVID-19 statistics often created this paradox due to comparing those who had the virus, those who died, the country, peoples age or gender. 
 
@@ -202,6 +231,16 @@ Right chart: You erase the steps and draw a line from the bottom of the staircas
 
 That’s all "confounder" means here: the neighborhoods are on different price levels, and erasing the colors tricks the line into following the staircase instead of the homes.
 
+Because of Simpsons Paradox both These Statements can be True
+
+60% of schools had worse test scores this year
+80% of students had better test scores this year
+
+35% of states had falling incomes last year
+70% of Americans had rising incomes last year
+
+Our phone company covers 97% of Americans
+Our phone company covers 40% of the USA
 
 
 
@@ -227,59 +266,12 @@ Exploration is a legitimate part of data analysis. The problem occurs when explo
 
 **The lesson:** Patterns discovered through exploration should be tested and validated before being treated as reliable findings.
 
-## 16. Small Sample Bias and Overgeneralization
 
-A small sample does not necessarily produce an incorrect result, but it can produce estimates that are highly uncertain.
 
-Imagine an appraiser evaluates three vacant land sales and finds that the average price per acre is $25,000.
 
-That figure may be mathematically correct for those three sales. However, it may not represent the broader market.
 
-A single unusual transaction could substantially change the average.
 
-The problem becomes worse when a small sample is used to make broad conclusions about an entire market.
 
-This is why sample size, variability, and representativeness must be considered together.
-
-**The lesson:** Be cautious about drawing broad conclusions from a small number of observations.
-
-## 17. Regression to the Mean
-
-Regression to the mean occurs when an unusually high or low observation is followed by an observation that is closer to the average.
-
-Imagine a property sells for an unusually high price compared with similar properties. If the property sells again under ordinary market conditions, the next sale may be closer to the market average.
-
-This does not necessarily mean the property lost value. The original sale may simply have been unusually high.
-
-The same principle applies to assessment ratios, appraisal errors, and market statistics. An unusually high or low result may be followed by a more typical result even without any meaningful change in the underlying conditions.
-
-**The lesson:** Do not assume that an extreme observation represents a lasting pattern. Some extreme results occur by chance.
-
-## 18. Base Rate Neglect
-
-Base rate neglect occurs when we focus on a specific piece of information while ignoring how common or uncommon something is overall.
-
-For example, imagine a model identifies a small group of properties as potentially overvalued. The model may have a high accuracy rate when identifying unusual properties, but if only a small percentage of properties are actually overvalued, many of the flagged properties may not be overvalued.
-
-The overall prevalence of the condition matters.
-
-This is especially important when interpreting classification models, screening tools, and statistical predictions.
-
-**The lesson:** A model's accuracy does not tell the entire story. Consider how common the outcome is before interpreting a prediction.
-
-## 19. Ecological Fallacy
-
-The ecological fallacy occurs when we assume that relationships observed across groups must also apply to individuals within those groups.
-
-For example, imagine a neighborhood has a high average household income and high average property values.
-
-It would be incorrect to assume that every household in that neighborhood has a high income or that every property has a high value.
-
-Group-level statistics describe groups. They do not necessarily describe each individual within those groups.
-
-This distinction matters when working with census data, neighborhood statistics, and geographic valuation models.
-
-**The lesson:** Do not automatically apply group-level patterns to individual properties or property owners.
 
 ## 21. Percentage and Rate Confusion
 
@@ -330,23 +322,64 @@ For a helpful companion to this unit, I recommend [Naked Statistics: Stripping t
 | Selection bias | A problem that occurs when the observations included in a study are not representative of the intended population. |
 | Survivorship bias | Focusing on observations that remain while overlooking those that have disappeared. |
 | Confirmation bias | Favoring information that supports existing beliefs while overlooking contradictory evidence. |
-| Publication bias | The tendency for certain findings to be reported or published more often than others. |
-| Recall bias | Inaccuracies that occur when people remember or report past events. |
-| Nonresponse bias | A problem that occurs when people who do not respond differ systematically from those who do. |
-| Healthy user bias | Differences between people who participate in an activity and those who do not, which may influence observed outcomes. |
-| Measurement bias | Systematic errors in how information is measured or recorded. |
-| Anchoring bias | Relying too heavily on an initial piece of information when making a judgment. |
-| Availability bias | Judging how common something is based on how easily examples come to mind. |
 | Omitted variable bias | Distortion in an estimated relationship caused by leaving out an important variable. |
 | Confounding variable | A variable related to both the explanatory variable and the outcome, potentially distorting their observed relationship. |
 | Correlation | A statistical relationship between two variables. |
 | Causation | A relationship in which a change in one variable produces a change in another. |
 | Simpson's paradox | A situation in which a relationship observed within groups reverses or disappears when the groups are combined. |
-| Data mining | Searching through data for patterns, sometimes without a sufficiently defined question or validation process. |
-| P-hacking | Repeatedly changing an analysis until a statistically significant result is obtained. |
-| Regression to the mean | The tendency for unusually high or low observations to be followed by observations closer to the average. |
-| Base rate neglect | Ignoring the overall frequency of an outcome when interpreting specific information. |
-| Ecological fallacy | Incorrectly applying group-level relationships to individuals within those groups. |
-| False precision | Presenting a result with more numerical detail than the data can reasonably support. |
 
 See the [Glossary](../glossary.qmd).
+
+
+
+
+11. Omitted Variable Bias
+Omitted variable bias occurs when an important variable is excluded from an analysis, causing the estimated relationship between other variables to be misleading.
+
+Imagine building a regression model to estimate residential sale prices using square footage alone.
+
+The model may show that larger homes sell for more. However, it may also incorrectly attribute some of the price difference to square footage when the homes differ in location, age, condition, or other important characteristics.
+
+If an omitted variable is related to both the explanatory variable and the outcome, the estimated relationship can become biased.
+
+This is one reason multiple regression can be useful. It allows us to account for several property characteristics simultaneously.
+
+However, adding more variables does not automatically eliminate bias. We still need to understand the market and identify which variables matter.
+
+The lesson: A model can produce a convincing relationship while leaving out important factors that influence the outcome.
+
+12. Confounding Variables
+A confounding variable is a factor that is related to both the variable being studied and the outcome.
+
+Confounding can make it difficult to determine whether an observed relationship is genuine or whether another factor is responsible.
+
+For example, imagine an analysis finds that homes with swimming pools sell for more than homes without swimming pools.
+
+Does the pool itself explain the difference?
+
+Perhaps homes with pools are also more likely to be larger, newer, or located in higher-value neighborhoods. These characteristics may explain some or all of the observed price difference.
+
+The pool and the sale price are associated, but the relationship may be influenced by other variables.
+
+Confounding is closely related to omitted variable bias, but the terms are not interchangeable. A confounder is the underlying variable creating the problem, while omitted variable bias describes a potential distortion in the estimated relationship.
+
+The lesson: Before interpreting a relationship, consider what other variables might explain it.
+
+13. Correlation Does Not Equal Causation
+Correlation describes a statistical relationship between two variables. Causation means that a change in one variable produces a change in another.
+
+These are not the same thing.
+
+Imagine a dataset shows that homes with larger garages tend to sell for more.
+
+It would be incorrect to conclude that increasing garage size necessarily causes a higher sale price. Larger garages may be associated with larger homes, newer construction, or more expensive neighborhoods.
+
+There are several possible explanations for a correlation:
+
+One variable causes the other.
+The second variable causes the first.
+A third variable influences both.
+The relationship is coincidental.
+Statistical analysis can help identify relationships, but establishing causation usually requires stronger evidence and careful research design.
+
+The lesson: An observed relationship is a starting point for investigation, not proof of cause and effect.
