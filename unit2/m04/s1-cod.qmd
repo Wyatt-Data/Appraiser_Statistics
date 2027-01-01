@@ -1,9 +1,0 @@
----
-title: "S1 COD (B, Excel)"
----
-
-**Objective:** Compute and interpret COD with its sample size.
-
-**Key idea:** Small samples make COD swing.
-
-**Prevents:** Reading COD without n.

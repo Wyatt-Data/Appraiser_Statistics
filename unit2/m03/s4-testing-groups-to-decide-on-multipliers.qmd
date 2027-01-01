@@ -1,9 +1,0 @@
----
-title: "S4 Testing Groups to Decide on Multipliers (B, browser R T8)"
----
-
-**Objective:** Choose among t-test, Mann-Whitney, and Kruskal-Wallis and conclude whether groups need separate multipliers.
-
-**Key idea:** Statistical difference is not the same as practical difference.
-
-**Prevents:** One multiplier forced on groups that differ.
