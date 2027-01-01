@@ -15,7 +15,12 @@
     "href": "regression/2-1-ols.html",
     "title": "Statistics for Mass Appraisers",
     "section": "",
-    "text": "Back to top"
+    "text": "Back to top",
+    "crumbs": [
+      "Regression",
+      "5 Simple Regression",
+      "5.1 The Line of Best Fit"
+    ]
   },
   {
     "objectID": "concepts/1-5-statistical-bias.html",
@@ -838,7 +843,11 @@
     "href": "sales_ratio/3-1-level-uniformity.html",
     "title": "Statistics for Mass Appraisers",
     "section": "",
-    "text": "Back to top"
+    "text": "Back to top",
+    "crumbs": [
+      "11 What the Ratio Study Is",
+      "11.1 Ratio, Level, and Uniformity"
+    ]
   },
   {
     "objectID": "concepts/1-3-iqr-z-score.html",
