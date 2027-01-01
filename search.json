@@ -1140,7 +1140,7 @@
     "href": "concepts/1-5-statistical-bias.html",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
     "section": "",
-    "text": "By the end of this section, you should be able to answer the following questions:",
+    "text": "By the end of this section, you should be able to answer the following questions:\n\nWhat are some types of statistical bias?\nHow can bias lead to erroneous conclusions?\nWhat can we do to mitigate making poor conclusions?",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1152,7 +1152,7 @@
     "href": "concepts/1-5-statistical-bias.html#questions",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
     "section": "",
-    "text": "By the end of this section, you should be able to answer the following questions:",
+    "text": "By the end of this section, you should be able to answer the following questions:\n\nWhat are some types of statistical bias?\nHow can bias lead to erroneous conclusions?\nWhat can we do to mitigate making poor conclusions?",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1164,7 +1164,7 @@
     "href": "concepts/1-5-statistical-bias.html#introduction",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
     "section": "Introduction",
-    "text": "Introduction\n\n\n\n\n\nThere are three kinds of lies in the world: lies, damned lies, and statistics. The quote is often attributed to Mark Twain. Few cases show why it matters more than the story of Sally Clark.",
+    "text": "Introduction\n\n\n\n\n\nThere are three kinds of lies in the world: lies, damned lies, and statistics. This quote, often attributed to Mark Twain, captures a danger we rarely take seriously enough and few stories prove its truth more painfully than the case of Sally Clark. The Sally Clark tragedy stands as one of the most devastating real-world examples of how badly misused math can wreck an innocent life.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1176,7 +1176,7 @@
     "href": "concepts/1-5-statistical-bias.html#one-in-73-million",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
     "section": "One in 73 Million",
-    "text": "One in 73 Million\nSally Clark’s first son died in 1996 at 11 weeks old. Her second died in 1998 at 8 weeks. She was charged with murdering both. Both deaths were sudden. Both happened while Sally was caring for them.\nAt her trial in 1999, a respected pediatrician named Sir Roy Meadow testified that the chance of two babies dying from Sudden Infant Death Syndrome (SIDS) in a family like hers was one in 73 million.\nThe number was powerful. It sounded precise. It came from an expert. And it was wrong.\nMeadow had estimated the chance of one SIDS death at approximately one in 8,543. He then multiplied that probability by itself to calculate the chance of two deaths. But this assumed the deaths were independent. They were brothers. They shared parents, genetics, and a home. The same unknown conditions that might contribute to one death could contribute to the other.\nThere was another problem. Even if the calculation had been correct, it would not have established that Sally had murdered her children. The probability of two natural deaths was not the probability of murder. The jury was given a number that answered a different question from the one it needed to decide.\nSally was convicted and sentenced to life in prison. Her new identity was that of a child murderer. Newspapers branded her a killer. When she entered prison, other inmates threatened her and shouted vulgar names at her. She was separated from her husband and her surviving young son. She could no longer be a mother in the ordinary ways.\nHer husband refused to give up and worked for year to challenge the conviction. Eventually, he discovered that medical test results from the second child’s postmortem had never been disclosed to the defense. The results showed the presence of Staphylococcus aureus, a common bacterium that raised the possibility of a natural cause of death.\nIn January 2003, after spending more than 3 years in prison, the Court of Appeal overturned her convictions. She walked free, but she did not get her life back. She struggled with alcohol dependence and psychiatric problems after her release. Sally Clark died at 42 from acute alcohol intoxication. A coroner ruled her death accidental brought on from the trauma she had endured.\nOne in 73 million.\nThat number helped turn a grieving mother into a convicted murderer. The arithmetic was simple. The consequences were not.",
+    "text": "One in 73 Million\nSally Clark’s first son died in 1996 at 11 weeks old. Her second died in 1998 at 8 weeks. She was charged with murdering both. Both deaths were sudden. Both happened while Sally was caring for them.\nAt her trial in 1999, a respected pediatrician testified that the chance of two babies dying from Sudden Infant Death Syndrome (SIDS) in a family like hers was one in 73 million.\nThe number was powerful. It sounded precise. It came from an expert. And it was wrong.\nMeadow had estimated the chance of one SIDS death at approximately one in 8,543. He then multiplied that probability by itself to calculate the chance of two deaths. But this assumed the deaths were independent. They were brothers. They shared parents, genetics, and a home. The same unknown conditions that might contribute to one death could contribute to the other.\nThere was another problem. Even if the calculation had been correct, it would not have established that Sally had murdered her children. The probability of two natural deaths was not the probability of murder. The jury was given a number that answered a different question from the one it needed to decide.\nSally was convicted and sentenced to life in prison. Her new identity was that of a child murderer. Newspapers branded her a killer. When she entered prison, other inmates threatened her and shouted vulgar names at her. She was separated from her husband and her surviving young son. She could no longer be a mother in the ordinary ways.\nHer husband refused to give up and worked for year to challenge the conviction. Eventually, he discovered that medical test results from the second child’s postmortem had never been disclosed to the defense. The results showed the presence of Staphylococcus aureus, a common bacterium that raised the possibility of a natural cause of death.\nIn January 2003, after spending more than 3 years in prison, the Court of Appeal overturned her convictions. She walked free, but she did not get her life back. She struggled with alcohol dependence and psychiatric problems after her release. Sally Clark died at 42 from acute alcohol intoxication. A coroner ruled her death accidental brought on from the trauma she had endured.\nOne in 73 million.\nThat number helped turn a grieving mother into a convicted murderer. The arithmetic was simple. The consequences were not.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1188,7 +1188,7 @@
     "href": "concepts/1-5-statistical-bias.html#the-numbers-in-your-appraisal",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
     "section": "The Numbers in Your Appraisal",
-    "text": "The Numbers in Your Appraisal\nYou may never stand in a courtroom and defend a number that puts someone in prison. But the same habits of thinking can find their way into your work.\nLook at your last appraisal.\nAre your comparable sales truly independent?\nWhat happened to the properites that never sold?\nAre you measuring what you intended to measure, or simply what your database made convenient?\nThe purpose of this chapter is to develop the habit of questioning what your data represents, how it was collected, and what assumptions you’re making when you analyze it.",
+    "text": "The Numbers in Your Appraisal\nYou may never stand in a courtroom and defend a number that puts someone in prison. But the same habits of thinking can find their way into your work.\nLook at your last appraisal.\nWhen you used price per square foot, did you check for diminishing returns or just assume every extra foot sells for the exact same dollar?\nDid your comparable sales actually represent the broader market, or just the handful of transactions that survived financing, inspections, and lender scrutiny?\nWhen you adjust three different comps to land within a few thousand dollars of each other, is that proof of accuracy or proof that you forced the math to agree?\nThe purpose of this chapter is to develop the habit of questioning what your data represents, how it was collected, and what assumptions you’re making when you analyze it.\nYou don’t have to lie, or even mean to, to mislead someone.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1200,7 +1200,7 @@
     "href": "concepts/1-5-statistical-bias.html#selection-bias-non-response-bias-and",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
     "section": "1. Selection Bias, Non-Response Bias, and",
-    "text": "1. Selection Bias, Non-Response Bias, and\nIn 1936, The Literary Digest mailed about 10 million ballots to predict the presidential election between Franklin D. Roosevelt and Alfred Landon. Nearly 2.4 million came back, and the poll said Landon would win with 54% of the vote.\nRoosevelt won 46 of the 48 states. That is 96%. Landon won Maine and Vermont.\nBias 1: Who was asked\nThe magazine drew names largely from telephone directories, automobile registrations, subscribers and club memberships. During the Great Depression, people with telephones or automobiles tended to be wealthier than the population as a whole. This is selection bias.\nIn appraisal, your sales are your ballots. If renovated homes sell often and distressed homes rarely do, your sample leans before you calculate anything.\nBias 2: Who answered\nFewer than one in four ballots came back. Those who returned them differed politically from those who did not. This is nonresponse bias.\nIn appraisal, you ask for sale terms and concessions. Some buyers answer. Some do not. If those who stay silent got different deals, your file tells only part of the story.\nBias 3: What was compared\nNow look again at the two numbers near the top. Fifty-four and ninety-six.\nYou saw them and thought the magazine missed by a mile. But 54 was people who mailed back a ballot. Ninety-six was states. A state is not a person.\nRoosevelt did not get 96 of every 100 votes. He got 61. The poll gave Landon 54 and he got 37. That was bad. I wanted it to look worse.\nBoth numbers were true. I put them side by side, and you did the rest. This is a mismatched comparison: not a flaw in the sample, but in how the results were presented.\nUsually called a unit of analysis error or simply an invalid comparison: 54% counts people, 96% counts states.\nIt still isn’t a statistical bias in the strict sense. Selection and nonresponse bias skew the data you collect. This error happens afterward, when you read or report it. Intent only changes what you call the person: careless if it’s an accident, deceptive if it’s on purpose. The reader is misled either way.\nFor your chapter, that’s a strong contrast: you don’t have to lie, or even mean to, to mislead someone.",
+    "text": "1. Selection Bias, Non-Response Bias, and\nIn the autumn of 1936, the editors of The Literary Digest had every reason to feel confident. They had mailed about 10 million ballots. Nearly 2.4 million had returned. And the answer was clear: Alfred Landon, with 54% of the vote, would be the next president.\nThen the country voted. Franklin D. Roosevelt carried 46 of 48 states, or 96%.\nWhat happened? The magazine drew names largely from telephone directories, car registrations, subscribers and club memberships. In the middle of the Great Depression, owning a telephone or a car said something about your wallet. Poll the country club and you learn a great deal about the country club. This is selection bias: the way you gather your data favors some people over others.\nSurely 2.4 million answers could make up for that? They could not. A bigger sample from a tilted list gives you a more precise version of the wrong answer. That same year, George Gallup used a far smaller sample, about 50,000 people, and correctly picked Roosevelt.\nAppraisers have their own country clubs. Build your analysis only from the sales that are easy to get, and you may learn a great deal about easy sales.\nWhen you read 54% and then 96%, how far apart did they feel? Does it feel like they missed by a mile? Look again. One number described people who voted. The other described states. A state is not a person. Roosevelt won 61% of the individual votes to Landon’s 37%.\nThat illusion comes from a mismatch in units of comparison. Both of my numbers were completely true. I just placed them side by side, and you filled in the gap. The distortion was built into the presentation, and I never had to tell a single lie.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1212,7 +1212,7 @@
     "href": "concepts/1-5-statistical-bias.html#survivorship-bias-and-confirmation-bias",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
     "section": "2. Survivorship Bias and Confirmation Bias",
-    "text": "2. Survivorship Bias and Confirmation Bias\nDuring World War II, bombers came back from their missions full of holes. The military wanted to protect them, but armor is heavy. It could only go in a few places.\nSo they looked at the planes. Holes in the wings. Holes in the body. Very few in the engines.\nThe answer seemed obvious: put the armor where the holes are.\nIt made sense. They had real planes, real holes and real counts. Every plane on the field could be checked, and the damage was there for anyone to see. When an answer is that easy to see, why look for another one?\nAbraham Wald, a mathematician, did look for another one. He asked about the planes that weren’t on the field.\nA plane with holes in its wing had made it home. That hole showed a place where a bomber could be hit and keep flying. The engines had few holes because many planes hit there never came back.\nThe armor belonged on the engines.\nThe military had the right concern and good data. It was about to put a bandaid on the wrong wound.\nThis is survivorship bias: drawing conclusions from what made it through while forgetting what didn’t. It becomes even harder to see with confirmation bias, our habit of favoring what supports the answer we already have. Once we believe the holes show where armor is needed, each new hole can seem like more proof. We can be so sure we are right that we don’t consider another idea.\nWald’s example shows the way out. Before you act on what you see, stop and ask:\nWhat am I not seeing, and why is it missing? What else could explain this? What would I expect to find if I were wrong?\nThe holes were telling the truth. They were only telling part of it.",
+    "text": "2. Survivorship Bias and Confirmation Bias\nDuring World War II, bombers came back from their missions full of holes. The military wanted to protect them, but armor is heavy. It could only go in a few places.\nGround crews walked the field and saw it for themselves: wings torn, bodies punctured, and in other places hardly a scratch. Armor was heavy and could only go in a few spots. You have real planes, real holes and real counts. Put the armor on the holes. Meeting adjourned.\nAbraham Wald, a mathematician, read it differently. He was interested in the planes no one could walk around, the ones that never returned.\nA plane with holes in its wing had made it home. That hole showed a place where a bomber could be hit and keep flying. The engines had few holes because many planes hit there never came back.\nThe armor belonged on the engines.\nThe military had the right concern and good data, but it was about to put a bandaid on the wrong wound.\nThe military had the right concern and good data, and it was about to put a bandaid on the wrong wound. This is survivorship bias: drawing conclusions from what made it through while forgetting what didn’t. Add confirmation bias, our habit of favoring what supports the answer we already have, and every new hole looks like more proof that you are right.\nWald’s example shows the way out. Before you act on what you see, stop and ask:\nWhat am I not seeing, and why is it missing? What else could explain this? What would I expect to find if I were wrong?",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1220,11 +1220,11 @@
     ]
   },
   {
-    "objectID": "concepts/1-5-statistical-bias.html#recall-bias",
-    "href": "concepts/1-5-statistical-bias.html#recall-bias",
+    "objectID": "concepts/1-5-statistical-bias.html#framing-bias",
+    "href": "concepts/1-5-statistical-bias.html#framing-bias",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "5. Recall Bias",
-    "text": "5. Recall Bias\nRecall bias occurs when people remember or report past events inaccurately.\nThis is especially common when data relies on surveys, interviews, or personal recollections.\nFor example, imagine asking property owners how much they spent renovating their homes five years ago. Some may remember accurately, while others may underestimate, overestimate, or forget certain expenses.\nThe problem becomes more serious when the accuracy of someone’s memory is related to the subject being studied.\nFor example, a property owner who recently experienced a large increase in assessed value may remember past renovations differently than someone who did not.\nWhenever possible, recorded information is preferable to relying entirely on memory.\nThe lesson: A person’s recollection of an event is not necessarily an accurate record of that event.",
+    "section": "9. Framing Bias",
+    "text": "9. Framing Bias\nPlanes",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
@@ -1232,71 +1232,11 @@
     ]
   },
   {
-    "objectID": "concepts/1-5-statistical-bias.html#healthy-user-bias",
-    "href": "concepts/1-5-statistical-bias.html#healthy-user-bias",
+    "objectID": "concepts/1-5-statistical-bias.html#ommited-confounding-and-causation-vs-correlation",
+    "href": "concepts/1-5-statistical-bias.html#ommited-confounding-and-causation-vs-correlation",
     "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "7. Healthy User Bias",
-    "text": "7. Healthy User Bias\nHealthy user bias occurs when people who participate in a particular activity or use a particular product differ from those who do not, often in ways that influence the outcome being studied.\nFor example, imagine comparing the health outcomes of people who regularly exercise with those who do not.\nIt would be tempting to attribute every difference in health outcomes to exercise. However, people who exercise regularly may also have different diets, incomes, medical habits, and lifestyles.\nThe same issue can appear in property analysis.\nFor example, properties that receive extensive maintenance may also be owned by people who have greater financial resources. If those properties sell for more, it may be difficult to separate the effect of maintenance from the other characteristics associated with ownership.\nThe lesson: The groups being compared may differ in more ways than the one we are studying.",
-    "crumbs": [
-      "Core Concepts",
-      "Core Concepts: Descriptive",
-      "1.5 Statistical Bias"
-    ]
-  },
-  {
-    "objectID": "concepts/1-5-statistical-bias.html#anchoring-bias",
-    "href": "concepts/1-5-statistical-bias.html#anchoring-bias",
-    "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "9. Anchoring Bias",
-    "text": "9. Anchoring Bias\nAnchoring bias occurs when we rely too heavily on an initial piece of information when making a judgment.\nFor example, an appraiser may begin an analysis with a property’s previous assessed value. Even after reviewing new sales and market conditions, that original value may influence the final estimate.\nThe previous value becomes an anchor.\nAnchoring can also occur when an appraiser sees an asking price, an owner’s estimate, or another appraiser’s opinion before independently analyzing a property.\nThe initial number may influence the final conclusion more than the evidence justifies.\nThe lesson: Establish an independent opinion before allowing an initial estimate or outside opinion to influence the analysis.",
-    "crumbs": [
-      "Core Concepts",
-      "Core Concepts: Descriptive",
-      "1.5 Statistical Bias"
-    ]
-  },
-  {
-    "objectID": "concepts/1-5-statistical-bias.html#availability-bias",
-    "href": "concepts/1-5-statistical-bias.html#availability-bias",
-    "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "10. Availability Bias",
-    "text": "10. Availability Bias\nAvailability bias occurs when we judge how common or important something is based on how easily examples come to mind.\nFor example, an appraiser may remember several unusually high sales in a neighborhood and conclude that property values are increasing rapidly.\nThose sales may be memorable precisely because they are unusual. They may not represent the broader market.\nThis can lead us to give too much weight to recent, dramatic, or personally memorable observations.\nThe lesson: Memorable examples are not necessarily representative examples. Examine the full dataset rather than relying on the observations that stand out.",
-    "crumbs": [
-      "Core Concepts",
-      "Core Concepts: Descriptive",
-      "1.5 Statistical Bias"
-    ]
-  },
-  {
-    "objectID": "concepts/1-5-statistical-bias.html#omitted-variable-bias",
-    "href": "concepts/1-5-statistical-bias.html#omitted-variable-bias",
-    "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "11. Omitted Variable Bias",
-    "text": "11. Omitted Variable Bias\nOmitted variable bias occurs when an important variable is excluded from an analysis, causing the estimated relationship between other variables to be misleading.\nImagine building a regression model to estimate residential sale prices using square footage alone.\nThe model may show that larger homes sell for more. However, it may also incorrectly attribute some of the price difference to square footage when the homes differ in location, age, condition, or other important characteristics.\nIf an omitted variable is related to both the explanatory variable and the outcome, the estimated relationship can become biased.\nThis is one reason multiple regression can be useful. It allows us to account for several property characteristics simultaneously.\nHowever, adding more variables does not automatically eliminate bias. We still need to understand the market and identify which variables matter.\nThe lesson: A model can produce a convincing relationship while leaving out important factors that influence the outcome.",
-    "crumbs": [
-      "Core Concepts",
-      "Core Concepts: Descriptive",
-      "1.5 Statistical Bias"
-    ]
-  },
-  {
-    "objectID": "concepts/1-5-statistical-bias.html#confounding-variables",
-    "href": "concepts/1-5-statistical-bias.html#confounding-variables",
-    "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "12. Confounding Variables",
-    "text": "12. Confounding Variables\nA confounding variable is a factor that is related to both the variable being studied and the outcome.\nConfounding can make it difficult to determine whether an observed relationship is genuine or whether another factor is responsible.\nFor example, imagine an analysis finds that homes with swimming pools sell for more than homes without swimming pools.\nDoes the pool itself explain the difference?\nPerhaps homes with pools are also more likely to be larger, newer, or located in higher-value neighborhoods. These characteristics may explain some or all of the observed price difference.\nThe pool and the sale price are associated, but the relationship may be influenced by other variables.\nConfounding is closely related to omitted variable bias, but the terms are not interchangeable. A confounder is the underlying variable creating the problem, while omitted variable bias describes a potential distortion in the estimated relationship.\nThe lesson: Before interpreting a relationship, consider what other variables might explain it.",
-    "crumbs": [
-      "Core Concepts",
-      "Core Concepts: Descriptive",
-      "1.5 Statistical Bias"
-    ]
-  },
-  {
-    "objectID": "concepts/1-5-statistical-bias.html#correlation-does-not-equal-causation",
-    "href": "concepts/1-5-statistical-bias.html#correlation-does-not-equal-causation",
-    "title": "1.5 Statistical Bias: Lies, Damned Lies, and Statistics",
-    "section": "13. Correlation Does Not Equal Causation",
-    "text": "13. Correlation Does Not Equal Causation\nCorrelation describes a statistical relationship between two variables. Causation means that a change in one variable produces a change in another.\nThese are not the same thing.\nImagine a dataset shows that homes with larger garages tend to sell for more.\nIt would be incorrect to conclude that increasing garage size necessarily causes a higher sale price. Larger garages may be associated with larger homes, newer construction, or more expensive neighborhoods.\nThere are several possible explanations for a correlation:\n\nOne variable causes the other.\nThe second variable causes the first.\nA third variable influences both.\nThe relationship is coincidental.\n\nStatistical analysis can help identify relationships, but establishing causation usually requires stronger evidence and careful research design.\nThe lesson: An observed relationship is a starting point for investigation, not proof of cause and effect.",
+    "section": "Ommited, Confounding, and Causation vs Correlation",
+    "text": "Ommited, Confounding, and Causation vs Correlation\nFor years, it looked like medicine had found something wonderful. Study after study showed that women who took hormones after menopause had less heart disease. One followed more than 120,000 nurses. With numbers like that, who would argue?\nThen researchers ran a seperate experiment. They took 16,608 women and let chance decide who would take the hormones and who got the placebo. In 2002 the answer came back. The women on hormones had more heart disease.\nHow could so much data point the wrong way?\nPicture two women. The first sees her doctor every year, exercises and watches her blood pressure. The second hasn’t had a checkup in years. Which one is more likely to be offered hormones? The first. Which one is less likely to have heart disease? Also the first.\nNow repeat that across thousands of women. The group taking hormones were healthier in many ways that had nothing to do with hormones. The first set of researchers saw less heart disease, and the pill got the credit. When chance did the choosing of who would get take it or not, healthy and unhealthy women landed in both groups in about equal shares.\nStatisticians call this a confounding variable, something tied to both of the things you are studying (who takes hormones) and to the result you are measuring (who gets heart disease). It stands behind the two of them and makes it look as if one is causing the other.\nRegression is a tool that tries to separate these effects. If you never tell the model about current health habits, it cannot hold that factor equal.\nThis problem is real in regression analysis. We often only go off of the R^2 value, but that measures correlation and does not account for causation. In regression we can also have bad p-values and coefficients if we have too much collinearity or not enough data to capture the variability.\nFor example, homes with pools sell for more. Is it the pool? Or are pool homes more prominent in larger and newer neighborhoods? Put the whole difference on the pool and you have given it credit for the neighborhood.\nAdding variables helps only when they are the right ones. A regression can’t account for what you never gave it.",
     "crumbs": [
       "Core Concepts",
       "Core Concepts: Descriptive",
